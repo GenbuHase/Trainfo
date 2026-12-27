@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOKYU_SETAGAYA_STATIONS } from './stations';
-import { TOKYU_SETAGAYA_TRACK_SEGMENTS } from './trackGeometry';
 import { TOKYU_SETAGAYA_TRAIN_TYPES } from './trainTypes';
 
 export const tokyuSetagayaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const tokyuSetagayaLine: LineDefinition = {
     "outboundShort": "下り（下高井戸方面）"
 },
   stations: TOKYU_SETAGAYA_STATIONS,
-  trackSegments: TOKYU_SETAGAYA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKYU_SETAGAYA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEISEI_CHIBA_STATIONS } from './stations';
-import { KEISEI_CHIBA_TRACK_SEGMENTS } from './trackGeometry';
 import { KEISEI_CHIBA_TRAIN_TYPES } from './trainTypes';
 
 export const keiseiChibaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keiseiChibaLine: LineDefinition = {
     "outboundShort": "下り（千葉中央方面）"
 },
   stations: KEISEI_CHIBA_STATIONS,
-  trackSegments: KEISEI_CHIBA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEISEI_CHIBA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

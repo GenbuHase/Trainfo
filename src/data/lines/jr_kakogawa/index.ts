@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_KAKOGAWA_STATIONS } from './stations';
 import { JR_KAKOGAWA_TRAIN_TYPES } from './trainTypes';
-import { JR_KAKOGAWA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrKakogawaLine: LineDefinition = {
   id: 'jr_kakogawa',
@@ -21,7 +20,7 @@ export const jrKakogawaLine: LineDefinition = {
   "outboundShort": "下り（谷川方面）"
 },
   stations: JR_KAKOGAWA_STATIONS,
-  trackSegments: JR_KAKOGAWA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_KAKOGAWA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

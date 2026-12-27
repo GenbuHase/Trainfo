@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { YOKOSUKA_STATIONS } from './stations';
 import { YOKOSUKA_TRAIN_TYPES } from './trainTypes';
-import { YOKOSUKA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const yokosukaLine: LineDefinition = {
   id: 'jr_yokosuka',
@@ -21,7 +20,7 @@ export const yokosukaLine: LineDefinition = {
     'outboundShort': '下り（久里浜方面）'
 },
   stations: YOKOSUKA_STATIONS,
-  trackSegments: YOKOSUKA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YOKOSUKA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SHINANO_SHINANO_STATIONS } from './stations';
-import { SHINANO_SHINANO_TRACK_SEGMENTS } from './trackGeometry';
 import { SHINANO_SHINANO_TRAIN_TYPES } from './trainTypes';
 
 export const shinanoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const shinanoLine: LineDefinition = {
     "outboundShort": "下り（長野方面）"
 },
   stations: SHINANO_SHINANO_STATIONS,
-  trackSegments: SHINANO_SHINANO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SHINANO_SHINANO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

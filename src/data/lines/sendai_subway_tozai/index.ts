@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SENDAI_SUBWAY_TOZAI_STATIONS } from './stations';
-import { SENDAI_SUBWAY_TOZAI_TRACK_SEGMENTS } from './trackGeometry';
 import { SENDAI_SUBWAY_TOZAI_TRAIN_TYPES } from './trainTypes';
 
 export const sendaiSubwayTozaiLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const sendaiSubwayTozaiLine: LineDefinition = {
     "outboundShort": "下り（荒井方面）"
 },
   stations: SENDAI_SUBWAY_TOZAI_STATIONS,
-  trackSegments: SENDAI_SUBWAY_TOZAI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SENDAI_SUBWAY_TOZAI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

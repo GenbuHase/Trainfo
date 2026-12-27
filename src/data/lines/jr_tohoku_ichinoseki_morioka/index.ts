@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOHOKU_ICHINOSEKI_MORIOKA_STATIONS } from './stations';
-import { TOHOKU_ICHINOSEKI_MORIOKA_TRACK_SEGMENTS } from './trackGeometry';
 import { TOHOKU_ICHINOSEKI_MORIOKA_TRAIN_TYPES } from './trainTypes';
 
 export const tohokuIchinosekiMoriokaLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tohokuIchinosekiMoriokaLine: LineDefinition = {
     "outboundShort": "下り（盛岡方面）"
 },
   stations: TOHOKU_ICHINOSEKI_MORIOKA_STATIONS,
-  trackSegments: TOHOKU_ICHINOSEKI_MORIOKA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOHOKU_ICHINOSEKI_MORIOKA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

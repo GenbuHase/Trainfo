@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_OSAKA_LOOP_STATIONS } from './stations';
 import { JR_OSAKA_LOOP_TRAIN_TYPES } from './trainTypes';
-import { JR_OSAKA_LOOP_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrOsakaLoopLine: LineDefinition = {
   id: 'jr_osaka_loop',
@@ -21,7 +20,7 @@ export const jrOsakaLoopLine: LineDefinition = {
     "outboundShort": "外回り"
 },
   stations: JR_OSAKA_LOOP_STATIONS,
-  trackSegments: JR_OSAKA_LOOP_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_OSAKA_LOOP_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

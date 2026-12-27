@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEISEI_MATSUDO_STATIONS } from './stations';
-import { KEISEI_MATSUDO_TRACK_SEGMENTS } from './trackGeometry';
 import { KEISEI_MATSUDO_TRAIN_TYPES } from './trainTypes';
 
 export const keiseiMatsudoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keiseiMatsudoLine: LineDefinition = {
     "outboundShort": "下り（京成津田沼方面）"
 },
   stations: KEISEI_MATSUDO_STATIONS,
-  trackSegments: KEISEI_MATSUDO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEISEI_MATSUDO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

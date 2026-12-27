@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIKYU_ZUSHI_STATIONS } from './stations';
-import { KEIKYU_ZUSHI_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIKYU_ZUSHI_TRAIN_TYPES } from './trainTypes';
 
 export const keikyuZushiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keikyuZushiLine: LineDefinition = {
     "outboundShort": "下り（逗子・葉山方面）"
 },
   stations: KEIKYU_ZUSHI_STATIONS,
-  trackSegments: KEIKYU_ZUSHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIKYU_ZUSHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

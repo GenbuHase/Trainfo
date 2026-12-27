@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { UETSU_MAIN_STATIONS } from './stations';
-import { UETSU_MAIN_TRACK_SEGMENTS } from './trackGeometry';
 import { UETSU_MAIN_TRAIN_TYPES } from './trainTypes';
 
 export const uetsuMainLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const uetsuMainLine: LineDefinition = {
     outboundShort: '下り（秋田方面）',
   },
   stations: UETSU_MAIN_STATIONS,
-  trackSegments: UETSU_MAIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: UETSU_MAIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

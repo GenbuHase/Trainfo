@@ -282,6 +282,35 @@ export type LineId =
   | 'yamagata_flower_nagai'
   | 'abukuma_express'
   | 'fukushima_iizaka'
+  // 本州全路線補完 (Wave 0: 既存エリア補完5路線)
+  | 'jr_hokkaido_shinkansen'
+  | 'jr_gala_yuzawa'
+  | 'jr_hanwa_hagoromo'
+  | 'watarase_keikoku'
+  | 'disney_resort_line'
+  | 'ainokaze_toyama'
+  | 'echizen_katsuyama_eiheiji'
+  | 'echizen_mikuni_awara'
+  | 'fukui_fukubu'
+  | 'hapi_line_fukui'
+  | 'hokutetsu_asanogawa'
+  | 'hokutetsu_ishikawa'
+  | 'ir_ishikawa'
+  | 'jr_etsumi_hoku'
+  | 'jr_himi'
+  | 'jr_johana'
+  | 'jr_nanao'
+  | 'kurobe_cable'
+  | 'kurobe_gorge'
+  | 'manyosen'
+  | 'noto_nanao'
+  | 'tateyama_cable'
+  | 'toyama_chitetsu_fujikoshi_kamidaki'
+  | 'toyama_chitetsu_loop'
+  | 'toyama_chitetsu_main'
+  | 'toyama_chitetsu_tateyama'
+  | 'toyama_chitetsu_toyamako'
+  | 'toyama_chitetsu_tram'
   | (string & {});
 
 
@@ -347,6 +376,15 @@ export type TrainTypeKey =
   | 'rapid_mie'               // 快速みえ（JR東海 関西本線・伊勢鉄道・紀勢本線・参宮線）
   | 'access_exp'              // アクセス特急・エアポート快特（京成・北総・浅草線・京急）
   | 'liner'                   // 京王ライナー・拝島ライナー・ウィング号・ろくもん等
+  | 'mu_sky'                  // ミュースカイ（名鉄）
+  | 'rapid_limited_exp'       // 快速特急（名鉄・京急等）
+  | 'semi_limited_exp'        // 準特急（阪急等）
+  | 'direct_limited_exp'      // 直通特急（阪神・山陽）
+  | 's_limited_exp'           // S特急（山陽）
+  | 'section_limited_exp'     // 区間特急（阪神）
+  | 'commuter_rapid_exp'      // 通勤快急（京阪等）
+  | 'midnight_exp'            // 深夜急行（京阪等）
+  | 'airport_exp'             // 空港急行（南海等）
   | 'test_run'                // 試運転・臨時列車デフォルト
   | (string & {});
 
@@ -564,7 +602,7 @@ export interface LineDirectionNames {
 }
 
 // 路線メタデータ
-export type RegionArea = 'kanto' | 'koshinetsu' | 'tohoku' | 'tokai' | 'kansai';
+export type RegionArea = 'kanto' | 'koshinetsu' | 'tohoku' | 'hokuriku' | 'tokai' | 'kansai' | 'chugoku';
 
 export interface LineMeta {
   id: LineId;

@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JOETSU_STATIONS } from './stations';
 import { JOETSU_TRAIN_TYPES } from './trainTypes';
-import { JOETSU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const joetsuLine: LineDefinition = {
   id: 'jr_joetsu',
@@ -21,7 +20,7 @@ export const joetsuLine: LineDefinition = {
     'outboundShort': '下り（長岡方面）',
   },
   stations: JOETSU_STATIONS,
-  trackSegments: JOETSU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOETSU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_ISESAKI_STATIONS } from './stations';
-import { TOBU_ISESAKI_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuIsesakiLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tobuIsesakiLine: LineDefinition = {
       "outboundShort": "下り（伊勢崎方面）"
   },
   stations: TOBU_ISESAKI_STATIONS,
-  trackSegments: TOBU_ISESAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

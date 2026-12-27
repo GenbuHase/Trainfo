@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_SKYTREE_STATIONS } from './stations';
-import { TOBU_SKYTREE_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuSkytreeLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tobuSkytreeLine: LineDefinition = {
       "outboundShort": "下り（動物公園方面）"
   },
   stations: TOBU_SKYTREE_STATIONS,
-  trackSegments: TOBU_SKYTREE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

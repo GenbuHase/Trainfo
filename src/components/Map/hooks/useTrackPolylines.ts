@@ -1,7 +1,8 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import L from 'leaflet';
 import type { LineId } from '../../../types';
 import { getLine } from '../../../data/linesRegistry';
+import { subscribeTimetableLoad } from '../../../data/timetableLoader';
 
 interface UseTrackPolylinesOptions {
   mapRef: React.RefObject<L.Map | null>;
@@ -14,6 +15,15 @@ export function useTrackPolylines({
   polylineLayerRef,
   selectedLineIds,
 }: UseTrackPolylinesOptions) {
+  // 軌道ジオメトリのオンデマンド遅延ロード完了時に再描画をトリガーするバージョン番号
+  const [loadVersion, setLoadVersion] = useState(0);
+
+  useEffect(() => {
+    return subscribeTimetableLoad(() => {
+      setLoadVersion((v) => v + 1);
+    });
+  }, []);
+
   useEffect(() => {
     const layer = polylineLayerRef.current;
     if (!mapRef.current || !layer) return;
@@ -64,5 +74,5 @@ export function useTrackPolylines({
     return () => {
       layer.clearLayers();
     };
-  }, [mapRef, polylineLayerRef, selectedLineIds]);
+  }, [mapRef, polylineLayerRef, selectedLineIds, loadVersion]);
 }

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ENODEN_STATIONS } from './stations';
-import { ENODEN_TRACK_SEGMENTS } from './trackGeometry';
 import { ENODEN_TRAIN_TYPES } from './trainTypes';
 
 export const enodenLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const enodenLine: LineDefinition = {
     "outboundShort": "下り（鎌倉方面）"
 },
   stations: ENODEN_STATIONS,
-  trackSegments: ENODEN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ENODEN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

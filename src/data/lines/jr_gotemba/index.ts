@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { GOTEMBA_STATIONS } from './stations';
 import { GOTEMBA_TRAIN_TYPES } from './trainTypes';
-import { GOTEMBA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const gotembaLine: LineDefinition = {
   id: 'jr_gotemba',
@@ -21,7 +20,7 @@ export const gotembaLine: LineDefinition = {
   "outboundShort": "下り（沼津方面）"
 },
   stations: GOTEMBA_STATIONS,
-  trackSegments: GOTEMBA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: GOTEMBA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KITA_SHINANO_STATIONS } from './stations';
-import { KITA_SHINANO_TRACK_SEGMENTS } from './trackGeometry';
 import { KITA_SHINANO_TRAIN_TYPES } from './trainTypes';
 
 export const kitaShinanoLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const kitaShinanoLine: LineDefinition = {
     outboundShort: '下り（妙高高原方面）',
   },
   stations: KITA_SHINANO_STATIONS,
-  trackSegments: KITA_SHINANO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KITA_SHINANO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

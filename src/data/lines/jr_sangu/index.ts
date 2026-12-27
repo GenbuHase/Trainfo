@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_SANGU_STATIONS } from './stations';
 import { JR_SANGU_TRAIN_TYPES } from './trainTypes';
-import { JR_SANGU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrSanguLine: LineDefinition = {
   id: 'jr_sangu',
@@ -21,7 +20,7 @@ export const jrSanguLine: LineDefinition = {
     "outboundShort": "下り（鳥羽方面）"
 },
   stations: JR_SANGU_STATIONS,
-  trackSegments: JR_SANGU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_SANGU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

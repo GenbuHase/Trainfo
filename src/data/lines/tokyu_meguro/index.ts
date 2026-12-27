@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOKYU_MEGURO_STATIONS } from './stations';
-import { TOKYU_MEGURO_TRACK_SEGMENTS } from './trackGeometry';
 import { TOKYU_MEGURO_TRAIN_TYPES } from './trainTypes';
 
 export const tokyuMeguroLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const tokyuMeguroLine: LineDefinition = {
     "outboundShort": "下り（日吉方面）"
 },
   stations: TOKYU_MEGURO_STATIONS,
-  trackSegments: TOKYU_MEGURO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKYU_MEGURO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

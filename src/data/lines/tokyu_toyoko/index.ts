@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOKYU_TOYOKO_STATIONS } from './stations';
-import { TOKYU_TOYOKO_TRACK_SEGMENTS } from './trackGeometry';
 import { TOKYU_TOYOKO_TRAIN_TYPES } from './trainTypes';
 
 export const tokyuToyokoLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const tokyuToyokoLine: LineDefinition = {
     outboundShort: '下り（横浜方面）',
   },
   stations: TOKYU_TOYOKO_STATIONS,
-  trackSegments: TOKYU_TOYOKO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKYU_TOYOKO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

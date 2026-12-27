@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIO_INOKASHIRA_STATIONS } from './stations';
-import { KEIO_INOKASHIRA_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIO_INOKASHIRA_TRAIN_TYPES } from './trainTypes';
 
 export const keioInokashiraLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keioInokashiraLine: LineDefinition = {
     "outboundShort": "下り（吉祥寺方面）"
 },
   stations: KEIO_INOKASHIRA_STATIONS,
-  trackSegments: KEIO_INOKASHIRA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIO_INOKASHIRA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

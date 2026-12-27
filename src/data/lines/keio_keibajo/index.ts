@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIO_KEIBAJO_STATIONS } from './stations';
-import { KEIO_KEIBAJO_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIO_KEIBAJO_TRAIN_TYPES } from './trainTypes';
 
 export const keioKeibajoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keioKeibajoLine: LineDefinition = {
     "outboundShort": "下り（府中競馬正門前方面）"
 },
   stations: KEIO_KEIBAJO_STATIONS,
-  trackSegments: KEIO_KEIBAJO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIO_KEIBAJO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

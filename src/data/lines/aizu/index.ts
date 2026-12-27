@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { AIZU_STATIONS } from './stations';
-import { AIZU_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const aizuLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const aizuLine: LineDefinition = {
       "outboundShort": "下り（会津若松方面）"
   },
   stations: AIZU_STATIONS,
-  trackSegments: AIZU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

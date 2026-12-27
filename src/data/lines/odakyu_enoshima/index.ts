@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ODAKYU_ENOSHIMA_STATIONS } from './stations';
-import { ODAKYU_ENOSHIMA_TRACK_SEGMENTS } from './trackGeometry';
 import { ODAKYU_ENOSHIMA_TRAIN_TYPES } from './trainTypes';
 
 export const odakyuEnoshimaLine: LineDefinition = {
@@ -12,7 +11,7 @@ export const odakyuEnoshimaLine: LineDefinition = {
   accentColor: '#0065af',
   defaultCars: 6,
   stations: ODAKYU_ENOSHIMA_STATIONS,
-  trackSegments: ODAKYU_ENOSHIMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ODAKYU_ENOSHIMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

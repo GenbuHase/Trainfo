@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YURAKUCHO_STATIONS } from './stations';
-import { YURAKUCHO_TRACK_SEGMENTS } from './trackGeometry';
 import { YURAKUCHO_TRAIN_TYPES } from './trainTypes';
 
 export const yurakuchoLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const yurakuchoLine: LineDefinition = {
     outboundShort: '下り（新木場方面）',
   },
   stations: YURAKUCHO_STATIONS,
-  trackSegments: YURAKUCHO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YURAKUCHO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

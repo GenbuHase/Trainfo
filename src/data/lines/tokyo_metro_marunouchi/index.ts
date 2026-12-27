@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { MARUNOUCHI_STATIONS } from './stations';
-import { MARUNOUCHI_TRACK_SEGMENTS } from './trackGeometry';
 import { MARUNOUCHI_TRAIN_TYPES } from './trainTypes';
 
 export const marunouchiLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const marunouchiLine: LineDefinition = {
     outboundShort: '下り（池袋方面）',
   },
   stations: MARUNOUCHI_STATIONS,
-  trackSegments: MARUNOUCHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: MARUNOUCHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

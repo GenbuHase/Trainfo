@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { TOKAIDO_TOYOHASHI_MAIBARA_STATIONS } from './stations';
 import { TOKAIDO_TOYOHASHI_MAIBARA_TRAIN_TYPES } from './trainTypes';
-import { TOKAIDO_TOYOHASHI_MAIBARA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const tokaidoToyohashiMaibaraLine: LineDefinition = {
   id: 'jr_tokaido_toyohashi_maibara',
@@ -21,7 +20,7 @@ export const tokaidoToyohashiMaibaraLine: LineDefinition = {
       "outboundShort": "下り（米原方面）"
   },
   stations: TOKAIDO_TOYOHASHI_MAIBARA_STATIONS,
-  trackSegments: TOKAIDO_TOYOHASHI_MAIBARA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKAIDO_TOYOHASHI_MAIBARA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

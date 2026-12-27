@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOHOKU_SENDAI_ICHINOSEKI_STATIONS } from './stations';
-import { TOHOKU_SENDAI_ICHINOSEKI_TRACK_SEGMENTS } from './trackGeometry';
 import { TOHOKU_SENDAI_ICHINOSEKI_TRAIN_TYPES } from './trainTypes';
 
 export const tohokuSendaiIchinosekiLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tohokuSendaiIchinosekiLine: LineDefinition = {
     "outboundShort": "下り（一ノ関方面）"
 },
   stations: TOHOKU_SENDAI_ICHINOSEKI_STATIONS,
-  trackSegments: TOHOKU_SENDAI_ICHINOSEKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOHOKU_SENDAI_ICHINOSEKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

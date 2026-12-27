@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_KANSAI_NAGOYA_KAMEYAMA_STATIONS } from './stations';
 import { JR_KANSAI_NAGOYA_KAMEYAMA_TRAIN_TYPES } from './trainTypes';
-import { JR_KANSAI_NAGOYA_KAMEYAMA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrKansaiNagoyaKameyamaLine: LineDefinition = {
   id: 'jr_kansai_nagoya_kameyama',
@@ -21,7 +20,7 @@ export const jrKansaiNagoyaKameyamaLine: LineDefinition = {
     "outboundShort": "下り（亀山方面）"
 },
   stations: JR_KANSAI_NAGOYA_KAMEYAMA_STATIONS,
-  trackSegments: JR_KANSAI_NAGOYA_KAMEYAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_KANSAI_NAGOYA_KAMEYAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

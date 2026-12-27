@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { NARITA_STATIONS } from './stations';
 import { NARITA_TRAIN_TYPES } from './trainTypes';
-import { NARITA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const naritaLine: LineDefinition = {
   id: 'jr_narita',
@@ -21,7 +20,7 @@ export const naritaLine: LineDefinition = {
   "outboundShort": "下り（成田・銚子方面）"
 },
   stations: NARITA_STATIONS,
-  trackSegments: NARITA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: NARITA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

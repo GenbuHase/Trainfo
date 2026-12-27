@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_YAMATOJI_STATIONS } from './stations';
 import { JR_YAMATOJI_TRAIN_TYPES } from './trainTypes';
-import { JR_YAMATOJI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrYamatojiLine: LineDefinition = {
   id: 'jr_yamatoji',
@@ -21,7 +20,7 @@ export const jrYamatojiLine: LineDefinition = {
     "outboundShort": "下り（加茂方面）"
 },
   stations: JR_YAMATOJI_STATIONS,
-  trackSegments: JR_YAMATOJI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_YAMATOJI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEISEI_KANAMACHI_STATIONS } from './stations';
-import { KEISEI_KANAMACHI_TRACK_SEGMENTS } from './trackGeometry';
 import { KEISEI_KANAMACHI_TRAIN_TYPES } from './trainTypes';
 
 export const keiseiKanamachiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keiseiKanamachiLine: LineDefinition = {
     "outboundShort": "下り（京成金町方面）"
 },
   stations: KEISEI_KANAMACHI_STATIONS,
-  trackSegments: KEISEI_KANAMACHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEISEI_KANAMACHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOEI_NIPPORI_TONERI_STATIONS } from './stations';
-import { TOEI_NIPPORI_TONERI_TRACK_SEGMENTS } from './trackGeometry';
 import { TOEI_NIPPORI_TONERI_TRAIN_TYPES } from './trainTypes';
 
 export const toeiNipporiToneriLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const toeiNipporiToneriLine: LineDefinition = {
     "outboundShort": "下り（見沼代親水公園方面）"
 },
   stations: TOEI_NIPPORI_TONERI_STATIONS,
-  trackSegments: TOEI_NIPPORI_TONERI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOEI_NIPPORI_TONERI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

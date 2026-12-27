@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HAKONE_TOZAN_STATIONS } from './stations';
-import { HAKONE_TOZAN_TRACK_SEGMENTS } from './trackGeometry';
 import { HAKONE_TOZAN_TRAIN_TYPES } from './trainTypes';
 
 export const hakoneTozanLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const hakoneTozanLine: LineDefinition = {
     "outboundShort": "下り（強羅方面）"
 },
   stations: HAKONE_TOZAN_STATIONS,
-  trackSegments: HAKONE_TOZAN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HAKONE_TOZAN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

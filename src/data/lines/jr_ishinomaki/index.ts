@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ISHINOMAKI_STATIONS } from './stations';
-import { ISHINOMAKI_TRACK_SEGMENTS } from './trackGeometry';
 import { ISHINOMAKI_TRAIN_TYPES } from './trainTypes';
 
 export const ishinomakiLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const ishinomakiLine: LineDefinition = {
     "outboundShort": "下り（女川方面）"
 },
   stations: ISHINOMAKI_STATIONS,
-  trackSegments: ISHINOMAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ISHINOMAKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ABUKUMA_EXPRESS_STATIONS } from './stations';
-import { ABUKUMA_EXPRESS_TRACK_SEGMENTS } from './trackGeometry';
 import { ABUKUMA_EXPRESS_TRAIN_TYPES } from './trainTypes';
 
 export const abukumaExpressLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const abukumaExpressLine: LineDefinition = {
     "outboundShort": "下り（槻木方面）"
 },
   stations: ABUKUMA_EXPRESS_STATIONS,
-  trackSegments: ABUKUMA_EXPRESS_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ABUKUMA_EXPRESS_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

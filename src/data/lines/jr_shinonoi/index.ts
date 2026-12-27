@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SHINONOI_STATIONS } from './stations';
-import { SHINONOI_TRACK_SEGMENTS } from './trackGeometry';
 import { SHINONOI_TRAIN_TYPES } from './trainTypes';
 
 export const shinonoiLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const shinonoiLine: LineDefinition = {
     outboundShort: '下り（篠ノ井方面）',
   },
   stations: SHINONOI_STATIONS,
-  trackSegments: SHINONOI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SHINONOI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

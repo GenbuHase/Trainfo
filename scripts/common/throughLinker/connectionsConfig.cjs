@@ -1367,7 +1367,12 @@ module.exports = {
       "maxTimeDiff": 1800,
       "allowMidStationB": true,
       "requireIdMatch": true,
-      "disallowedOrigins": ["直江津", "柏崎", "宮内", "上越妙高"]
+      "disallowedOrigins": [
+        "直江津",
+        "柏崎",
+        "宮内",
+        "上越妙高"
+      ]
     },
     {
       "name": "信越本線 -> 上越線 (新潟発・長岡経由・越後湯沢・水上方面直通)",
@@ -1380,7 +1385,9 @@ module.exports = {
       "maxTimeDiff": 1800,
       "allowMidStationA": true,
       "requireIdMatch": true,
-      "disallowedOrigins": ["新潟"]
+      "disallowedOrigins": [
+        "新潟"
+      ]
     },
     {
       "name": "上越線 -> ほくほく線 (越後湯沢発・六日町経由・犀潟方面直通)",
@@ -2242,7 +2249,9 @@ module.exports = {
       "stationB": "TSI-01",
       "dirA": "outbound",
       "dirB": "outbound",
-      "disallowedOrigins": ["仙台空港"],
+      "disallowedOrigins": [
+        "仙台空港"
+      ],
       "maxTimeDiff": 600
     },
     {
@@ -2253,7 +2262,9 @@ module.exports = {
       "stationB": "TFS-20",
       "dirA": "inbound",
       "dirB": "inbound",
-      "disallowedDestinationsB": ["仙台空港"],
+      "disallowedDestinationsB": [
+        "仙台空港"
+      ],
       "maxTimeDiff": 600
     },
     {
@@ -2791,7 +2802,9 @@ module.exports = {
       "maxTimeDiff": 1200,
       "allowMidStationA": true,
       "allowMidStationB": true,
-      "exactAllowedDestinations": ["津軽新城"]
+      "exactAllowedDestinations": [
+        "津軽新城"
+      ]
     },
     {
       "name": "JR奥羽本線（秋田～青森） -> JR津軽線 (津軽新城発 青森経由 蟹田行)",
@@ -2804,7 +2817,9 @@ module.exports = {
       "maxTimeDiff": 1200,
       "allowMidStationA": true,
       "allowMidStationB": true,
-      "exactAllowedDestinations": ["蟹田"]
+      "exactAllowedDestinations": [
+        "蟹田"
+      ]
     },
     {
       "name": "東海道本線（豊橋～米原） -> JR武豊線 (名古屋発 大府経由 武豊行)",
@@ -3095,8 +3110,16 @@ module.exports = {
       "allowMidStationA": false,
       "allowMidStationB": true,
       "truncateBFromStation": true,
-      "allowedDestinations": ["加茂", "奈良", "王寺", "五条", "高田"],
-      "disallowedOrigins": ["JR難波"]
+      "allowedDestinations": [
+        "加茂",
+        "奈良",
+        "王寺",
+        "五条",
+        "高田"
+      ],
+      "disallowedOrigins": [
+        "JR難波"
+      ]
     },
     {
       "name": "JR大和路線 -> JR大阪環状線 (加茂・奈良発 天王寺経由 大阪・京橋・天王寺方面 大和路快速/区間快速)",
@@ -3110,8 +3133,21 @@ module.exports = {
       "allowMidStationA": true,
       "allowMidStationB": false,
       "truncateAAtStation": true,
-      "disallowedDestinations": ["JR難波", "新今宮", "今宮"],
-      "disallowedDestinationsB": ["桜島", "ユニバーサルシティ", "和歌山", "関西空港", "日根野", "鳳", "紀伊田辺", "白浜"]
+      "disallowedDestinations": [
+        "JR難波",
+        "新今宮",
+        "今宮"
+      ],
+      "disallowedDestinationsB": [
+        "桜島",
+        "ユニバーサルシティ",
+        "和歌山",
+        "関西空港",
+        "日根野",
+        "鳳",
+        "紀伊田辺",
+        "白浜"
+      ]
     },
     {
       "name": "JR大阪環状線 -> JR阪和線 (京橋・大阪方面発 天王寺経由 日根野・和歌山方面 関空・紀州路快速/直通快速)",
@@ -3124,7 +3160,17 @@ module.exports = {
       "maxTimeDiff": 600,
       "allowMidStationA": false,
       "allowMidStationB": false,
-      "allowedDestinations": ["関西空港", "和歌山", "日根野", "鳳", "紀伊田辺", "白浜", "御坊", "海南", "東岸和田"]
+      "allowedDestinations": [
+        "関西空港",
+        "和歌山",
+        "日根野",
+        "鳳",
+        "紀伊田辺",
+        "白浜",
+        "御坊",
+        "海南",
+        "東岸和田"
+      ]
     },
     {
       "name": "JR阪和線 -> JR大阪環状線 (和歌山・日根野発 天王寺経由 大阪方面 関空・紀州路快速/直通快速)",
@@ -3137,9 +3183,16 @@ module.exports = {
       "maxTimeDiff": 600,
       "allowMidStationA": false,
       "allowMidStationB": false,
-      "disallowedDestinationsB": ["加茂", "奈良", "王寺", "五条", "高田", "桜島", "ユニバーサルシティ"]
-    }
-,
+      "disallowedDestinationsB": [
+        "加茂",
+        "奈良",
+        "王寺",
+        "五条",
+        "高田",
+        "桜島",
+        "ユニバーサルシティ"
+      ]
+    },
     {
       "name": "JR嵯峨野線 -> JR山陰本線（園部～城崎温泉） (京都発 園部経由 福知山・城崎温泉方面 特急きのさき/はしだて/普通)",
       "lineA": "jr_sagano",
@@ -3576,7 +3629,6 @@ module.exports = {
       "allowMidStationA": true,
       "allowMidStationB": true
     },
-    // === 甲信越エリア（新規9路線追加） ===
     {
       "name": "しなの鉄道線 -> 北しなの線 (長野直通)",
       "lineA": "shinano_shinano",
@@ -3768,7 +3820,15 @@ module.exports = {
       "dirB": "outbound",
       "maxTimeDiff": 600,
       "allowMidStationA": true,
-      "allowedDestinations": ["飯田", "天竜峡", "駒ケ根", "伊那福岡", "辰野", "豊橋", "平岡"]
+      "allowedDestinations": [
+        "飯田",
+        "天竜峡",
+        "駒ケ根",
+        "伊那福岡",
+        "辰野",
+        "豊橋",
+        "平岡"
+      ]
     },
     {
       "name": "JR中央本線（辰野支線） -> JR中央本線 (岡谷直通 上諏訪・茅野・甲府方面)",
@@ -3791,7 +3851,11 @@ module.exports = {
       "dirB": "outbound",
       "maxTimeDiff": 600,
       "allowMidStationB": true,
-      "allowedDestinations": ["松本", "長野", "塩尻"]
+      "allowedDestinations": [
+        "松本",
+        "長野",
+        "塩尻"
+      ]
     },
     {
       "name": "JR中央本線（辰野支線） -> JR飯田線 (辰野直通 飯田・豊橋方面)",
@@ -3834,9 +3898,15 @@ module.exports = {
       "dirB": "inbound",
       "maxTimeDiff": 600,
       "allowMidStationA": true,
-      "allowedDestinations": ["辰野", "岡谷", "上諏訪", "飯田", "駒ケ根", "天竜峡"]
+      "allowedDestinations": [
+        "辰野",
+        "岡谷",
+        "上諏訪",
+        "飯田",
+        "駒ケ根",
+        "天竜峡"
+      ]
     },
-    // === 関東エリア（JR各線） ===
     {
       "name": "JR吾妻線 -> JR上越線 (渋川直通 新前橋・高崎・上野方面)",
       "lineA": "jr_agatsuma",
@@ -3925,7 +3995,6 @@ module.exports = {
       "maxTimeDiff": 600,
       "allowMidStationA": true
     },
-    // === 関東エリア（地下鉄・私鉄直通網） ===
     {
       "name": "埼玉スタジアム線 -> 東京メトロ南北線 (赤羽岩淵直通 目黒・日吉方面)",
       "lineA": "saitama_rapid",
@@ -3955,7 +4024,18 @@ module.exports = {
       "dirA": "inbound",
       "dirB": "outbound",
       "maxTimeDiff": 180,
-      "disallowedOrigins": ["西高島平", "高島平", "新高島平", "志村三丁目", "新板橋", "巣鴨", "春日", "水道橋", "大手町", "日比谷"]
+      "disallowedOrigins": [
+        "西高島平",
+        "高島平",
+        "新高島平",
+        "志村三丁目",
+        "新板橋",
+        "巣鴨",
+        "春日",
+        "水道橋",
+        "大手町",
+        "日比谷"
+      ]
     },
     {
       "name": "東急目黒線 -> 東京メトロ南北線 (目黒直通 赤羽岩淵・浦和美園方面)",
@@ -3966,7 +4046,18 @@ module.exports = {
       "dirA": "inbound",
       "dirB": "outbound",
       "maxTimeDiff": 180,
-      "allowedDestinations": ["浦和美園", "鳩ケ谷", "鳩ヶ谷", "赤羽岩淵", "王子神谷", "駒込", "溜池山王", "麻布十番", "白金高輪", "志茂"]
+      "allowedDestinations": [
+        "浦和美園",
+        "鳩ケ谷",
+        "鳩ヶ谷",
+        "赤羽岩淵",
+        "王子神谷",
+        "駒込",
+        "溜池山王",
+        "麻布十番",
+        "白金高輪",
+        "志茂"
+      ]
     },
     {
       "name": "都営三田線 -> 東急目黒線 (目黒直通 日吉・新横浜・相鉄線方面)",
@@ -3977,7 +4068,16 @@ module.exports = {
       "dirA": "inbound",
       "dirB": "outbound",
       "maxTimeDiff": 180,
-      "disallowedOrigins": ["浦和美園", "鳩ケ谷", "鳩ヶ谷", "赤羽岩淵", "王子神谷", "駒込", "溜池山王", "東大前"]
+      "disallowedOrigins": [
+        "浦和美園",
+        "鳩ケ谷",
+        "鳩ヶ谷",
+        "赤羽岩淵",
+        "王子神谷",
+        "駒込",
+        "溜池山王",
+        "東大前"
+      ]
     },
     {
       "name": "東急目黒線 -> 都営三田線 (目黒直通 大手町・巣鴨・西高島平方面)",
@@ -3988,7 +4088,15 @@ module.exports = {
       "dirA": "inbound",
       "dirB": "outbound",
       "maxTimeDiff": 180,
-      "allowedDestinations": ["西高島平", "高島平", "新高島平", "志村三丁目", "巣鴨", "白金高輪", "御成門"]
+      "allowedDestinations": [
+        "西高島平",
+        "高島平",
+        "新高島平",
+        "志村三丁目",
+        "巣鴨",
+        "白金高輪",
+        "御成門"
+      ]
     },
     {
       "name": "東急目黒線 -> 東急新横浜線 (日吉直通 新横浜・相鉄線方面)",
@@ -4000,13 +4108,63 @@ module.exports = {
       "dirB": "outbound",
       "maxTimeDiff": 300,
       "exactAllowedOriginsB": [
-        "浦和美園", "東川口", "戸塚安行", "新井宿", "鳩ケ谷", "鳩ヶ谷", "南鳩ヶ谷", "川口元郷",
-        "赤羽岩淵", "志茂", "王子神谷", "王子", "西ヶ原", "駒込", "本駒込", "東大前", "後楽園",
-        "溜池山王", "六本木一丁目", "麻布十番", "白金高輪", "白金台",
-        "西高島平", "新高島平", "高島平", "西台", "蓮根", "志村三丁目", "志村坂上", "本蓮沼",
-        "板橋本町", "板橋区役所前", "新板橋", "西巣鴨", "巣鴨", "千石", "白山", "春日",
-        "水道橋", "神保町", "大手町", "日比谷", "内幸町", "御成門", "芝公園", "三田",
-        "目黒", "不動前", "武蔵小山", "西小山", "洗足", "大岡山", "奥沢", "田園調布", "多摩川", "新丸子", "武蔵小杉"
+        "浦和美園",
+        "東川口",
+        "戸塚安行",
+        "新井宿",
+        "鳩ケ谷",
+        "鳩ヶ谷",
+        "南鳩ヶ谷",
+        "川口元郷",
+        "赤羽岩淵",
+        "志茂",
+        "王子神谷",
+        "王子",
+        "西ヶ原",
+        "駒込",
+        "本駒込",
+        "東大前",
+        "後楽園",
+        "溜池山王",
+        "六本木一丁目",
+        "麻布十番",
+        "白金高輪",
+        "白金台",
+        "西高島平",
+        "新高島平",
+        "高島平",
+        "西台",
+        "蓮根",
+        "志村三丁目",
+        "志村坂上",
+        "本蓮沼",
+        "板橋本町",
+        "板橋区役所前",
+        "新板橋",
+        "西巣鴨",
+        "巣鴨",
+        "千石",
+        "白山",
+        "春日",
+        "水道橋",
+        "神保町",
+        "大手町",
+        "日比谷",
+        "内幸町",
+        "御成門",
+        "芝公園",
+        "三田",
+        "目黒",
+        "不動前",
+        "武蔵小山",
+        "西小山",
+        "洗足",
+        "大岡山",
+        "奥沢",
+        "田園調布",
+        "多摩川",
+        "新丸子",
+        "武蔵小杉"
       ]
     },
     {
@@ -4019,13 +4177,63 @@ module.exports = {
       "dirB": "inbound",
       "maxTimeDiff": 300,
       "exactAllowedDestinations": [
-        "浦和美園", "東川口", "戸塚安行", "新井宿", "鳩ケ谷", "鳩ヶ谷", "南鳩ヶ谷", "川口元郷",
-        "赤羽岩淵", "志茂", "王子神谷", "王子", "西ヶ原", "駒込", "本駒込", "東大前", "後楽園",
-        "溜池山王", "六本木一丁目", "麻布十番", "白金高輪", "白金台",
-        "西高島平", "新高島平", "高島平", "西台", "蓮根", "志村三丁目", "志村坂上", "本蓮沼",
-        "板橋本町", "板橋区役所前", "新板橋", "西巣鴨", "巣鴨", "千石", "白山", "春日",
-        "水道橋", "神保町", "大手町", "日比谷", "内幸町", "御成門", "芝公園", "三田",
-        "目黒", "不動前", "武蔵小山", "西小山", "洗足", "大岡山", "奥沢", "田園調布", "多摩川", "新丸子", "武蔵小杉"
+        "浦和美園",
+        "東川口",
+        "戸塚安行",
+        "新井宿",
+        "鳩ケ谷",
+        "鳩ヶ谷",
+        "南鳩ヶ谷",
+        "川口元郷",
+        "赤羽岩淵",
+        "志茂",
+        "王子神谷",
+        "王子",
+        "西ヶ原",
+        "駒込",
+        "本駒込",
+        "東大前",
+        "後楽園",
+        "溜池山王",
+        "六本木一丁目",
+        "麻布十番",
+        "白金高輪",
+        "白金台",
+        "西高島平",
+        "新高島平",
+        "高島平",
+        "西台",
+        "蓮根",
+        "志村三丁目",
+        "志村坂上",
+        "本蓮沼",
+        "板橋本町",
+        "板橋区役所前",
+        "新板橋",
+        "西巣鴨",
+        "巣鴨",
+        "千石",
+        "白山",
+        "春日",
+        "水道橋",
+        "神保町",
+        "大手町",
+        "日比谷",
+        "内幸町",
+        "御成門",
+        "芝公園",
+        "三田",
+        "目黒",
+        "不動前",
+        "武蔵小山",
+        "西小山",
+        "洗足",
+        "大岡山",
+        "奥沢",
+        "田園調布",
+        "多摩川",
+        "新丸子",
+        "武蔵小杉"
       ]
     },
     {
@@ -4069,7 +4277,12 @@ module.exports = {
       "dirB": "inbound",
       "maxTimeDiff": 300,
       "allowMidStationA": true,
-      "allowedDestinations": ["大井町", "大岡山", "自由が丘", "二子玉川"]
+      "allowedDestinations": [
+        "大井町",
+        "大岡山",
+        "自由が丘",
+        "二子玉川"
+      ]
     },
     {
       "name": "東京メトロ東西線 -> 東葉高速線 (西船橋直通 東葉勝田台方面)",
@@ -4080,7 +4293,13 @@ module.exports = {
       "dirA": "outbound",
       "dirB": "outbound",
       "maxTimeDiff": 300,
-      "allowedDestinations": ["東葉勝田台", "八千代緑が丘", "北習志野", "船橋日大前", "東海神"]
+      "allowedDestinations": [
+        "東葉勝田台",
+        "八千代緑が丘",
+        "北習志野",
+        "船橋日大前",
+        "東海神"
+      ]
     },
     {
       "name": "東葉高速線 -> 東京メトロ東西線 (西船橋直通 中野・三鷹方面)",
@@ -4133,7 +4352,13 @@ module.exports = {
       "dirB": "inbound",
       "maxTimeDiff": 300,
       "allowMidStationA": true,
-      "allowedDestinations": ["本八幡", "大島", "瑞江", "岩本町", "新線新宿"]
+      "allowedDestinations": [
+        "本八幡",
+        "大島",
+        "瑞江",
+        "岩本町",
+        "新線新宿"
+      ]
     },
     {
       "name": "京王線 -> 京王相模原線 (調布直通 京王多摩センター・橋本方面)",
@@ -4189,7 +4414,9 @@ module.exports = {
       "dirB": "inbound",
       "maxTimeDiff": 360,
       "allowMidStationB": true,
-      "allowedDestinations": ["新宿"]
+      "allowedDestinations": [
+        "新宿"
+      ]
     },
     {
       "name": "都営浅草線 -> 京急本線 (泉岳寺直通 羽田空港・横浜・三崎口方面)",
@@ -4368,7 +4595,11 @@ module.exports = {
       "dirA": "outbound",
       "dirB": "outbound",
       "maxTimeDiff": 300,
-      "disallowedDestinations": ["成田空港", "空港第2ビル", "成田湯川"]
+      "disallowedDestinations": [
+        "成田空港",
+        "空港第2ビル",
+        "成田湯川"
+      ]
     },
     {
       "name": "北総鉄道北総線 -> 京成本線 (京成高砂直通 青砥・押上・京急線方面)",
@@ -4613,6 +4844,306 @@ module.exports = {
       "dirB": "inbound",
       "maxTimeDiff": 300,
       "allowMidStationB": true
+    },
+    {
+      "name": "東北・北海道新幹線直通 (jr_tohoku_shinkansen -> jr_hokkaido_shinkansen)",
+      "lineA": "jr_tohoku_shinkansen",
+      "lineB": "jr_hokkaido_shinkansen",
+      "stationA": "TS-23",
+      "stationB": "HKS-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "東北・北海道新幹線直通 (jr_hokkaido_shinkansen -> jr_tohoku_shinkansen)",
+      "lineA": "jr_hokkaido_shinkansen",
+      "lineB": "jr_tohoku_shinkansen",
+      "stationA": "HKS-01",
+      "stationB": "TS-23",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "上越新幹線・ガーラ湯沢支線直通 (jr_joetsu_shinkansen -> jr_gala_yuzawa)",
+      "lineA": "jr_joetsu_shinkansen",
+      "lineB": "jr_gala_yuzawa",
+      "stationA": "JOS-08",
+      "stationB": "GY-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "上越新幹線・ガーラ湯沢支線直通 (jr_gala_yuzawa -> jr_joetsu_shinkansen)",
+      "lineA": "jr_gala_yuzawa",
+      "lineB": "jr_joetsu_shinkansen",
+      "stationA": "GY-01",
+      "stationB": "JOS-08",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR神戸線・山陽本線直通 (jr_kobe -> jr_sanyo_himeji_kamigori)",
+      "lineA": "jr_kobe",
+      "lineB": "jr_sanyo_himeji_kamigori",
+      "stationA": "JR-A85",
+      "stationB": "jr_sanyo_himeji_kamigori-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR神戸線・山陽本線直通 (jr_sanyo_himeji_kamigori -> jr_kobe)",
+      "lineA": "jr_sanyo_himeji_kamigori",
+      "lineB": "jr_kobe",
+      "stationA": "jr_sanyo_himeji_kamigori-01",
+      "stationB": "JR-A85",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "特急はまかぜ 姫路直通 (jr_kobe -> jr_bantan)",
+      "lineA": "jr_kobe",
+      "lineB": "jr_bantan",
+      "stationA": "JR-A85",
+      "stationB": "jr_bantan-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "特急はまかぜ 姫路直通 (jr_bantan -> jr_kobe)",
+      "lineA": "jr_bantan",
+      "lineB": "jr_kobe",
+      "stationA": "jr_bantan-01",
+      "stationB": "JR-A85",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "北陸本線・ハピラインふくい直通 (jr_hokuriku_maibara_tsuruga -> hapi_line_fukui)",
+      "lineA": "jr_hokuriku_maibara_tsuruga",
+      "lineB": "hapi_line_fukui",
+      "stationA": "jr_hokuriku_maibara_tsuruga-12",
+      "stationB": "HLF-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "北陸本線・ハピラインふくい直通 (hapi_line_fukui -> jr_hokuriku_maibara_tsuruga)",
+      "lineA": "hapi_line_fukui",
+      "lineB": "jr_hokuriku_maibara_tsuruga",
+      "stationA": "HLF-01",
+      "stationB": "jr_hokuriku_maibara_tsuruga-12",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "ハピラインふくい・IRいしかわ直通 (hapi_line_fukui -> ir_ishikawa)",
+      "lineA": "hapi_line_fukui",
+      "lineB": "ir_ishikawa",
+      "stationA": "HLF-19",
+      "stationB": "IRI-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "ハピラインふくい・IRいしかわ直通 (ir_ishikawa -> hapi_line_fukui)",
+      "lineA": "ir_ishikawa",
+      "lineB": "hapi_line_fukui",
+      "stationA": "IRI-01",
+      "stationB": "HLF-19",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "IRいしかわ・あいの風とやま直通 (ir_ishikawa -> ainokaze_toyama)",
+      "lineA": "ir_ishikawa",
+      "lineB": "ainokaze_toyama",
+      "stationA": "IRI-19",
+      "stationB": "AKT-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "IRいしかわ・あいの風とやま直通 (ainokaze_toyama -> ir_ishikawa)",
+      "lineA": "ainokaze_toyama",
+      "lineB": "ir_ishikawa",
+      "stationA": "AKT-01",
+      "stationB": "IRI-19",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "あいの風とやま・日本海ひすい直通 (ainokaze_toyama -> echigo_tokimeki_nihonkai_hisui)",
+      "lineA": "ainokaze_toyama",
+      "lineB": "echigo_tokimeki_nihonkai_hisui",
+      "stationA": "AKT-23",
+      "stationB": "ETH-01",
+      "dirA": "outbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "あいの風とやま・日本海ひすい直通 (echigo_tokimeki_nihonkai_hisui -> ainokaze_toyama)",
+      "lineA": "echigo_tokimeki_nihonkai_hisui",
+      "lineB": "ainokaze_toyama",
+      "stationA": "ETH-01",
+      "stationB": "AKT-23",
+      "dirA": "outbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "IRいしかわ・JR七尾線直通 (ir_ishikawa -> jr_nanao)",
+      "lineA": "ir_ishikawa",
+      "lineB": "jr_nanao",
+      "stationA": "IRI-18",
+      "stationB": "JRNN-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "IRいしかわ・JR七尾線直通 (jr_nanao -> ir_ishikawa)",
+      "lineA": "jr_nanao",
+      "lineB": "ir_ishikawa",
+      "stationA": "JRNN-01",
+      "stationB": "IRI-18",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR七尾線・のと鉄道直通 (jr_nanao -> noto_nanao)",
+      "lineA": "jr_nanao",
+      "lineB": "noto_nanao",
+      "stationA": "JRNN-19",
+      "stationB": "NTN-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR七尾線・のと鉄道直通 (noto_nanao -> jr_nanao)",
+      "lineA": "noto_nanao",
+      "lineB": "jr_nanao",
+      "stationA": "NTN-01",
+      "stationB": "JRNN-19",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR七尾線・のと鉄道(和倉温泉)直通 (jr_nanao -> noto_nanao)",
+      "lineA": "jr_nanao",
+      "lineB": "noto_nanao",
+      "stationA": "JRNN-20",
+      "stationB": "NTN-02",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR七尾線・のと鉄道(和倉温泉)直通 (noto_nanao -> jr_nanao)",
+      "lineA": "noto_nanao",
+      "lineB": "jr_nanao",
+      "stationA": "NTN-02",
+      "stationB": "JRNN-20",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "ハピラインふくい・越美北線直通 (hapi_line_fukui -> jr_etsumi_hoku)",
+      "lineA": "hapi_line_fukui",
+      "lineB": "jr_etsumi_hoku",
+      "stationA": "HLF-11",
+      "stationB": "JREH-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "ハピラインふくい・越美北線直通 (jr_etsumi_hoku -> hapi_line_fukui)",
+      "lineA": "jr_etsumi_hoku",
+      "lineB": "hapi_line_fukui",
+      "stationA": "JREH-01",
+      "stationB": "HLF-11",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "富山地鉄本線・立山線直通 (toyama_chitetsu_main -> toyama_chitetsu_tateyama)",
+      "lineA": "toyama_chitetsu_main",
+      "lineB": "toyama_chitetsu_tateyama",
+      "stationA": "TCM-08",
+      "stationB": "TCT-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "富山地鉄本線・立山線直通 (toyama_chitetsu_tateyama -> toyama_chitetsu_main)",
+      "lineA": "toyama_chitetsu_tateyama",
+      "lineB": "toyama_chitetsu_main",
+      "stationA": "TCT-01",
+      "stationB": "TCM-08",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "富山軌道線・富山港線南北直通 (toyama_chitetsu_tram -> toyama_chitetsu_toyamako)",
+      "lineA": "toyama_chitetsu_tram",
+      "lineB": "toyama_chitetsu_toyamako",
+      "stationA": "TCTR-13",
+      "stationB": "TCP-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "富山軌道線・富山港線南北直通 (toyama_chitetsu_toyamako -> toyama_chitetsu_tram)",
+      "lineA": "toyama_chitetsu_toyamako",
+      "lineB": "toyama_chitetsu_tram",
+      "stationA": "TCP-01",
+      "stationB": "TCTR-13",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "福井鉄道・えちぜん鉄道直通 (fukui_fukubu -> echizen_mikuni_awara)",
+      "lineA": "fukui_fukubu",
+      "lineB": "echizen_mikuni_awara",
+      "stationA": "FKFB-24",
+      "stationB": "ECMA-04",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "福井鉄道・えちぜん鉄道直通 (echizen_mikuni_awara -> fukui_fukubu)",
+      "lineA": "echizen_mikuni_awara",
+      "lineB": "fukui_fukubu",
+      "stationA": "ECMA-04",
+      "stationB": "FKFB-24",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
     }
   ],
   "destinationCompatibilityGroups": [

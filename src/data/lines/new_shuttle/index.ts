@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { NEW_SHUTTLE_STATIONS } from './stations';
-import { NEW_SHUTTLE_TRACK_SEGMENTS } from './trackGeometry';
 import { NEW_SHUTTLE_TRAIN_TYPES } from './trainTypes';
 
 export const newShuttleLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const newShuttleLine: LineDefinition = {
     "outboundShort": "下り（内宿方面）"
 },
   stations: NEW_SHUTTLE_STATIONS,
-  trackSegments: NEW_SHUTTLE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: NEW_SHUTTLE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

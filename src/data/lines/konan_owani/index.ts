@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KONAN_OWANI_STATIONS } from './stations';
-import { KONAN_OWANI_TRACK_SEGMENTS } from './trackGeometry';
 import { KONAN_OWANI_TRAIN_TYPES } from './trainTypes';
 
 export const konanOwaniLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const konanOwaniLine: LineDefinition = {
     "outboundShort": "下り（大鰐方面）"
 },
   stations: KONAN_OWANI_STATIONS,
-  trackSegments: KONAN_OWANI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KONAN_OWANI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

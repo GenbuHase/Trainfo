@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { STATIONS } from './stations';
-import { STATION_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tojoLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const tojoLine: LineDefinition = {
     outboundShort: '下り（寄居方面）',
   },
   stations: STATIONS,
-  trackSegments: STATION_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

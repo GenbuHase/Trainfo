@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOKYU_DENENTOSHI_STATIONS } from './stations';
-import { TOKYU_DENENTOSHI_TRACK_SEGMENTS } from './trackGeometry';
 import { TOKYU_DENENTOSHI_TRAIN_TYPES } from './trainTypes';
 
 export const tokyuDenentoshiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const tokyuDenentoshiLine: LineDefinition = {
     "outboundShort": "下り（中央林間方面）"
 },
   stations: TOKYU_DENENTOSHI_STATIONS,
-  trackSegments: TOKYU_DENENTOSHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKYU_DENENTOSHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

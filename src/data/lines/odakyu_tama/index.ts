@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ODAKYU_TAMA_STATIONS } from './stations';
-import { ODAKYU_TAMA_TRACK_SEGMENTS } from './trackGeometry';
 import { ODAKYU_TAMA_TRAIN_TYPES } from './trainTypes';
 
 export const odakyuTamaLine: LineDefinition = {
@@ -12,7 +11,7 @@ export const odakyuTamaLine: LineDefinition = {
   accentColor: '#0065af',
   defaultCars: 8,
   stations: ODAKYU_TAMA_STATIONS,
-  trackSegments: ODAKYU_TAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ODAKYU_TAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JR_KARASUYAMA_STATIONS } from './stations';
-import { JR_KARASUYAMA_TRACK_SEGMENTS } from './trackGeometry';
 import { JR_KARASUYAMA_TRAIN_TYPES } from './trainTypes';
 
 export const jrKarasuyamaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const jrKarasuyamaLine: LineDefinition = {
     "outboundShort": "下り（烏山方面）"
 },
   stations: JR_KARASUYAMA_STATIONS,
-  trackSegments: JR_KARASUYAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_KARASUYAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

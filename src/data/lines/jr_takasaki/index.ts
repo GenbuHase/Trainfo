@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { TAKASAKI_STATIONS } from './stations';
 import { TAKASAKI_TRAIN_TYPES } from './trainTypes';
-import { TAKASAKI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const takasakiLine: LineDefinition = {
   id: 'jr_takasaki',
@@ -21,7 +20,7 @@ export const takasakiLine: LineDefinition = {
     'outboundShort': '下り（高崎方面）'
   },
   stations: TAKASAKI_STATIONS,
-  trackSegments: TAKASAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TAKASAKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

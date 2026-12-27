@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { GINZA_STATIONS } from './stations';
-import { GINZA_TRACK_SEGMENTS } from './trackGeometry';
 import { GINZA_TRAIN_TYPES } from './trainTypes';
 
 export const ginzaLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const ginzaLine: LineDefinition = {
     outboundShort: '下り（浅草方面）',
   },
   stations: GINZA_STATIONS,
-  trackSegments: GINZA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: GINZA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

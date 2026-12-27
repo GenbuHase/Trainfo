@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { SHONAN_SHINJUKU_STATIONS } from './stations';
 import { SHONAN_SHINJUKU_TRAIN_TYPES } from './trainTypes';
-import { SHONAN_SHINJUKU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const shonanShinjukuLine: LineDefinition = {
   id: 'jr_shonan_shinjuku',
@@ -21,7 +20,7 @@ export const shonanShinjukuLine: LineDefinition = {
     'outboundShort': '下り（大船方面）'
 },
   stations: SHONAN_SHINJUKU_STATIONS,
-  trackSegments: SHONAN_SHINJUKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SHONAN_SHINJUKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

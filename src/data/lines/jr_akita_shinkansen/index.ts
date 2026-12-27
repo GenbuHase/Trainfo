@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { AKITA_SHINKANSEN_STATIONS } from './stations';
 import { AKITA_SHINKANSEN_TRAIN_TYPES } from './trainTypes';
-import { AKITA_SHINKANSEN_TRACK_SEGMENTS } from './trackGeometry';
 
 export const akitaShinkansenLine: LineDefinition = {
   id: 'jr_akita_shinkansen',
@@ -21,7 +20,7 @@ export const akitaShinkansenLine: LineDefinition = {
   "outboundShort": "下り（秋田方面）"
 },
   stations: AKITA_SHINKANSEN_STATIONS,
-  trackSegments: AKITA_SHINKANSEN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: AKITA_SHINKANSEN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -243,6 +243,13 @@ export function interpolateTrackPosition(
 const TRACK_DISTANCE_CACHE = new Map<string, number>();
 
 /**
+ * 軌道距離キャッシュを破棄する（軌道データ遅延ロード完了時に呼び出す）
+ */
+export function invalidateTrackGeometryCache(): void {
+  TRACK_DISTANCE_CACHE.clear();
+}
+
+/**
  * 2駅間の実線路軌道距離（km）を取得（ポリライン総延長）
  * セグメントが見つからない場合は null を返却
  */

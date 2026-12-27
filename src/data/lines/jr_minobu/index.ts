@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_MINOBU_STATIONS } from './stations';
 import { JR_MINOBU_TRAIN_TYPES } from './trainTypes';
-import { JR_MINOBU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrMinobuLine: LineDefinition = {
   id: 'jr_minobu',
@@ -21,7 +20,7 @@ export const jrMinobuLine: LineDefinition = {
     "outboundShort": "下り（甲府方面）"
 },
   stations: JR_MINOBU_STATIONS,
-  trackSegments: JR_MINOBU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_MINOBU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

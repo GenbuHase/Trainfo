@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_MEISHO_STATIONS } from './stations';
 import { JR_MEISHO_TRAIN_TYPES } from './trainTypes';
-import { JR_MEISHO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrMeishoLine: LineDefinition = {
   id: 'jr_meisho',
@@ -21,7 +20,7 @@ export const jrMeishoLine: LineDefinition = {
     "outboundShort": "下り（伊勢奥津方面）"
 },
   stations: JR_MEISHO_STATIONS,
-  trackSegments: JR_MEISHO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_MEISHO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

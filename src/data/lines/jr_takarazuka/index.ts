@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_TAKARAZUKA_STATIONS } from './stations';
 import { JR_TAKARAZUKA_TRAIN_TYPES } from './trainTypes';
-import { JR_TAKARAZUKA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrTakarazukaLine: LineDefinition = {
   id: 'jr_takarazuka',
@@ -21,7 +20,7 @@ export const jrTakarazukaLine: LineDefinition = {
     "outboundShort": "下り（篠山口方面）"
 },
   stations: JR_TAKARAZUKA_STATIONS,
-  trackSegments: JR_TAKARAZUKA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_TAKARAZUKA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

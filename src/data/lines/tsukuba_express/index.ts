@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TX_STATIONS } from './stations';
-import { TX_TRACK_SEGMENTS } from './trackGeometry';
 import { TX_TRAIN_TYPES } from './trainTypes';
 
 export const tsukubaExpressLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const tsukubaExpressLine: LineDefinition = {
     outboundShort: '下り（つくば方面）',
   },
   stations: TX_STATIONS,
-  trackSegments: TX_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TX_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

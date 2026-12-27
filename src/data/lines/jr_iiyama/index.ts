@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JR_IIYAMA_STATIONS } from './stations';
-import { JR_IIYAMA_TRACK_SEGMENTS } from './trackGeometry';
 import { JR_IIYAMA_TRAIN_TYPES } from './trainTypes';
 
 export const jrIiyamaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const jrIiyamaLine: LineDefinition = {
     "outboundShort": "下り（越後川口方面）"
 },
   stations: JR_IIYAMA_STATIONS,
-  trackSegments: JR_IIYAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_IIYAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

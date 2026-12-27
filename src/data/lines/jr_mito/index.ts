@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JR_MITO_STATIONS } from './stations';
-import { JR_MITO_TRACK_SEGMENTS } from './trackGeometry';
 import { JR_MITO_TRAIN_TYPES } from './trainTypes';
 
 export const jrMitoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const jrMitoLine: LineDefinition = {
     "outboundShort": "下り（友部・水戸方面）"
 },
   stations: JR_MITO_STATIONS,
-  trackSegments: JR_MITO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_MITO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

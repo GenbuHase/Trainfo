@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIO_NEW_STATIONS } from './stations';
-import { KEIO_NEW_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIO_NEW_TRAIN_TYPES } from './trainTypes';
 
 export const keioNewLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keioNewLine: LineDefinition = {
     "outboundShort": "下り（笹塚・橋本方面）"
 },
   stations: KEIO_NEW_STATIONS,
-  trackSegments: KEIO_NEW_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIO_NEW_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

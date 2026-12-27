@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HACHIKO_STATIONS } from './stations';
-import { HACHIKO_TRACK_SEGMENTS } from './trackGeometry';
 import { HACHIKO_TRAIN_TYPES } from './trainTypes';
 
 export const hachikoLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const hachikoLine: LineDefinition = {
     outboundShort: '下り（高崎方面）',
   },
   stations: HACHIKO_STATIONS,
-  trackSegments: HACHIKO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HACHIKO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

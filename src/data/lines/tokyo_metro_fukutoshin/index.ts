@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { FUKUTOSHIN_STATIONS } from './stations';
-import { FUKUTOSHIN_TRACK_SEGMENTS } from './trackGeometry';
 import { FUKUTOSHIN_TRAIN_TYPES } from './trainTypes';
 
 export const fukutoshinLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const fukutoshinLine: LineDefinition = {
     outboundShort: '下り（渋谷方面）',
   },
   stations: FUKUTOSHIN_STATIONS,
-  trackSegments: FUKUTOSHIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: FUKUTOSHIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

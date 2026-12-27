@@ -1,63 +1,166 @@
 import type { LineDefinition, LineId, RegionArea, Station, TrackSegment, TrainTypeConfig, TimetableTrip, StationTimetableStore, CustomTrainTypeConfig } from '../types';
-import { tojoLine } from './lines/tobu_tojo';
-import { ogoseLine } from './lines/tobu_ogose';
-import { saikyoLine } from './lines/jr_saikyo';
-import { kawagoeLine } from './lines/jr_kawagoe';
-import { musashinoLine } from './lines/jr_musashino';
-import { tsukubaExpressLine } from './lines/tsukuba_express';
-import { chuoLine } from './lines/jr_chuo';
-import { chuoMainLine } from './lines/jr_chuo_main';
-import { shinonoiLine } from './lines/jr_shinonoi';
-import { oitoEastLine } from './lines/jr_oito_east';
-import { oitoWestLine } from './lines/jr_oito_west';
-import { rinkaiLine } from './lines/rinkai';
-import { yurakuchoLine } from './lines/tokyo_metro_yurakucho';
-import { fukutoshinLine } from './lines/tokyo_metro_fukutoshin';
-import { seibuIkebukuroLine } from './lines/seibu_ikebukuro';
-import { seibuYurakuchoLine } from './lines/seibu_yurakucho';
-import { hachikoLine } from './lines/jr_hachiko';
-import { itsukaichiLine } from './lines/jr_itsukaichi';
-import { omeLine } from './lines/jr_ome';
-import { chichibuLine } from './lines/chichibu';
-import { odakyuOdawaraLine } from './lines/odakyu_odawara';
-import { odakyuEnoshimaLine } from './lines/odakyu_enoshima';
-import { odakyuTamaLine } from './lines/odakyu_tama';
-import { tokyuToyokoLine } from './lines/tokyu_toyoko';
-import { minatomiraiLine } from './lines/minatomirai';
-import { tokyuShinYokohamaLine } from './lines/tokyu_shin_yokohama';
-import { sotetsuShinYokohamaLine } from './lines/sotetsu_shin_yokohama';
-import { sotetsuMainLine } from './lines/sotetsu_main';
-import { sotetsuIzuminoLine } from './lines/sotetsu_izumino';
-import { sotetsuJrDirectLine } from './lines/jr_sotetsu_jr_direct';
-import { chiyodaLine } from './lines/tokyo_metro_chiyoda';
-import { jobanLocalLine } from './lines/jr_joban_local';
-import { jobanRapidLine } from './lines/jr_joban_rapid';
-import { jobanTorideIwakiLine } from './lines/jr_joban_toride_iwaki';
-import { jobanIwakiSendaiLine } from './lines/jr_joban_iwaki_sendai';
+import { tokaidoShinkansenLine } from './lines/jr_tokaido_shinkansen';
+import { sanyoShinkansenLine } from './lines/jr_sanyo_shinkansen';
 import { tohokuShinkansenLine } from './lines/jr_tohoku_shinkansen';
+import { jrHokkaidoShinkansenLine } from './lines/jr_hokkaido_shinkansen';
 import { joetsuShinkansenLine } from './lines/jr_joetsu_shinkansen';
+import { hokurikuShinkansenLine } from './lines/jr_hokuriku_shinkansen';
+import { yamagataShinkansenLine } from './lines/jr_yamagata_shinkansen';
+import { akitaShinkansenLine } from './lines/jr_akita_shinkansen';
+import { yamanoteLine } from './lines/jr_yamanote';
+import { keihinTohokuNegishiLine } from './lines/jr_keihin_tohoku_negishi';
+import { uenoTokyoLine } from './lines/jr_ueno_tokyo';
+import { shonanShinjukuLine } from './lines/jr_shonan_shinjuku';
 import { tokaidoLine } from './lines/jr_tokaido';
-import { itoLine } from './lines/jr_ito';
 import { yokosukaLine } from './lines/jr_yokosuka';
+import { chuoLine } from './lines/jr_chuo';
+import { chuoSobuLocalLine } from './lines/jr_chuo_sobu_local';
 import { sobuRapidLine } from './lines/jr_sobu_rapid';
 import { utsunomiyaLine } from './lines/jr_utsunomiya';
 import { takasakiLine } from './lines/jr_takasaki';
-import { shonanShinjukuLine } from './lines/jr_shonan_shinjuku';
-import { uenoTokyoLine } from './lines/jr_ueno_tokyo';
+import { jobanRapidLine } from './lines/jr_joban_rapid';
+import { jobanLocalLine } from './lines/jr_joban_local';
+import { saikyoLine } from './lines/jr_saikyo';
+import { musashinoLine } from './lines/jr_musashino';
+import { keiyoLine } from './lines/jr_keiyo';
+import { yokohamaLine } from './lines/jr_yokohama';
+import { nambuLine } from './lines/jr_nambu';
+import { tsurumiLine } from './lines/jr_tsurumi';
+import { sotetsuJrDirectLine } from './lines/jr_sotetsu_jr_direct';
+import { kawagoeLine } from './lines/jr_kawagoe';
+import { hachikoLine } from './lines/jr_hachiko';
+import { omeLine } from './lines/jr_ome';
+import { itsukaichiLine } from './lines/jr_itsukaichi';
+import { sobuMainLine } from './lines/jr_sobu_main';
+import { naritaLine } from './lines/jr_narita';
+import { sotoboLine } from './lines/jr_sotobo';
+import { uchiboLine } from './lines/jr_uchibo';
+import { toganeLine } from './lines/jr_togane';
+import { kururiLine } from './lines/jr_kururi';
 import { ryomoLine } from './lines/jr_ryomo';
+import { jrAgatsumaLine } from './lines/jr_agatsuma';
+import { jrKarasuyamaLine } from './lines/jr_karasuyama';
+import { jrNikkoLine } from './lines/jr_nikko';
+import { jrMitoLine } from './lines/jr_mito';
+import { jrSuigunLine } from './lines/jr_suigun';
+import { jrKashimaLine } from './lines/jr_kashima';
+import { itoLine } from './lines/jr_ito';
+import { chuoMainLine } from './lines/jr_chuo_main';
+import { jrChuoTatsunoLine } from './lines/jr_chuo_tatsuno';
+import { shinonoiLine } from './lines/jr_shinonoi';
+import { oitoEastLine } from './lines/jr_oito_east';
+import { jrKoumiLine } from './lines/jr_koumi';
+import { jrIiyamaLine } from './lines/jr_iiyama';
 import { joetsuLine } from './lines/jr_joetsu';
-import { shinetsuNaoetsuNiigataLine } from './lines/jr_shinetsu_naoetsu_niigata';
 import { shinetsuTakasakiYokokawaLine } from './lines/jr_shinetsu_takasaki_yokokawa';
+import { shinetsuNaoetsuNiigataLine } from './lines/jr_shinetsu_naoetsu_niigata';
+import { jrEchigoLine } from './lines/jr_echigo';
+import { jrYahikoLine } from './lines/jr_yahiko';
 import { hakushinLine } from './lines/jr_hakushin';
 import { uetsuMainLine } from './lines/jr_uetsu_main';
-import { tadamiLine } from './lines/jr_tadami';
-import { banetsuWestLine } from './lines/jr_banetsu_west';
+import { jobanTorideIwakiLine } from './lines/jr_joban_toride_iwaki';
+import { jobanIwakiSendaiLine } from './lines/jr_joban_iwaki_sendai';
+import { tohokuKuroisoFukushimaLine } from './lines/jr_tohoku_kuroiso_fukushima';
+import { tohokuFukushimaSendaiLine } from './lines/jr_tohoku_fukushima_sendai';
+import { tohokuSendaiIchinosekiLine } from './lines/jr_tohoku_sendai_ichinoseki';
+import { tohokuRifuLine } from './lines/jr_tohoku_rifu';
+import { tohokuIchinosekiMoriokaLine } from './lines/jr_tohoku_ichinoseki_morioka';
+import { senzanLine } from './lines/jr_senzan';
+import { sensekiLine } from './lines/jr_senseki';
+import { sensekiTohokuLine } from './lines/jr_senseki_tohoku';
+import { ishinomakiLine } from './lines/jr_ishinomaki';
+import { ouFukushimaShinjoLine } from './lines/jr_ou_fukushima_shinjo';
+import { ouShinjoOmagariLine } from './lines/jr_ou_shinjo_omagari';
+import { ouOmagariAkitaLine } from './lines/jr_ou_omagari_akita';
+import { ouAkitaAomoriLine } from './lines/jr_ou_akita_aomori';
+import { tazawakoLine } from './lines/jr_tazawako';
+import { kitakamiLine } from './lines/jr_kitakami';
+import { kamaishiLine } from './lines/jr_kamaishi';
+import { yamadaLine } from './lines/jr_yamada';
+import { hachinoheLine } from './lines/jr_hachinohe';
+import { hanawaLine } from './lines/jr_hanawa';
+import { ominatoLine } from './lines/jr_ominato';
+import { tsugaruLine } from './lines/jr_tsugaru';
+import { gonoLine } from './lines/jr_gono';
+import { ogaLine } from './lines/jr_oga';
 import { banetsuEastLine } from './lines/jr_banetsu_east';
-import { myokoHaneumaLine } from './lines/echigo_tokimeki_myoko_haneuma';
-import { kitaShinanoLine } from './lines/shinano_kita_shinano';
-import { nihonkaiHisuiLine } from './lines/echigo_tokimeki_nihonkai_hisui';
-import { hokuhokuLine } from './lines/hokuhoku';
-import { hokurikuShinkansenLine } from './lines/jr_hokuriku_shinkansen';
+import { banetsuWestLine } from './lines/jr_banetsu_west';
+import { tadamiLine } from './lines/jr_tadami';
+import { yonesakaLine } from './lines/jr_yonesaka';
+import { aterazawaLine } from './lines/jr_aterazawa';
+import { rikuuEastLine } from './lines/jr_rikuu_east';
+import { rikuuWestLine } from './lines/jr_rikuu_west';
+import { kesennumaLine } from './lines/jr_kesennuma';
+import { kesennumaBrtLine } from './lines/jr_kesennuma_brt';
+import { ofunatoLine } from './lines/jr_ofunato';
+import { ofunatoBrtLine } from './lines/jr_ofunato_brt';
+import { jrGalaYuzawaLine } from './lines/jr_gala_yuzawa';
+import { tokaidoAtamiToyohashiLine } from './lines/jr_tokaido_atami_toyohashi';
+import { tokaidoToyohashiMaibaraLine } from './lines/jr_tokaido_toyohashi_maibara';
+import { tokaidoMinoakasakaLine } from './lines/jr_tokaido_minoakasaka';
+import { gotembaLine } from './lines/jr_gotemba';
+import { jrMinobuLine } from './lines/jr_minobu';
+import { jrIidaLine } from './lines/jr_iida';
+import { jrChuoWestLine } from './lines/jr_chuo_west';
+import { jrTaitaLine } from './lines/jr_taita';
+import { jrTakayamaLine } from './lines/jr_takayama';
+import { jrKansaiNagoyaKameyamaLine } from './lines/jr_kansai_nagoya_kameyama';
+import { jrTaketoyoLine } from './lines/jr_taketoyo';
+import { jrKiseiKameyamaShinguLine } from './lines/jr_kisei_kameyama_shingu';
+import { jrMeishoLine } from './lines/jr_meisho';
+import { jrSanguLine } from './lines/jr_sangu';
+import { jrBiwakoLine } from './lines/jr_biwako';
+import { jrKyotoLine } from './lines/jr_kyoto';
+import { jrKobeLine } from './lines/jr_kobe';
+import { jrSanyoHimejiKamigoriLine } from './lines/jr_sanyo_himeji_kamigori';
+import { jrAkoLine } from './lines/jr_ako';
+import { jrOsakaLoopLine } from './lines/jr_osaka_loop';
+import { jrYumesakiLine } from './lines/jr_yumesaki';
+import { jrTozaiLine } from './lines/jr_tozai';
+import { jrGakkenToshiLine } from './lines/jr_gakken_toshi';
+import { jrTakarazukaLine } from './lines/jr_takarazuka';
+import { jrFukuchiyamaNorthLine } from './lines/jr_fukuchiyama_north';
+import { jrOsakaHigashiLine } from './lines/jr_osaka_higashi';
+import { jrYamatojiLine } from './lines/jr_yamatoji';
+import { jrNaraLine } from './lines/jr_nara';
+import { jrSakuraiLine } from './lines/jr_sakurai';
+import { jrWakayamaLine } from './lines/jr_wakayama';
+import { jrHanwaLine } from './lines/jr_hanwa';
+import { jrKansaiAirportLine } from './lines/jr_kansai_airport';
+import { jrKinokuniLine } from './lines/jr_kinokuni';
+import { jrKoseiLine } from './lines/jr_kosei';
+import { jrKusatsuLine } from './lines/jr_kusatsu';
+import { jrHokurikuMaibaraTsurugaLine } from './lines/jr_hokuriku_maibara_tsuruga';
+import { jrSaganoLine } from './lines/jr_sagano';
+import { jrSaninSonobeKinosakiLine } from './lines/jr_sanin_sonobe_kinosaki';
+import { jrMaizuruLine } from './lines/jr_maizuru';
+import { jrObamaLine } from './lines/jr_obama';
+import { jrKakogawaLine } from './lines/jr_kakogawa';
+import { jrBantanLine } from './lines/jr_bantan';
+import { jrKishinLine } from './lines/jr_kishin';
+import { jrWadamisakiLine } from './lines/jr_wadamisaki';
+import { jrKansaiKameyamaKamoLine } from './lines/jr_kansai_kameyama_kamo';
+import { oitoWestLine } from './lines/jr_oito_west';
+import { jrHanwaHagoromoLine } from './lines/jr_hanwa_hagoromo';
+import { jrEtsumiHokuLine } from './lines/jr_etsumi_hoku';
+import { jrHimiLine } from './lines/jr_himi';
+import { jrJohanaLine } from './lines/jr_johana';
+import { jrNanaoLine } from './lines/jr_nanao';
+import { ginzaLine } from './lines/tokyo_metro_ginza';
+import { marunouchiLine } from './lines/tokyo_metro_marunouchi';
+import { hibiyaLine } from './lines/tokyo_metro_hibiya';
+import { tozaiLine } from './lines/tokyo_metro_tozai';
+import { chiyodaLine } from './lines/tokyo_metro_chiyoda';
+import { yurakuchoLine } from './lines/tokyo_metro_yurakucho';
+import { hanzomonLine } from './lines/tokyo_metro_hanzomon';
+import { nambokuLine } from './lines/tokyo_metro_namboku';
+import { fukutoshinLine } from './lines/tokyo_metro_fukutoshin';
+import { toeiAsakusaLine } from './lines/toei_asakusa';
+import { toeiMitaLine } from './lines/toei_mita';
+import { toeiShinjukuLine } from './lines/toei_shinjuku';
+import { toeiOedoLine } from './lines/toei_oedo';
+import { toeiArakawaLine } from './lines/toei_arakawa';
+import { toeiNipporiToneriLine } from './lines/toei_nippori_toneri';
 import { tobuSkytreeLine } from './lines/tobu_skytree';
 import { tobuIsesakiLine } from './lines/tobu_isesaki';
 import { tobuKameidoLine } from './lines/tobu_kameido';
@@ -69,133 +172,19 @@ import { tobuNikkoLine } from './lines/tobu_nikko';
 import { tobuUtsunomiyaLine } from './lines/tobu_utsunomiya';
 import { tobuKinugawaLine } from './lines/tobu_kinugawa';
 import { tobuUrbanParkLine } from './lines/tobu_urban_park';
-import { yaganLine } from './lines/yagan';
-import { aizuLine } from './lines/aizu';
-import { yamagataShinkansenLine } from './lines/jr_yamagata_shinkansen';
-import { akitaShinkansenLine } from './lines/jr_akita_shinkansen';
-import { ouFukushimaShinjoLine } from './lines/jr_ou_fukushima_shinjo';
-import { ouShinjoOmagariLine } from './lines/jr_ou_shinjo_omagari';
-import { ouOmagariAkitaLine } from './lines/jr_ou_omagari_akita';
-import { ouAkitaAomoriLine } from './lines/jr_ou_akita_aomori';
-import { fujikyuLine } from './lines/fujikyu';
-import { gotembaLine } from './lines/jr_gotemba';
-import { izukyuLine } from './lines/izukyu';
-import { izuhakoneSunzuLine } from './lines/izuhakone_sunzu';
-import { hibiyaLine } from './lines/tokyo_metro_hibiya';
-import { marunouchiLine } from './lines/tokyo_metro_marunouchi';
-import { hanzomonLine } from './lines/tokyo_metro_hanzomon';
-import { ginzaLine } from './lines/tokyo_metro_ginza';
-import { nambokuLine } from './lines/tokyo_metro_namboku';
-import { tozaiLine } from './lines/tokyo_metro_tozai';
-import { yamanoteLine } from './lines/jr_yamanote';
-import { keiyoLine } from './lines/jr_keiyo';
-import { sotoboLine } from './lines/jr_sotobo';
-import { sobuMainLine } from './lines/jr_sobu_main';
-import { naritaLine } from './lines/jr_narita';
-import { toganeLine } from './lines/jr_togane';
-import { kururiLine } from './lines/jr_kururi';
-import { chuoSobuLocalLine } from './lines/jr_chuo_sobu_local';
-import { keihinTohokuNegishiLine } from './lines/jr_keihin_tohoku_negishi';
-import { yokohamaLine } from './lines/jr_yokohama';
-import { nambuLine } from './lines/jr_nambu';
-import { tsurumiLine } from './lines/jr_tsurumi';
-import { uchiboLine } from './lines/jr_uchibo';
-import { tokaidoShinkansenLine } from './lines/jr_tokaido_shinkansen';
-import { sanyoShinkansenLine } from './lines/jr_sanyo_shinkansen';
-import { tokaidoAtamiToyohashiLine } from './lines/jr_tokaido_atami_toyohashi';
-import { tokaidoToyohashiMaibaraLine } from './lines/jr_tokaido_toyohashi_maibara';
-import { tokaidoMinoakasakaLine } from './lines/jr_tokaido_minoakasaka';
-import { jrBiwakoLine } from './lines/jr_biwako';
-import { jrKyotoLine } from './lines/jr_kyoto';
-import { jrKobeLine } from './lines/jr_kobe';
-import { tohokuKuroisoFukushimaLine } from './lines/jr_tohoku_kuroiso_fukushima';
-import { tohokuFukushimaSendaiLine } from './lines/jr_tohoku_fukushima_sendai';
-import { tohokuSendaiIchinosekiLine } from './lines/jr_tohoku_sendai_ichinoseki';
-import { tohokuRifuLine } from './lines/jr_tohoku_rifu';
-import { tohokuIchinosekiMoriokaLine } from './lines/jr_tohoku_ichinoseki_morioka';
-import { igrIwateGingaLine } from './lines/igr_iwate_ginga';
-import { aoimoriLine } from './lines/aoimori';
-import { sensekiLine } from './lines/jr_senseki';
-import { sensekiTohokuLine } from './lines/jr_senseki_tohoku';
-import { ishinomakiLine } from './lines/jr_ishinomaki';
-import { rikuuEastLine } from './lines/jr_rikuu_east';
-import { rikuuWestLine } from './lines/jr_rikuu_west';
-import { senzanLine } from './lines/jr_senzan';
-import { sendaiAirportLine } from './lines/sendai_airport';
-import { kitakamiLine } from './lines/jr_kitakami';
-import { ofunatoLine } from './lines/jr_ofunato';
-import { ofunatoBrtLine } from './lines/jr_ofunato_brt';
-import { kesennumaLine } from './lines/jr_kesennuma';
-import { kesennumaBrtLine } from './lines/jr_kesennuma_brt';
-import { kamaishiLine } from './lines/jr_kamaishi';
-import { tazawakoLine } from './lines/jr_tazawako';
-import { yamadaLine } from './lines/jr_yamada';
-import { hachinoheLine } from './lines/jr_hachinohe';
-import { ominatoLine } from './lines/jr_ominato';
-import { tsugaruLine } from './lines/jr_tsugaru';
-import { gonoLine } from './lines/jr_gono';
-import { ogaLine } from './lines/jr_oga';
-import { jrChuoWestLine } from './lines/jr_chuo_west';
-import { jrTakayamaLine } from './lines/jr_takayama';
-import { jrKansaiNagoyaKameyamaLine } from './lines/jr_kansai_nagoya_kameyama';
-import { jrKiseiKameyamaShinguLine } from './lines/jr_kisei_kameyama_shingu';
-import { jrIidaLine } from './lines/jr_iida';
-import { jrMinobuLine } from './lines/jr_minobu';
-import { jrTaketoyoLine } from './lines/jr_taketoyo';
-import { jrTaitaLine } from './lines/jr_taita';
-import { jrMeishoLine } from './lines/jr_meisho';
-import { jrSanguLine } from './lines/jr_sangu';
-import { jrOsakaLoopLine } from './lines/jr_osaka_loop';
-import { jrYumesakiLine } from './lines/jr_yumesaki';
-import { jrTozaiLine } from './lines/jr_tozai';
-import { jrGakkenToshiLine } from './lines/jr_gakken_toshi';
-import { jrTakarazukaLine } from './lines/jr_takarazuka';
-import { jrFukuchiyamaNorthLine } from './lines/jr_fukuchiyama_north';
-import { jrYamatojiLine } from './lines/jr_yamatoji';
-import { jrOsakaHigashiLine } from './lines/jr_osaka_higashi';
-import { jrHanwaLine } from './lines/jr_hanwa';
-import { jrKansaiAirportLine } from './lines/jr_kansai_airport';
-import { jrHokurikuMaibaraTsurugaLine } from './lines/jr_hokuriku_maibara_tsuruga';
-import { jrSaganoLine } from './lines/jr_sagano';
-import { jrSaninSonobeKinosakiLine } from './lines/jr_sanin_sonobe_kinosaki';
-import { jrKoseiLine } from './lines/jr_kosei';
-import { jrKusatsuLine } from './lines/jr_kusatsu';
-import { jrNaraLine } from './lines/jr_nara';
-import { jrSakuraiLine } from './lines/jr_sakurai';
-import { jrWakayamaLine } from './lines/jr_wakayama';
-import { jrKinokuniLine } from './lines/jr_kinokuni';
-import { jrKansaiKameyamaKamoLine } from './lines/jr_kansai_kameyama_kamo';
-import { jrSanyoHimejiKamigoriLine } from './lines/jr_sanyo_himeji_kamigori';
-import { jrAkoLine } from './lines/jr_ako';
-import { jrKakogawaLine } from './lines/jr_kakogawa';
-import { jrKishinLine } from './lines/jr_kishin';
-import { jrBantanLine } from './lines/jr_bantan';
-import { jrMaizuruLine } from './lines/jr_maizuru';
-import { jrObamaLine } from './lines/jr_obama';
-import { jrWadamisakiLine } from './lines/jr_wadamisaki';
-// 甲信越追加9路線
-import { jrKoumiLine } from './lines/jr_koumi';
-import { jrIiyamaLine } from './lines/jr_iiyama';
-import { jrEchigoLine } from './lines/jr_echigo';
-import { jrYahikoLine } from './lines/jr_yahiko';
-import { jrChuoTatsunoLine } from './lines/jr_chuo_tatsuno';
-import { shinanoLine } from './lines/shinano_shinano';
-import { naganoDentetsuLine } from './lines/nagano_dentetsu';
-import { alpicoKamikochiLine } from './lines/alpico_kamikochi';
-import { uedaBesshoLine } from './lines/ueda_bessho';
-// 関東追加79路線
-import { jrAgatsumaLine } from './lines/jr_agatsuma';
-import { jrKarasuyamaLine } from './lines/jr_karasuyama';
-import { jrNikkoLine } from './lines/jr_nikko';
-import { jrMitoLine } from './lines/jr_mito';
-import { jrSuigunLine } from './lines/jr_suigun';
-import { jrKashimaLine } from './lines/jr_kashima';
-import { toeiAsakusaLine } from './lines/toei_asakusa';
-import { toeiMitaLine } from './lines/toei_mita';
-import { toeiShinjukuLine } from './lines/toei_shinjuku';
-import { toeiOedoLine } from './lines/toei_oedo';
-import { toeiArakawaLine } from './lines/toei_arakawa';
-import { toeiNipporiToneriLine } from './lines/toei_nippori_toneri';
+import { tojoLine } from './lines/tobu_tojo';
+import { ogoseLine } from './lines/tobu_ogose';
+import { seibuIkebukuroLine } from './lines/seibu_ikebukuro';
+import { seibuYurakuchoLine } from './lines/seibu_yurakucho';
+import { seibuToshimaLine } from './lines/seibu_toshima';
+import { seibuSayamaLine } from './lines/seibu_sayama';
+import { seibuShinjukuLine } from './lines/seibu_shinjuku';
+import { seibuHaijimaLine } from './lines/seibu_haijima';
+import { seibuTamakoLine } from './lines/seibu_tamako';
+import { seibuKokubunjiLine } from './lines/seibu_kokubunji';
+import { seibuSeibuenLine } from './lines/seibu_seibuen';
+import { seibuTamagawaLine } from './lines/seibu_tamagawa';
+import { seibuYamaguchiLine } from './lines/seibu_yamaguchi';
 import { keioLineLine } from './lines/keio_line';
 import { keioNewLine } from './lines/keio_new';
 import { keioSagamiharaLine } from './lines/keio_sagamihara';
@@ -216,15 +205,11 @@ import { keikyuAirportLine } from './lines/keikyu_airport';
 import { keikyuDaishiLine } from './lines/keikyu_daishi';
 import { keikyuZushiLine } from './lines/keikyu_zushi';
 import { keikyuKurihamaLine } from './lines/keikyu_kurihama';
-import { seibuShinjukuLine } from './lines/seibu_shinjuku';
-import { seibuHaijimaLine } from './lines/seibu_haijima';
-import { seibuTamakoLine } from './lines/seibu_tamako';
-import { seibuKokubunjiLine } from './lines/seibu_kokubunji';
-import { seibuSeibuenLine } from './lines/seibu_seibuen';
-import { seibuTamagawaLine } from './lines/seibu_tamagawa';
-import { seibuToshimaLine } from './lines/seibu_toshima';
-import { seibuSayamaLine } from './lines/seibu_sayama';
-import { seibuYamaguchiLine } from './lines/seibu_yamaguchi';
+import { odakyuOdawaraLine } from './lines/odakyu_odawara';
+import { odakyuEnoshimaLine } from './lines/odakyu_enoshima';
+import { odakyuTamaLine } from './lines/odakyu_tama';
+import { tokyuToyokoLine } from './lines/tokyu_toyoko';
+import { tokyuShinYokohamaLine } from './lines/tokyu_shin_yokohama';
 import { tokyuMeguroLine } from './lines/tokyu_meguro';
 import { tokyuDenentoshiLine } from './lines/tokyu_denentoshi';
 import { tokyuOimachiLine } from './lines/tokyu_oimachi';
@@ -232,21 +217,29 @@ import { tokyuIkegamiLine } from './lines/tokyu_ikegami';
 import { tokyuTamagawaLine } from './lines/tokyu_tamagawa';
 import { tokyuSetagayaLine } from './lines/tokyu_setagaya';
 import { tokyuKodomonokuniLine } from './lines/tokyu_kodomonokuni';
+import { minatomiraiLine } from './lines/minatomirai';
+import { sotetsuShinYokohamaLine } from './lines/sotetsu_shin_yokohama';
+import { sotetsuMainLine } from './lines/sotetsu_main';
+import { sotetsuIzuminoLine } from './lines/sotetsu_izumino';
 import { saitamaRapidLine } from './lines/saitama_rapid';
 import { toyoRapidLine } from './lines/toyo_rapid';
 import { yokohamaBlueLine } from './lines/yokohama_blue';
 import { yokohamaGreenLine } from './lines/yokohama_green';
-import { yurikamomeLine } from './lines/yurikamome';
+import { tsukubaExpressLine } from './lines/tsukuba_express';
+import { rinkaiLine } from './lines/rinkai';
 import { tokyoMonorailLine } from './lines/tokyo_monorail';
+import { yurikamomeLine } from './lines/yurikamome';
 import { tamaMonorailLine } from './lines/tama_monorail';
 import { chibaMonorail1Line } from './lines/chiba_monorail_1';
 import { chibaMonorail2Line } from './lines/chiba_monorail_2';
 import { shonanMonorailLine } from './lines/shonan_monorail';
 import { newShuttleLine } from './lines/new_shuttle';
 import { seasideLineLine } from './lines/seaside_line';
+import { disneyResortLineLine } from './lines/disney_resort_line';
 import { utsunomiyaLightRailLine } from './lines/utsunomiya_light_rail';
 import { hokusoLine } from './lines/hokuso';
 import { shibayamaLine } from './lines/shibayama';
+import { chichibuLine } from './lines/chichibu';
 import { kantoJosoLine } from './lines/kanto_joso';
 import { kantoRyugasakiLine } from './lines/kanto_ryugasaki';
 import { ryutetsuLine } from './lines/ryutetsu';
@@ -257,26 +250,60 @@ import { yamamanYukarigaokaLine } from './lines/yamaman_yukarigaoka';
 import { enodenLine } from './lines/enoden';
 import { hakoneTozanLine } from './lines/hakone_tozan';
 import { hakoneCableLine } from './lines/hakone_cable';
+import { izuhakoneSunzuLine } from './lines/izuhakone_sunzu';
 import { izuhakoneDaiyuzanLine } from './lines/izuhakone_daiyuzan';
+import { wataraseKeikokuLine } from './lines/watarase_keikoku';
 import { joshinLine } from './lines/joshin';
 import { jomoLine } from './lines/jomo';
 import { mokaLine } from './lines/moka';
 import { kashimaRinkaiLine } from './lines/kashima_rinkai';
 import { hitachinakaLine } from './lines/hitachinaka';
-import { yonesakaLine } from './lines/jr_yonesaka';
-import { aterazawaLine } from './lines/jr_aterazawa';
-import { hanawaLine } from './lines/jr_hanawa';
+import { fujikyuLine } from './lines/fujikyu';
+import { izukyuLine } from './lines/izukyu';
+import { hokuhokuLine } from './lines/hokuhoku';
+import { myokoHaneumaLine } from './lines/echigo_tokimeki_myoko_haneuma';
+import { nihonkaiHisuiLine } from './lines/echigo_tokimeki_nihonkai_hisui';
+import { shinanoLine } from './lines/shinano_shinano';
+import { kitaShinanoLine } from './lines/shinano_kita_shinano';
+import { naganoDentetsuLine } from './lines/nagano_dentetsu';
+import { alpicoKamikochiLine } from './lines/alpico_kamikochi';
+import { uedaBesshoLine } from './lines/ueda_bessho';
+import { sendaiAirportLine } from './lines/sendai_airport';
 import { sendaiSubwayNambokuLine } from './lines/sendai_subway_namboku';
 import { sendaiSubwayTozaiLine } from './lines/sendai_subway_tozai';
+import { abukumaExpressLine } from './lines/abukuma_express';
+import { fukushimaIizakaLine } from './lines/fukushima_iizaka';
+import { yamagataFlowerNagaiLine } from './lines/yamagata_flower_nagai';
+import { yaganLine } from './lines/yagan';
+import { aizuLine } from './lines/aizu';
 import { sanrikuRiasLine } from './lines/sanriku_rias';
+import { igrIwateGingaLine } from './lines/igr_iwate_ginga';
+import { aoimoriLine } from './lines/aoimori';
+import { yuriKogenLine } from './lines/yuri_kogen';
+import { akitaNairikuLine } from './lines/akita_nairiku';
 import { konanKonanLine } from './lines/konan_konan';
 import { konanOwaniLine } from './lines/konan_owani';
 import { tsugaruRailwayLine } from './lines/tsugaru_railway';
-import { akitaNairikuLine } from './lines/akita_nairiku';
-import { yuriKogenLine } from './lines/yuri_kogen';
-import { yamagataFlowerNagaiLine } from './lines/yamagata_flower_nagai';
-import { abukumaExpressLine } from './lines/abukuma_express';
-import { fukushimaIizakaLine } from './lines/fukushima_iizaka';
+import { hapiLineFukuiLine } from './lines/hapi_line_fukui';
+import { irIshikawaLine } from './lines/ir_ishikawa';
+import { ainokazeToyamaLine } from './lines/ainokaze_toyama';
+import { notoNanaoLine } from './lines/noto_nanao';
+import { toyamaChitetsuFujikoshiKamidakiLine } from './lines/toyama_chitetsu_fujikoshi_kamidaki';
+import { toyamaChitetsuLoopLine } from './lines/toyama_chitetsu_loop';
+import { toyamaChitetsuMainLine } from './lines/toyama_chitetsu_main';
+import { toyamaChitetsuTateyamaLine } from './lines/toyama_chitetsu_tateyama';
+import { toyamaChitetsuToyamakoLine } from './lines/toyama_chitetsu_toyamako';
+import { toyamaChitetsuTramLine } from './lines/toyama_chitetsu_tram';
+import { manyosenLine } from './lines/manyosen';
+import { kurobeGorgeLine } from './lines/kurobe_gorge';
+import { kurobeCableLine } from './lines/kurobe_cable';
+import { tateyamaCableLine } from './lines/tateyama_cable';
+import { hokutetsuAsanogawaLine } from './lines/hokutetsu_asanogawa';
+import { hokutetsuIshikawaLine } from './lines/hokutetsu_ishikawa';
+import { echizenKatsuyamaEiheijiLine } from './lines/echizen_katsuyama_eiheiji';
+import { echizenMikuniAwaraLine } from './lines/echizen_mikuni_awara';
+import { fukuiFukubuLine } from './lines/fukui_fukubu';
+
 
 
 // 登録路線マップ（新幹線・主要幹線・都市圏路線・ローカル線の自然な順序）
@@ -285,12 +312,13 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_tokaido_shinkansen: tokaidoShinkansenLine,
   jr_sanyo_shinkansen: sanyoShinkansenLine,
   jr_tohoku_shinkansen: tohokuShinkansenLine,
+  jr_hokkaido_shinkansen: jrHokkaidoShinkansenLine,
   jr_joetsu_shinkansen: joetsuShinkansenLine,
   jr_hokuriku_shinkansen: hokurikuShinkansenLine,
   jr_yamagata_shinkansen: yamagataShinkansenLine,
   jr_akita_shinkansen: akitaShinkansenLine,
 
-  // === JR東日本（首都圏主要幹線・電車特定区間） ===
+  // === JR東日本 ===
   jr_yamanote: yamanoteLine,
   jr_keihin_tohoku_negishi: keihinTohokuNegishiLine,
   jr_ueno_tokyo: uenoTokyoLine,
@@ -307,8 +335,6 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_saikyo: saikyoLine,
   jr_musashino: musashinoLine,
   jr_keiyo: keiyoLine,
-
-  // === JR東日本（首都圏近郊・周辺線区・直通線） ===
   jr_yokohama: yokohamaLine,
   jr_nambu: nambuLine,
   jr_tsurumi: tsurumiLine,
@@ -317,8 +343,6 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_hachiko: hachikoLine,
   jr_ome: omeLine,
   jr_itsukaichi: itsukaichiLine,
-
-  // === JR東日本（房総・北関東線区） ===
   jr_sobu_main: sobuMainLine,
   jr_narita: naritaLine,
   jr_sotobo: sotoboLine,
@@ -333,8 +357,6 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_suigun: jrSuigunLine,
   jr_kashima: jrKashimaLine,
   jr_ito: itoLine,
-
-  // === JR東日本（甲信越・信越・新潟線区） ===
   jr_chuo_main: chuoMainLine,
   jr_chuo_tatsuno: jrChuoTatsunoLine,
   jr_shinonoi: shinonoiLine,
@@ -348,8 +370,6 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_yahiko: jrYahikoLine,
   jr_hakushin: hakushinLine,
   jr_uetsu_main: uetsuMainLine,
-
-  // === JR東日本（常磐北部・東北幹線・仙台近郊） ===
   jr_joban_toride_iwaki: jobanTorideIwakiLine,
   jr_joban_iwaki_sendai: jobanIwakiSendaiLine,
   jr_tohoku_kuroiso_fukushima: tohokuKuroisoFukushimaLine,
@@ -361,8 +381,6 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_senseki: sensekiLine,
   jr_senseki_tohoku: sensekiTohokuLine,
   jr_ishinomaki: ishinomakiLine,
-
-  // === JR東日本（山形・秋田・青森・北東北線区） ===
   jr_ou_fukushima_shinjo: ouFukushimaShinjoLine,
   jr_ou_shinjo_omagari: ouShinjoOmagariLine,
   jr_ou_omagari_akita: ouOmagariAkitaLine,
@@ -377,8 +395,6 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_tsugaru: tsugaruLine,
   jr_gono: gonoLine,
   jr_oga: ogaLine,
-
-  // === JR東日本（南東北ローカル・BRT線区） ===
   jr_banetsu_east: banetsuEastLine,
   jr_banetsu_west: banetsuWestLine,
   jr_tadami: tadamiLine,
@@ -390,6 +406,7 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_kesennuma_brt: kesennumaBrtLine,
   jr_ofunato: ofunatoLine,
   jr_ofunato_brt: ofunatoBrtLine,
+  jr_gala_yuzawa: jrGalaYuzawaLine,
 
   // === JR東海 ===
   jr_tokaido_atami_toyohashi: tokaidoAtamiToyohashiLine,
@@ -407,7 +424,7 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_meisho: jrMeishoLine,
   jr_sangu: jrSanguLine,
 
-  // === JR西日本（近畿アーバンネットワーク・主要幹線） ===
+  // === JR西日本 ===
   jr_biwako: jrBiwakoLine,
   jr_kyoto: jrKyotoLine,
   jr_kobe: jrKobeLine,
@@ -432,8 +449,6 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_hokuriku_maibara_tsuruga: jrHokurikuMaibaraTsurugaLine,
   jr_sagano: jrSaganoLine,
   jr_sanin_sonobe_kinosaki: jrSaninSonobeKinosakiLine,
-
-  // === JR西日本（北近畿・兵庫・山陽ローカル・支線・甲信越） ===
   jr_maizuru: jrMaizuruLine,
   jr_obama: jrObamaLine,
   jr_kakogawa: jrKakogawaLine,
@@ -442,6 +457,11 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_wadamisaki: jrWadamisakiLine,
   jr_kansai_kameyama_kamo: jrKansaiKameyamaKamoLine,
   jr_oito_west: oitoWestLine,
+  jr_hanwa_hagoromo: jrHanwaHagoromoLine,
+  jr_etsumi_hoku: jrEtsumiHokuLine,
+  jr_himi: jrHimiLine,
+  jr_johana: jrJohanaLine,
+  jr_nanao: jrNanaoLine,
 
   // === 東京メトロ ===
   tokyo_metro_ginza: ginzaLine,
@@ -453,6 +473,14 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   tokyo_metro_hanzomon: hanzomonLine,
   tokyo_metro_namboku: nambokuLine,
   tokyo_metro_fukutoshin: fukutoshinLine,
+
+  // === 東京都交通局 ===
+  toei_asakusa: toeiAsakusaLine,
+  toei_mita: toeiMitaLine,
+  toei_shinjuku: toeiShinjukuLine,
+  toei_oedo: toeiOedoLine,
+  toei_arakawa: toeiArakawaLine,
+  toei_nippori_toneri: toeiNipporiToneriLine,
 
   // === 東武鉄道 ===
   tobu_skytree: tobuSkytreeLine,
@@ -481,14 +509,6 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   seibu_seibuen: seibuSeibuenLine,
   seibu_tamagawa: seibuTamagawaLine,
   seibu_yamaguchi: seibuYamaguchiLine,
-
-  // === 東京都交通局 ===
-  toei_asakusa: toeiAsakusaLine,
-  toei_mita: toeiMitaLine,
-  toei_shinjuku: toeiShinjukuLine,
-  toei_oedo: toeiOedoLine,
-  toei_arakawa: toeiArakawaLine,
-  toei_nippori_toneri: toeiNipporiToneriLine,
 
   // === 京王電鉄 ===
   keio_line: keioLineLine,
@@ -540,49 +560,15 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   sotetsu_main: sotetsuMainLine,
   sotetsu_izumino: sotetsuIzuminoLine,
 
-  // === 埼玉高速鉄道・東葉高速鉄道 ===
+  // === 埼玉高速鉄道 ===
   saitama_rapid: saitamaRapidLine,
+
+  // === 東葉高速鉄道 ===
   toyo_rapid: toyoRapidLine,
 
   // === 横浜市交通局 ===
   yokohama_blue: yokohamaBlueLine,
   yokohama_green: yokohamaGreenLine,
-
-  // === モノレール・新交通・LRT ===
-  tokyo_monorail: tokyoMonorailLine,
-  yurikamome: yurikamomeLine,
-  tama_monorail: tamaMonorailLine,
-  chiba_monorail_1: chibaMonorail1Line,
-  chiba_monorail_2: chibaMonorail2Line,
-  shonan_monorail: shonanMonorailLine,
-  new_shuttle: newShuttleLine,
-  seaside_line: seasideLineLine,
-  utsunomiya_light_rail: utsunomiyaLightRailLine,
-
-  // === 北総鉄道・芝山鉄道 ===
-  hokuso: hokusoLine,
-  shibayama: shibayamaLine,
-
-  // === 関東鉄道・流鉄・銚子電鉄・小湊・いすみ・山万 ===
-  kanto_joso: kantoJosoLine,
-  kanto_ryugasaki: kantoRyugasakiLine,
-  ryutetsu: ryutetsuLine,
-  choshi: choshiLine,
-  kominato: kominatoLine,
-  isumi: isumiLine,
-  yamaman_yukarigaoka: yamamanYukarigaokaLine,
-
-  // === 江ノ島電鉄・小田急箱根 ===
-  enoden: enodenLine,
-  hakone_tozan: hakoneTozanLine,
-  hakone_cable: hakoneCableLine,
-
-  // === 上信電鉄・上毛電鉄・真岡・鹿島臨海・ひたちなか ===
-  joshin: joshinLine,
-  jomo: jomoLine,
-  moka: mokaLine,
-  kashima_rinkai: kashimaRinkaiLine,
-  hitachinaka: hitachinakaLine,
 
   // === 首都圏新都市鉄道 ===
   tsukuba_express: tsukubaExpressLine,
@@ -590,24 +576,96 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   // === 東京臨海高速鉄道 ===
   rinkai: rinkaiLine,
 
+  // === 東京モノレール ===
+  tokyo_monorail: tokyoMonorailLine,
+
+  // === ゆりかもめ ===
+  yurikamome: yurikamomeLine,
+
+  // === 多摩都市モノレール ===
+  tama_monorail: tamaMonorailLine,
+
+  // === 千葉都市モノレール ===
+  chiba_monorail_1: chibaMonorail1Line,
+  chiba_monorail_2: chibaMonorail2Line,
+
+  // === 湘南モノレール ===
+  shonan_monorail: shonanMonorailLine,
+
+  // === 埼玉新都市交通 ===
+  new_shuttle: newShuttleLine,
+
+  // === 横浜シーサイドライン ===
+  seaside_line: seasideLineLine,
+
+  // === 舞浜リゾートライン ===
+  disney_resort_line: disneyResortLineLine,
+
+  // === 宇都宮ライトレール ===
+  utsunomiya_light_rail: utsunomiyaLightRailLine,
+
+  // === 北総鉄道 ===
+  hokuso: hokusoLine,
+
+  // === 芝山鉄道 ===
+  shibayama: shibayamaLine,
+
   // === 秩父鉄道 ===
   chichibu: chichibuLine,
+
+  // === 関東鉄道 ===
+  kanto_joso: kantoJosoLine,
+  kanto_ryugasaki: kantoRyugasakiLine,
+
+  // === 流鉄 ===
+  ryutetsu: ryutetsuLine,
+
+  // === 銚子電気鉄道 ===
+  choshi: choshiLine,
+
+  // === 小湊鉄道 ===
+  kominato: kominatoLine,
+
+  // === いすみ鉄道 ===
+  isumi: isumiLine,
+
+  // === 山万 ===
+  yamaman_yukarigaoka: yamamanYukarigaokaLine,
+
+  // === 江ノ島電鉄 ===
+  enoden: enodenLine,
+
+  // === 小田急箱根 ===
+  hakone_tozan: hakoneTozanLine,
+  hakone_cable: hakoneCableLine,
+
+  // === 伊豆箱根鉄道 ===
+  izuhakone_sunzu: izuhakoneSunzuLine,
+  izuhakone_daiyuzan: izuhakoneDaiyuzanLine,
+
+  // === わたらせ渓谷鐵道 ===
+  watarase_keikoku: wataraseKeikokuLine,
+
+  // === 上信電鉄 ===
+  joshin: joshinLine,
+
+  // === 上毛電気鉄道 ===
+  jomo: jomoLine,
+
+  // === 真岡鐵道 ===
+  moka: mokaLine,
+
+  // === 鹿島臨海鉄道 ===
+  kashima_rinkai: kashimaRinkaiLine,
+
+  // === ひたちなか海浜鉄道 ===
+  hitachinaka: hitachinakaLine,
 
   // === 富士山麓電気鉄道 ===
   fujikyu: fujikyuLine,
 
   // === 伊豆急行 ===
   izukyu: izukyuLine,
-
-  // === 伊豆箱根鉄道 ===
-  izuhakone_sunzu: izuhakoneSunzuLine,
-  izuhakone_daiyuzan: izuhakoneDaiyuzanLine,
-
-  // === 野岩鉄道 ===
-  yagan: yaganLine,
-
-  // === 会津鉄道 ===
-  aizu: aizuLine,
 
   // === 北越急行 ===
   hokuhoku: hokuhokuLine,
@@ -620,10 +678,39 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   shinano_shinano: shinanoLine,
   shinano_kita_shinano: kitaShinanoLine,
 
-  // === 長野電鉄・アルピコ交通・上田電鉄 ===
+  // === 長野電鉄 ===
   nagano_dentetsu: naganoDentetsuLine,
+
+  // === アルピコ交通 ===
   alpico_kamikochi: alpicoKamikochiLine,
+
+  // === 上田電鉄 ===
   ueda_bessho: uedaBesshoLine,
+
+  // === 仙台空港鉄道 ===
+  sendai_airport: sendaiAirportLine,
+
+  // === 仙台市交通局 ===
+  sendai_subway_namboku: sendaiSubwayNambokuLine,
+  sendai_subway_tozai: sendaiSubwayTozaiLine,
+
+  // === 阿武隈急行 ===
+  abukuma_express: abukumaExpressLine,
+
+  // === 福島交通 ===
+  fukushima_iizaka: fukushimaIizakaLine,
+
+  // === 山形鉄道 ===
+  yamagata_flower_nagai: yamagataFlowerNagaiLine,
+
+  // === 野岩鉄道 ===
+  yagan: yaganLine,
+
+  // === 会津鉄道 ===
+  aizu: aizuLine,
+
+  // === 三陸鉄道 ===
+  sanriku_rias: sanrikuRiasLine,
 
   // === IGRいわて銀河鉄道 ===
   igr_iwate_ginga: igrIwateGingaLine,
@@ -631,15 +718,11 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   // === 青い森鉄道 ===
   aoimori: aoimoriLine,
 
-  // === 仙台空港鉄道 ===
-  sendai_airport: sendaiAirportLine,
+  // === 由利高原鉄道 ===
+  yuri_kogen: yuriKogenLine,
 
-  // === 仙台市交通局（仙台市地下鉄） ===
-  sendai_subway_namboku: sendaiSubwayNambokuLine,
-  sendai_subway_tozai: sendaiSubwayTozaiLine,
-
-  // === 三陸鉄道 ===
-  sanriku_rias: sanrikuRiasLine,
+  // === 秋田内陸縦貫鉄道 ===
+  akita_nairiku: akitaNairikuLine,
 
   // === 弘南鉄道 ===
   konan_konan: konanKonanLine,
@@ -648,20 +731,46 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   // === 津軽鉄道 ===
   tsugaru_railway: tsugaruRailwayLine,
 
-  // === 秋田内陸縦貫鉄道 ===
-  akita_nairiku: akitaNairikuLine,
+  // === ハピラインふくい ===
+  hapi_line_fukui: hapiLineFukuiLine,
 
-  // === 由利高原鉄道 ===
-  yuri_kogen: yuriKogenLine,
+  // === IRいしかわ鉄道 ===
+  ir_ishikawa: irIshikawaLine,
 
-  // === 山形鉄道 ===
-  yamagata_flower_nagai: yamagataFlowerNagaiLine,
+  // === あいの風とやま鉄道 ===
+  ainokaze_toyama: ainokazeToyamaLine,
 
-  // === 阿武隈急行 ===
-  abukuma_express: abukumaExpressLine,
+  // === のと鉄道 ===
+  noto_nanao: notoNanaoLine,
 
-  // === 福島交通 ===
-  fukushima_iizaka: fukushimaIizakaLine,
+  // === 富山地方鉄道 ===
+  toyama_chitetsu_fujikoshi_kamidaki: toyamaChitetsuFujikoshiKamidakiLine,
+  toyama_chitetsu_loop: toyamaChitetsuLoopLine,
+  toyama_chitetsu_main: toyamaChitetsuMainLine,
+  toyama_chitetsu_tateyama: toyamaChitetsuTateyamaLine,
+  toyama_chitetsu_toyamako: toyamaChitetsuToyamakoLine,
+  toyama_chitetsu_tram: toyamaChitetsuTramLine,
+
+  // === 万葉線 ===
+  manyosen: manyosenLine,
+
+  // === 黒部峡谷鉄道 ===
+  kurobe_gorge: kurobeGorgeLine,
+
+  // === 立山黒部貫光 ===
+  kurobe_cable: kurobeCableLine,
+  tateyama_cable: tateyamaCableLine,
+
+  // === 北陸鉄道 ===
+  hokutetsu_asanogawa: hokutetsuAsanogawaLine,
+  hokutetsu_ishikawa: hokutetsuIshikawaLine,
+
+  // === えちぜん鉄道 ===
+  echizen_katsuyama_eiheiji: echizenKatsuyamaEiheijiLine,
+  echizen_mikuni_awara: echizenMikuniAwaraLine,
+
+  // === 福井鉄道 ===
+  fukui_fukubu: fukuiFukubuLine,
 };
 
 // 登録されている全路線の配列を取得
@@ -682,6 +791,7 @@ export interface OperatorLinesGroup {
 
 // 運行会社ごとの標準表示順序
 export const OPERATOR_DISPLAY_ORDER = [
+  'JR北海道',
   'JR東日本',
   'JR東海',
   'JR西日本',
@@ -708,6 +818,7 @@ export const OPERATOR_DISPLAY_ORDER = [
   '湘南モノレール',
   '埼玉新都市交通',
   '横浜シーサイドライン',
+  '舞浜リゾートライン',
   '宇都宮ライトレール',
   '北総鉄道',
   '芝山鉄道',
@@ -721,6 +832,7 @@ export const OPERATOR_DISPLAY_ORDER = [
   '江ノ島電鉄',
   '小田急箱根',
   '伊豆箱根鉄道',
+  'わたらせ渓谷鐵道',
   '上信電鉄',
   '上毛電気鉄道',
   '真岡鐵道',
@@ -728,8 +840,6 @@ export const OPERATOR_DISPLAY_ORDER = [
   'ひたちなか海浜鉄道',
   '富士山麓電気鉄道',
   '伊豆急行',
-  '野岩鉄道',
-  '会津鉄道',
   '北越急行',
   'えちごトキめき鉄道',
   'しなの鉄道',
@@ -741,6 +851,8 @@ export const OPERATOR_DISPLAY_ORDER = [
   '阿武隈急行',
   '福島交通',
   '山形鉄道',
+  '野岩鉄道',
+  '会津鉄道',
   '三陸鉄道',
   'IGRいわて銀河鉄道',
   '青い森鉄道',
@@ -748,6 +860,17 @@ export const OPERATOR_DISPLAY_ORDER = [
   '秋田内陸縦貫鉄道',
   '弘南鉄道',
   '津軽鉄道',
+  'ハピラインふくい',
+  'IRいしかわ鉄道',
+  'あいの風とやま鉄道',
+  'のと鉄道',
+  '富山地方鉄道',
+  '万葉線',
+  '黒部峡谷鉄道',
+  '立山黒部貫光',
+  '北陸鉄道',
+  'えちぜん鉄道',
+  '福井鉄道',
 ];
 
 // 運行会社ごとにグループ化した路線リストを取得
@@ -782,55 +905,30 @@ export function getLinesGroupedByOperator(): OperatorLinesGroup[] {
 
 // エリアマッピング
 export const LINE_AREA_MAP: Record<string, RegionArea> = {
+  jr_tokaido_shinkansen: 'tokai',
+  jr_sanyo_shinkansen: 'kansai',
   jr_tohoku_shinkansen: 'tohoku',
+  jr_hokkaido_shinkansen: 'tohoku',
   jr_joetsu_shinkansen: 'koshinetsu',
+  jr_hokuriku_shinkansen: 'hokuriku',
   jr_yamagata_shinkansen: 'tohoku',
   jr_akita_shinkansen: 'tohoku',
-  jr_hokuriku_shinkansen: 'koshinetsu',
   jr_yamanote: 'kanto',
   jr_keihin_tohoku_negishi: 'kanto',
-  jr_chuo: 'kanto',
-  jr_chuo_sobu_local: 'kanto',
-  jr_saikyo: 'kanto',
-  jr_musashino: 'kanto',
-  jr_keiyo: 'kanto',
   jr_ueno_tokyo: 'kanto',
   jr_shonan_shinjuku: 'kanto',
   jr_tokaido: 'kanto',
   jr_yokosuka: 'kanto',
+  jr_chuo: 'kanto',
+  jr_chuo_sobu_local: 'kanto',
   jr_sobu_rapid: 'kanto',
   jr_utsunomiya: 'kanto',
-  jr_tohoku_kuroiso_fukushima: 'tohoku',
-  jr_tohoku_fukushima_sendai: 'tohoku',
-  jr_tohoku_sendai_ichinoseki: 'tohoku',
-  jr_tohoku_rifu: 'tohoku',
-  jr_tohoku_ichinoseki_morioka: 'tohoku',
-  jr_senseki: 'tohoku',
-  jr_senseki_tohoku: 'tohoku',
-  jr_ishinomaki: 'tohoku',
-  jr_rikuu_east: 'tohoku',
-  jr_rikuu_west: 'tohoku',
-  jr_senzan: 'tohoku',
-  sendai_airport: 'tohoku',
-  jr_kitakami: 'tohoku',
-  jr_ofunato: 'tohoku',
-  jr_ofunato_brt: 'tohoku',
-  jr_kesennuma: 'tohoku',
-  jr_kesennuma_brt: 'tohoku',
-  jr_kamaishi: 'tohoku',
-  jr_tazawako: 'tohoku',
-  jr_yamada: 'tohoku',
-  jr_hachinohe: 'tohoku',
-  jr_ominato: 'tohoku',
-  jr_tsugaru: 'tohoku',
-  jr_gono: 'tohoku',
-  jr_oga: 'tohoku',
   jr_takasaki: 'kanto',
-  jr_ito: 'tokai',
   jr_joban_rapid: 'kanto',
   jr_joban_local: 'kanto',
-  jr_joban_toride_iwaki: 'tohoku',
-  jr_joban_iwaki_sendai: 'tohoku',
+  jr_saikyo: 'kanto',
+  jr_musashino: 'kanto',
+  jr_keiyo: 'kanto',
   jr_yokohama: 'kanto',
   jr_nambu: 'kanto',
   jr_tsurumi: 'kanto',
@@ -846,69 +944,114 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   jr_togane: 'kanto',
   jr_kururi: 'kanto',
   jr_ryomo: 'kanto',
-  jr_joetsu: 'koshinetsu',
+  jr_agatsuma: 'kanto',
+  jr_karasuyama: 'kanto',
+  jr_nikko: 'kanto',
+  jr_mito: 'kanto',
+  jr_suigun: 'kanto',
+  jr_kashima: 'kanto',
+  jr_ito: 'tokai',
   jr_chuo_main: 'koshinetsu',
+  jr_chuo_tatsuno: 'koshinetsu',
   jr_shinonoi: 'koshinetsu',
   jr_oito_east: 'koshinetsu',
+  jr_koumi: 'koshinetsu',
+  jr_iiyama: 'koshinetsu',
+  jr_joetsu: 'koshinetsu',
   jr_shinetsu_takasaki_yokokawa: 'koshinetsu',
   jr_shinetsu_naoetsu_niigata: 'koshinetsu',
+  jr_echigo: 'koshinetsu',
+  jr_yahiko: 'koshinetsu',
   jr_hakushin: 'koshinetsu',
   jr_uetsu_main: 'koshinetsu',
+  jr_joban_toride_iwaki: 'tohoku',
+  jr_joban_iwaki_sendai: 'tohoku',
+  jr_tohoku_kuroiso_fukushima: 'tohoku',
+  jr_tohoku_fukushima_sendai: 'tohoku',
+  jr_tohoku_sendai_ichinoseki: 'tohoku',
+  jr_tohoku_rifu: 'tohoku',
+  jr_tohoku_ichinoseki_morioka: 'tohoku',
+  jr_senzan: 'tohoku',
+  jr_senseki: 'tohoku',
+  jr_senseki_tohoku: 'tohoku',
+  jr_ishinomaki: 'tohoku',
   jr_ou_fukushima_shinjo: 'tohoku',
   jr_ou_shinjo_omagari: 'tohoku',
   jr_ou_omagari_akita: 'tohoku',
   jr_ou_akita_aomori: 'tohoku',
-  jr_tadami: 'tohoku',
-  jr_banetsu_west: 'tohoku',
+  jr_tazawako: 'tohoku',
+  jr_kitakami: 'tohoku',
+  jr_kamaishi: 'tohoku',
+  jr_yamada: 'tohoku',
+  jr_hachinohe: 'tohoku',
+  jr_hanawa: 'tohoku',
+  jr_ominato: 'tohoku',
+  jr_tsugaru: 'tohoku',
+  jr_gono: 'tohoku',
+  jr_oga: 'tohoku',
   jr_banetsu_east: 'tohoku',
+  jr_banetsu_west: 'tohoku',
+  jr_tadami: 'tohoku',
+  jr_yonesaka: 'tohoku',
+  jr_aterazawa: 'tohoku',
+  jr_rikuu_east: 'tohoku',
+  jr_rikuu_west: 'tohoku',
+  jr_kesennuma: 'tohoku',
+  jr_kesennuma_brt: 'tohoku',
+  jr_ofunato: 'tohoku',
+  jr_ofunato_brt: 'tohoku',
+  jr_gala_yuzawa: 'koshinetsu',
   jr_tokaido_atami_toyohashi: 'tokai',
   jr_tokaido_toyohashi_maibara: 'tokai',
   jr_tokaido_minoakasaka: 'tokai',
+  jr_gotemba: 'tokai',
+  jr_minobu: 'tokai',
+  jr_iida: 'tokai',
   jr_chuo_west: 'tokai',
+  jr_taita: 'tokai',
   jr_takayama: 'tokai',
   jr_kansai_nagoya_kameyama: 'tokai',
-  jr_kisei_kameyama_shingu: 'tokai',
-  jr_iida: 'tokai',
-  jr_minobu: 'tokai',
   jr_taketoyo: 'tokai',
-  jr_taita: 'tokai',
+  jr_kisei_kameyama_shingu: 'tokai',
   jr_meisho: 'tokai',
   jr_sangu: 'tokai',
+  jr_biwako: 'kansai',
+  jr_kyoto: 'kansai',
+  jr_kobe: 'kansai',
+  jr_sanyo_himeji_kamigori: 'kansai',
+  jr_ako: 'kansai',
   jr_osaka_loop: 'kansai',
   jr_yumesaki: 'kansai',
   jr_tozai: 'kansai',
   jr_gakken_toshi: 'kansai',
   jr_takarazuka: 'kansai',
   jr_fukuchiyama_north: 'kansai',
-  jr_yamatoji: 'kansai',
   jr_osaka_higashi: 'kansai',
-  jr_hanwa: 'kansai',
-  jr_kansai_airport: 'kansai',
-  jr_hokuriku_maibara_tsuruga: 'kansai',
-  jr_sagano: 'kansai',
-  jr_sanin_sonobe_kinosaki: 'kansai',
-  jr_kosei: 'kansai',
-  jr_kusatsu: 'kansai',
+  jr_yamatoji: 'kansai',
   jr_nara: 'kansai',
   jr_sakurai: 'kansai',
   jr_wakayama: 'kansai',
+  jr_hanwa: 'kansai',
+  jr_kansai_airport: 'kansai',
   jr_kinokuni: 'kansai',
-  jr_kansai_kameyama_kamo: 'kansai',
-  jr_sanyo_himeji_kamigori: 'kansai',
-  jr_ako: 'kansai',
-  jr_kakogawa: 'kansai',
-  jr_kishin: 'kansai',
-  jr_bantan: 'kansai',
+  jr_kosei: 'kansai',
+  jr_kusatsu: 'kansai',
+  jr_hokuriku_maibara_tsuruga: 'hokuriku',
+  jr_sagano: 'kansai',
+  jr_sanin_sonobe_kinosaki: 'kansai',
   jr_maizuru: 'kansai',
-  jr_obama: 'kansai',
+  jr_obama: 'hokuriku',
+  jr_kakogawa: 'kansai',
+  jr_bantan: 'kansai',
+  jr_kishin: 'kansai',
   jr_wadamisaki: 'kansai',
-  jr_tokaido_shinkansen: 'tokai',
-  jr_sanyo_shinkansen: 'kansai',
-  jr_biwako: 'kansai',
-  jr_kyoto: 'kansai',
-  jr_kobe: 'kansai',
-  jr_gotemba: 'tokai',
+  jr_kansai_kameyama_kamo: 'kansai',
   jr_oito_west: 'koshinetsu',
+  jr_hanwa_hagoromo: 'kansai',
+  jr_etsumi_hoku: 'hokuriku',
+  jr_himi: 'hokuriku',
+  jr_johana: 'hokuriku',
+  jr_nanao: 'hokuriku',
   tokyo_metro_ginza: 'kanto',
   tokyo_metro_marunouchi: 'kanto',
   tokyo_metro_hibiya: 'kanto',
@@ -918,6 +1061,12 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   tokyo_metro_hanzomon: 'kanto',
   tokyo_metro_namboku: 'kanto',
   tokyo_metro_fukutoshin: 'kanto',
+  toei_asakusa: 'kanto',
+  toei_mita: 'kanto',
+  toei_shinjuku: 'kanto',
+  toei_oedo: 'kanto',
+  toei_arakawa: 'kanto',
+  toei_nippori_toneri: 'kanto',
   tobu_skytree: 'kanto',
   tobu_isesaki: 'kanto',
   tobu_kameido: 'kanto',
@@ -933,52 +1082,15 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   tobu_ogose: 'kanto',
   seibu_ikebukuro: 'kanto',
   seibu_yurakucho: 'kanto',
-  odakyu_odawara: 'kanto',
-  odakyu_enoshima: 'kanto',
-  odakyu_tama: 'kanto',
-  tokyu_toyoko: 'kanto',
-  tokyu_shin_yokohama: 'kanto',
-  minatomirai: 'kanto',
-  sotetsu_shin_yokohama: 'kanto',
-  sotetsu_main: 'kanto',
-  sotetsu_izumino: 'kanto',
-  tsukuba_express: 'kanto',
-  rinkai: 'kanto',
-  chichibu: 'kanto',
-  fujikyu: 'koshinetsu',
-  izukyu: 'tokai',
-  izuhakone_sunzu: 'tokai',
-  yagan: 'tohoku',
-  aizu: 'tohoku',
-  hokuhoku: 'koshinetsu',
-  echigo_tokimeki_myoko_haneuma: 'koshinetsu',
-  echigo_tokimeki_nihonkai_hisui: 'koshinetsu',
-  shinano_kita_shinano: 'koshinetsu',
-  igr_iwate_ginga: 'tohoku',
-  aoimori: 'tohoku',
-  // 甲信越追加9路線
-  jr_koumi: 'koshinetsu',
-  jr_iiyama: 'koshinetsu',
-  jr_echigo: 'koshinetsu',
-  jr_yahiko: 'koshinetsu',
-  jr_chuo_tatsuno: 'koshinetsu',
-  shinano_shinano: 'koshinetsu',
-  nagano_dentetsu: 'koshinetsu',
-  alpico_kamikochi: 'koshinetsu',
-  ueda_bessho: 'koshinetsu',
-  // 関東追加79路線
-  jr_agatsuma: 'kanto',
-  jr_karasuyama: 'kanto',
-  jr_nikko: 'kanto',
-  jr_mito: 'kanto',
-  jr_suigun: 'kanto',
-  jr_kashima: 'kanto',
-  toei_asakusa: 'kanto',
-  toei_mita: 'kanto',
-  toei_shinjuku: 'kanto',
-  toei_oedo: 'kanto',
-  toei_arakawa: 'kanto',
-  toei_nippori_toneri: 'kanto',
+  seibu_toshima: 'kanto',
+  seibu_sayama: 'kanto',
+  seibu_shinjuku: 'kanto',
+  seibu_haijima: 'kanto',
+  seibu_tamako: 'kanto',
+  seibu_kokubunji: 'kanto',
+  seibu_seibuen: 'kanto',
+  seibu_tamagawa: 'kanto',
+  seibu_yamaguchi: 'kanto',
   keio_line: 'kanto',
   keio_new: 'kanto',
   keio_sagamihara: 'kanto',
@@ -999,15 +1111,11 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   keikyu_daishi: 'kanto',
   keikyu_zushi: 'kanto',
   keikyu_kurihama: 'kanto',
-  seibu_shinjuku: 'kanto',
-  seibu_haijima: 'kanto',
-  seibu_tamako: 'kanto',
-  seibu_kokubunji: 'kanto',
-  seibu_seibuen: 'kanto',
-  seibu_tamagawa: 'kanto',
-  seibu_toshima: 'kanto',
-  seibu_sayama: 'kanto',
-  seibu_yamaguchi: 'kanto',
+  odakyu_odawara: 'kanto',
+  odakyu_enoshima: 'kanto',
+  odakyu_tama: 'kanto',
+  tokyu_toyoko: 'kanto',
+  tokyu_shin_yokohama: 'kanto',
   tokyu_meguro: 'kanto',
   tokyu_denentoshi: 'kanto',
   tokyu_oimachi: 'kanto',
@@ -1015,21 +1123,29 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   tokyu_tamagawa: 'kanto',
   tokyu_setagaya: 'kanto',
   tokyu_kodomonokuni: 'kanto',
+  minatomirai: 'kanto',
+  sotetsu_shin_yokohama: 'kanto',
+  sotetsu_main: 'kanto',
+  sotetsu_izumino: 'kanto',
   saitama_rapid: 'kanto',
   toyo_rapid: 'kanto',
   yokohama_blue: 'kanto',
   yokohama_green: 'kanto',
-  yurikamome: 'kanto',
+  tsukuba_express: 'kanto',
+  rinkai: 'kanto',
   tokyo_monorail: 'kanto',
+  yurikamome: 'kanto',
   tama_monorail: 'kanto',
   chiba_monorail_1: 'kanto',
   chiba_monorail_2: 'kanto',
   shonan_monorail: 'kanto',
   new_shuttle: 'kanto',
   seaside_line: 'kanto',
+  disney_resort_line: 'kanto',
   utsunomiya_light_rail: 'kanto',
   hokuso: 'kanto',
   shibayama: 'kanto',
+  chichibu: 'kanto',
   kanto_joso: 'kanto',
   kanto_ryugasaki: 'kanto',
   ryutetsu: 'kanto',
@@ -1040,37 +1156,72 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   enoden: 'kanto',
   hakone_tozan: 'kanto',
   hakone_cable: 'kanto',
+  izuhakone_sunzu: 'tokai',
   izuhakone_daiyuzan: 'kanto',
+  watarase_keikoku: 'kanto',
   joshin: 'kanto',
   jomo: 'kanto',
   moka: 'kanto',
   kashima_rinkai: 'kanto',
   hitachinaka: 'kanto',
-  jr_yonesaka: 'tohoku',
-  jr_aterazawa: 'tohoku',
-  jr_hanawa: 'tohoku',
+  fujikyu: 'koshinetsu',
+  izukyu: 'tokai',
+  hokuhoku: 'koshinetsu',
+  echigo_tokimeki_myoko_haneuma: 'koshinetsu',
+  echigo_tokimeki_nihonkai_hisui: 'koshinetsu',
+  shinano_shinano: 'koshinetsu',
+  shinano_kita_shinano: 'koshinetsu',
+  nagano_dentetsu: 'koshinetsu',
+  alpico_kamikochi: 'koshinetsu',
+  ueda_bessho: 'koshinetsu',
+  sendai_airport: 'tohoku',
   sendai_subway_namboku: 'tohoku',
   sendai_subway_tozai: 'tohoku',
+  abukuma_express: 'tohoku',
+  fukushima_iizaka: 'tohoku',
+  yamagata_flower_nagai: 'tohoku',
+  yagan: 'tohoku',
+  aizu: 'tohoku',
   sanriku_rias: 'tohoku',
+  igr_iwate_ginga: 'tohoku',
+  aoimori: 'tohoku',
+  yuri_kogen: 'tohoku',
+  akita_nairiku: 'tohoku',
   konan_konan: 'tohoku',
   konan_owani: 'tohoku',
   tsugaru_railway: 'tohoku',
-  akita_nairiku: 'tohoku',
-  yuri_kogen: 'tohoku',
-  yamagata_flower_nagai: 'tohoku',
-  abukuma_express: 'tohoku',
-  fukushima_iizaka: 'tohoku',
+  hapi_line_fukui: 'hokuriku',
+  ir_ishikawa: 'hokuriku',
+  ainokaze_toyama: 'hokuriku',
+  noto_nanao: 'hokuriku',
+  toyama_chitetsu_fujikoshi_kamidaki: 'hokuriku',
+  toyama_chitetsu_loop: 'hokuriku',
+  toyama_chitetsu_main: 'hokuriku',
+  toyama_chitetsu_tateyama: 'hokuriku',
+  toyama_chitetsu_toyamako: 'hokuriku',
+  toyama_chitetsu_tram: 'hokuriku',
+  manyosen: 'hokuriku',
+  kurobe_gorge: 'hokuriku',
+  kurobe_cable: 'hokuriku',
+  tateyama_cable: 'hokuriku',
+  hokutetsu_asanogawa: 'hokuriku',
+  hokutetsu_ishikawa: 'hokuriku',
+  echizen_katsuyama_eiheiji: 'hokuriku',
+  echizen_mikuni_awara: 'hokuriku',
+  fukui_fukubu: 'hokuriku',
 };
 
 export const AREA_INFO: Record<RegionArea, { name: string; icon: string }> = {
   kanto: { name: '関東', icon: '' },
   koshinetsu: { name: '甲信越', icon: '' },
   tohoku: { name: '東北', icon: '' },
+  hokuriku: { name: '北陸', icon: '' },
   tokai: { name: '東海', icon: '' },
   kansai: { name: '近畿・関西', icon: '' },
+  chugoku: { name: '中国', icon: '' },
 };
 
-export const AREA_DISPLAY_ORDER: RegionArea[] = ['kanto', 'koshinetsu', 'tohoku', 'tokai', 'kansai'];
+export const AREA_DISPLAY_ORDER: RegionArea[] = ['kanto', 'koshinetsu', 'tohoku', 'hokuriku', 'tokai', 'kansai', 'chugoku'];
 
 export interface AreaLinesGroup {
   area: RegionArea;
@@ -1106,6 +1257,7 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     '湘南モノレール',
     '埼玉新都市交通',
     '横浜シーサイドライン',
+    '舞浜リゾートライン',
     '宇都宮ライトレール',
     '北総鉄道',
     '芝山鉄道',
@@ -1119,6 +1271,7 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     '江ノ島電鉄',
     '小田急箱根',
     '伊豆箱根鉄道',
+    'わたらせ渓谷鐵道',
     '上信電鉄',
     '上毛電気鉄道',
     '真岡鐵道',
@@ -1137,6 +1290,7 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     '上田電鉄',
   ],
   tohoku: [
+    'JR北海道',
     'JR東日本',
     '仙台空港鉄道',
     '仙台市交通局',
@@ -1153,6 +1307,20 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     '弘南鉄道',
     '津軽鉄道',
   ],
+  hokuriku: [
+    'JR西日本',
+    'ハピラインふくい',
+    'IRいしかわ鉄道',
+    'あいの風とやま鉄道',
+    'のと鉄道',
+    '富山地方鉄道',
+    '万葉線',
+    '黒部峡谷鉄道',
+    '立山黒部貫光',
+    '北陸鉄道',
+    'えちぜん鉄道',
+    '福井鉄道',
+  ],
   tokai: [
     'JR東海',
     'JR東日本',
@@ -1160,6 +1328,9 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     '伊豆箱根鉄道',
   ],
   kansai: [
+    'JR西日本',
+  ],
+  chugoku: [
     'JR西日本',
   ],
 };
@@ -1422,6 +1593,103 @@ const ADJACENT_STATION_ALIASES: Record<string, string[]> = {
   '五所川原': ['津軽五所川原'],
   '鷹巣': ['鷹ノ巣'],
   '鷹ノ巣': ['鷹巣'],
+  '大阪': ['梅田', '大阪梅田', '東梅田', '西梅田'],
+  '梅田': ['大阪', '大阪梅田', '東梅田', '西梅田'],
+  '大阪梅田': ['大阪', '梅田', '東梅田', '西梅田'],
+  '東梅田': ['大阪', '梅田', '大阪梅田', '西梅田'],
+  '西梅田': ['大阪', '梅田', '大阪梅田', '東梅田'],
+  '三ノ宮': ['神戸三宮', '三宮', '三宮・花時計前'],
+  '神戸三宮': ['三ノ宮', '三宮', '三宮・花時計前'],
+  '三宮': ['三ノ宮', '神戸三宮', '三宮・花時計前'],
+  '三宮・花時計前': ['三ノ宮', '神戸三宮', '三宮'],
+  '難波': ['大阪難波', 'なんば', 'JR難波', '近鉄日本橋'],
+  '大阪難波': ['難波', 'なんば', 'JR難波'],
+  'なんば': ['難波', '大阪難波', 'JR難波'],
+  'JR難波': ['難波', '大阪難波', 'なんば'],
+  '天王寺': ['大阪阿部野橋', '天王寺駅前'],
+  '大阪阿部野橋': ['天王寺', '天王寺駅前'],
+  '天王寺駅前': ['天王寺', '大阪阿部野橋'],
+  '名古屋': ['名鉄名古屋', '近鉄名古屋'],
+  '名鉄名古屋': ['名古屋', '近鉄名古屋'],
+  '近鉄名古屋': ['名古屋', '名鉄名古屋'],
+  '岐阜': ['名鉄岐阜'],
+  '名鉄岐阜': ['岐阜'],
+  '豊橋': ['新豊橋', '駅前'],
+  '新豊橋': ['豊橋', '駅前'],
+  '駅前': ['豊橋', '新豊橋'],
+  '富山': ['電鉄富山', '富山駅'],
+  '電鉄富山': ['富山', '富山駅'],
+  '富山駅': ['富山', '電鉄富山'],
+  '高岡': ['高岡駅'],
+  '高岡駅': ['高岡'],
+  '金沢': ['北鉄金沢'],
+  '北鉄金沢': ['金沢'],
+  '武生': ['たけふ新'],
+  'たけふ新': ['武生'],
+  '静岡': ['新静岡'],
+  '新静岡': ['静岡'],
+  '浜松': ['新浜松'],
+  '新浜松': ['浜松'],
+  '岡山': ['岡山駅前'],
+  '岡山駅前': ['岡山'],
+  '広島': ['広島駅'],
+  '広島駅': ['広島'],
+  '横川': ['横川駅'],
+  '横川駅': ['横川'],
+  '倉敷': ['倉敷市'],
+  '倉敷市': ['倉敷'],
+  '桑名': ['西桑名'],
+  '西桑名': ['桑名'],
+  '近鉄四日市': ['あすなろう四日市'],
+  'あすなろう四日市': ['近鉄四日市'],
+  '姫路': ['山陽姫路'],
+  '山陽姫路': ['姫路'],
+  '明石': ['山陽明石'],
+  '山陽明石': ['明石'],
+  '垂水': ['山陽垂水'],
+  '山陽垂水': ['垂水'],
+  '舞子': ['舞子公園'],
+  '舞子公園': ['舞子'],
+  '羽衣': ['東羽衣'],
+  '東羽衣': ['羽衣'],
+  '三条': ['三条京阪'],
+  '三条京阪': ['三条'],
+  '山科': ['京阪山科'],
+  '京阪山科': ['山科'],
+  '大津京': ['京阪大津京'],
+  '京阪大津京': ['大津京'],
+  '膳所': ['京阪膳所'],
+  '京阪膳所': ['膳所'],
+  '石山': ['京阪石山'],
+  '京阪石山': ['石山'],
+  '四条': ['烏丸'],
+  '烏丸': ['四条'],
+  '新今宮': ['新今宮駅前', '動物園前'],
+  '新今宮駅前': ['新今宮', '動物園前'],
+  '宇奈月温泉': ['宇奈月'],
+  '宇奈月': ['宇奈月温泉'],
+  '坂本比叡山口': ['ケーブル坂本'],
+  'ケーブル坂本': ['坂本比叡山口'],
+  '八瀬比叡山口': ['ケーブル八瀬'],
+  'ケーブル八瀬': ['八瀬比叡山口'],
+  '出雲市': ['電鉄出雲市'],
+  '電鉄出雲市': ['出雲市'],
+  '宮島口': ['広電宮島口'],
+  '広電宮島口': ['宮島口'],
+  '西広島': ['広電西広島'],
+  '広電西広島': ['西広島'],
+  '五日市': ['広電五日市'],
+  '広電五日市': ['五日市'],
+  '王寺': ['新王寺'],
+  '新王寺': ['王寺'],
+  '田原本': ['西田原本'],
+  '西田原本': ['田原本'],
+  '生駒': ['鳥居前'],
+  '鳥居前': ['生駒'],
+  '神戸': ['高速神戸', 'ハーバーランド'],
+  '高速神戸': ['神戸', 'ハーバーランド'],
+  '湊川': ['湊川公園'],
+  '湊川公園': ['湊川'],
 };
 
 // 同一駅名（および隣接接続異名駅）を持つ近接他路線の乗換駅候補リストを取得

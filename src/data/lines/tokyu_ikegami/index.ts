@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOKYU_IKEGAMI_STATIONS } from './stations';
-import { TOKYU_IKEGAMI_TRACK_SEGMENTS } from './trackGeometry';
 import { TOKYU_IKEGAMI_TRAIN_TYPES } from './trainTypes';
 
 export const tokyuIkegamiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const tokyuIkegamiLine: LineDefinition = {
     "outboundShort": "下り（蒲田方面）"
 },
   stations: TOKYU_IKEGAMI_STATIONS,
-  trackSegments: TOKYU_IKEGAMI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKYU_IKEGAMI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

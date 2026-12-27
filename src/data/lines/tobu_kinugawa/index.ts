@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_KINUGAWA_STATIONS } from './stations';
-import { TOBU_KINUGAWA_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuKinugawaLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tobuKinugawaLine: LineDefinition = {
       "outboundShort": "下り（新藤原方面）"
   },
   stations: TOBU_KINUGAWA_STATIONS,
-  trackSegments: TOBU_KINUGAWA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

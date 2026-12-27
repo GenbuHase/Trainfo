@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YURIKAMOME_STATIONS } from './stations';
-import { YURIKAMOME_TRACK_SEGMENTS } from './trackGeometry';
 import { YURIKAMOME_TRAIN_TYPES } from './trainTypes';
 
 export const yurikamomeLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const yurikamomeLine: LineDefinition = {
     "outboundShort": "下り（豊洲方面）"
 },
   stations: YURIKAMOME_STATIONS,
-  trackSegments: YURIKAMOME_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YURIKAMOME_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

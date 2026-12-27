@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { MOKA_STATIONS } from './stations';
-import { MOKA_TRACK_SEGMENTS } from './trackGeometry';
 import { MOKA_TRAIN_TYPES } from './trainTypes';
 
 export const mokaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const mokaLine: LineDefinition = {
     "outboundShort": "下り（茂木方面）"
 },
   stations: MOKA_STATIONS,
-  trackSegments: MOKA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: MOKA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

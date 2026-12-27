@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SENDAI_SUBWAY_NAMBOKU_STATIONS } from './stations';
-import { SENDAI_SUBWAY_NAMBOKU_TRACK_SEGMENTS } from './trackGeometry';
 import { SENDAI_SUBWAY_NAMBOKU_TRAIN_TYPES } from './trainTypes';
 
 export const sendaiSubwayNambokuLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const sendaiSubwayNambokuLine: LineDefinition = {
     "outboundShort": "下り（富沢方面）"
 },
   stations: SENDAI_SUBWAY_NAMBOKU_STATIONS,
-  trackSegments: SENDAI_SUBWAY_NAMBOKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SENDAI_SUBWAY_NAMBOKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

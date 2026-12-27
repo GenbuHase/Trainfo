@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OFUNATO_STATIONS } from './stations';
-import { OFUNATO_TRACK_SEGMENTS } from './trackGeometry';
 import { OFUNATO_TRAIN_TYPES } from './trainTypes';
 
 export const ofunatoLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const ofunatoLine: LineDefinition = {
     "outboundShort": "下り（気仙沼方面）"
 },
   stations: OFUNATO_STATIONS,
-  trackSegments: OFUNATO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OFUNATO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

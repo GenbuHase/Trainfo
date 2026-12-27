@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOEI_ASAKUSA_STATIONS } from './stations';
-import { TOEI_ASAKUSA_TRACK_SEGMENTS } from './trackGeometry';
 import { TOEI_ASAKUSA_TRAIN_TYPES } from './trainTypes';
 
 export const toeiAsakusaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const toeiAsakusaLine: LineDefinition = {
     "outboundShort": "下り（押上方面）"
 },
   stations: TOEI_ASAKUSA_STATIONS,
-  trackSegments: TOEI_ASAKUSA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOEI_ASAKUSA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

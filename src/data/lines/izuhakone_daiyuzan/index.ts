@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { IZUHAKONE_DAIYUZAN_STATIONS } from './stations';
-import { IZUHAKONE_DAIYUZAN_TRACK_SEGMENTS } from './trackGeometry';
 import { IZUHAKONE_DAIYUZAN_TRAIN_TYPES } from './trainTypes';
 
 export const izuhakoneDaiyuzanLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const izuhakoneDaiyuzanLine: LineDefinition = {
     "outboundShort": "下り（大雄山方面）"
 },
   stations: IZUHAKONE_DAIYUZAN_STATIONS,
-  trackSegments: IZUHAKONE_DAIYUZAN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: IZUHAKONE_DAIYUZAN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

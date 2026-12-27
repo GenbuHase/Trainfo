@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_KYOTO_STATIONS } from './stations';
 import { JR_KYOTO_TRAIN_TYPES } from './trainTypes';
-import { JR_KYOTO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrKyotoLine: LineDefinition = {
   id: 'jr_kyoto',
@@ -21,7 +20,7 @@ export const jrKyotoLine: LineDefinition = {
       "outboundShort": "下り（大阪方面）"
   },
   stations: JR_KYOTO_STATIONS,
-  trackSegments: JR_KYOTO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_KYOTO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

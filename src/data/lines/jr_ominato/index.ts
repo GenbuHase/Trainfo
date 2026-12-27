@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OMINATO_STATIONS } from './stations';
-import { OMINATO_TRACK_SEGMENTS } from './trackGeometry';
 import { OMINATO_TRAIN_TYPES } from './trainTypes';
 
 export const ominatoLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const ominatoLine: LineDefinition = {
     "outboundShort": "下り（大湊方面）"
 },
   stations: OMINATO_STATIONS,
-  trackSegments: OMINATO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OMINATO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

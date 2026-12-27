@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOKYU_KODOMONOKUNI_STATIONS } from './stations';
-import { TOKYU_KODOMONOKUNI_TRACK_SEGMENTS } from './trackGeometry';
 import { TOKYU_KODOMONOKUNI_TRAIN_TYPES } from './trainTypes';
 
 export const tokyuKodomonokuniLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const tokyuKodomonokuniLine: LineDefinition = {
     "outboundShort": "下り（こどもの国方面）"
 },
   stations: TOKYU_KODOMONOKUNI_STATIONS,
-  trackSegments: TOKYU_KODOMONOKUNI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKYU_KODOMONOKUNI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

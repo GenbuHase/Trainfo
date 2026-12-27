@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HITACHINAKA_STATIONS } from './stations';
-import { HITACHINAKA_TRACK_SEGMENTS } from './trackGeometry';
 import { HITACHINAKA_TRAIN_TYPES } from './trainTypes';
 
 export const hitachinakaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const hitachinakaLine: LineDefinition = {
     "outboundShort": "下り（阿字ヶ浦方面）"
 },
   stations: HITACHINAKA_STATIONS,
-  trackSegments: HITACHINAKA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HITACHINAKA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

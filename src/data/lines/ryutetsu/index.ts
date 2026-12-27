@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { RYUTETSU_STATIONS } from './stations';
-import { RYUTETSU_TRACK_SEGMENTS } from './trackGeometry';
 import { RYUTETSU_TRAIN_TYPES } from './trainTypes';
 
 export const ryutetsuLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const ryutetsuLine: LineDefinition = {
     "outboundShort": "下り（流山方面）"
 },
   stations: RYUTETSU_STATIONS,
-  trackSegments: RYUTETSU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: RYUTETSU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

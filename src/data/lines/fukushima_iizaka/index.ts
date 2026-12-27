@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { FUKUSHIMA_IIZAKA_STATIONS } from './stations';
-import { FUKUSHIMA_IIZAKA_TRACK_SEGMENTS } from './trackGeometry';
 import { FUKUSHIMA_IIZAKA_TRAIN_TYPES } from './trainTypes';
 
 export const fukushimaIizakaLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const fukushimaIizakaLine: LineDefinition = {
     "outboundShort": "下り（飯坂温泉方面）"
 },
   stations: FUKUSHIMA_IIZAKA_STATIONS,
-  trackSegments: FUKUSHIMA_IIZAKA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: FUKUSHIMA_IIZAKA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

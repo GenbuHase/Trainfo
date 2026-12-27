@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_KOSEI_STATIONS } from './stations';
 import { JR_KOSEI_TRAIN_TYPES } from './trainTypes';
-import { JR_KOSEI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrKoseiLine: LineDefinition = {
   id: 'jr_kosei',
@@ -21,7 +20,7 @@ export const jrKoseiLine: LineDefinition = {
   "outboundShort": "下り（近江塩津方面）"
 },
   stations: JR_KOSEI_STATIONS,
-  trackSegments: JR_KOSEI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_KOSEI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { RIKUU_WEST_STATIONS } from './stations';
-import { RIKUU_WEST_TRACK_SEGMENTS } from './trackGeometry';
 import { RIKUU_WEST_TRAIN_TYPES } from './trainTypes';
 
 export const rikuuWestLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const rikuuWestLine: LineDefinition = {
     "outboundShort": "下り（余目・酒田方面）"
 },
   stations: RIKUU_WEST_STATIONS,
-  trackSegments: RIKUU_WEST_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: RIKUU_WEST_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

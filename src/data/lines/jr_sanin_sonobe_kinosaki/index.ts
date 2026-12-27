@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_SANIN_SONOBE_KINOSAKI_STATIONS } from './stations';
 import { JR_SANIN_SONOBE_KINOSAKI_TRAIN_TYPES } from './trainTypes';
-import { JR_SANIN_SONOBE_KINOSAKI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrSaninSonobeKinosakiLine: LineDefinition = {
   id: 'jr_sanin_sonobe_kinosaki',
@@ -21,7 +20,7 @@ export const jrSaninSonobeKinosakiLine: LineDefinition = {
   "outboundShort": "下り（城崎温泉方面）"
 },
   stations: JR_SANIN_SONOBE_KINOSAKI_STATIONS,
-  trackSegments: JR_SANIN_SONOBE_KINOSAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_SANIN_SONOBE_KINOSAKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

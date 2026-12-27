@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_UTSUNOMIYA_STATIONS } from './stations';
-import { TOBU_UTSUNOMIYA_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuUtsunomiyaLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tobuUtsunomiyaLine: LineDefinition = {
       "outboundShort": "下り（宇都宮方面）"
   },
   stations: TOBU_UTSUNOMIYA_STATIONS,
-  trackSegments: TOBU_UTSUNOMIYA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

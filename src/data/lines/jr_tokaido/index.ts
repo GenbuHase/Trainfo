@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { TOKAIDO_STATIONS } from './stations';
 import { TOKAIDO_TRAIN_TYPES } from './trainTypes';
-import { TOKAIDO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const tokaidoLine: LineDefinition = {
   id: 'jr_tokaido',
@@ -21,7 +20,7 @@ export const tokaidoLine: LineDefinition = {
     'outboundShort': '下り（熱海方面）'
   },
   stations: TOKAIDO_STATIONS,
-  trackSegments: TOKAIDO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKAIDO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

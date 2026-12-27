@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEISEI_OSHIAGE_STATIONS } from './stations';
-import { KEISEI_OSHIAGE_TRACK_SEGMENTS } from './trackGeometry';
 import { KEISEI_OSHIAGE_TRAIN_TYPES } from './trainTypes';
 
 export const keiseiOshiageLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keiseiOshiageLine: LineDefinition = {
     "outboundShort": "下り（青砥・高砂方面）"
 },
   stations: KEISEI_OSHIAGE_STATIONS,
-  trackSegments: KEISEI_OSHIAGE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEISEI_OSHIAGE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

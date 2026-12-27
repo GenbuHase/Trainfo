@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KESENNUMA_BRT_STATIONS } from './stations';
-import { KESENNUMA_BRT_TRACK_SEGMENTS } from './trackGeometry';
 import { KESENNUMA_BRT_TRAIN_TYPES } from './trainTypes';
 
 export const kesennumaBrtLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const kesennumaBrtLine: LineDefinition = {
     "outboundShort": "下り（気仙沼方面）"
 },
   stations: KESENNUMA_BRT_STATIONS,
-  trackSegments: KESENNUMA_BRT_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KESENNUMA_BRT_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

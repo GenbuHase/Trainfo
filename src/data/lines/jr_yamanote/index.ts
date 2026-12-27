@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { YAMANOTE_STATIONS } from './stations';
 import { YAMANOTE_TRAIN_TYPES } from './trainTypes';
-import { YAMANOTE_TRACK_SEGMENTS } from './trackGeometry';
 
 export const yamanoteLine: LineDefinition = {
   id: 'jr_yamanote',
@@ -21,7 +20,7 @@ export const yamanoteLine: LineDefinition = {
   "outboundShort": "外回り"
 },
   stations: YAMANOTE_STATIONS,
-  trackSegments: YAMANOTE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YAMANOTE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

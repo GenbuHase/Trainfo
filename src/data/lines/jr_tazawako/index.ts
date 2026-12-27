@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TAZAWAKO_STATIONS } from './stations';
-import { TAZAWAKO_TRACK_SEGMENTS } from './trackGeometry';
 import { TAZAWAKO_TRAIN_TYPES } from './trainTypes';
 
 export const tazawakoLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tazawakoLine: LineDefinition = {
     "outboundShort": "下り（大曲方面）"
 },
   stations: TAZAWAKO_STATIONS,
-  trackSegments: TAZAWAKO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TAZAWAKO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

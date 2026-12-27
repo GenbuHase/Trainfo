@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OU_FUKUSHIMA_SHINJO_STATIONS } from './stations';
-import { OU_FUKUSHIMA_SHINJO_TRACK_SEGMENTS } from './trackGeometry';
 import { OU_FUKUSHIMA_SHINJO_TRAIN_TYPES } from './trainTypes';
 
 export const ouFukushimaShinjoLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const ouFukushimaShinjoLine: LineDefinition = {
   "outboundShort": "下り（新庄方面）"
 },
   stations: OU_FUKUSHIMA_SHINJO_STATIONS,
-  trackSegments: OU_FUKUSHIMA_SHINJO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OU_FUKUSHIMA_SHINJO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

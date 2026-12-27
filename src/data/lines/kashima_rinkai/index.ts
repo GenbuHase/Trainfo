@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KASHIMA_RINKAI_STATIONS } from './stations';
-import { KASHIMA_RINKAI_TRACK_SEGMENTS } from './trackGeometry';
 import { KASHIMA_RINKAI_TRAIN_TYPES } from './trainTypes';
 
 export const kashimaRinkaiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const kashimaRinkaiLine: LineDefinition = {
     "outboundShort": "下り（鹿島神宮方面）"
 },
   stations: KASHIMA_RINKAI_STATIONS,
-  trackSegments: KASHIMA_RINKAI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KASHIMA_RINKAI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

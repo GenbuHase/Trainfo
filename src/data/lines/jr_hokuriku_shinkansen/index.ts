@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HOKURIKU_SHINKANSEN_STATIONS } from './stations';
-import { HOKURIKU_SHINKANSEN_TRACK_SEGMENTS } from './trackGeometry';
 import { HOKURIKU_SHINKANSEN_TRAIN_TYPES } from './trainTypes';
 
 export const hokurikuShinkansenLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const hokurikuShinkansenLine: LineDefinition = {
     outboundShort: '下り（敦賀方面）',
   },
   stations: HOKURIKU_SHINKANSEN_STATIONS,
-  trackSegments: HOKURIKU_SHINKANSEN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HOKURIKU_SHINKANSEN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { KEIYO_STATIONS } from './stations';
 import { KEIYO_TRAIN_TYPES } from './trainTypes';
-import { KEIYO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const keiyoLine: LineDefinition = {
   id: 'jr_keiyo',
@@ -21,7 +20,7 @@ export const keiyoLine: LineDefinition = {
   "outboundShort": "下り（蘇我方面）"
 },
   stations: KEIYO_STATIONS,
-  trackSegments: KEIYO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIYO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

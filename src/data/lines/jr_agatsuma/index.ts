@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JR_AGATSUMA_STATIONS } from './stations';
-import { JR_AGATSUMA_TRACK_SEGMENTS } from './trackGeometry';
 import { JR_AGATSUMA_TRAIN_TYPES } from './trainTypes';
 
 export const jrAgatsumaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const jrAgatsumaLine: LineDefinition = {
     "outboundShort": "下り（大前方面）"
 },
   stations: JR_AGATSUMA_STATIONS,
-  trackSegments: JR_AGATSUMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_AGATSUMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

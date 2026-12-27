@@ -488,6 +488,14 @@ const LINE_STATION_BADGE_COLORS: Partial<Record<string, StationBadgeColor>> = {
   sendai_subway_tozai: { borderColor: '#00b1dd', prefixColor: '#00b1dd', numColor: '#007ca0' },
   konan_konan: { borderColor: '#000000', prefixColor: '#000000', numColor: '#1e293b' },
   konan_owani: { borderColor: '#d70a19', prefixColor: '#d70a19', numColor: '#a30712' },
+  jr_kobe: { borderColor: '#0072bc', prefixColor: '#0072bc', numColor: '#005287' },
+  jr_hanwa_hagoromo: { borderColor: '#f39800', prefixColor: '#f39800', numColor: '#af6d00' },
+  toyama_chitetsu_tram: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
+  toyama_chitetsu_loop: { borderColor: '#00a0e9', prefixColor: '#00a0e9', numColor: '#0073a8' },
+  toyama_chitetsu_toyamako: { borderColor: '#00a960', prefixColor: '#00a960', numColor: '#007a45' },
+  fukui_fukubu: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
+  echizen_katsuyama_eiheiji: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
+  echizen_mikuni_awara: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
 };
 
 
@@ -526,8 +534,12 @@ export const StationBadge: React.FC<{
       num = parts.slice(2).join('-');
     }
   } else {
+    const numOnlyMatch = badgeId.match(/^(\d+)$/);
     const alphaNumMatch = badgeId.match(/^([A-Za-z]+)-?(\d+.*)$/);
-    if (alphaNumMatch) {
+    if (numOnlyMatch) {
+      prefix = '';
+      num = numOnlyMatch[1];
+    } else if (alphaNumMatch) {
       prefix = alphaNumMatch[1];
       num = alphaNumMatch[2];
     } else if (badgeId.includes('-')) {

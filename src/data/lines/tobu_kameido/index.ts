@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_KAMEIDO_STATIONS } from './stations';
-import { TOBU_KAMEIDO_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuKameidoLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tobuKameidoLine: LineDefinition = {
       "outboundShort": "下り（亀戸方面）"
   },
   stations: TOBU_KAMEIDO_STATIONS,
-  trackSegments: TOBU_KAMEIDO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],
