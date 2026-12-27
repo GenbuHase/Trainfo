@@ -138,12 +138,13 @@ function buildRailGraph(index, allowedWayFilter = null, snapGapMeters = 0) {
   const endpointIds = [];
   for (const w of index.ways) {
     if (!w.nodes || w.nodes.length < 2) continue;
+    // 車両基地・側線・引込線は常に除外（allowedWayFilter 指定時も含む）
+    if (w.tags?.service === 'yard' || w.tags?.service === 'siding' || w.tags?.service === 'spur') continue;
     if (allowedWayFilter && !allowedWayFilter(w)) continue;
     if (!allowedWayFilter) {
       const rw = w.tags?.railway;
       if (!rw) continue;
       if (!/^(rail|light_rail|subway|tram|monorail|funicular|narrow_gauge|preserved)$/.test(rw)) continue;
-      if (w.tags?.service === 'yard' || w.tags?.service === 'siding' || w.tags?.service === 'spur') continue;
     }
     for (let i = 0; i < w.nodes.length - 1; i++) {
       const u = w.nodes[i];

@@ -196,6 +196,7 @@ const OFFICIAL_NUMBER_DEFS = {
   },
   ...require('./officialStationNumbersWave34.cjs').WAVE3_4_OFFICIAL_NUMBERS,
   ...require('./officialStationNumbersWave56.cjs').WAVE5_6_OFFICIAL_NUMBERS,
+  ...require('./officialStationNumbersKintetsuHiroden.cjs').KINTETSU_HIRODEN_OFFICIAL_NUMBERS,
 };
 
 function normName(s) {

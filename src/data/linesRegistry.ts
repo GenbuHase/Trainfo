@@ -146,6 +146,7 @@ import { jrEtsumiHokuLine } from './lines/jr_etsumi_hoku';
 import { jrHimiLine } from './lines/jr_himi';
 import { jrJohanaLine } from './lines/jr_johana';
 import { jrNanaoLine } from './lines/jr_nanao';
+import { tkjJohokuLine } from './lines/tkj_johoku';
 import { ginzaLine } from './lines/tokyo_metro_ginza';
 import { marunouchiLine } from './lines/tokyo_metro_marunouchi';
 import { hibiyaLine } from './lines/tokyo_metro_hibiya';
@@ -260,6 +261,7 @@ import { kashimaRinkaiLine } from './lines/kashima_rinkai';
 import { hitachinakaLine } from './lines/hitachinaka';
 import { fujikyuLine } from './lines/fujikyu';
 import { izukyuLine } from './lines/izukyu';
+import { jukkokuCableLine } from './lines/jukkoku_cable';
 import { hokuhokuLine } from './lines/hokuhoku';
 import { myokoHaneumaLine } from './lines/echigo_tokimeki_myoko_haneuma';
 import { nihonkaiHisuiLine } from './lines/echigo_tokimeki_nihonkai_hisui';
@@ -303,6 +305,34 @@ import { hokutetsuIshikawaLine } from './lines/hokutetsu_ishikawa';
 import { echizenKatsuyamaEiheijiLine } from './lines/echizen_katsuyama_eiheiji';
 import { echizenMikuniAwaraLine } from './lines/echizen_mikuni_awara';
 import { fukuiFukubuLine } from './lines/fukui_fukubu';
+import { nagoyaHigashiyamaLine } from './lines/nagoya_higashiyama';
+import { nagoyaKamiiidaLine } from './lines/nagoya_kamiiida';
+import { nagoyaMeijoLine } from './lines/nagoya_meijo';
+import { nagoyaMeikoLine } from './lines/nagoya_meiko';
+import { nagoyaSakuradoriLine } from './lines/nagoya_sakuradori';
+import { nagoyaTsurumaiLine } from './lines/nagoya_tsurumai';
+import { aonamiLine } from './lines/aonami';
+import { linimoLine } from './lines/linimo';
+import { yutoritoLine } from './lines/yutorito';
+import { aichiLoopLine } from './lines/aichi_loop';
+import { toyotetsuAtsumiLine } from './lines/toyotetsu_atsumi';
+import { toyotetsuAzumadaLine } from './lines/toyotetsu_azumada';
+import { gakunanLine } from './lines/gakunan';
+import { shizutetsuLine } from './lines/shizutetsu';
+import { oigawaIkawaLine } from './lines/oigawa_ikawa';
+import { oigawaMainLine } from './lines/oigawa_main';
+import { entetsuLine } from './lines/entetsu';
+import { tenhamaLine } from './lines/tenhama';
+import { akechiLine } from './lines/akechi';
+import { nagaragawaLine } from './lines/nagaragawa';
+import { tarumiLine } from './lines/tarumi';
+import { yoroLine } from './lines/yoro';
+import { iseRailwayLine } from './lines/ise_railway';
+import { sangiHokuseiLine } from './lines/sangi_hokusei';
+import { sangiSangiLine } from './lines/sangi_sangi';
+import { asunarouHachiojiLine } from './lines/asunarou_hachioji';
+import { asunarouUtsubeLine } from './lines/asunarou_utsube';
+import { igaRailwayLine } from './lines/iga_railway';
 
 
 
@@ -462,6 +492,9 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_himi: jrHimiLine,
   jr_johana: jrJohanaLine,
   jr_nanao: jrNanaoLine,
+
+  // === JR東海交通事業 ===
+  tkj_johoku: tkjJohokuLine,
 
   // === 東京メトロ ===
   tokyo_metro_ginza: ginzaLine,
@@ -667,6 +700,9 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   // === 伊豆急行 ===
   izukyu: izukyuLine,
 
+  // === 十国峠 ===
+  jukkoku_cable: jukkokuCableLine,
+
   // === 北越急行 ===
   hokuhoku: hokuhokuLine,
 
@@ -771,6 +807,72 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
 
   // === 福井鉄道 ===
   fukui_fukubu: fukuiFukubuLine,
+
+  // === 名古屋市交通局 ===
+  nagoya_higashiyama: nagoyaHigashiyamaLine,
+  nagoya_kamiiida: nagoyaKamiiidaLine,
+  nagoya_meijo: nagoyaMeijoLine,
+  nagoya_meiko: nagoyaMeikoLine,
+  nagoya_sakuradori: nagoyaSakuradoriLine,
+  nagoya_tsurumai: nagoyaTsurumaiLine,
+
+  // === 名古屋臨海高速鉄道 ===
+  aonami: aonamiLine,
+
+  // === 愛知高速交通 ===
+  linimo: linimoLine,
+
+  // === 名古屋ガイドウェイバス ===
+  yutorito: yutoritoLine,
+
+  // === 愛知環状鉄道 ===
+  aichi_loop: aichiLoopLine,
+
+  // === 豊橋鉄道 ===
+  toyotetsu_atsumi: toyotetsuAtsumiLine,
+  toyotetsu_azumada: toyotetsuAzumadaLine,
+
+  // === 岳南電車 ===
+  gakunan: gakunanLine,
+
+  // === 静岡鉄道 ===
+  shizutetsu: shizutetsuLine,
+
+  // === 大井川鐵道 ===
+  oigawa_ikawa: oigawaIkawaLine,
+  oigawa_main: oigawaMainLine,
+
+  // === 遠州鉄道 ===
+  entetsu: entetsuLine,
+
+  // === 天竜浜名湖鉄道 ===
+  tenhama: tenhamaLine,
+
+  // === 明知鉄道 ===
+  akechi: akechiLine,
+
+  // === 長良川鉄道 ===
+  nagaragawa: nagaragawaLine,
+
+  // === 樽見鉄道 ===
+  tarumi: tarumiLine,
+
+  // === 養老鉄道 ===
+  yoro: yoroLine,
+
+  // === 伊勢鉄道 ===
+  ise_railway: iseRailwayLine,
+
+  // === 三岐鉄道 ===
+  sangi_hokusei: sangiHokuseiLine,
+  sangi_sangi: sangiSangiLine,
+
+  // === 四日市あすなろう鉄道 ===
+  asunarou_hachioji: asunarouHachiojiLine,
+  asunarou_utsube: asunarouUtsubeLine,
+
+  // === 伊賀鉄道 ===
+  iga_railway: igaRailwayLine,
 };
 
 // 登録されている全路線の配列を取得
@@ -795,6 +897,7 @@ export const OPERATOR_DISPLAY_ORDER = [
   'JR東日本',
   'JR東海',
   'JR西日本',
+  'JR東海交通事業',
   '東京メトロ',
   '東京都交通局',
   '東武鉄道',
@@ -840,6 +943,7 @@ export const OPERATOR_DISPLAY_ORDER = [
   'ひたちなか海浜鉄道',
   '富士山麓電気鉄道',
   '伊豆急行',
+  '十国峠',
   '北越急行',
   'えちごトキめき鉄道',
   'しなの鉄道',
@@ -871,6 +975,25 @@ export const OPERATOR_DISPLAY_ORDER = [
   '北陸鉄道',
   'えちぜん鉄道',
   '福井鉄道',
+  '名古屋市交通局',
+  '名古屋臨海高速鉄道',
+  '愛知高速交通',
+  '名古屋ガイドウェイバス',
+  '愛知環状鉄道',
+  '豊橋鉄道',
+  '岳南電車',
+  '静岡鉄道',
+  '大井川鐵道',
+  '遠州鉄道',
+  '天竜浜名湖鉄道',
+  '明知鉄道',
+  '長良川鉄道',
+  '樽見鉄道',
+  '養老鉄道',
+  '伊勢鉄道',
+  '三岐鉄道',
+  '四日市あすなろう鉄道',
+  '伊賀鉄道',
 ];
 
 // 運行会社ごとにグループ化した路線リストを取得
@@ -1052,6 +1175,7 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   jr_himi: 'hokuriku',
   jr_johana: 'hokuriku',
   jr_nanao: 'hokuriku',
+  tkj_johoku: 'tokai',
   tokyo_metro_ginza: 'kanto',
   tokyo_metro_marunouchi: 'kanto',
   tokyo_metro_hibiya: 'kanto',
@@ -1166,6 +1290,7 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   hitachinaka: 'kanto',
   fujikyu: 'koshinetsu',
   izukyu: 'tokai',
+  jukkoku_cable: 'tokai',
   hokuhoku: 'koshinetsu',
   echigo_tokimeki_myoko_haneuma: 'koshinetsu',
   echigo_tokimeki_nihonkai_hisui: 'koshinetsu',
@@ -1209,6 +1334,34 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   echizen_katsuyama_eiheiji: 'hokuriku',
   echizen_mikuni_awara: 'hokuriku',
   fukui_fukubu: 'hokuriku',
+  nagoya_higashiyama: 'tokai',
+  nagoya_kamiiida: 'tokai',
+  nagoya_meijo: 'tokai',
+  nagoya_meiko: 'tokai',
+  nagoya_sakuradori: 'tokai',
+  nagoya_tsurumai: 'tokai',
+  aonami: 'tokai',
+  linimo: 'tokai',
+  yutorito: 'tokai',
+  aichi_loop: 'tokai',
+  toyotetsu_atsumi: 'tokai',
+  toyotetsu_azumada: 'tokai',
+  gakunan: 'tokai',
+  shizutetsu: 'tokai',
+  oigawa_ikawa: 'tokai',
+  oigawa_main: 'tokai',
+  entetsu: 'tokai',
+  tenhama: 'tokai',
+  akechi: 'tokai',
+  nagaragawa: 'tokai',
+  tarumi: 'tokai',
+  yoro: 'tokai',
+  ise_railway: 'tokai',
+  sangi_hokusei: 'tokai',
+  sangi_sangi: 'tokai',
+  asunarou_hachioji: 'tokai',
+  asunarou_utsube: 'tokai',
+  iga_railway: 'tokai',
 };
 
 export const AREA_INFO: Record<RegionArea, { name: string; icon: string }> = {
@@ -1324,8 +1477,29 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
   tokai: [
     'JR東海',
     'JR東日本',
+    'JR東海交通事業',
+    '名古屋市交通局',
+    '名古屋臨海高速鉄道',
+    '愛知高速交通',
+    '名古屋ガイドウェイバス',
+    '愛知環状鉄道',
+    '豊橋鉄道',
     '伊豆急行',
     '伊豆箱根鉄道',
+    '十国峠',
+    '岳南電車',
+    '静岡鉄道',
+    '大井川鐵道',
+    '遠州鉄道',
+    '天竜浜名湖鉄道',
+    '明知鉄道',
+    '長良川鉄道',
+    '樽見鉄道',
+    '養老鉄道',
+    '伊勢鉄道',
+    '三岐鉄道',
+    '四日市あすなろう鉄道',
+    '伊賀鉄道',
   ],
   kansai: [
     'JR西日本',

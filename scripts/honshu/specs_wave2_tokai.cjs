@@ -64,6 +64,8 @@ const WAVE2_PART1_SPECS = [
     directionNames: { inbound: '金谷方面', outbound: '川根温泉笹間渡・千頭方面', inboundFull: '上り 新金谷・金谷方面', outboundFull: '下り 家山・川根温泉笹間渡・千頭方面', inboundShort: '上り（金谷方面）', outboundShort: '下り（千頭方面）' },
     osmBbox: [34.81, 138.06, 35.12, 138.17],
     osmHints: ['大井川本線', '大井川'],
+    wayFilter: (w) => w.tags?.railway === 'rail' && /大井川本線/.test(w.tags?.name || ''),
+    snapGapMeters: 80,
     yahoo: { railKeywords: ['大井川本線'], companyKeywords: ['大井川'], inboundKeywords: ['金谷', '新金谷'], outboundKeywords: ['千頭', '家山', '川根温泉笹間渡'] },
     trainTypes: {
       local: { key: 'local', name: '普通', nameEn: 'Local', shortName: '普通', color: '#e65100', textColor: '#ffffff', bgColor: '#e65100', borderColor: '#c2410c' },
@@ -72,7 +74,7 @@ const WAVE2_PART1_SPECS = [
     },
     trainTypeMap: { '普通': 'local', '急行': 'express', 'SL': 'express', 'EL': 'express', '代行バス': 'substitution_bus', '区間急行': 'section_exp' },
     stations: mkStations('OIG', ['金谷', '新金谷', '代官町', '日切', '合格', '門出', '神尾', '福用', '大和田', '家山', '抜里', '川根温泉笹間渡', '地名', '塩郷', '下泉', '田野口', '駿河徳山', '青部', '崎平', '千頭'], {
-      '金谷': { lat: 34.8190, lng: 138.1260, isMajor: true, transfers: ['JR東海道本線（熱海～豊橋）'] },
+      '金谷': { lat: 34.819554, lng: 138.126011, isMajor: true, transfers: ['JR東海道本線（熱海～豊橋）'] },
       '新金谷': { isMajor: true },
       '家山': { isMajor: true },
       '川根温泉笹間渡': { isMajor: true },
@@ -92,6 +94,8 @@ const WAVE2_PART1_SPECS = [
     directionNames: { inbound: '千頭方面', outbound: '井川方面', inboundFull: '下り 千頭方面', outboundFull: '上り 接岨峡温泉・井川方面', inboundShort: '上り（千頭方面）', outboundShort: '下り（井川方面）' },
     osmBbox: [35.09, 138.12, 35.24, 138.24],
     osmHints: ['井川線', '大井川'],
+    wayFilter: (w) => /井川/.test(w.tags?.name || '') && Boolean(w.tags?.railway),
+    snapGapMeters: 60,
     yahoo: { railKeywords: ['井川線'], companyKeywords: ['大井川'], inboundKeywords: ['千頭'], outboundKeywords: ['井川', '接岨峡温泉'] },
     trainTypeMap: { '普通': 'local' },
     stations: mkStations('OIKI', ['千頭', '川根両国', '沢間', '土本', '川根小山', '奥泉', 'アプトいちしろ', '長島ダム', 'ひらんだ', '奥大井湖上', '接岨峡温泉', '尾盛', '閑蔵', '井川'], {
@@ -182,6 +186,8 @@ const WAVE2_PART1_SPECS = [
     directionNames: { inbound: '高畑方面', outbound: '藤が丘方面', inboundFull: '高畑方面', outboundFull: '栄・本山・藤が丘方面', inboundShort: '上り（高畑方面）', outboundShort: '下り（藤が丘方面）' },
     osmBbox: [35.13, 136.84, 35.19, 137.03],
     osmHints: ['東山線', '名古屋市'],
+    wayFilter: (w) => w.tags?.railway === 'subway' && /東山/.test(w.tags?.name || ''),
+    snapGapMeters: 60,
     yahoo: { railKeywords: ['東山線'], companyKeywords: ['名古屋市'], inboundKeywords: ['高畑'], outboundKeywords: ['藤が丘', '星ヶ丘', '岩塚'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('NGH', ['高畑', '八田', '岩塚', '中村公園', '中村日赤', '本陣', '亀島', '名古屋', '伏見', '栄', '新栄町', '千種', '今池', '池下', '覚王山', '本山', '東山公園', '星ヶ丘', '一社', '上社', '本郷', '藤が丘'], {
@@ -210,6 +216,8 @@ const WAVE2_PART1_SPECS = [
     directionNames: { inbound: '左回り', outbound: '右回り', inboundFull: '左回り（金山・栄・大曽根方面）', outboundFull: '右回り（栄・本山・八事・新瑞橋方面）', inboundShort: '左回り', outboundShort: '右回り' },
     osmBbox: [35.11, 136.89, 35.20, 136.98],
     osmHints: ['名城線', '名古屋市'],
+    wayFilter: (w) => w.tags?.railway === 'subway' && /名城|2号線|4号線/.test(w.tags?.name || ''),
+    snapGapMeters: 60,
     yahoo: { railKeywords: ['名城線'], companyKeywords: ['名古屋市'], inboundKeywords: ['左回り', '名古屋港'], outboundKeywords: ['右回り', '大曽根', '新瑞橋'], isCircular: true },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('NGM', [
@@ -259,6 +267,8 @@ const WAVE2_PART1_SPECS = [
     directionNames: { inbound: '上小田井・犬山方面', outbound: '赤池・豊田市方面', inboundFull: '上小田井・岩倉・犬山方面', outboundFull: '赤池・豊田市方面', inboundShort: '上り（上小田井方面）', outboundShort: '下り（赤池方面）' },
     osmBbox: [35.11, 136.87, 35.23, 137.03],
     osmHints: ['鶴舞線', '名古屋市'],
+    wayFilter: (w) => w.tags?.railway === 'subway' && /鶴舞/.test(w.tags?.name || ''),
+    snapGapMeters: 60,
     yahoo: { railKeywords: ['鶴舞線'], companyKeywords: ['名古屋市'], inboundKeywords: ['上小田井', '岩倉', '犬山', '柏森', '扶桑'], outboundKeywords: ['赤池', '豊田市'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('NGT', ['上小田井', '庄内緑地公園', '庄内通', '浄心', '浅間町', '丸の内', '伏見', '大須観音', '上前津', '鶴舞', '荒畑', '御器所', '川名', 'いりなか', '八事', '塩釜口', '植田', '原', '平針', '赤池'], {
@@ -285,6 +295,8 @@ const WAVE2_PART1_SPECS = [
     directionNames: { inbound: '太閤通方面', outbound: '徳重方面', inboundFull: '名古屋・太閤通方面', outboundFull: '今池・新瑞橋・徳重方面', inboundShort: '上り（太閤通方面）', outboundShort: '下り（徳重方面）' },
     osmBbox: [35.09, 136.86, 35.18, 137.01],
     osmHints: ['桜通線', '名古屋市'],
+    wayFilter: (w) => w.tags?.railway === 'subway' && /桜通/.test(w.tags?.name || ''),
+    snapGapMeters: 60,
     yahoo: { railKeywords: ['桜通線'], companyKeywords: ['名古屋市'], inboundKeywords: ['太閤通', '中村区役所', '名古屋'], outboundKeywords: ['徳重', '野並'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('NGS', ['太閤通', '名古屋', '国際センター', '丸の内', '久屋大通', '高岳', '車道', '今池', '吹上', '御器所', '桜山', '瑞穂区役所', '瑞穂運動場西', '新瑞橋', '桜本町', '鶴里', '野並', '鳴子北', '相生山', '神沢', '徳重'], {
@@ -311,6 +323,8 @@ const WAVE2_PART1_SPECS = [
     directionNames: { inbound: '平安通方面', outbound: '上飯田・犬山方面', inboundFull: '平安通方面', outboundFull: '上飯田・小牧・犬山方面', inboundShort: '上り（平安通方面）', outboundShort: '下り（上飯田方面）' },
     osmBbox: [35.19, 136.92, 35.21, 136.94],
     osmHints: ['上飯田線', '名古屋市'],
+    wayFilter: (w) => w.tags?.railway === 'subway' && /上飯田/.test(w.tags?.name || ''),
+    snapGapMeters: 60,
     yahoo: { railKeywords: ['上飯田線'], companyKeywords: ['名古屋市'], inboundKeywords: ['平安通'], outboundKeywords: ['上飯田', '犬山', '小牧'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('NGK', ['平安通', '上飯田'], {

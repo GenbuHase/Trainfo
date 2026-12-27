@@ -496,6 +496,18 @@ const LINE_STATION_BADGE_COLORS: Partial<Record<string, StationBadgeColor>> = {
   fukui_fukubu: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
   echizen_katsuyama_eiheiji: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
   echizen_mikuni_awara: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
+  nagoya_higashiyama: { borderColor: '#fab123', prefixColor: '#fab123', numColor: '#b47f19' },
+  nagoya_meijo: { borderColor: '#8f76d6', prefixColor: '#8f76d6', numColor: '#67559a' },
+  nagoya_meiko: { borderColor: '#8f76d6', prefixColor: '#8f76d6', numColor: '#67559a' },
+  nagoya_tsurumai: { borderColor: '#009bbf', prefixColor: '#009bbf', numColor: '#00708a' },
+  nagoya_sakuradori: { borderColor: '#c9242f', prefixColor: '#c9242f', numColor: '#911a22' },
+  nagoya_kamiiida: { borderColor: '#ee86a7', prefixColor: '#ee86a7', numColor: '#ab6078' },
+  aonami: { borderColor: '#00418e', prefixColor: '#00418e', numColor: '#002f66' },
+  linimo: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
+  shizutetsu: { borderColor: '#e60012', prefixColor: '#e60012', numColor: '#a6000d' },
+  gakunan: { borderColor: '#e65100', prefixColor: '#e65100', numColor: '#a63a00' },
+  aichi_loop: { borderColor: '#00a040', prefixColor: '#00a040', numColor: '#00732e' },
+  entetsu: { borderColor: '#d32f2f', prefixColor: '#d32f2f', numColor: '#982222' },
 };
 
 

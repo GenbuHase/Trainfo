@@ -5144,6 +5144,106 @@ module.exports = {
       "dirA": "inbound",
       "dirB": "inbound",
       "maxTimeDiff": 600
+    },
+    {
+      "name": "名城線・名港線直通 (nagoya_meijo -> nagoya_meiko)",
+      "lineA": "nagoya_meijo",
+      "lineB": "nagoya_meiko",
+      "stationA": "NGM-01",
+      "stationB": "NGE-01",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名城線・名港線直通 (nagoya_meiko -> nagoya_meijo)",
+      "lineA": "nagoya_meiko",
+      "lineB": "nagoya_meijo",
+      "stationA": "NGE-01",
+      "stationB": "NGM-01",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "関西本線・伊勢鉄道直通(快速みえ/南紀) (jr_kansai_nagoya_kameyama -> ise_railway)",
+      "lineA": "jr_kansai_nagoya_kameyama",
+      "lineB": "ise_railway",
+      "stationA": "jr_kansai_nagoya_kameyama-14",
+      "stationB": "ISE-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "関西本線・伊勢鉄道直通(快速みえ/南紀) (ise_railway -> jr_kansai_nagoya_kameyama)",
+      "lineA": "ise_railway",
+      "lineB": "jr_kansai_nagoya_kameyama",
+      "stationA": "ISE-01",
+      "stationB": "jr_kansai_nagoya_kameyama-14",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "伊勢鉄道・紀勢本線直通(快速みえ/南紀) (ise_railway -> jr_kisei_kameyama_shingu)",
+      "lineA": "ise_railway",
+      "lineB": "jr_kisei_kameyama_shingu",
+      "stationA": "ISE-10",
+      "stationB": "jr_kisei_kameyama_shingu-04",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "伊勢鉄道・紀勢本線直通(快速みえ/南紀) (jr_kisei_kameyama_shingu -> ise_railway)",
+      "lineA": "jr_kisei_kameyama_shingu",
+      "lineB": "ise_railway",
+      "stationA": "jr_kisei_kameyama_shingu-04",
+      "stationB": "ISE-10",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR中央線・愛知環状鉄道直通 (jr_chuo_west -> aichi_loop)",
+      "lineA": "jr_chuo_west",
+      "lineB": "aichi_loop",
+      "stationA": "jr_chuo_west-10",
+      "stationB": "AKL-23",
+      "dirA": "outbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR中央線・愛知環状鉄道直通 (aichi_loop -> jr_chuo_west)",
+      "lineA": "aichi_loop",
+      "lineB": "jr_chuo_west",
+      "stationA": "AKL-23",
+      "stationB": "jr_chuo_west-10",
+      "dirA": "outbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "あすなろう内部線・八王子線直通 (asunarou_utsube -> asunarou_hachioji)",
+      "lineA": "asunarou_utsube",
+      "lineB": "asunarou_hachioji",
+      "stationA": "YAU-03",
+      "stationB": "YAH-01",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "あすなろう内部線・八王子線直通 (asunarou_hachioji -> asunarou_utsube)",
+      "lineA": "asunarou_hachioji",
+      "lineB": "asunarou_utsube",
+      "stationA": "YAH-01",
+      "stationB": "YAU-03",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
     }
   ],
   "destinationCompatibilityGroups": [

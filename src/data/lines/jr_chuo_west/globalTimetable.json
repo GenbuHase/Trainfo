@@ -4824,6 +4824,7 @@
     "originStationId": "jr_chuo_west-10",
     "destinationStationId": "jr_chuo_west-01",
     "customOrigin": "瀬戸口",
+    "customDestination": "名古屋",
     "cars": 8,
     "isHoliday": false,
     "stops": [
@@ -4887,7 +4888,9 @@
         "departureTime": "07:59:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_OUT_AKL-20_0713_27780",
+    "prevLineId": "aichi_loop"
   },
   {
     "tripId": "WD_INB_jr_chuo_west-24_0725_27029",
@@ -5991,6 +5994,7 @@
     "originStationId": "jr_chuo_west-10",
     "destinationStationId": "jr_chuo_west-01",
     "customOrigin": "瀬戸口",
+    "customDestination": "名古屋",
     "cars": 8,
     "isHoliday": false,
     "stops": [
@@ -6054,7 +6058,9 @@
         "departureTime": "08:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_OUT_AKL-20_0744_27781",
+    "prevLineId": "aichi_loop"
   },
   {
     "tripId": "WD_OUT_jr_chuo_west-01_0800_25464",
@@ -25679,6 +25685,7 @@
     "direction": "outbound",
     "originStationId": "jr_chuo_west-01",
     "destinationStationId": "jr_chuo_west-10",
+    "customOrigin": "名古屋",
     "customDestination": "瀬戸口",
     "cars": 8,
     "isHoliday": false,
@@ -25743,7 +25750,9 @@
         "departureTime": "17:39:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_INB_AKL-23_1739_19926",
+    "throughLineId": "aichi_loop"
   },
   {
     "tripId": "WD_INB_jr_chuo_west-40_1703_25606",
@@ -28345,6 +28354,7 @@
     "direction": "outbound",
     "originStationId": "jr_chuo_west-01",
     "destinationStationId": "jr_chuo_west-10",
+    "customOrigin": "名古屋",
     "customDestination": "瀬戸口",
     "cars": 8,
     "isHoliday": false,
@@ -28409,7 +28419,9 @@
         "departureTime": "18:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_INB_AKL-23_1837_19927",
+    "throughLineId": "aichi_loop"
   },
   {
     "tripId": "WD_INB_jr_chuo_west-10_1802_3617",
@@ -30896,6 +30908,7 @@
     "direction": "outbound",
     "originStationId": "jr_chuo_west-01",
     "destinationStationId": "jr_chuo_west-10",
+    "customOrigin": "名古屋",
     "customDestination": "瀬戸口",
     "cars": 8,
     "isHoliday": false,
@@ -30960,7 +30973,9 @@
         "departureTime": "19:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_INB_AKL-23_1938_19928",
+    "throughLineId": "aichi_loop"
   },
   {
     "tripId": "WD_INB_jr_chuo_west-13_1903_3444",
@@ -33313,6 +33328,7 @@
     "direction": "outbound",
     "originStationId": "jr_chuo_west-01",
     "destinationStationId": "jr_chuo_west-10",
+    "customOrigin": "名古屋",
     "customDestination": "瀬戸口",
     "cars": 8,
     "isHoliday": false,
@@ -33377,7 +33393,9 @@
         "departureTime": "20:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_INB_AKL-23_2038_19929",
+    "throughLineId": "aichi_loop"
   },
   {
     "tripId": "WD_OUT_jr_chuo_west-20_2000_27022",
