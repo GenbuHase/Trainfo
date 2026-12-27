@@ -22,6 +22,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '江坂・箕面萱野方面', outbound: 'なかもず方面', inboundFull: '新大阪・江坂・千里中央・箕面萱野方面', outboundFull: '難波・天王寺・なかもず方面', inboundShort: '上り（江坂方面）', outboundShort: '下り（なかもず方面）' },
     osmBbox: [34.55, 135.48, 34.77, 135.53],
     osmHints: ['御堂筋線', 'Osaka Metro'],
+    wayFilter: (w) => /御堂筋線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['御堂筋線'], companyKeywords: ['Osaka Metro', '大阪メトロ', '大阪市'], inboundKeywords: ['江坂', '千里中央', '箕面萱野', '新大阪', '中津'], outboundKeywords: ['なかもず', '天王寺', 'あびこ', '新金岡', '大国町'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('OMM', ['江坂', '東三国', '新大阪', '西中島南方', '中津', '梅田', '淀屋橋', '本町', '心斎橋', 'なんば', '大国町', '動物園前', '天王寺', '昭和町', '西田辺', '長居', 'あびこ', '北花田', '新金岡', 'なかもず'], {
@@ -52,6 +55,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '大日方面', outbound: '八尾南方面', inboundFull: '東梅田・都島・大日方面', outboundFull: '天王寺・文の里・八尾南方面', inboundShort: '上り（大日方面）', outboundShort: '下り（八尾南方面）' },
     osmBbox: [34.59, 135.49, 34.76, 135.60],
     osmHints: ['谷町線', 'Osaka Metro'],
+    wayFilter: (w) => /谷町線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['谷町線'], companyKeywords: ['Osaka Metro', '大阪メトロ'], inboundKeywords: ['大日', '都島', '天神橋筋六丁目'], outboundKeywords: ['八尾南', '文の里', '喜連瓜破'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('OMT', ['大日', '守口', '太子橋今市', '千林大宮', '関目高殿', '野江内代', '都島', '天神橋筋六丁目', '中崎町', '東梅田', '南森町', '天満橋', '谷町四丁目', '谷町六丁目', '谷町九丁目', '四天王寺前夕陽ヶ丘', '天王寺', '阿倍野', '文の里', '田辺', '駒川中野', '平野', '喜連瓜破', '出戸', '長原', '八尾南'], {
@@ -80,6 +86,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '西梅田方面', outbound: '住之江公園方面', inboundFull: 'なんば・本町・西梅田方面', outboundFull: '大国町・岸里・住之江公園方面', inboundShort: '上り（西梅田方面）', outboundShort: '下り（住之江公園方面）' },
     osmBbox: [34.60, 135.46, 34.71, 135.51],
     osmHints: ['四つ橋線', 'Osaka Metro'],
+    wayFilter: (w) => /四つ橋線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['四つ橋線'], companyKeywords: ['Osaka Metro', '大阪メトロ'], inboundKeywords: ['西梅田'], outboundKeywords: ['住之江公園', '北加賀屋'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('OMY', ['西梅田', '肥後橋', '本町', '四ツ橋', 'なんば', '大国町', '花園町', '岸里', '玉出', '北加賀屋', '住之江公園'], {
@@ -103,6 +112,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '夢洲・コスモスクエア方面', outbound: '長田・生駒方面', inboundFull: '弁天町・コスモスクエア・夢洲方面', outboundFull: '本町・森ノ宮・長田・学研奈良登美ヶ丘方面', inboundShort: '上り（夢洲方面）', outboundShort: '下り（長田方面）' },
     osmBbox: [34.62, 135.38, 34.70, 135.61],
     osmHints: ['中央線', 'Osaka Metro'],
+    wayFilter: (w) => /中央線/.test(w.tags?.name || '') && w.tags?.railway === 'subway',
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['中央線'], excludeKeywords: ['JR'], companyKeywords: ['Osaka Metro', '大阪メトロ'], inboundKeywords: ['夢洲', 'コスモスクエア', '大阪港'], outboundKeywords: ['長田', '学研奈良登美', '生駒', '森ノ宮'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('OMC', ['夢洲', 'コスモスクエア', '大阪港', '朝潮橋', '弁天町', '九条', '阿波座', '本町', '堺筋本町', '谷町四丁目', '森ノ宮', '緑橋', '深江橋', '高井田', '長田'], {
@@ -133,6 +145,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '野田阪神方面', outbound: '南巽方面', inboundFull: 'なんば・阿波座・野田阪神方面', outboundFull: '鶴橋・今里・南巽方面', inboundShort: '上り（野田阪神方面）', outboundShort: '下り（南巽方面）' },
     osmBbox: [34.63, 135.46, 34.70, 135.57],
     osmHints: ['千日前線', 'Osaka Metro'],
+    wayFilter: (w) => /千日前線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['千日前線'], companyKeywords: ['Osaka Metro', '大阪メトロ'], inboundKeywords: ['野田阪神'], outboundKeywords: ['南巽'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('OMS', ['野田阪神', '玉川', '阿波座', '西長堀', '桜川', 'なんば', '日本橋', '谷町九丁目', '鶴橋', '今里', '新深江', '小路', '北巽', '南巽'], {
@@ -160,6 +175,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '天神橋筋六丁目・北千里・高槻市方面', outbound: '天下茶屋方面', inboundFull: '天神橋筋六丁目・淡路・北千里・高槻市方面', outboundFull: '堺筋本町・日本橋・天下茶屋方面', inboundShort: '上り（天神橋筋六丁目方面）', outboundShort: '下り（天下茶屋方面）' },
     osmBbox: [34.63, 135.49, 34.72, 135.53],
     osmHints: ['堺筋線', 'Osaka Metro'],
+    wayFilter: (w) => /堺筋線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['堺筋線'], companyKeywords: ['Osaka Metro', '大阪メトロ'], inboundKeywords: ['天神橋筋六丁目', '北千里', '高槻市', '茨木市', '淡路', '相川', '正雀'], outboundKeywords: ['天下茶屋'] },
     trainTypeMap: { '普通': 'local', '準急': 'semi_exp', '各駅停車': 'local' },
     stations: mkStations('OMK', ['天神橋筋六丁目', '扇町', '南森町', '北浜', '堺筋本町', '長堀橋', '日本橋', '恵美須町', '動物園前', '天下茶屋'], {
@@ -187,6 +205,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '大正方面', outbound: '門真南方面', inboundFull: '心斎橋・大正方面', outboundFull: '京橋・門真南方面', inboundShort: '上り（大正方面）', outboundShort: '下り（門真南方面）' },
     osmBbox: [34.66, 135.47, 34.72, 135.60],
     osmHints: ['長堀鶴見緑地', 'Osaka Metro'],
+    wayFilter: (w) => /長堀鶴見緑地/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['長堀鶴見緑地'], companyKeywords: ['Osaka Metro', '大阪メトロ'], inboundKeywords: ['大正', '心斎橋'], outboundKeywords: ['門真南', '京橋', '横堤'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('OMN', ['大正', 'ドーム前千代崎', '西長堀', '西大橋', '心斎橋', '長堀橋', '松屋町', '谷町六丁目', '玉造', '森ノ宮', '大阪ビジネスパーク', '京橋', '蒲生四丁目', '今福鶴見', '横堤', '鶴見緑地', '門真南'], {
@@ -216,6 +237,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '井高野方面', outbound: '今里方面', inboundFull: '蒲生四丁目・太子橋今市・井高野方面', outboundFull: '緑橋・今里方面', inboundShort: '上り（井高野方面）', outboundShort: '下り（今里方面）' },
     osmBbox: [34.66, 135.53, 34.76, 135.57],
     osmHints: ['今里筋線', 'Osaka Metro'],
+    wayFilter: (w) => w.tags?.railway === 'subway' && (/今里筋/.test(w.tags?.name || '') || (!w.tags?.name && /大阪市高速電気軌道/.test(w.tags?.operator || ''))),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['今里筋線'], companyKeywords: ['Osaka Metro', '大阪メトロ'], inboundKeywords: ['井高野'], outboundKeywords: ['今里'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('OMI', ['井高野', '瑞光四丁目', 'だいどう豊里', '太子橋今市', '清水', '新森古市', '関目成育', '蒲生四丁目', '鴫野', '緑橋', '今里'], {
@@ -286,6 +310,9 @@ const WAVE4_SUBWAY_SPECS = [
     directionNames: { inbound: '六地蔵方面', outbound: '太秦天神川方面', inboundFull: '山科・六地蔵方面', outboundFull: '三条京阪・烏丸御池・太秦天神川方面', inboundShort: '上り（六地蔵方面）', outboundShort: '下り（太秦天神川方面）' },
     osmBbox: [34.93, 135.70, 35.02, 135.84],
     osmHints: ['東西線', '京都市'],
+    wayFilter: (w) => /東西線/.test(w.tags?.name || '') && w.tags?.railway === 'subway',
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['東西線'], excludeKeywords: ['JR', 'ＪＲ', '東京メトロ'], companyKeywords: ['京都市'], inboundKeywords: ['六地蔵', 'びわ湖浜大津', '浜大津'], outboundKeywords: ['太秦天神川', '二条', '京都市役所前'] },
     trainTypeMap: { '普通': 'local', '各駅停車': 'local' },
     stations: mkStations('KYT', ['六地蔵', '石田', '醍醐', '小野', '椥辻', '東野', '山科', '御陵', '蹴上', '東山', '三条京阪', '京都市役所前', '烏丸御池', '二条城前', '二条', '西大路御池', '太秦天神川'], {

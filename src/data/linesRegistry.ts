@@ -354,6 +354,53 @@ import { sangiSangiLine } from './lines/sangi_sangi';
 import { asunarouHachiojiLine } from './lines/asunarou_hachioji';
 import { asunarouUtsubeLine } from './lines/asunarou_utsube';
 import { igaRailwayLine } from './lines/iga_railway';
+import { osakaMetroChuoLine } from './lines/osaka_metro_chuo';
+import { osakaMetroImazatosujiLine } from './lines/osaka_metro_imazatosuji';
+import { osakaMetroMidosujiLine } from './lines/osaka_metro_midosuji';
+import { osakaMetroNagahoriLine } from './lines/osaka_metro_nagahori';
+import { osakaMetroNankoLine } from './lines/osaka_metro_nanko';
+import { osakaMetroSakaisujiLine } from './lines/osaka_metro_sakaisuji';
+import { osakaMetroSennichimaeLine } from './lines/osaka_metro_sennichimae';
+import { osakaMetroTanimachiLine } from './lines/osaka_metro_tanimachi';
+import { osakaMetroYotsubashiLine } from './lines/osaka_metro_yotsubashi';
+import { kyotoKarasumaLine } from './lines/kyoto_karasuma';
+import { kyotoTozaiLine } from './lines/kyoto_tozai';
+import { kobeHokushinLine } from './lines/kobe_hokushin';
+import { kobeKaiganLine } from './lines/kobe_kaigan';
+import { kobeSeishinYamateLine } from './lines/kobe_seishin_yamate';
+import { kitaOsakaKyukoLine } from './lines/kita_osaka_kyuko';
+import { osakaMonorailMainLine } from './lines/osaka_monorail_main';
+import { osakaMonorailSaitoLine } from './lines/osaka_monorail_saito';
+import { kobePortlinerLine } from './lines/kobe_portliner';
+import { kobeRokkoLinerLine } from './lines/kobe_rokko_liner';
+import { hankaiHankaiLine } from './lines/hankai_hankai';
+import { hankaiUemachiLine } from './lines/hankai_uemachi';
+import { mizumaLine } from './lines/mizuma';
+import { sanyoAboshiLine } from './lines/sanyo_aboshi';
+import { sanyoMainLine } from './lines/sanyo_main';
+import { shintetsuAoLine } from './lines/shintetsu_ao';
+import { shintetsuArimaLine } from './lines/shintetsu_arima';
+import { shintetsuKobeKosokuLine } from './lines/shintetsu_kobe_kosoku';
+import { shintetsuKoentoshiLine } from './lines/shintetsu_koentoshi';
+import { shintetsuSandaLine } from './lines/shintetsu_sanda';
+import { nosedenMyokenLine } from './lines/noseden_myoken';
+import { nosedenNisseiLine } from './lines/noseden_nissei';
+import { hojoRailwayLine } from './lines/hojo_railway';
+import { keifukuEizanCableLine } from './lines/keifuku_eizan_cable';
+import { randenArashiyamaLine } from './lines/randen_arashiyama';
+import { randenKitanoLine } from './lines/randen_kitano';
+import { eidenEizanLine } from './lines/eiden_eizan';
+import { eidenKuramaLine } from './lines/eiden_kurama';
+import { saganoScenicLine } from './lines/sagano_scenic';
+import { tantetsuMiyafukuLine } from './lines/tantetsu_miyafuku';
+import { tantetsuMiyamaiLine } from './lines/tantetsu_miyamai';
+import { tantetsuMiyatoyoLine } from './lines/tantetsu_miyatoyo';
+import { ohmiMainLine } from './lines/ohmi_main';
+import { ohmiTagaLine } from './lines/ohmi_taga';
+import { ohmiYokaichiLine } from './lines/ohmi_yokaichi';
+import { shigarakiLine } from './lines/shigaraki';
+import { wakayamaKishigawaLine } from './lines/wakayama_kishigawa';
+import { kishuRailwayLine } from './lines/kishu_railway';
 
 
 
@@ -917,6 +964,93 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
 
   // === 伊賀鉄道 ===
   iga_railway: igaRailwayLine,
+
+  // === Osaka Metro ===
+  osaka_metro_chuo: osakaMetroChuoLine,
+  osaka_metro_imazatosuji: osakaMetroImazatosujiLine,
+  osaka_metro_midosuji: osakaMetroMidosujiLine,
+  osaka_metro_nagahori: osakaMetroNagahoriLine,
+  osaka_metro_nanko: osakaMetroNankoLine,
+  osaka_metro_sakaisuji: osakaMetroSakaisujiLine,
+  osaka_metro_sennichimae: osakaMetroSennichimaeLine,
+  osaka_metro_tanimachi: osakaMetroTanimachiLine,
+  osaka_metro_yotsubashi: osakaMetroYotsubashiLine,
+
+  // === 京都市交通局 ===
+  kyoto_karasuma: kyotoKarasumaLine,
+  kyoto_tozai: kyotoTozaiLine,
+
+  // === 神戸市交通局 ===
+  kobe_hokushin: kobeHokushinLine,
+  kobe_kaigan: kobeKaiganLine,
+  kobe_seishin_yamate: kobeSeishinYamateLine,
+
+  // === 北大阪急行電鉄 ===
+  kita_osaka_kyuko: kitaOsakaKyukoLine,
+
+  // === 大阪モノレール ===
+  osaka_monorail_main: osakaMonorailMainLine,
+  osaka_monorail_saito: osakaMonorailSaitoLine,
+
+  // === 神戸新交通 ===
+  kobe_portliner: kobePortlinerLine,
+  kobe_rokko_liner: kobeRokkoLinerLine,
+
+  // === 阪堺電気軌道 ===
+  hankai_hankai: hankaiHankaiLine,
+  hankai_uemachi: hankaiUemachiLine,
+
+  // === 水間鉄道 ===
+  mizuma: mizumaLine,
+
+  // === 山陽電気鉄道 ===
+  sanyo_aboshi: sanyoAboshiLine,
+  sanyo_main: sanyoMainLine,
+
+  // === 神戸電鉄 ===
+  shintetsu_ao: shintetsuAoLine,
+  shintetsu_arima: shintetsuArimaLine,
+  shintetsu_kobe_kosoku: shintetsuKobeKosokuLine,
+  shintetsu_koentoshi: shintetsuKoentoshiLine,
+  shintetsu_sanda: shintetsuSandaLine,
+
+  // === 能勢電鉄 ===
+  noseden_myoken: nosedenMyokenLine,
+  noseden_nissei: nosedenNisseiLine,
+
+  // === 北条鉄道 ===
+  hojo_railway: hojoRailwayLine,
+
+  // === 京福電気鉄道 ===
+  keifuku_eizan_cable: keifukuEizanCableLine,
+  randen_arashiyama: randenArashiyamaLine,
+  randen_kitano: randenKitanoLine,
+
+  // === 叡山電鉄 ===
+  eiden_eizan: eidenEizanLine,
+  eiden_kurama: eidenKuramaLine,
+
+  // === 嵯峨野観光鉄道 ===
+  sagano_scenic: saganoScenicLine,
+
+  // === 京都丹後鉄道 ===
+  tantetsu_miyafuku: tantetsuMiyafukuLine,
+  tantetsu_miyamai: tantetsuMiyamaiLine,
+  tantetsu_miyatoyo: tantetsuMiyatoyoLine,
+
+  // === 近江鉄道 ===
+  ohmi_main: ohmiMainLine,
+  ohmi_taga: ohmiTagaLine,
+  ohmi_yokaichi: ohmiYokaichiLine,
+
+  // === 信楽高原鐵道 ===
+  shigaraki: shigarakiLine,
+
+  // === 和歌山電鐵 ===
+  wakayama_kishigawa: wakayamaKishigawaLine,
+
+  // === 紀州鉄道 ===
+  kishu_railway: kishuRailwayLine,
 };
 
 // 登録されている全路線の配列を取得
@@ -1039,6 +1173,26 @@ export const OPERATOR_DISPLAY_ORDER = [
   '三岐鉄道',
   '四日市あすなろう鉄道',
   '伊賀鉄道',
+  'Osaka Metro',
+  '京都市交通局',
+  '神戸市交通局',
+  '北大阪急行電鉄',
+  '大阪モノレール',
+  '神戸新交通',
+  '阪堺電気軌道',
+  '水間鉄道',
+  '山陽電気鉄道',
+  '神戸電鉄',
+  '能勢電鉄',
+  '北条鉄道',
+  '京福電気鉄道',
+  '叡山電鉄',
+  '嵯峨野観光鉄道',
+  '京都丹後鉄道',
+  '近江鉄道',
+  '信楽高原鐵道',
+  '和歌山電鐵',
+  '紀州鉄道',
 ];
 
 // 運行会社ごとにグループ化した路線リストを取得
@@ -1428,6 +1582,53 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   asunarou_hachioji: 'tokai',
   asunarou_utsube: 'tokai',
   iga_railway: 'tokai',
+  osaka_metro_chuo: 'kansai',
+  osaka_metro_imazatosuji: 'kansai',
+  osaka_metro_midosuji: 'kansai',
+  osaka_metro_nagahori: 'kansai',
+  osaka_metro_nanko: 'kansai',
+  osaka_metro_sakaisuji: 'kansai',
+  osaka_metro_sennichimae: 'kansai',
+  osaka_metro_tanimachi: 'kansai',
+  osaka_metro_yotsubashi: 'kansai',
+  kyoto_karasuma: 'kansai',
+  kyoto_tozai: 'kansai',
+  kobe_hokushin: 'kansai',
+  kobe_kaigan: 'kansai',
+  kobe_seishin_yamate: 'kansai',
+  kita_osaka_kyuko: 'kansai',
+  osaka_monorail_main: 'kansai',
+  osaka_monorail_saito: 'kansai',
+  kobe_portliner: 'kansai',
+  kobe_rokko_liner: 'kansai',
+  hankai_hankai: 'kansai',
+  hankai_uemachi: 'kansai',
+  mizuma: 'kansai',
+  sanyo_aboshi: 'kansai',
+  sanyo_main: 'kansai',
+  shintetsu_ao: 'kansai',
+  shintetsu_arima: 'kansai',
+  shintetsu_kobe_kosoku: 'kansai',
+  shintetsu_koentoshi: 'kansai',
+  shintetsu_sanda: 'kansai',
+  noseden_myoken: 'kansai',
+  noseden_nissei: 'kansai',
+  hojo_railway: 'kansai',
+  keifuku_eizan_cable: 'kansai',
+  randen_arashiyama: 'kansai',
+  randen_kitano: 'kansai',
+  eiden_eizan: 'kansai',
+  eiden_kurama: 'kansai',
+  sagano_scenic: 'kansai',
+  tantetsu_miyafuku: 'kansai',
+  tantetsu_miyamai: 'kansai',
+  tantetsu_miyatoyo: 'kansai',
+  ohmi_main: 'kansai',
+  ohmi_taga: 'kansai',
+  ohmi_yokaichi: 'kansai',
+  shigaraki: 'kansai',
+  wakayama_kishigawa: 'kansai',
+  kishu_railway: 'kansai',
 };
 
 export const AREA_INFO: Record<RegionArea, { name: string; icon: string }> = {
@@ -1570,6 +1771,26 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
   ],
   kansai: [
     'JR西日本',
+    'Osaka Metro',
+    '京都市交通局',
+    '神戸市交通局',
+    '北大阪急行電鉄',
+    '大阪モノレール',
+    '神戸新交通',
+    '阪堺電気軌道',
+    '水間鉄道',
+    '山陽電気鉄道',
+    '神戸電鉄',
+    '能勢電鉄',
+    '北条鉄道',
+    '京福電気鉄道',
+    '叡山電鉄',
+    '嵯峨野観光鉄道',
+    '京都丹後鉄道',
+    '近江鉄道',
+    '信楽高原鐵道',
+    '和歌山電鐵',
+    '紀州鉄道',
   ],
   chugoku: [
     'JR西日本',

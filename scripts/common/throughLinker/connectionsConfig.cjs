@@ -5604,6 +5604,286 @@ module.exports = {
       "dirA": "inbound",
       "dirB": "inbound",
       "maxTimeDiff": 480
+    },
+    {
+      "name": "御堂筋線・北大阪急行直通 (osaka_metro_midosuji -> kita_osaka_kyuko)",
+      "lineA": "osaka_metro_midosuji",
+      "lineB": "kita_osaka_kyuko",
+      "stationA": "OMM-01",
+      "stationB": "KOK-01",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "御堂筋線・北大阪急行直通 (kita_osaka_kyuko -> osaka_metro_midosuji)",
+      "lineA": "kita_osaka_kyuko",
+      "lineB": "osaka_metro_midosuji",
+      "stationA": "KOK-01",
+      "stationB": "OMM-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神戸市営西神山手・北神線直通 (kobe_seishin_yamate -> kobe_hokushin)",
+      "lineA": "kobe_seishin_yamate",
+      "lineB": "kobe_hokushin",
+      "stationA": "KBS-01",
+      "stationB": "KBH-02",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神戸市営西神山手・北神線直通 (kobe_hokushin -> kobe_seishin_yamate)",
+      "lineA": "kobe_hokushin",
+      "lineB": "kobe_seishin_yamate",
+      "stationA": "KBH-02",
+      "stationB": "KBS-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神鉄神戸高速・有馬線直通 (shintetsu_kobe_kosoku -> shintetsu_arima)",
+      "lineA": "shintetsu_kobe_kosoku",
+      "lineB": "shintetsu_arima",
+      "stationA": "KBK2-02",
+      "stationB": "KB-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神鉄神戸高速・有馬線直通 (shintetsu_arima -> shintetsu_kobe_kosoku)",
+      "lineA": "shintetsu_arima",
+      "lineB": "shintetsu_kobe_kosoku",
+      "stationA": "KB-01",
+      "stationB": "KBK2-02",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神鉄有馬線・三田線直通 (shintetsu_arima -> shintetsu_sanda)",
+      "lineA": "shintetsu_arima",
+      "lineB": "shintetsu_sanda",
+      "stationA": "KB-14",
+      "stationB": "KBS2-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神鉄有馬線・三田線直通 (shintetsu_sanda -> shintetsu_arima)",
+      "lineA": "shintetsu_sanda",
+      "lineB": "shintetsu_arima",
+      "stationA": "KBS2-01",
+      "stationB": "KB-14",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神鉄三田線・公園都市線直通 (shintetsu_sanda -> shintetsu_koentoshi)",
+      "lineA": "shintetsu_sanda",
+      "lineB": "shintetsu_koentoshi",
+      "stationA": "KBS2-08",
+      "stationB": "KBK3-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神鉄三田線・公園都市線直通 (shintetsu_koentoshi -> shintetsu_sanda)",
+      "lineA": "shintetsu_koentoshi",
+      "lineB": "shintetsu_sanda",
+      "stationA": "KBK3-01",
+      "stationB": "KBS2-08",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神鉄有馬線・粟生線直通 (shintetsu_arima -> shintetsu_ao)",
+      "lineA": "shintetsu_arima",
+      "lineB": "shintetsu_ao",
+      "stationA": "KB-05",
+      "stationB": "KBA-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "神鉄有馬線・粟生線直通 (shintetsu_ao -> shintetsu_arima)",
+      "lineA": "shintetsu_ao",
+      "lineB": "shintetsu_arima",
+      "stationA": "KBA-01",
+      "stationB": "KB-05",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "能勢電鉄妙見・日生線直通 (noseden_myoken -> noseden_nissei)",
+      "lineA": "noseden_myoken",
+      "lineB": "noseden_nissei",
+      "stationA": "NS2-10",
+      "stationB": "NSN-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "能勢電鉄妙見・日生線直通 (noseden_nissei -> noseden_myoken)",
+      "lineA": "noseden_nissei",
+      "lineB": "noseden_myoken",
+      "stationA": "NSN-01",
+      "stationB": "NS2-10",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "叡電叡山・鞍馬線直通 (eiden_eizan -> eiden_kurama)",
+      "lineA": "eiden_eizan",
+      "lineB": "eiden_kurama",
+      "stationA": "EDE-06",
+      "stationB": "EDK-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "叡電叡山・鞍馬線直通 (eiden_kurama -> eiden_eizan)",
+      "lineA": "eiden_kurama",
+      "lineB": "eiden_eizan",
+      "stationA": "EDK-01",
+      "stationB": "EDE-06",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪堺・上町線直通 (hankai_hankai -> hankai_uemachi)",
+      "lineA": "hankai_hankai",
+      "lineB": "hankai_uemachi",
+      "stationA": "HKH-12",
+      "stationB": "HKU-10",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪堺・上町線直通 (hankai_uemachi -> hankai_hankai)",
+      "lineA": "hankai_uemachi",
+      "lineB": "hankai_hankai",
+      "stationA": "HKU-10",
+      "stationB": "HKH-12",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "JR山陰線・京都丹後鉄道(宮福)直通 (jr_sanin_sonobe_kinosaki -> tantetsu_miyafuku)",
+      "lineA": "jr_sanin_sonobe_kinosaki",
+      "lineB": "tantetsu_miyafuku",
+      "stationA": "jr_sanin_sonobe_kinosaki-14",
+      "stationB": "KTR-F-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR山陰線・京都丹後鉄道(宮福)直通 (tantetsu_miyafuku -> jr_sanin_sonobe_kinosaki)",
+      "lineA": "tantetsu_miyafuku",
+      "lineB": "jr_sanin_sonobe_kinosaki",
+      "stationA": "KTR-F-01",
+      "stationB": "jr_sanin_sonobe_kinosaki-14",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR福知山線・京都丹後鉄道直通 (jr_fukuchiyama_north -> tantetsu_miyafuku)",
+      "lineA": "jr_fukuchiyama_north",
+      "lineB": "tantetsu_miyafuku",
+      "stationA": "jr_fukuchiyama_north-10",
+      "stationB": "KTR-F-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR福知山線・京都丹後鉄道直通 (tantetsu_miyafuku -> jr_fukuchiyama_north)",
+      "lineA": "tantetsu_miyafuku",
+      "lineB": "jr_fukuchiyama_north",
+      "stationA": "KTR-F-01",
+      "stationB": "jr_fukuchiyama_north-10",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR舞鶴線・宮舞線直通 (jr_maizuru -> tantetsu_miyamai)",
+      "lineA": "jr_maizuru",
+      "lineB": "tantetsu_miyamai",
+      "stationA": "jr_maizuru-05",
+      "stationB": "KTR-M-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "JR舞鶴線・宮舞線直通 (tantetsu_miyamai -> jr_maizuru)",
+      "lineA": "tantetsu_miyamai",
+      "lineB": "jr_maizuru",
+      "stationA": "KTR-M-01",
+      "stationB": "jr_maizuru-05",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "宮福線・宮豊線直通 (tantetsu_miyafuku -> tantetsu_miyatoyo)",
+      "lineA": "tantetsu_miyafuku",
+      "lineB": "tantetsu_miyatoyo",
+      "stationA": "KTR-F-14",
+      "stationB": "KTR-T-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "宮福線・宮豊線直通 (tantetsu_miyatoyo -> tantetsu_miyafuku)",
+      "lineA": "tantetsu_miyatoyo",
+      "lineB": "tantetsu_miyafuku",
+      "stationA": "KTR-T-01",
+      "stationB": "KTR-F-14",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "宮舞線・宮豊線直通 (tantetsu_miyamai -> tantetsu_miyatoyo)",
+      "lineA": "tantetsu_miyamai",
+      "lineB": "tantetsu_miyatoyo",
+      "stationA": "KTR-M-07",
+      "stationB": "KTR-T-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 600
+    },
+    {
+      "name": "宮舞線・宮豊線直通 (tantetsu_miyatoyo -> tantetsu_miyamai)",
+      "lineA": "tantetsu_miyatoyo",
+      "lineB": "tantetsu_miyamai",
+      "stationA": "KTR-T-01",
+      "stationB": "KTR-M-07",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 600
     }
   ],
   "destinationCompatibilityGroups": [

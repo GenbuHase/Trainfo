@@ -24,8 +24,18 @@ function loadStationsTs(lineId) {
   return [];
 }
 
+const OPERATOR_PATTERNS = {
+  '近畿日本鉄道': /近鉄|近畿日本/,
+  '南海電気鉄道': /南海|泉北/,
+  '阪急電鉄': /阪急/,
+  '阪神電気鉄道': /阪神/,
+  '京阪電気鉄道': /京阪/,
+};
+
 async function main() {
-  const allSpecs = [...WAVE5_KINTETSU_SPECS, ...WAVE5_OTHER4_SPECS];
+  const onlyArg = process.argv.find((a) => a.startsWith('--only='));
+  const onlySet = onlyArg ? new Set(onlyArg.slice('--only='.length).split(',').map((s) => s.trim()).filter(Boolean)) : null;
+  const allSpecs = [...WAVE5_KINTETSU_SPECS, ...WAVE5_OTHER4_SPECS].filter((s) => !onlySet || onlySet.has(s.lineId));
   const results = [];
 
   for (const spec of allSpecs) {
@@ -33,8 +43,16 @@ async function main() {
     try {
       const osmData = await fetchAreaRailways(`wave5_${spec.lineId}`, spec.osmBbox);
       const osmIndex = indexOsmElements(osmData);
-      const graph = buildRailGraph(osmIndex, null, 35);
-      const res = await buildSingleLine(spec, osmIndex, graph, graph, { delayMs: 110 });
+      const opPattern = OPERATOR_PATTERNS[spec.operator];
+      const opGraph = opPattern
+        ? buildRailGraph(
+            osmIndex,
+            (w) => !/^(yard|siding|spur)$/.test(w.tags?.service || '') && opPattern.test((w.tags?.operator || '') + (w.tags?.name || '') + (w.tags?.network || '')),
+            35
+          )
+        : buildRailGraph(osmIndex, null, 35);
+      const fallbackGraph = buildRailGraph(osmIndex, null, 40);
+      const res = await buildSingleLine(spec, osmIndex, opGraph, fallbackGraph, { delayMs: 110 });
       if (spec.skipYahoo && spec.staticTimetable) {
         const stations = loadStationsTs(spec.lineId);
         res.trips = generateStaticShuttleTimetable({
@@ -54,7 +72,9 @@ async function main() {
   }
   console.log('\n=== Wave 5 関西大手私鉄サマリー ===');
   console.table(results);
-  fs.writeFileSync(path.resolve(__dirname, '../cache/wave5_summary.json'), JSON.stringify(results, null, 2), 'utf8');
+  if (!onlySet) {
+    fs.writeFileSync(path.resolve(__dirname, '../cache/wave5_summary.json'), JSON.stringify(results, null, 2), 'utf8');
+  }
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

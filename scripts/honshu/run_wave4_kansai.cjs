@@ -25,7 +25,9 @@ function loadStationsTs(lineId) {
 }
 
 async function main() {
-  const allSpecs = [...WAVE4_SUBWAY_SPECS, ...WAVE4_PRIVATE_SPECS];
+  const onlyArg = process.argv.find((a) => a.startsWith('--only='));
+  const onlySet = onlyArg ? new Set(onlyArg.slice('--only='.length).split(',').map((s) => s.trim()).filter(Boolean)) : null;
+  const allSpecs = [...WAVE4_SUBWAY_SPECS, ...WAVE4_PRIVATE_SPECS].filter((s) => !onlySet || onlySet.has(s.lineId));
   const results = [];
 
   for (const spec of allSpecs) {
@@ -54,7 +56,9 @@ async function main() {
   }
   console.log('\n=== Wave 4 近畿サマリー ===');
   console.table(results);
-  fs.writeFileSync(path.resolve(__dirname, '../cache/wave4_summary.json'), JSON.stringify(results, null, 2), 'utf8');
+  if (!onlySet) {
+    fs.writeFileSync(path.resolve(__dirname, '../cache/wave4_summary.json'), JSON.stringify(results, null, 2), 'utf8');
+  }
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

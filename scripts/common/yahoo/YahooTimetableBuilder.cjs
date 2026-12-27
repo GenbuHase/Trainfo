@@ -242,6 +242,16 @@ class YahooTimetableBuilder {
       return this.stByName.get(normalizedBigKe);
     }
 
+    // 3. 旧字体・異体字の正規化（例: '鴬の森' -> '鶯の森', '櫻' -> '桜' 等）
+    const VARIANT_MAP = { '鴬': '鶯', '櫻': '桜', '澤': '沢', '﨑': '崎', '髙': '高', '濱': '浜', '邊': '辺', '邉': '辺' };
+    const normalizeVariant = (str) => str.replace(/[鴬櫻澤﨑髙濱邊邉]/g, (ch) => VARIANT_MAP[ch] || ch);
+    for (const cand of [normalizedAlnum, normalizedKe, normalizedBigKe]) {
+      const nv = normalizeVariant(cand);
+      if (nv !== cand && this.stByName.has(nv)) {
+        return this.stByName.get(nv);
+      }
+    }
+
     return null;
   }
 

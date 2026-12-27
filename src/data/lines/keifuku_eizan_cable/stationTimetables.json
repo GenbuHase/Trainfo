@@ -1,0 +1,706 @@
+{
+  "weekday": {
+    "EZC-01": {
+      "inbound": [],
+      "outbound": [
+        {
+          "h": 9,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "1レ",
+          "sec": 32400,
+          "tripId": "WD_OUT_keifuku_eizan_cable_0900_1"
+        },
+        {
+          "h": 9,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "3レ",
+          "sec": 34200,
+          "tripId": "WD_OUT_keifuku_eizan_cable_0930_3"
+        },
+        {
+          "h": 10,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "5レ",
+          "sec": 36000,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1000_5"
+        },
+        {
+          "h": 10,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "7レ",
+          "sec": 37800,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1030_7"
+        },
+        {
+          "h": 11,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "9レ",
+          "sec": 39600,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1100_9"
+        },
+        {
+          "h": 11,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "11レ",
+          "sec": 41400,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1130_11"
+        },
+        {
+          "h": 12,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "13レ",
+          "sec": 43200,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1200_13"
+        },
+        {
+          "h": 12,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "15レ",
+          "sec": 45000,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1230_15"
+        },
+        {
+          "h": 13,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "17レ",
+          "sec": 46800,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1300_17"
+        },
+        {
+          "h": 13,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "19レ",
+          "sec": 48600,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1330_19"
+        },
+        {
+          "h": 14,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "21レ",
+          "sec": 50400,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1400_21"
+        },
+        {
+          "h": 14,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "23レ",
+          "sec": 52200,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1430_23"
+        },
+        {
+          "h": 15,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "25レ",
+          "sec": 54000,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1500_25"
+        },
+        {
+          "h": 15,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "27レ",
+          "sec": 55800,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1530_27"
+        },
+        {
+          "h": 16,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "29レ",
+          "sec": 57600,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1600_29"
+        },
+        {
+          "h": 16,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "31レ",
+          "sec": 59400,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1630_31"
+        },
+        {
+          "h": 17,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "33レ",
+          "sec": 61200,
+          "tripId": "WD_OUT_keifuku_eizan_cable_1700_33"
+        }
+      ]
+    },
+    "EZC-02": {
+      "inbound": [
+        {
+          "h": 9,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "2レ",
+          "sec": 32400,
+          "tripId": "WD_INB_keifuku_eizan_cable_0900_2"
+        },
+        {
+          "h": 9,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "4レ",
+          "sec": 34200,
+          "tripId": "WD_INB_keifuku_eizan_cable_0930_4"
+        },
+        {
+          "h": 10,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "6レ",
+          "sec": 36000,
+          "tripId": "WD_INB_keifuku_eizan_cable_1000_6"
+        },
+        {
+          "h": 10,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "8レ",
+          "sec": 37800,
+          "tripId": "WD_INB_keifuku_eizan_cable_1030_8"
+        },
+        {
+          "h": 11,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "10レ",
+          "sec": 39600,
+          "tripId": "WD_INB_keifuku_eizan_cable_1100_10"
+        },
+        {
+          "h": 11,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "12レ",
+          "sec": 41400,
+          "tripId": "WD_INB_keifuku_eizan_cable_1130_12"
+        },
+        {
+          "h": 12,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "14レ",
+          "sec": 43200,
+          "tripId": "WD_INB_keifuku_eizan_cable_1200_14"
+        },
+        {
+          "h": 12,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "16レ",
+          "sec": 45000,
+          "tripId": "WD_INB_keifuku_eizan_cable_1230_16"
+        },
+        {
+          "h": 13,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "18レ",
+          "sec": 46800,
+          "tripId": "WD_INB_keifuku_eizan_cable_1300_18"
+        },
+        {
+          "h": 13,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "20レ",
+          "sec": 48600,
+          "tripId": "WD_INB_keifuku_eizan_cable_1330_20"
+        },
+        {
+          "h": 14,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "22レ",
+          "sec": 50400,
+          "tripId": "WD_INB_keifuku_eizan_cable_1400_22"
+        },
+        {
+          "h": 14,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "24レ",
+          "sec": 52200,
+          "tripId": "WD_INB_keifuku_eizan_cable_1430_24"
+        },
+        {
+          "h": 15,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "26レ",
+          "sec": 54000,
+          "tripId": "WD_INB_keifuku_eizan_cable_1500_26"
+        },
+        {
+          "h": 15,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "28レ",
+          "sec": 55800,
+          "tripId": "WD_INB_keifuku_eizan_cable_1530_28"
+        },
+        {
+          "h": 16,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "30レ",
+          "sec": 57600,
+          "tripId": "WD_INB_keifuku_eizan_cable_1600_30"
+        },
+        {
+          "h": 16,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "32レ",
+          "sec": 59400,
+          "tripId": "WD_INB_keifuku_eizan_cable_1630_32"
+        },
+        {
+          "h": 17,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "34レ",
+          "sec": 61200,
+          "tripId": "WD_INB_keifuku_eizan_cable_1700_34"
+        }
+      ],
+      "outbound": []
+    }
+  },
+  "holiday": {
+    "EZC-01": {
+      "inbound": [],
+      "outbound": [
+        {
+          "h": 9,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "1レ",
+          "sec": 32400,
+          "tripId": "HD_OUT_keifuku_eizan_cable_0900_1"
+        },
+        {
+          "h": 9,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "3レ",
+          "sec": 34200,
+          "tripId": "HD_OUT_keifuku_eizan_cable_0930_3"
+        },
+        {
+          "h": 10,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "5レ",
+          "sec": 36000,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1000_5"
+        },
+        {
+          "h": 10,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "7レ",
+          "sec": 37800,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1030_7"
+        },
+        {
+          "h": 11,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "9レ",
+          "sec": 39600,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1100_9"
+        },
+        {
+          "h": 11,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "11レ",
+          "sec": 41400,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1130_11"
+        },
+        {
+          "h": 12,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "13レ",
+          "sec": 43200,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1200_13"
+        },
+        {
+          "h": 12,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "15レ",
+          "sec": 45000,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1230_15"
+        },
+        {
+          "h": 13,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "17レ",
+          "sec": 46800,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1300_17"
+        },
+        {
+          "h": 13,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "19レ",
+          "sec": 48600,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1330_19"
+        },
+        {
+          "h": 14,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "21レ",
+          "sec": 50400,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1400_21"
+        },
+        {
+          "h": 14,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "23レ",
+          "sec": 52200,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1430_23"
+        },
+        {
+          "h": 15,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "25レ",
+          "sec": 54000,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1500_25"
+        },
+        {
+          "h": 15,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "27レ",
+          "sec": 55800,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1530_27"
+        },
+        {
+          "h": 16,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "29レ",
+          "sec": 57600,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1600_29"
+        },
+        {
+          "h": 16,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "31レ",
+          "sec": 59400,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1630_31"
+        },
+        {
+          "h": 17,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル比叡",
+          "no": "33レ",
+          "sec": 61200,
+          "tripId": "HD_OUT_keifuku_eizan_cable_1700_33"
+        }
+      ]
+    },
+    "EZC-02": {
+      "inbound": [
+        {
+          "h": 9,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "2レ",
+          "sec": 32400,
+          "tripId": "HD_INB_keifuku_eizan_cable_0900_2"
+        },
+        {
+          "h": 9,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "4レ",
+          "sec": 34200,
+          "tripId": "HD_INB_keifuku_eizan_cable_0930_4"
+        },
+        {
+          "h": 10,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "6レ",
+          "sec": 36000,
+          "tripId": "HD_INB_keifuku_eizan_cable_1000_6"
+        },
+        {
+          "h": 10,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "8レ",
+          "sec": 37800,
+          "tripId": "HD_INB_keifuku_eizan_cable_1030_8"
+        },
+        {
+          "h": 11,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "10レ",
+          "sec": 39600,
+          "tripId": "HD_INB_keifuku_eizan_cable_1100_10"
+        },
+        {
+          "h": 11,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "12レ",
+          "sec": 41400,
+          "tripId": "HD_INB_keifuku_eizan_cable_1130_12"
+        },
+        {
+          "h": 12,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "14レ",
+          "sec": 43200,
+          "tripId": "HD_INB_keifuku_eizan_cable_1200_14"
+        },
+        {
+          "h": 12,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "16レ",
+          "sec": 45000,
+          "tripId": "HD_INB_keifuku_eizan_cable_1230_16"
+        },
+        {
+          "h": 13,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "18レ",
+          "sec": 46800,
+          "tripId": "HD_INB_keifuku_eizan_cable_1300_18"
+        },
+        {
+          "h": 13,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "20レ",
+          "sec": 48600,
+          "tripId": "HD_INB_keifuku_eizan_cable_1330_20"
+        },
+        {
+          "h": 14,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "22レ",
+          "sec": 50400,
+          "tripId": "HD_INB_keifuku_eizan_cable_1400_22"
+        },
+        {
+          "h": 14,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "24レ",
+          "sec": 52200,
+          "tripId": "HD_INB_keifuku_eizan_cable_1430_24"
+        },
+        {
+          "h": 15,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "26レ",
+          "sec": 54000,
+          "tripId": "HD_INB_keifuku_eizan_cable_1500_26"
+        },
+        {
+          "h": 15,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "28レ",
+          "sec": 55800,
+          "tripId": "HD_INB_keifuku_eizan_cable_1530_28"
+        },
+        {
+          "h": 16,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "30レ",
+          "sec": 57600,
+          "tripId": "HD_INB_keifuku_eizan_cable_1600_30"
+        },
+        {
+          "h": 16,
+          "m": 30,
+          "time": "30",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "32レ",
+          "sec": 59400,
+          "tripId": "HD_INB_keifuku_eizan_cable_1630_32"
+        },
+        {
+          "h": 17,
+          "m": 0,
+          "time": "00",
+          "t": "local",
+          "d": "ケーブル八瀬",
+          "no": "34レ",
+          "sec": 61200,
+          "tripId": "HD_INB_keifuku_eizan_cable_1700_34"
+        }
+      ],
+      "outbound": []
+    }
+  }
+}

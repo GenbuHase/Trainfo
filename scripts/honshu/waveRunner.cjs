@@ -55,7 +55,7 @@ async function buildSingleLine(spec, osmIndex, globalGraph, fallbackGraph = null
 
   // 1. 路線固有のフィルタがあれば専用グラフ構築
   const lineGraph = spec.wayFilter ? buildRailGraph(osmIndex, spec.wayFilter, spec.snapGapMeters || 25) : globalGraph;
-  const lineFallback = fallbackGraph || globalGraph;
+  const lineFallback = spec.strictLineGraph ? lineGraph : (fallbackGraph || globalGraph);
 
   const { snappedCoords, segments, straightFallbackCount, missing } = buildLineGeometryFromOsm({
     spec,
