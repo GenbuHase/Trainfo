@@ -211,7 +211,7 @@ export const SHIZUTETSU_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -293,7 +293,7 @@ export const SHIZUTETSU_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'commuter_exp', 'express'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -319,7 +319,7 @@ export const SHIZUTETSU_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'commuter_exp', 'express'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -345,7 +345,7 @@ export const SHIZUTETSU_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'commuter_exp', 'express'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

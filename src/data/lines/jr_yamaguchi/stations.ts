@@ -383,7 +383,7 @@ export const JR_YAMAGUCHI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -487,7 +487,7 @@ export const JR_YAMAGUCHI_STATIONS: Station[] = [
       "rapid",
       "limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -591,7 +591,7 @@ export const JR_YAMAGUCHI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

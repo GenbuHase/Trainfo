@@ -268,12 +268,12 @@ export const ECHIZEN_MIKUNI_AWARA_STATIONS: Station[] = [
     "lineId": "echizen_mikuni_awara",
     "number": 10,
     "name": "仁愛グランド前",
-    "nameKana": 'じんあいぐらんどまえ',
-    "nameEn": 'Jin\'ai-Ground-Mae',
+    "nameKana": "じんあいぐらんどまえ",
+    "nameEn": "Jin'ai-Ground-Mae",
     "lat": 36.113509,
     "lng": 136.204427,
     "transfers": [],
-    "address": "",
+    "address": "福井県福井市天池町",
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -311,7 +311,7 @@ export const ECHIZEN_MIKUNI_AWARA_STATIONS: Station[] = [
       "local",
       "rapid"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -540,7 +540,7 @@ export const ECHIZEN_MIKUNI_AWARA_STATIONS: Station[] = [
       "local",
       "rapid"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

@@ -287,6 +287,10 @@ import { jomoLine } from './lines/jomo';
 import { mokaLine } from './lines/moka';
 import { kashimaRinkaiLine } from './lines/kashima_rinkai';
 import { hitachinakaLine } from './lines/hitachinaka';
+import { tsukubaCableLine } from './lines/tsukuba_cable';
+import { takaoCableLine } from './lines/takao_cable';
+import { mitakeCableLine } from './lines/mitake_cable';
+import { oyamaCableLine } from './lines/oyama_cable';
 import { fujikyuLine } from './lines/fujikyu';
 import { izukyuLine } from './lines/izukyu';
 import { jukkokuCableLine } from './lines/jukkoku_cable';
@@ -314,6 +318,7 @@ import { akitaNairikuLine } from './lines/akita_nairiku';
 import { konanKonanLine } from './lines/konan_konan';
 import { konanOwaniLine } from './lines/konan_owani';
 import { tsugaruRailwayLine } from './lines/tsugaru_railway';
+import { seikanTunnelCableLine } from './lines/seikan_tunnel_cable';
 import { hapiLineFukuiLine } from './lines/hapi_line_fukui';
 import { irIshikawaLine } from './lines/ir_ishikawa';
 import { ainokazeToyamaLine } from './lines/ainokaze_toyama';
@@ -485,6 +490,11 @@ import { ohmiYokaichiLine } from './lines/ohmi_yokaichi';
 import { shigarakiLine } from './lines/shigaraki';
 import { wakayamaKishigawaLine } from './lines/wakayama_kishigawa';
 import { kishuRailwayLine } from './lines/kishu_railway';
+import { hieizanCableLine } from './lines/hieizan_cable';
+import { kuramaCableLine } from './lines/kurama_cable';
+import { amanohashidateCableLine } from './lines/amanohashidate_cable';
+import { rokkoCableLine } from './lines/rokko_cable';
+import { mayaCableLine } from './lines/maya_cable';
 import { chizuExpressLine } from './lines/chizu_express';
 import { wakasaRailwayLine } from './lines/wakasa_railway';
 import { ichibataKitaMatsueLine } from './lines/ichibata_kita_matsue';
@@ -892,6 +902,18 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   // === ひたちなか海浜鉄道 ===
   hitachinaka: hitachinakaLine,
 
+  // === 筑波観光鉄道 ===
+  tsukuba_cable: tsukubaCableLine,
+
+  // === 高尾登山電鉄 ===
+  takao_cable: takaoCableLine,
+
+  // === 御岳登山鉄道 ===
+  mitake_cable: mitakeCableLine,
+
+  // === 大山観光電鉄 ===
+  oyama_cable: oyamaCableLine,
+
   // === 富士山麓電気鉄道 ===
   fujikyu: fujikyuLine,
 
@@ -964,6 +986,9 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
 
   // === 津軽鉄道 ===
   tsugaru_railway: tsugaruRailwayLine,
+
+  // === 青函トンネル記念館 ===
+  seikan_tunnel_cable: seikanTunnelCableLine,
 
   // === ハピラインふくい ===
   hapi_line_fukui: hapiLineFukuiLine,
@@ -1248,6 +1273,21 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   // === 紀州鉄道 ===
   kishu_railway: kishuRailwayLine,
 
+  // === 比叡山鉄道 ===
+  hieizan_cable: hieizanCableLine,
+
+  // === 鞍馬寺 ===
+  kurama_cable: kuramaCableLine,
+
+  // === 丹後海陸交通 ===
+  amanohashidate_cable: amanohashidateCableLine,
+
+  // === 神戸六甲鉄道 ===
+  rokko_cable: rokkoCableLine,
+
+  // === こうべ未来都市機構 ===
+  maya_cable: mayaCableLine,
+
   // === 智頭急行 ===
   chizu_express: chizuExpressLine,
 
@@ -1351,6 +1391,10 @@ export const OPERATOR_DISPLAY_ORDER = [
   '真岡鐵道',
   '鹿島臨海鉄道',
   'ひたちなか海浜鉄道',
+  '筑波観光鉄道',
+  '高尾登山電鉄',
+  '御岳登山鉄道',
+  '大山観光電鉄',
   '富士山麓電気鉄道',
   '伊豆急行',
   '十国峠',
@@ -1374,6 +1418,7 @@ export const OPERATOR_DISPLAY_ORDER = [
   '秋田内陸縦貫鉄道',
   '弘南鉄道',
   '津軽鉄道',
+  '青函トンネル記念館',
   'ハピラインふくい',
   'IRいしかわ鉄道',
   'あいの風とやま鉄道',
@@ -1430,6 +1475,11 @@ export const OPERATOR_DISPLAY_ORDER = [
   '信楽高原鐵道',
   '和歌山電鐵',
   '紀州鉄道',
+  '比叡山鉄道',
+  '鞍馬寺',
+  '丹後海陸交通',
+  '神戸六甲鉄道',
+  'こうべ未来都市機構',
   '智頭急行',
   '若桜鉄道',
   '一畑電車',
@@ -1761,6 +1811,10 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   moka: 'kanto',
   kashima_rinkai: 'kanto',
   hitachinaka: 'kanto',
+  tsukuba_cable: 'kanto',
+  takao_cable: 'kanto',
+  mitake_cable: 'kanto',
+  oyama_cable: 'kanto',
   fujikyu: 'koshinetsu',
   izukyu: 'tokai',
   jukkoku_cable: 'tokai',
@@ -1788,6 +1842,7 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   konan_konan: 'tohoku',
   konan_owani: 'tohoku',
   tsugaru_railway: 'tohoku',
+  seikan_tunnel_cable: 'tohoku',
   hapi_line_fukui: 'hokuriku',
   ir_ishikawa: 'hokuriku',
   ainokaze_toyama: 'hokuriku',
@@ -1959,6 +2014,11 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   shigaraki: 'kansai',
   wakayama_kishigawa: 'kansai',
   kishu_railway: 'kansai',
+  hieizan_cable: 'kansai',
+  kurama_cable: 'kansai',
+  amanohashidate_cable: 'kansai',
+  rokko_cable: 'kansai',
+  maya_cable: 'kansai',
   chizu_express: 'chugoku',
   wakasa_railway: 'chugoku',
   ichibata_kita_matsue: 'chugoku',
@@ -2045,6 +2105,10 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     '真岡鐵道',
     '鹿島臨海鉄道',
     'ひたちなか海浜鉄道',
+    '筑波観光鉄道',
+    '高尾登山電鉄',
+    '御岳登山鉄道',
+    '大山観光電鉄',
   ],
   koshinetsu: [
     'JR東日本',
@@ -2074,6 +2138,7 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     '秋田内陸縦貫鉄道',
     '弘南鉄道',
     '津軽鉄道',
+    '青函トンネル記念館',
   ],
   hokuriku: [
     'JR西日本',
@@ -2145,6 +2210,11 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     '信楽高原鐵道',
     '和歌山電鐵',
     '紀州鉄道',
+    '比叡山鉄道',
+    '鞍馬寺',
+    '丹後海陸交通',
+    '神戸六甲鉄道',
+    'こうべ未来都市機構',
   ],
   chugoku: [
     'JR西日本',

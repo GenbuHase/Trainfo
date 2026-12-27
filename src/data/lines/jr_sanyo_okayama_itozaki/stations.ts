@@ -456,7 +456,7 @@ export const JR_SANYO_OKAYAMA_ITOZAKI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

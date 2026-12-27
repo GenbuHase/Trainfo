@@ -372,7 +372,7 @@ export const JR_FUKUEN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -522,7 +522,7 @@ export const JR_FUKUEN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

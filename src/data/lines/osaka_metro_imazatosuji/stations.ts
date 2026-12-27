@@ -251,7 +251,7 @@ export const OSAKA_METRO_IMAZATOSUJI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

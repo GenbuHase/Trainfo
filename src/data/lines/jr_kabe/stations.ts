@@ -147,7 +147,7 @@ export const JR_KABE_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -172,7 +172,7 @@ export const JR_KABE_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -297,7 +297,7 @@ export const JR_KABE_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

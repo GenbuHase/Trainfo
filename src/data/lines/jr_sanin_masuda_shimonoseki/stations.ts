@@ -295,7 +295,7 @@ export const JR_SANIN_MASUDA_SHIMONOSEKI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -498,7 +498,7 @@ export const JR_SANIN_MASUDA_SHIMONOSEKI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -573,7 +573,7 @@ export const JR_SANIN_MASUDA_SHIMONOSEKI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -598,7 +598,7 @@ export const JR_SANIN_MASUDA_SHIMONOSEKI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -623,7 +623,7 @@ export const JR_SANIN_MASUDA_SHIMONOSEKI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -748,7 +748,7 @@ export const JR_SANIN_MASUDA_SHIMONOSEKI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'rapid'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -950,7 +950,7 @@ export const JR_SANIN_MASUDA_SHIMONOSEKI_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

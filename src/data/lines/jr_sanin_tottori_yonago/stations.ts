@@ -78,7 +78,7 @@ export const JR_SANIN_TOTTORI_YONAGO_STATIONS: Station[] = [
       "rapid",
       "limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

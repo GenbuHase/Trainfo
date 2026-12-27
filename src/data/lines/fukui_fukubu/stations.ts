@@ -255,7 +255,7 @@ export const FUKUI_FUKUBU_STATIONS: Station[] = [
       "local",
       "express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -674,7 +674,7 @@ export const FUKUI_FUKUBU_STATIONS: Station[] = [
       "local",
       "express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

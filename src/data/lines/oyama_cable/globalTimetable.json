@@ -1,0 +1,3402 @@
+[
+  {
+    "tripId": "WD_OUT_oyama_cable_0900_1",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:03:00",
+        "departureTime": "09:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:06:30",
+        "departureTime": "09:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_0900_2",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:03:00",
+        "departureTime": "09:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:06:30",
+        "departureTime": "09:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_0920_3",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:23:00",
+        "departureTime": "09:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:26:30",
+        "departureTime": "09:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_0920_4",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:23:00",
+        "departureTime": "09:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:26:30",
+        "departureTime": "09:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_0940_5",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:43:00",
+        "departureTime": "09:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:46:30",
+        "departureTime": "09:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_0940_6",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:43:00",
+        "departureTime": "09:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:46:30",
+        "departureTime": "09:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1000_7",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:03:00",
+        "departureTime": "10:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:06:30",
+        "departureTime": "10:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1000_8",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:03:00",
+        "departureTime": "10:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:06:30",
+        "departureTime": "10:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1020_9",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:23:00",
+        "departureTime": "10:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:26:30",
+        "departureTime": "10:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1020_10",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:23:00",
+        "departureTime": "10:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:26:30",
+        "departureTime": "10:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1040_11",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:43:00",
+        "departureTime": "10:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:46:30",
+        "departureTime": "10:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1040_12",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:43:00",
+        "departureTime": "10:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:46:30",
+        "departureTime": "10:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1100_13",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:03:00",
+        "departureTime": "11:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:06:30",
+        "departureTime": "11:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1100_14",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:03:00",
+        "departureTime": "11:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:06:30",
+        "departureTime": "11:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1120_15",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:23:00",
+        "departureTime": "11:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:26:30",
+        "departureTime": "11:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1120_16",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:23:00",
+        "departureTime": "11:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:26:30",
+        "departureTime": "11:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1140_17",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:43:00",
+        "departureTime": "11:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:46:30",
+        "departureTime": "11:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1140_18",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:43:00",
+        "departureTime": "11:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:46:30",
+        "departureTime": "11:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1200_19",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:03:00",
+        "departureTime": "12:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:06:30",
+        "departureTime": "12:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1200_20",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:03:00",
+        "departureTime": "12:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:06:30",
+        "departureTime": "12:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1220_21",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:23:00",
+        "departureTime": "12:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:26:30",
+        "departureTime": "12:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1220_22",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:23:00",
+        "departureTime": "12:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:26:30",
+        "departureTime": "12:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1240_23",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:43:00",
+        "departureTime": "12:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:46:30",
+        "departureTime": "12:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1240_24",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:43:00",
+        "departureTime": "12:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:46:30",
+        "departureTime": "12:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1300_25",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:03:00",
+        "departureTime": "13:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:06:30",
+        "departureTime": "13:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1300_26",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:03:00",
+        "departureTime": "13:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:06:30",
+        "departureTime": "13:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1320_27",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:23:00",
+        "departureTime": "13:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:26:30",
+        "departureTime": "13:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1320_28",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:23:00",
+        "departureTime": "13:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:26:30",
+        "departureTime": "13:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1340_29",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:43:00",
+        "departureTime": "13:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:46:30",
+        "departureTime": "13:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1340_30",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:43:00",
+        "departureTime": "13:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:46:30",
+        "departureTime": "13:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1400_31",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:03:00",
+        "departureTime": "14:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:06:30",
+        "departureTime": "14:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1400_32",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:03:00",
+        "departureTime": "14:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:06:30",
+        "departureTime": "14:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1420_33",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:23:00",
+        "departureTime": "14:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:26:30",
+        "departureTime": "14:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1420_34",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:23:00",
+        "departureTime": "14:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:26:30",
+        "departureTime": "14:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1440_35",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:43:00",
+        "departureTime": "14:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:46:30",
+        "departureTime": "14:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1440_36",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:43:00",
+        "departureTime": "14:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:46:30",
+        "departureTime": "14:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1500_37",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:03:00",
+        "departureTime": "15:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:06:30",
+        "departureTime": "15:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1500_38",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:03:00",
+        "departureTime": "15:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:06:30",
+        "departureTime": "15:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1520_39",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:23:00",
+        "departureTime": "15:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:26:30",
+        "departureTime": "15:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1520_40",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:23:00",
+        "departureTime": "15:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:26:30",
+        "departureTime": "15:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1540_41",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:43:00",
+        "departureTime": "15:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:46:30",
+        "departureTime": "15:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1540_42",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:43:00",
+        "departureTime": "15:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:46:30",
+        "departureTime": "15:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1600_43",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:03:00",
+        "departureTime": "16:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:06:30",
+        "departureTime": "16:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1600_44",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:03:00",
+        "departureTime": "16:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:06:30",
+        "departureTime": "16:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1620_45",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_45",
+    "trainNumber": "45レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:26:30",
+        "departureTime": "16:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1620_46",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_46",
+    "trainNumber": "46レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:26:30",
+        "departureTime": "16:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1640_47",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_47",
+    "trainNumber": "47レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:46:30",
+        "departureTime": "16:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1640_48",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_48",
+    "trainNumber": "48レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:46:30",
+        "departureTime": "16:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_oyama_cable_1700_49",
+    "lineId": "oyama_cable",
+    "trainId": "WD_O_49",
+    "trainNumber": "49レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "17:03:00",
+        "departureTime": "17:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "17:06:30",
+        "departureTime": "17:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_oyama_cable_1700_50",
+    "lineId": "oyama_cable",
+    "trainId": "WD_I_50",
+    "trainNumber": "50レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "17:03:00",
+        "departureTime": "17:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "17:06:30",
+        "departureTime": "17:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_0900_1",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:03:00",
+        "departureTime": "09:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:06:30",
+        "departureTime": "09:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_0900_2",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:03:00",
+        "departureTime": "09:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:06:30",
+        "departureTime": "09:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_0920_3",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:23:00",
+        "departureTime": "09:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:26:30",
+        "departureTime": "09:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_0920_4",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:23:00",
+        "departureTime": "09:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:26:30",
+        "departureTime": "09:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_0940_5",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:43:00",
+        "departureTime": "09:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:46:30",
+        "departureTime": "09:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_0940_6",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "09:43:00",
+        "departureTime": "09:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "09:46:30",
+        "departureTime": "09:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1000_7",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:03:00",
+        "departureTime": "10:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:06:30",
+        "departureTime": "10:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1000_8",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:03:00",
+        "departureTime": "10:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:06:30",
+        "departureTime": "10:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1020_9",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:23:00",
+        "departureTime": "10:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:26:30",
+        "departureTime": "10:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1020_10",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:23:00",
+        "departureTime": "10:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:26:30",
+        "departureTime": "10:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1040_11",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:43:00",
+        "departureTime": "10:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:46:30",
+        "departureTime": "10:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1040_12",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "10:43:00",
+        "departureTime": "10:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "10:46:30",
+        "departureTime": "10:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1100_13",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:03:00",
+        "departureTime": "11:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:06:30",
+        "departureTime": "11:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1100_14",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:03:00",
+        "departureTime": "11:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:06:30",
+        "departureTime": "11:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1120_15",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:23:00",
+        "departureTime": "11:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:26:30",
+        "departureTime": "11:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1120_16",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:23:00",
+        "departureTime": "11:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:26:30",
+        "departureTime": "11:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1140_17",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:43:00",
+        "departureTime": "11:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:46:30",
+        "departureTime": "11:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1140_18",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "11:43:00",
+        "departureTime": "11:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "11:46:30",
+        "departureTime": "11:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1200_19",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:03:00",
+        "departureTime": "12:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:06:30",
+        "departureTime": "12:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1200_20",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:03:00",
+        "departureTime": "12:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:06:30",
+        "departureTime": "12:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1220_21",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:23:00",
+        "departureTime": "12:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:26:30",
+        "departureTime": "12:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1220_22",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:23:00",
+        "departureTime": "12:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:26:30",
+        "departureTime": "12:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1240_23",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:43:00",
+        "departureTime": "12:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:46:30",
+        "departureTime": "12:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1240_24",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "12:43:00",
+        "departureTime": "12:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "12:46:30",
+        "departureTime": "12:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1300_25",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:03:00",
+        "departureTime": "13:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:06:30",
+        "departureTime": "13:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1300_26",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:03:00",
+        "departureTime": "13:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:06:30",
+        "departureTime": "13:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1320_27",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:23:00",
+        "departureTime": "13:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:26:30",
+        "departureTime": "13:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1320_28",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:23:00",
+        "departureTime": "13:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:26:30",
+        "departureTime": "13:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1340_29",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:43:00",
+        "departureTime": "13:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:46:30",
+        "departureTime": "13:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1340_30",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "13:43:00",
+        "departureTime": "13:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "13:46:30",
+        "departureTime": "13:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1400_31",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:03:00",
+        "departureTime": "14:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:06:30",
+        "departureTime": "14:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1400_32",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:03:00",
+        "departureTime": "14:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:06:30",
+        "departureTime": "14:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1420_33",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:23:00",
+        "departureTime": "14:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:26:30",
+        "departureTime": "14:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1420_34",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:23:00",
+        "departureTime": "14:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:26:30",
+        "departureTime": "14:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1440_35",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:43:00",
+        "departureTime": "14:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:46:30",
+        "departureTime": "14:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1440_36",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "14:43:00",
+        "departureTime": "14:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "14:46:30",
+        "departureTime": "14:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1500_37",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:03:00",
+        "departureTime": "15:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:06:30",
+        "departureTime": "15:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1500_38",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:03:00",
+        "departureTime": "15:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:06:30",
+        "departureTime": "15:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1520_39",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:23:00",
+        "departureTime": "15:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:26:30",
+        "departureTime": "15:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1520_40",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:23:00",
+        "departureTime": "15:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:26:30",
+        "departureTime": "15:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1540_41",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:43:00",
+        "departureTime": "15:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:46:30",
+        "departureTime": "15:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1540_42",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "15:43:00",
+        "departureTime": "15:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "15:46:30",
+        "departureTime": "15:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1600_43",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:03:00",
+        "departureTime": "16:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:06:30",
+        "departureTime": "16:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1600_44",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:03:00",
+        "departureTime": "16:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:06:30",
+        "departureTime": "16:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1620_45",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_45",
+    "trainNumber": "45レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:26:30",
+        "departureTime": "16:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1620_46",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_46",
+    "trainNumber": "46レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:23:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:26:30",
+        "departureTime": "16:26:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1640_47",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_47",
+    "trainNumber": "47レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:46:30",
+        "departureTime": "16:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1640_48",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_48",
+    "trainNumber": "48レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:43:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "16:46:30",
+        "departureTime": "16:46:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_oyama_cable_1700_49",
+    "lineId": "oyama_cable",
+    "trainId": "HD_O_49",
+    "trainNumber": "49レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OYC-01",
+    "destinationStationId": "OYC-03",
+    "customOrigin": "大山ケーブル",
+    "customDestination": "阿夫利神社",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "17:03:00",
+        "departureTime": "17:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "17:06:30",
+        "departureTime": "17:06:30",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_oyama_cable_1700_50",
+    "lineId": "oyama_cable",
+    "trainId": "HD_I_50",
+    "trainNumber": "50レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OYC-03",
+    "destinationStationId": "OYC-01",
+    "customOrigin": "阿夫利神社",
+    "customDestination": "大山ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OYC-03",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-02",
+        "arrivalTime": "17:03:00",
+        "departureTime": "17:03:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "OYC-01",
+        "arrivalTime": "17:06:30",
+        "departureTime": "17:06:30",
+        "isPassing": false
+      }
+    ]
+  }
+]

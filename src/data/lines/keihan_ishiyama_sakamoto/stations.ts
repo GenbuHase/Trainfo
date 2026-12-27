@@ -230,7 +230,7 @@ export const KEIHAN_ISHIYAMA_SAKAMOTO_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -390,7 +390,7 @@ export const KEIHAN_ISHIYAMA_SAKAMOTO_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

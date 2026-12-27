@@ -75,7 +75,7 @@ export const HOKUTETSU_ISHIKAWA_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

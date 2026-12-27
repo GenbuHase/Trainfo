@@ -145,7 +145,7 @@ export const JR_MINE_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['substitution_bus'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -245,7 +245,7 @@ export const JR_MINE_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['substitution_bus'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

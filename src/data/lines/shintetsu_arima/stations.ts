@@ -157,7 +157,7 @@ export const SHINTETSU_ARIMA_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'semi_exp', 'special_rapid', 'express'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -183,7 +183,7 @@ export const SHINTETSU_ARIMA_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'semi_exp', 'special_rapid', 'express'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

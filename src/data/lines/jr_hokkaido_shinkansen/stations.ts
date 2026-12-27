@@ -53,7 +53,7 @@ export const JR_HOKKAIDO_SHINKANSEN_STATIONS: Station[] = [
       "hayabusa",
       "hayate"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -83,7 +83,7 @@ export const JR_HOKKAIDO_SHINKANSEN_STATIONS: Station[] = [
       "hayabusa",
       "hayate"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

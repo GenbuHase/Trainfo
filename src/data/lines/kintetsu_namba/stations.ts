@@ -55,7 +55,7 @@ export const KINTETSU_NAMBA_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'section_semi_exp', 'semi_exp', 'express', 'rapid_exp'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

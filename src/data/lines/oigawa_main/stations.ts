@@ -323,7 +323,7 @@ export const OIGAWA_MAIN_STATIONS: Station[] = [
       "express",
       "substitution_bus"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -352,7 +352,7 @@ export const OIGAWA_MAIN_STATIONS: Station[] = [
       "express",
       "substitution_bus"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -381,7 +381,7 @@ export const OIGAWA_MAIN_STATIONS: Station[] = [
       "express",
       "substitution_bus"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -410,7 +410,7 @@ export const OIGAWA_MAIN_STATIONS: Station[] = [
       "express",
       "substitution_bus"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -439,7 +439,7 @@ export const OIGAWA_MAIN_STATIONS: Station[] = [
       "express",
       "substitution_bus"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -468,7 +468,7 @@ export const OIGAWA_MAIN_STATIONS: Station[] = [
       "express",
       "substitution_bus"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -497,7 +497,7 @@ export const OIGAWA_MAIN_STATIONS: Station[] = [
       "express",
       "substitution_bus"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

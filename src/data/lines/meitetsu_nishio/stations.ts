@@ -72,7 +72,7 @@ export const MEITETSU_NISHIO_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -150,7 +150,7 @@ export const MEITETSU_NISHIO_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -306,7 +306,7 @@ export const MEITETSU_NISHIO_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -332,7 +332,7 @@ export const MEITETSU_NISHIO_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

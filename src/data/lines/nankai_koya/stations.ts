@@ -78,7 +78,7 @@ export const NANKAI_KOYA_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'semi_exp', 'section_exp', 'express', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -130,7 +130,7 @@ export const NANKAI_KOYA_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'semi_exp', 'section_exp', 'express', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -499,7 +499,7 @@ export const NANKAI_KOYA_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'semi_exp', 'section_exp', 'express', 'rapid_exp'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -945,7 +945,7 @@ export const NANKAI_KOYA_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

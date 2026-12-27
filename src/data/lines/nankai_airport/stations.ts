@@ -48,7 +48,7 @@ export const NANKAI_AIRPORT_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'airport_exp', 'limited_exp'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,

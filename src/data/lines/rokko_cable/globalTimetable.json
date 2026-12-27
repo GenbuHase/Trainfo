@@ -1,0 +1,4818 @@
+[
+  {
+    "tripId": "WD_OUT_rokko_cable_0700_1",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:00:00",
+        "departureTime": "07:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:10:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0700_2",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:00:00",
+        "departureTime": "07:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:10:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_0720_3",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0720_4",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_0740_5",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:40:00",
+        "departureTime": "07:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:50:00",
+        "departureTime": "07:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0740_6",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:40:00",
+        "departureTime": "07:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:50:00",
+        "departureTime": "07:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_0800_7",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:10:00",
+        "departureTime": "08:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0800_8",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:10:00",
+        "departureTime": "08:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_0820_9",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0820_10",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_0840_11",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0840_12",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_0900_13",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:10:00",
+        "departureTime": "09:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0900_14",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:10:00",
+        "departureTime": "09:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_0920_15",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0920_16",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_0940_17",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:50:00",
+        "departureTime": "09:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_0940_18",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:50:00",
+        "departureTime": "09:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1000_19",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:10:00",
+        "departureTime": "10:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1000_20",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:10:00",
+        "departureTime": "10:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1020_21",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1020_22",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1040_23",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:50:00",
+        "departureTime": "10:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1040_24",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:50:00",
+        "departureTime": "10:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1100_25",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:10:00",
+        "departureTime": "11:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1100_26",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:10:00",
+        "departureTime": "11:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1120_27",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:30:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1120_28",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:30:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1140_29",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1140_30",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1200_31",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:10:00",
+        "departureTime": "12:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1200_32",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:10:00",
+        "departureTime": "12:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1220_33",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:30:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1220_34",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:30:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1240_35",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:50:00",
+        "departureTime": "12:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1240_36",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:50:00",
+        "departureTime": "12:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1300_37",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:10:00",
+        "departureTime": "13:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1300_38",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:10:00",
+        "departureTime": "13:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1320_39",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1320_40",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1340_41",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:50:00",
+        "departureTime": "13:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1340_42",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:50:00",
+        "departureTime": "13:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1400_43",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:10:00",
+        "departureTime": "14:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1400_44",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:10:00",
+        "departureTime": "14:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1420_45",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_45",
+    "trainNumber": "45レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1420_46",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_46",
+    "trainNumber": "46レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1440_47",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_47",
+    "trainNumber": "47レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:50:00",
+        "departureTime": "14:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1440_48",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_48",
+    "trainNumber": "48レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:50:00",
+        "departureTime": "14:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1500_49",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_49",
+    "trainNumber": "49レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:10:00",
+        "departureTime": "15:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1500_50",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_50",
+    "trainNumber": "50レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:10:00",
+        "departureTime": "15:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1520_51",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_51",
+    "trainNumber": "51レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1520_52",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_52",
+    "trainNumber": "52レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1540_53",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_53",
+    "trainNumber": "53レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1540_54",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_54",
+    "trainNumber": "54レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1600_55",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_55",
+    "trainNumber": "55レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:10:00",
+        "departureTime": "16:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1600_56",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_56",
+    "trainNumber": "56レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:10:00",
+        "departureTime": "16:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1620_57",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_57",
+    "trainNumber": "57レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1620_58",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_58",
+    "trainNumber": "58レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1640_59",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_59",
+    "trainNumber": "59レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:50:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1640_60",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_60",
+    "trainNumber": "60レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:50:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1700_61",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_61",
+    "trainNumber": "61レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:10:00",
+        "departureTime": "17:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1700_62",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_62",
+    "trainNumber": "62レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:10:00",
+        "departureTime": "17:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1720_63",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_63",
+    "trainNumber": "63レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1720_64",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_64",
+    "trainNumber": "64レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1740_65",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_65",
+    "trainNumber": "65レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:40:00",
+        "departureTime": "17:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:50:00",
+        "departureTime": "17:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1740_66",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_66",
+    "trainNumber": "66レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:40:00",
+        "departureTime": "17:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:50:00",
+        "departureTime": "17:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1800_67",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_67",
+    "trainNumber": "67レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1800_68",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_68",
+    "trainNumber": "68レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1820_69",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_69",
+    "trainNumber": "69レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:20:00",
+        "departureTime": "18:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:30:00",
+        "departureTime": "18:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1820_70",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_70",
+    "trainNumber": "70レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:20:00",
+        "departureTime": "18:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:30:00",
+        "departureTime": "18:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1840_71",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_71",
+    "trainNumber": "71レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1840_72",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_72",
+    "trainNumber": "72レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1900_73",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_73",
+    "trainNumber": "73レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:00:00",
+        "departureTime": "19:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:10:00",
+        "departureTime": "19:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1900_74",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_74",
+    "trainNumber": "74レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:00:00",
+        "departureTime": "19:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:10:00",
+        "departureTime": "19:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1920_75",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_75",
+    "trainNumber": "75レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:20:00",
+        "departureTime": "19:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1920_76",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_76",
+    "trainNumber": "76レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:20:00",
+        "departureTime": "19:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_1940_77",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_77",
+    "trainNumber": "77レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:40:00",
+        "departureTime": "19:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:50:00",
+        "departureTime": "19:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_1940_78",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_78",
+    "trainNumber": "78レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:40:00",
+        "departureTime": "19:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:50:00",
+        "departureTime": "19:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_2000_79",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_79",
+    "trainNumber": "79レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:10:00",
+        "departureTime": "20:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_2000_80",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_80",
+    "trainNumber": "80レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:10:00",
+        "departureTime": "20:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_2020_81",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_81",
+    "trainNumber": "81レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:20:00",
+        "departureTime": "20:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:30:00",
+        "departureTime": "20:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_2020_82",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_82",
+    "trainNumber": "82レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:20:00",
+        "departureTime": "20:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:30:00",
+        "departureTime": "20:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_2040_83",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_83",
+    "trainNumber": "83レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:40:00",
+        "departureTime": "20:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:50:00",
+        "departureTime": "20:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_2040_84",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_84",
+    "trainNumber": "84レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:40:00",
+        "departureTime": "20:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:50:00",
+        "departureTime": "20:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_rokko_cable_2100_85",
+    "lineId": "rokko_cable",
+    "trainId": "WD_O_85",
+    "trainNumber": "85レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "21:00:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "21:10:00",
+        "departureTime": "21:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_rokko_cable_2100_86",
+    "lineId": "rokko_cable",
+    "trainId": "WD_I_86",
+    "trainNumber": "86レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "21:00:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "21:10:00",
+        "departureTime": "21:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0700_1",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:00:00",
+        "departureTime": "07:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:10:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0700_2",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:00:00",
+        "departureTime": "07:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:10:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0720_3",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0720_4",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0740_5",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:40:00",
+        "departureTime": "07:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:50:00",
+        "departureTime": "07:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0740_6",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "07:40:00",
+        "departureTime": "07:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "07:50:00",
+        "departureTime": "07:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0800_7",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:10:00",
+        "departureTime": "08:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0800_8",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:10:00",
+        "departureTime": "08:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0820_9",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0820_10",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0840_11",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0840_12",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0900_13",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:10:00",
+        "departureTime": "09:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0900_14",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:10:00",
+        "departureTime": "09:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0920_15",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0920_16",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_0940_17",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:50:00",
+        "departureTime": "09:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_0940_18",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "09:50:00",
+        "departureTime": "09:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1000_19",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:10:00",
+        "departureTime": "10:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1000_20",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:10:00",
+        "departureTime": "10:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1020_21",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1020_22",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1040_23",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:50:00",
+        "departureTime": "10:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1040_24",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "10:50:00",
+        "departureTime": "10:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1100_25",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:10:00",
+        "departureTime": "11:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1100_26",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:10:00",
+        "departureTime": "11:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1120_27",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:30:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1120_28",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:30:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1140_29",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1140_30",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1200_31",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:10:00",
+        "departureTime": "12:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1200_32",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:10:00",
+        "departureTime": "12:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1220_33",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:30:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1220_34",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:30:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1240_35",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:50:00",
+        "departureTime": "12:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1240_36",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "12:50:00",
+        "departureTime": "12:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1300_37",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:10:00",
+        "departureTime": "13:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1300_38",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:10:00",
+        "departureTime": "13:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1320_39",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1320_40",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1340_41",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:50:00",
+        "departureTime": "13:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1340_42",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "13:50:00",
+        "departureTime": "13:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1400_43",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:10:00",
+        "departureTime": "14:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1400_44",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:10:00",
+        "departureTime": "14:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1420_45",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_45",
+    "trainNumber": "45レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1420_46",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_46",
+    "trainNumber": "46レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1440_47",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_47",
+    "trainNumber": "47レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:50:00",
+        "departureTime": "14:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1440_48",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_48",
+    "trainNumber": "48レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "14:50:00",
+        "departureTime": "14:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1500_49",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_49",
+    "trainNumber": "49レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:10:00",
+        "departureTime": "15:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1500_50",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_50",
+    "trainNumber": "50レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:10:00",
+        "departureTime": "15:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1520_51",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_51",
+    "trainNumber": "51レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1520_52",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_52",
+    "trainNumber": "52レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1540_53",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_53",
+    "trainNumber": "53レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1540_54",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_54",
+    "trainNumber": "54レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1600_55",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_55",
+    "trainNumber": "55レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:10:00",
+        "departureTime": "16:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1600_56",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_56",
+    "trainNumber": "56レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:10:00",
+        "departureTime": "16:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1620_57",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_57",
+    "trainNumber": "57レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1620_58",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_58",
+    "trainNumber": "58レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1640_59",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_59",
+    "trainNumber": "59レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:50:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1640_60",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_60",
+    "trainNumber": "60レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "16:50:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1700_61",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_61",
+    "trainNumber": "61レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:10:00",
+        "departureTime": "17:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1700_62",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_62",
+    "trainNumber": "62レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:10:00",
+        "departureTime": "17:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1720_63",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_63",
+    "trainNumber": "63レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1720_64",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_64",
+    "trainNumber": "64レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1740_65",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_65",
+    "trainNumber": "65レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:40:00",
+        "departureTime": "17:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:50:00",
+        "departureTime": "17:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1740_66",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_66",
+    "trainNumber": "66レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "17:40:00",
+        "departureTime": "17:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "17:50:00",
+        "departureTime": "17:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1800_67",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_67",
+    "trainNumber": "67レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1800_68",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_68",
+    "trainNumber": "68レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1820_69",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_69",
+    "trainNumber": "69レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:20:00",
+        "departureTime": "18:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:30:00",
+        "departureTime": "18:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1820_70",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_70",
+    "trainNumber": "70レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:20:00",
+        "departureTime": "18:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:30:00",
+        "departureTime": "18:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1840_71",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_71",
+    "trainNumber": "71レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1840_72",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_72",
+    "trainNumber": "72レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1900_73",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_73",
+    "trainNumber": "73レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:00:00",
+        "departureTime": "19:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:10:00",
+        "departureTime": "19:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1900_74",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_74",
+    "trainNumber": "74レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:00:00",
+        "departureTime": "19:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:10:00",
+        "departureTime": "19:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1920_75",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_75",
+    "trainNumber": "75レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:20:00",
+        "departureTime": "19:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1920_76",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_76",
+    "trainNumber": "76レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:20:00",
+        "departureTime": "19:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_1940_77",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_77",
+    "trainNumber": "77レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:40:00",
+        "departureTime": "19:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:50:00",
+        "departureTime": "19:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_1940_78",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_78",
+    "trainNumber": "78レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "19:40:00",
+        "departureTime": "19:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "19:50:00",
+        "departureTime": "19:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_2000_79",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_79",
+    "trainNumber": "79レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:10:00",
+        "departureTime": "20:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_2000_80",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_80",
+    "trainNumber": "80レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:10:00",
+        "departureTime": "20:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_2020_81",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_81",
+    "trainNumber": "81レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:20:00",
+        "departureTime": "20:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:30:00",
+        "departureTime": "20:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_2020_82",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_82",
+    "trainNumber": "82レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:20:00",
+        "departureTime": "20:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:30:00",
+        "departureTime": "20:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_2040_83",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_83",
+    "trainNumber": "83レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:40:00",
+        "departureTime": "20:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:50:00",
+        "departureTime": "20:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_2040_84",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_84",
+    "trainNumber": "84レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "20:40:00",
+        "departureTime": "20:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "20:50:00",
+        "departureTime": "20:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_rokko_cable_2100_85",
+    "lineId": "rokko_cable",
+    "trainId": "HD_O_85",
+    "trainNumber": "85レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "RKC-01",
+    "destinationStationId": "RKC-02",
+    "customOrigin": "六甲ケーブル下",
+    "customDestination": "六甲山上",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "21:00:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "21:10:00",
+        "departureTime": "21:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_rokko_cable_2100_86",
+    "lineId": "rokko_cable",
+    "trainId": "HD_I_86",
+    "trainNumber": "86レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "RKC-02",
+    "destinationStationId": "RKC-01",
+    "customOrigin": "六甲山上",
+    "customDestination": "六甲ケーブル下",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "RKC-02",
+        "arrivalTime": "21:00:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "RKC-01",
+        "arrivalTime": "21:10:00",
+        "departureTime": "21:10:00",
+        "isPassing": false
+      }
+    ]
+  }
+]

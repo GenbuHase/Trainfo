@@ -511,6 +511,16 @@ export type LineId =
   | 'okaden_higashiyama'
   | 'okaden_seikibashi'
   | 'wakasa_railway'
+  | 'amanohashidate_cable'
+  | 'hieizan_cable'
+  | 'kurama_cable'
+  | 'maya_cable'
+  | 'mitake_cable'
+  | 'oyama_cable'
+  | 'rokko_cable'
+  | 'seikan_tunnel_cable'
+  | 'takao_cable'
+  | 'tsukuba_cable'
   | (string & {});
 
 

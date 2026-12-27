@@ -58,7 +58,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "limited_exp",
       "direct_limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -84,7 +84,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 's_limited_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -115,7 +115,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "limited_exp",
       "direct_limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -141,7 +141,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -172,7 +172,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "limited_exp",
       "direct_limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -198,7 +198,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -361,7 +361,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'limited_exp', 'direct_limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -768,7 +768,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "limited_exp",
       "direct_limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -960,7 +960,7 @@ export const SANYO_MAIN_STATIONS: Station[] = [
       "limited_exp",
       "direct_limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

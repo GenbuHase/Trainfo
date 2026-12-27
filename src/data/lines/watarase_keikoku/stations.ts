@@ -175,7 +175,7 @@ export const WATARASE_KEIKOKU_STATIONS: Station[] = [
     "lat": 36.481388,
     "lng": 139.259141,
     "transfers": [],
-    "address": "",
+    "address": "群馬県桐生市黒保根町下田沢",
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -209,7 +209,7 @@ export const WATARASE_KEIKOKU_STATIONS: Station[] = [
       "local",
       "rapid"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -303,7 +303,7 @@ export const WATARASE_KEIKOKU_STATIONS: Station[] = [
     "lat": 36.537417,
     "lng": 139.356344,
     "transfers": [],
-    "address": "",
+    "address": "群馬県みどり市東町神戸",
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -340,7 +340,7 @@ export const WATARASE_KEIKOKU_STATIONS: Station[] = [
       "local",
       "rapid"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -393,7 +393,7 @@ export const WATARASE_KEIKOKU_STATIONS: Station[] = [
       "local",
       "rapid"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

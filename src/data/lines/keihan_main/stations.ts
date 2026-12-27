@@ -48,7 +48,7 @@ export const KEIHAN_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'section_exp', 'semi_exp', 'express', 'commuter_rapid_exp', 'rapid_exp', 'limited_exp', 'rapid_limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -344,7 +344,7 @@ export const KEIHAN_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'section_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -422,7 +422,7 @@ export const KEIHAN_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'section_exp', 'semi_exp'],
-    "isMajor": true,
+    "isMajor": false,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -448,7 +448,7 @@ export const KEIHAN_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'section_exp', 'semi_exp', 'express', 'commuter_rapid_exp', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -474,7 +474,7 @@ export const KEIHAN_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'section_exp', 'semi_exp', 'express', 'commuter_rapid_exp', 'rapid_exp', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -686,7 +686,7 @@ export const KEIHAN_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'semi_exp', 'express'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

@@ -163,7 +163,7 @@ export const HANKYU_KOBE_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'semi_exp', 'express', 'semi_limited_exp', 'commuter_limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -246,7 +246,7 @@ export const HANKYU_KOBE_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express', 'semi_limited_exp', 'limited_exp', 'commuter_limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -298,7 +298,7 @@ export const HANKYU_KOBE_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express', 'semi_limited_exp', 'limited_exp', 'commuter_limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

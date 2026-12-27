@@ -75,7 +75,7 @@ export const HANSHIN_KOBE_KOSOKU_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'express', 'limited_exp', 'direct_limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

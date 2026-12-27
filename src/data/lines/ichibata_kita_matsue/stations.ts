@@ -78,7 +78,7 @@ export const ICHIBATA_KITA_MATSUE_STATIONS: Station[] = [
       "express",
       "limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -342,7 +342,7 @@ export const ICHIBATA_KITA_MATSUE_STATIONS: Station[] = [
       "express",
       "limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,

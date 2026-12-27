@@ -80,7 +80,7 @@ export const AICHI_LOOP_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -123,12 +123,12 @@ export const AICHI_LOOP_STATIONS: Station[] = [
     "lineId": "aichi_loop",
     "number": 5,
     "name": "大門",
-    "nameKana": 'だいもん',
-    "nameEn": 'Daimon',
+    "nameKana": "だいもん",
+    "nameEn": "Daimon",
     "lat": 34.982469,
     "lng": 137.154817,
     "transfers": [],
-    "address": "",
+    "address": "愛知県岡崎市大門",
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"

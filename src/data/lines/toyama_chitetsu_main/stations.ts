@@ -426,7 +426,7 @@ export const TOYAMA_CHITETSU_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -578,7 +578,7 @@ export const TOYAMA_CHITETSU_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -680,7 +680,7 @@ export const TOYAMA_CHITETSU_MAIN_STATIONS: Station[] = [
       "outbound": "下りホーム"
     },
     "stoppingTypes": ['local', 'limited_exp'],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -709,7 +709,7 @@ export const TOYAMA_CHITETSU_MAIN_STATIONS: Station[] = [
       "express",
       "limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -765,7 +765,7 @@ export const TOYAMA_CHITETSU_MAIN_STATIONS: Station[] = [
       "express",
       "limited_exp"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "facilities": {
       "elevator": true,
       "restroom": true,
