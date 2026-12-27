@@ -8,6 +8,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -24,7 +25,9 @@
         "departureTime": "00:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0008_176419",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0011_179766",
@@ -36,6 +39,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -51,7 +55,9 @@
         "departureTime": "00:13:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2340_179766",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0028_179949",
@@ -114,6 +120,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -130,7 +137,9 @@
         "departureTime": "05:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0544_176421",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0547_179767",
@@ -142,6 +151,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -157,7 +167,9 @@
         "departureTime": "05:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0532_179767",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0559_176423",
@@ -168,6 +180,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -184,7 +197,9 @@
         "departureTime": "06:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0601_176423",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0601_179645",
@@ -196,6 +211,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -211,7 +227,9 @@
         "departureTime": "06:03:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0528_179645",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0613_176425",
@@ -222,6 +240,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -238,7 +257,9 @@
         "departureTime": "06:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0615_176425",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0615_179646",
@@ -250,6 +271,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -265,7 +287,9 @@
         "departureTime": "06:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0542_179646",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0623_176393",
@@ -276,6 +300,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -292,7 +317,9 @@
         "departureTime": "06:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0625_176393",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0625_179768",
@@ -304,6 +331,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -319,7 +347,9 @@
         "departureTime": "06:27:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0610_179768",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0630_176427",
@@ -330,6 +360,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -346,7 +377,9 @@
         "departureTime": "06:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0632_176427",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0635_179648",
@@ -358,6 +391,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -373,7 +407,9 @@
         "departureTime": "06:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0556_179648",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0641_176428",
@@ -384,6 +420,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -400,7 +437,9 @@
         "departureTime": "06:43:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0643_176428",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0644_179650",
@@ -412,6 +451,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -427,7 +467,9 @@
         "departureTime": "06:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0610_179650",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0651_176394",
@@ -438,6 +480,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -454,7 +497,9 @@
         "departureTime": "06:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0653_176394",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0653_179769",
@@ -466,6 +511,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -481,7 +527,9 @@
         "departureTime": "06:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0637_179769",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0659_176431",
@@ -492,6 +540,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -508,7 +557,9 @@
         "departureTime": "07:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0701_176431",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0700_179653",
@@ -520,6 +571,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -535,7 +587,9 @@
         "departureTime": "07:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0626_179653",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0708_179770",
@@ -547,6 +601,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -562,7 +617,9 @@
         "departureTime": "07:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0652_179770",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0708_176432",
@@ -573,6 +630,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -589,7 +647,9 @@
         "departureTime": "07:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0710_176432",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0717_179654",
@@ -601,6 +661,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -616,7 +677,9 @@
         "departureTime": "07:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0639_179654",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0717_176395",
@@ -627,6 +690,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -643,7 +707,9 @@
         "departureTime": "07:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0719_176395",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0726_176434",
@@ -654,6 +720,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -670,7 +737,9 @@
         "departureTime": "07:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0728_176434",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0727_179771",
@@ -682,6 +751,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -697,7 +767,9 @@
         "departureTime": "07:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0712_179771",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0734_176396",
@@ -708,6 +780,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -724,7 +797,9 @@
         "departureTime": "07:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0736_176396",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0737_179657",
@@ -736,6 +811,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -751,7 +827,9 @@
         "departureTime": "07:39:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0658_179657",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0743_176437",
@@ -762,6 +840,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -778,7 +857,9 @@
         "departureTime": "07:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0745_176437",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0746_179659",
@@ -790,6 +871,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -805,7 +887,9 @@
         "departureTime": "07:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0713_179659",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0751_176398",
@@ -816,6 +900,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -832,7 +917,9 @@
         "departureTime": "07:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0753_176398",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0753_179772",
@@ -844,6 +931,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -859,7 +947,9 @@
         "departureTime": "07:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0738_179772",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0759_176439",
@@ -870,6 +960,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -886,7 +977,9 @@
         "departureTime": "08:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0801_176439",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0801_179661",
@@ -898,6 +991,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -913,7 +1007,9 @@
         "departureTime": "08:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0729_179661",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0808_176399",
@@ -924,6 +1020,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -940,7 +1037,9 @@
         "departureTime": "08:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0810_176399",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0810_179774",
@@ -952,6 +1051,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -967,7 +1067,9 @@
         "departureTime": "08:12:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0755_179774",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0816_176441",
@@ -978,6 +1080,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -994,7 +1097,9 @@
         "departureTime": "08:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0818_176441",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0819_179663",
@@ -1006,6 +1111,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1021,7 +1127,9 @@
         "departureTime": "08:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0744_179663",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0825_176401",
@@ -1032,6 +1140,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -1048,7 +1157,9 @@
         "departureTime": "08:27:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0827_176401",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0827_179776",
@@ -1060,6 +1171,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1075,7 +1187,9 @@
         "departureTime": "08:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0812_179776",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0833_176443",
@@ -1086,6 +1200,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1102,7 +1217,9 @@
         "departureTime": "08:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0835_176443",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0836_179664",
@@ -1114,6 +1231,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1129,7 +1247,9 @@
         "departureTime": "08:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0755_179664",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0842_176445",
@@ -1140,6 +1260,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1156,7 +1277,9 @@
         "departureTime": "08:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0844_176445",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0845_179777",
@@ -1168,6 +1291,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1183,7 +1307,9 @@
         "departureTime": "08:47:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_0830_179777",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0852_176403",
@@ -1194,6 +1320,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -1210,7 +1337,9 @@
         "departureTime": "08:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0854_176403",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0855_179667",
@@ -1222,6 +1351,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1237,7 +1367,9 @@
         "departureTime": "08:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0814_179667",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0902_176447",
@@ -1248,6 +1380,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1264,7 +1397,9 @@
         "departureTime": "09:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0904_176447",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0905_179669",
@@ -1276,6 +1411,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1291,7 +1427,9 @@
         "departureTime": "09:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0829_179669",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0914_176449",
@@ -1302,6 +1440,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1318,7 +1457,9 @@
         "departureTime": "09:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0916_176449",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0919_179671",
@@ -1330,6 +1471,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1345,7 +1487,9 @@
         "departureTime": "09:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0845_179671",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0928_176450",
@@ -1356,6 +1500,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1372,7 +1517,9 @@
         "departureTime": "09:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0930_176450",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0934_179673",
@@ -1384,6 +1531,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1399,7 +1547,9 @@
         "departureTime": "09:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0900_179673",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0943_176453",
@@ -1410,6 +1560,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1426,7 +1577,9 @@
         "departureTime": "09:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_0945_176453",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_0949_179675",
@@ -1438,6 +1591,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1453,7 +1607,9 @@
         "departureTime": "09:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0915_179675",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_0958_176454",
@@ -1464,6 +1620,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1480,7 +1637,9 @@
         "departureTime": "10:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1000_176454",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1004_179677",
@@ -1492,6 +1651,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1507,7 +1667,9 @@
         "departureTime": "10:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0930_179677",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1013_176457",
@@ -1518,6 +1680,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1534,7 +1697,9 @@
         "departureTime": "10:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1015_176457",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1018_179679",
@@ -1546,6 +1711,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1561,7 +1727,9 @@
         "departureTime": "10:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0944_179679",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1028_176458",
@@ -1572,6 +1740,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1588,7 +1757,9 @@
         "departureTime": "10:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1030_176458",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1033_179681",
@@ -1600,6 +1771,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1615,7 +1787,9 @@
         "departureTime": "10:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_0958_179681",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1043_176460",
@@ -1626,6 +1800,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1642,7 +1817,9 @@
         "departureTime": "10:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1045_176460",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1046_179682",
@@ -1654,6 +1831,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1669,7 +1847,9 @@
         "departureTime": "10:47:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1011_179682",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1058_176462",
@@ -1680,6 +1860,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1696,7 +1877,9 @@
         "departureTime": "11:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1100_176462",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1100_179685",
@@ -1708,6 +1891,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1723,7 +1907,9 @@
         "departureTime": "11:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1026_179685",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1113_176463",
@@ -1734,6 +1920,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1750,7 +1937,9 @@
         "departureTime": "11:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1115_176463",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1114_179687",
@@ -1762,6 +1951,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1777,7 +1967,9 @@
         "departureTime": "11:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1041_179687",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1128_176464",
@@ -1788,6 +1980,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1804,7 +1997,9 @@
         "departureTime": "11:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1130_176464",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1129_179688",
@@ -1816,6 +2011,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1831,7 +2027,9 @@
         "departureTime": "11:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1056_179688",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1143_176465",
@@ -1842,6 +2040,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1858,7 +2057,9 @@
         "departureTime": "11:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1145_176465",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1144_179689",
@@ -1870,6 +2071,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1885,7 +2087,9 @@
         "departureTime": "11:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1111_179689",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1158_176467",
@@ -1896,6 +2100,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1912,7 +2117,9 @@
         "departureTime": "12:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1200_176467",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1159_179690",
@@ -1924,6 +2131,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1939,7 +2147,9 @@
         "departureTime": "12:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1126_179690",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1213_176468",
@@ -1950,6 +2160,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -1966,7 +2177,9 @@
         "departureTime": "12:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1215_176468",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1214_179691",
@@ -1978,6 +2191,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -1993,7 +2207,9 @@
         "departureTime": "12:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1141_179691",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1228_176469",
@@ -2004,6 +2220,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2020,7 +2237,9 @@
         "departureTime": "12:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1230_176469",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1229_179692",
@@ -2032,6 +2251,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2047,7 +2267,9 @@
         "departureTime": "12:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1156_179692",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1243_176470",
@@ -2058,6 +2280,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2074,7 +2297,9 @@
         "departureTime": "12:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1245_176470",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1244_179693",
@@ -2086,6 +2311,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2101,7 +2327,9 @@
         "departureTime": "12:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1211_179693",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1258_176471",
@@ -2112,6 +2340,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2128,7 +2357,9 @@
         "departureTime": "13:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1300_176471",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1259_179694",
@@ -2140,6 +2371,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2155,7 +2387,9 @@
         "departureTime": "13:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1226_179694",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1313_176472",
@@ -2166,6 +2400,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2182,7 +2417,9 @@
         "departureTime": "13:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1315_176472",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1314_179696",
@@ -2194,6 +2431,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2209,7 +2447,9 @@
         "departureTime": "13:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1241_179696",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1328_176473",
@@ -2220,6 +2460,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2236,7 +2477,9 @@
         "departureTime": "13:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1330_176473",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1329_179697",
@@ -2248,6 +2491,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2263,7 +2507,9 @@
         "departureTime": "13:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1256_179697",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1343_176474",
@@ -2274,6 +2520,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2290,7 +2537,9 @@
         "departureTime": "13:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1345_176474",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1344_179698",
@@ -2302,6 +2551,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2317,7 +2567,9 @@
         "departureTime": "13:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1311_179698",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1358_176475",
@@ -2328,6 +2580,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2344,7 +2597,9 @@
         "departureTime": "14:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1400_176475",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1359_179699",
@@ -2356,6 +2611,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2371,7 +2627,9 @@
         "departureTime": "14:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1326_179699",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1413_176476",
@@ -2382,6 +2640,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2398,7 +2657,9 @@
         "departureTime": "14:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1415_176476",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1414_179700",
@@ -2410,6 +2671,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2425,7 +2687,9 @@
         "departureTime": "14:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1341_179700",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1428_176477",
@@ -2436,6 +2700,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2452,7 +2717,9 @@
         "departureTime": "14:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1430_176477",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1429_179701",
@@ -2464,6 +2731,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2479,7 +2747,9 @@
         "departureTime": "14:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1356_179701",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1443_176478",
@@ -2490,6 +2760,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2506,7 +2777,9 @@
         "departureTime": "14:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1445_176478",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1444_179702",
@@ -2518,6 +2791,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2533,7 +2807,9 @@
         "departureTime": "14:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1411_179702",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1458_176479",
@@ -2544,6 +2820,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2560,7 +2837,9 @@
         "departureTime": "15:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1500_176479",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1459_179703",
@@ -2572,6 +2851,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2587,7 +2867,9 @@
         "departureTime": "15:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1426_179703",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1513_176480",
@@ -2598,6 +2880,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2614,7 +2897,9 @@
         "departureTime": "15:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1515_176480",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1514_179704",
@@ -2626,6 +2911,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2641,7 +2927,9 @@
         "departureTime": "15:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1441_179704",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1528_176481",
@@ -2652,6 +2940,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2668,7 +2957,9 @@
         "departureTime": "15:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1530_176481",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1529_179705",
@@ -2680,6 +2971,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2695,7 +2987,9 @@
         "departureTime": "15:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1456_179705",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1543_176482",
@@ -2706,6 +3000,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2722,7 +3017,9 @@
         "departureTime": "15:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1545_176482",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1544_179706",
@@ -2734,6 +3031,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2749,7 +3047,9 @@
         "departureTime": "15:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1511_179706",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1558_176484",
@@ -2760,6 +3060,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2776,7 +3077,9 @@
         "departureTime": "16:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1600_176484",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1559_179707",
@@ -2788,6 +3091,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2803,7 +3107,9 @@
         "departureTime": "16:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1526_179707",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1613_176486",
@@ -2814,6 +3120,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2830,7 +3137,9 @@
         "departureTime": "16:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1615_176486",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1614_179708",
@@ -2842,6 +3151,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2857,7 +3167,9 @@
         "departureTime": "16:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1541_179708",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1628_176488",
@@ -2868,6 +3180,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2884,7 +3197,9 @@
         "departureTime": "16:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1630_176488",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1629_179709",
@@ -2896,6 +3211,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2911,7 +3227,9 @@
         "departureTime": "16:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1556_179709",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1643_176490",
@@ -2922,6 +3240,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2938,7 +3257,9 @@
         "departureTime": "16:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1645_176490",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1644_179711",
@@ -2950,6 +3271,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -2965,7 +3287,9 @@
         "departureTime": "16:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1611_179711",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1658_176492",
@@ -2976,6 +3300,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -2992,7 +3317,9 @@
         "departureTime": "17:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1700_176492",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1659_179713",
@@ -3004,6 +3331,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3019,7 +3347,9 @@
         "departureTime": "17:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1627_179713",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1709_176493",
@@ -3030,6 +3360,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3046,7 +3377,9 @@
         "departureTime": "17:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1711_176493",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1714_179715",
@@ -3058,6 +3391,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3073,7 +3407,9 @@
         "departureTime": "17:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1642_179715",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1719_176406",
@@ -3084,6 +3420,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -3100,7 +3437,9 @@
         "departureTime": "17:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1721_176406",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1724_179781",
@@ -3112,6 +3451,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3127,7 +3467,9 @@
         "departureTime": "17:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_1709_179781",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1729_176496",
@@ -3138,6 +3480,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3154,7 +3497,9 @@
         "departureTime": "17:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1731_176496",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1734_179717",
@@ -3166,6 +3511,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3181,7 +3527,9 @@
         "departureTime": "17:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1657_179717",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1739_176497",
@@ -3192,6 +3540,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3208,7 +3557,9 @@
         "departureTime": "17:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1741_176497",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1744_179719",
@@ -3220,6 +3571,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3235,7 +3587,9 @@
         "departureTime": "17:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1712_179719",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1749_176407",
@@ -3246,6 +3600,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -3262,7 +3617,9 @@
         "departureTime": "17:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1751_176407",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1754_179782",
@@ -3274,6 +3631,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3289,7 +3647,9 @@
         "departureTime": "17:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_1739_179782",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1759_176500",
@@ -3300,6 +3660,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3316,7 +3677,9 @@
         "departureTime": "18:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1801_176500",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1804_179721",
@@ -3328,6 +3691,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3343,7 +3707,9 @@
         "departureTime": "18:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1727_179721",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1809_176501",
@@ -3354,6 +3720,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3370,7 +3737,9 @@
         "departureTime": "18:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1811_176501",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1814_179723",
@@ -3382,6 +3751,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3397,7 +3767,9 @@
         "departureTime": "18:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1742_179723",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1819_176408",
@@ -3408,6 +3780,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -3424,7 +3797,9 @@
         "departureTime": "18:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1821_176408",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1824_179783",
@@ -3436,6 +3811,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3451,7 +3827,9 @@
         "departureTime": "18:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_1809_179783",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1829_176504",
@@ -3462,6 +3840,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3478,7 +3857,9 @@
         "departureTime": "18:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1831_176504",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1834_179725",
@@ -3490,6 +3871,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3505,7 +3887,9 @@
         "departureTime": "18:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1757_179725",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1839_176505",
@@ -3516,6 +3900,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3532,7 +3917,9 @@
         "departureTime": "18:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1841_176505",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1844_179727",
@@ -3544,6 +3931,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3559,7 +3947,9 @@
         "departureTime": "18:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1812_179727",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1849_176409",
@@ -3570,6 +3960,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -3586,7 +3977,9 @@
         "departureTime": "18:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1851_176409",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1854_179784",
@@ -3598,6 +3991,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3613,7 +4007,9 @@
         "departureTime": "18:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_1839_179784",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1859_176508",
@@ -3624,6 +4020,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3640,7 +4037,9 @@
         "departureTime": "19:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1901_176508",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1904_179729",
@@ -3652,6 +4051,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3667,7 +4067,9 @@
         "departureTime": "19:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1827_179729",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1909_176509",
@@ -3678,6 +4080,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3694,7 +4097,9 @@
         "departureTime": "19:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1911_176509",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1914_179731",
@@ -3706,6 +4111,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3721,7 +4127,9 @@
         "departureTime": "19:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1842_179731",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1919_176410",
@@ -3732,6 +4140,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -3748,7 +4157,9 @@
         "departureTime": "19:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1921_176410",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1924_179785",
@@ -3760,6 +4171,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3775,7 +4187,9 @@
         "departureTime": "19:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_1909_179785",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1929_176512",
@@ -3786,6 +4200,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3802,7 +4217,9 @@
         "departureTime": "19:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1931_176512",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1934_179733",
@@ -3814,6 +4231,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3829,7 +4247,9 @@
         "departureTime": "19:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1857_179733",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1939_176513",
@@ -3840,6 +4260,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3856,7 +4277,9 @@
         "departureTime": "19:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1941_176513",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1944_179735",
@@ -3868,6 +4291,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3883,7 +4307,9 @@
         "departureTime": "19:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1912_179735",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1949_176411",
@@ -3894,6 +4320,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -3910,7 +4337,9 @@
         "departureTime": "19:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_1951_176411",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_1954_179786",
@@ -3922,6 +4351,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3937,7 +4367,9 @@
         "departureTime": "19:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_1939_179786",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_1959_176516",
@@ -3948,6 +4380,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -3964,7 +4397,9 @@
         "departureTime": "20:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2001_176516",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2004_179737",
@@ -3976,6 +4411,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -3991,7 +4427,9 @@
         "departureTime": "20:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1927_179737",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2009_176517",
@@ -4002,6 +4440,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4018,7 +4457,9 @@
         "departureTime": "20:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2011_176517",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2014_179739",
@@ -4030,6 +4471,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4045,7 +4487,9 @@
         "departureTime": "20:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1942_179739",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2019_176412",
@@ -4056,6 +4500,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -4072,7 +4517,9 @@
         "departureTime": "20:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2021_176412",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2024_179787",
@@ -4084,6 +4531,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4099,7 +4547,9 @@
         "departureTime": "20:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_2009_179787",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2029_176520",
@@ -4110,6 +4560,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4126,7 +4577,9 @@
         "departureTime": "20:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2031_176520",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2034_179741",
@@ -4138,6 +4591,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4153,7 +4607,9 @@
         "departureTime": "20:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_1957_179741",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2039_176521",
@@ -4164,6 +4620,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4180,7 +4637,9 @@
         "departureTime": "20:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2041_176521",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2044_179743",
@@ -4192,6 +4651,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4207,7 +4667,9 @@
         "departureTime": "20:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2012_179743",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2049_176413",
@@ -4218,6 +4680,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -4234,7 +4697,9 @@
         "departureTime": "20:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2051_176413",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2054_179788",
@@ -4246,6 +4711,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4261,7 +4727,9 @@
         "departureTime": "20:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-08_2039_179788",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2059_176524",
@@ -4272,6 +4740,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4288,7 +4757,9 @@
         "departureTime": "21:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2101_176524",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2104_179745",
@@ -4300,6 +4771,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4315,7 +4787,9 @@
         "departureTime": "21:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2027_179745",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2113_176526",
@@ -4326,6 +4800,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4342,7 +4817,9 @@
         "departureTime": "21:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2115_176526",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2114_179747",
@@ -4354,6 +4831,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4369,7 +4847,9 @@
         "departureTime": "21:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2042_179747",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2128_176528",
@@ -4380,6 +4860,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4396,7 +4877,9 @@
         "departureTime": "21:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2130_176528",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2129_179749",
@@ -4408,6 +4891,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4423,7 +4907,9 @@
         "departureTime": "21:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2057_179749",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2143_176530",
@@ -4434,6 +4920,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4450,7 +4937,9 @@
         "departureTime": "21:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2145_176530",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2144_179751",
@@ -4462,6 +4951,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4477,7 +4967,9 @@
         "departureTime": "21:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2112_179751",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2158_176531",
@@ -4488,6 +4980,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4504,7 +4997,9 @@
         "departureTime": "22:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2200_176531",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2159_179753",
@@ -4516,6 +5011,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4531,7 +5027,9 @@
         "departureTime": "22:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2127_179753",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2213_176533",
@@ -4542,6 +5040,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4558,7 +5057,9 @@
         "departureTime": "22:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2215_176533",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2214_179755",
@@ -4570,6 +5071,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4585,7 +5087,9 @@
         "departureTime": "22:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2142_179755",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2228_176534",
@@ -4596,6 +5100,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4612,7 +5117,9 @@
         "departureTime": "22:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2230_176534",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2229_179757",
@@ -4624,6 +5131,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4639,7 +5147,9 @@
         "departureTime": "22:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2157_179757",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2243_176535",
@@ -4650,6 +5160,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4666,7 +5177,9 @@
         "departureTime": "22:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2245_176535",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2244_179758",
@@ -4678,6 +5191,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4693,7 +5207,9 @@
         "departureTime": "22:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2212_179758",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2302_176537",
@@ -4704,6 +5220,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4720,7 +5237,9 @@
         "departureTime": "23:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2304_176537",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2303_179760",
@@ -4732,6 +5251,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4747,7 +5267,9 @@
         "departureTime": "23:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2227_179760",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2317_176539",
@@ -4758,6 +5280,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4774,7 +5297,9 @@
         "departureTime": "23:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2319_176539",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2318_179761",
@@ -4786,6 +5311,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4801,7 +5327,9 @@
         "departureTime": "23:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2242_179761",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2334_176418",
@@ -4812,6 +5340,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": false,
@@ -4828,7 +5357,9 @@
         "departureTime": "23:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2336_176418",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2335_179763",
@@ -4840,6 +5371,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4855,7 +5387,9 @@
         "departureTime": "23:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2304_179763",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_OUT_NGK-01_2353_176541",
@@ -4866,6 +5400,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": false,
@@ -4882,7 +5417,9 @@
         "departureTime": "23:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KM-01_2355_176541",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "WD_INB_NGK-02_2355_179764",
@@ -4894,6 +5431,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": false,
     "stops": [
@@ -4909,7 +5447,9 @@
         "departureTime": "23:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KM-14_2324_179764",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0006_176419",
@@ -4920,6 +5460,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -4936,7 +5477,9 @@
         "departureTime": "00:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0008_176419",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0011_179765",
@@ -4948,6 +5491,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -4963,7 +5507,9 @@
         "departureTime": "00:13:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2335_179765",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0028_179949",
@@ -5026,6 +5572,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5042,7 +5589,9 @@
         "departureTime": "05:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0544_176420",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0547_179767",
@@ -5054,6 +5603,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5069,7 +5619,9 @@
         "departureTime": "05:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_0532_179767",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0559_176422",
@@ -5080,6 +5632,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5096,7 +5649,9 @@
         "departureTime": "06:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0601_176422",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0601_179645",
@@ -5108,6 +5663,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5123,7 +5679,9 @@
         "departureTime": "06:03:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0528_179645",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0613_176424",
@@ -5134,6 +5692,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5150,7 +5709,9 @@
         "departureTime": "06:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0615_176424",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0616_179647",
@@ -5162,6 +5723,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5177,7 +5739,9 @@
         "departureTime": "06:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0544_179647",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0628_176426",
@@ -5188,6 +5752,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5204,7 +5769,9 @@
         "departureTime": "06:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0630_176426",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0632_179649",
@@ -5216,6 +5783,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5231,7 +5799,9 @@
         "departureTime": "06:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0600_179649",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0643_176429",
@@ -5242,6 +5812,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5258,7 +5829,9 @@
         "departureTime": "06:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0645_176429",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0644_179651",
@@ -5270,6 +5843,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5285,7 +5859,9 @@
         "departureTime": "06:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0611_179651",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0658_176430",
@@ -5296,6 +5872,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5312,7 +5889,9 @@
         "departureTime": "07:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0700_176430",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0659_179652",
@@ -5324,6 +5903,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5339,7 +5919,9 @@
         "departureTime": "07:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0626_179652",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0713_176433",
@@ -5350,6 +5932,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5366,7 +5949,9 @@
         "departureTime": "07:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0715_176433",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0714_179655",
@@ -5378,6 +5963,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5393,7 +5979,9 @@
         "departureTime": "07:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0642_179655",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0728_176435",
@@ -5404,6 +5992,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5420,7 +6009,9 @@
         "departureTime": "07:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0730_176435",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0729_179656",
@@ -5432,6 +6023,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5447,7 +6039,9 @@
         "departureTime": "07:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0657_179656",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0739_176436",
@@ -5458,6 +6052,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5474,7 +6069,9 @@
         "departureTime": "07:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0741_176436",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0744_179658",
@@ -5486,6 +6083,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5501,7 +6099,9 @@
         "departureTime": "07:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0712_179658",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0749_176397",
@@ -5512,6 +6112,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -5528,7 +6129,9 @@
         "departureTime": "07:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0751_176397",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0754_179773",
@@ -5540,6 +6143,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5555,7 +6159,9 @@
         "departureTime": "07:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_0739_179773",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0759_176438",
@@ -5566,6 +6172,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5582,7 +6189,9 @@
         "departureTime": "08:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0801_176438",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0804_179660",
@@ -5594,6 +6203,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5609,7 +6219,9 @@
         "departureTime": "08:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0727_179660",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0809_176440",
@@ -5620,6 +6232,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5636,7 +6249,9 @@
         "departureTime": "08:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0811_176440",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0814_179662",
@@ -5648,6 +6263,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5663,7 +6279,9 @@
         "departureTime": "08:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0742_179662",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0819_176400",
@@ -5674,6 +6292,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -5690,7 +6309,9 @@
         "departureTime": "08:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0821_176400",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0824_179775",
@@ -5702,6 +6323,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5717,7 +6339,9 @@
         "departureTime": "08:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_0809_179775",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0829_176442",
@@ -5728,6 +6352,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5744,7 +6369,9 @@
         "departureTime": "08:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0831_176442",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0834_179665",
@@ -5756,6 +6383,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5771,7 +6399,9 @@
         "departureTime": "08:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0756_179665",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0839_176444",
@@ -5782,6 +6412,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5798,7 +6429,9 @@
         "departureTime": "08:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0841_176444",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0844_179666",
@@ -5810,6 +6443,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5825,7 +6459,9 @@
         "departureTime": "08:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0812_179666",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0849_176402",
@@ -5836,6 +6472,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -5852,7 +6489,9 @@
         "departureTime": "08:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0851_176402",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0854_179778",
@@ -5864,6 +6503,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5879,7 +6519,9 @@
         "departureTime": "08:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_0839_179778",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0859_176446",
@@ -5890,6 +6532,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5906,7 +6549,9 @@
         "departureTime": "09:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0901_176446",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0904_179668",
@@ -5918,6 +6563,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5933,7 +6579,9 @@
         "departureTime": "09:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0826_179668",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0909_176448",
@@ -5944,6 +6592,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -5960,7 +6609,9 @@
         "departureTime": "09:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0911_176448",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0914_179670",
@@ -5972,6 +6623,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -5987,7 +6639,9 @@
         "departureTime": "09:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0841_179670",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0919_176404",
@@ -5998,6 +6652,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -6014,7 +6669,9 @@
         "departureTime": "09:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0921_176404",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0924_179779",
@@ -6026,6 +6683,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6041,7 +6699,9 @@
         "departureTime": "09:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_0909_179779",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0929_176451",
@@ -6052,6 +6712,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6068,7 +6729,9 @@
         "departureTime": "09:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0931_176451",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0934_179672",
@@ -6080,6 +6743,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6095,7 +6759,9 @@
         "departureTime": "09:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0856_179672",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0939_176452",
@@ -6106,6 +6772,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6122,7 +6789,9 @@
         "departureTime": "09:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0941_176452",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0944_179674",
@@ -6134,6 +6803,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6149,7 +6819,9 @@
         "departureTime": "09:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0911_179674",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0949_176405",
@@ -6160,6 +6832,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -6176,7 +6849,9 @@
         "departureTime": "09:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_0951_176405",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_0954_179780",
@@ -6188,6 +6863,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6203,7 +6879,9 @@
         "departureTime": "09:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_0939_179780",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_0959_176455",
@@ -6214,6 +6892,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6230,7 +6909,9 @@
         "departureTime": "10:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1001_176455",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1004_179676",
@@ -6242,6 +6923,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6257,7 +6939,9 @@
         "departureTime": "10:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0926_179676",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1013_176456",
@@ -6268,6 +6952,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6284,7 +6969,9 @@
         "departureTime": "10:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1015_176456",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1014_179678",
@@ -6296,6 +6983,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6311,7 +6999,9 @@
         "departureTime": "10:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0941_179678",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1028_176459",
@@ -6322,6 +7012,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6338,7 +7029,9 @@
         "departureTime": "10:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1030_176459",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1029_179680",
@@ -6350,6 +7043,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6365,7 +7059,9 @@
         "departureTime": "10:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_0956_179680",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1043_176460",
@@ -6376,6 +7072,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6392,7 +7089,9 @@
         "departureTime": "10:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1045_176460",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1044_179683",
@@ -6404,6 +7103,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6419,7 +7119,9 @@
         "departureTime": "10:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1011_179683",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1058_176461",
@@ -6430,6 +7132,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6446,7 +7149,9 @@
         "departureTime": "11:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1100_176461",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1059_179684",
@@ -6458,6 +7163,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6473,7 +7179,9 @@
         "departureTime": "11:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1026_179684",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1113_176463",
@@ -6484,6 +7192,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6500,7 +7209,9 @@
         "departureTime": "11:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1115_176463",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1114_179686",
@@ -6512,6 +7223,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6527,7 +7239,9 @@
         "departureTime": "11:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1041_179686",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1128_176464",
@@ -6538,6 +7252,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6554,7 +7269,9 @@
         "departureTime": "11:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1130_176464",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1129_179688",
@@ -6566,6 +7283,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6581,7 +7299,9 @@
         "departureTime": "11:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1056_179688",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1143_176466",
@@ -6592,6 +7312,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6608,7 +7329,9 @@
         "departureTime": "11:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1145_176466",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1144_179689",
@@ -6620,6 +7343,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6635,7 +7359,9 @@
         "departureTime": "11:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1111_179689",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1158_176467",
@@ -6646,6 +7372,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6662,7 +7389,9 @@
         "departureTime": "12:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1200_176467",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1159_179690",
@@ -6674,6 +7403,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6689,7 +7419,9 @@
         "departureTime": "12:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1126_179690",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1213_176468",
@@ -6700,6 +7432,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6716,7 +7449,9 @@
         "departureTime": "12:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1215_176468",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1214_179691",
@@ -6728,6 +7463,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6743,7 +7479,9 @@
         "departureTime": "12:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1141_179691",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1228_176469",
@@ -6754,6 +7492,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6770,7 +7509,9 @@
         "departureTime": "12:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1230_176469",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1229_179692",
@@ -6782,6 +7523,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6797,7 +7539,9 @@
         "departureTime": "12:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1156_179692",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1243_176470",
@@ -6808,6 +7552,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6824,7 +7569,9 @@
         "departureTime": "12:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1245_176470",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1244_179693",
@@ -6836,6 +7583,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6851,7 +7599,9 @@
         "departureTime": "12:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1211_179693",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1258_176471",
@@ -6862,6 +7612,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6878,7 +7629,9 @@
         "departureTime": "13:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1300_176471",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1259_179694",
@@ -6890,6 +7643,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6905,7 +7659,9 @@
         "departureTime": "13:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1226_179694",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1313_176472",
@@ -6916,6 +7672,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6932,7 +7689,9 @@
         "departureTime": "13:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1315_176472",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1314_179695",
@@ -6944,6 +7703,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -6959,7 +7719,9 @@
         "departureTime": "13:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1241_179695",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1328_176473",
@@ -6970,6 +7732,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -6986,7 +7749,9 @@
         "departureTime": "13:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1330_176473",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1329_179697",
@@ -6998,6 +7763,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7013,7 +7779,9 @@
         "departureTime": "13:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1256_179697",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1343_176474",
@@ -7024,6 +7792,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7040,7 +7809,9 @@
         "departureTime": "13:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1345_176474",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1344_179698",
@@ -7052,6 +7823,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7067,7 +7839,9 @@
         "departureTime": "13:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1311_179698",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1358_176475",
@@ -7078,6 +7852,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7094,7 +7869,9 @@
         "departureTime": "14:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1400_176475",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1359_179699",
@@ -7106,6 +7883,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7121,7 +7899,9 @@
         "departureTime": "14:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1326_179699",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1413_176476",
@@ -7132,6 +7912,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7148,7 +7929,9 @@
         "departureTime": "14:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1415_176476",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1414_179700",
@@ -7160,6 +7943,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7175,7 +7959,9 @@
         "departureTime": "14:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1341_179700",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1428_176477",
@@ -7186,6 +7972,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7202,7 +7989,9 @@
         "departureTime": "14:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1430_176477",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1429_179701",
@@ -7214,6 +8003,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7229,7 +8019,9 @@
         "departureTime": "14:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1356_179701",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1443_176478",
@@ -7240,6 +8032,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7256,7 +8049,9 @@
         "departureTime": "14:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1445_176478",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1444_179702",
@@ -7268,6 +8063,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7283,7 +8079,9 @@
         "departureTime": "14:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1411_179702",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1458_176479",
@@ -7294,6 +8092,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7310,7 +8109,9 @@
         "departureTime": "15:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1500_176479",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1459_179703",
@@ -7322,6 +8123,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7337,7 +8139,9 @@
         "departureTime": "15:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1426_179703",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1513_176480",
@@ -7348,6 +8152,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7364,7 +8169,9 @@
         "departureTime": "15:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1515_176480",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1514_179704",
@@ -7376,6 +8183,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7391,7 +8199,9 @@
         "departureTime": "15:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1441_179704",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1528_176481",
@@ -7402,6 +8212,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7418,7 +8229,9 @@
         "departureTime": "15:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1530_176481",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1529_179705",
@@ -7430,6 +8243,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7445,7 +8259,9 @@
         "departureTime": "15:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1456_179705",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1543_176482",
@@ -7456,6 +8272,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7472,7 +8289,9 @@
         "departureTime": "15:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1545_176482",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1544_179706",
@@ -7484,6 +8303,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7499,7 +8319,9 @@
         "departureTime": "15:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1511_179706",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1558_176483",
@@ -7510,6 +8332,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7526,7 +8349,9 @@
         "departureTime": "16:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1600_176483",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1559_179707",
@@ -7538,6 +8363,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7553,7 +8379,9 @@
         "departureTime": "16:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1526_179707",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1613_176485",
@@ -7564,6 +8392,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7580,7 +8409,9 @@
         "departureTime": "16:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1615_176485",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1614_179708",
@@ -7592,6 +8423,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7607,7 +8439,9 @@
         "departureTime": "16:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1541_179708",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1628_176487",
@@ -7618,6 +8452,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7634,7 +8469,9 @@
         "departureTime": "16:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1630_176487",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1629_179709",
@@ -7646,6 +8483,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7661,7 +8499,9 @@
         "departureTime": "16:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1556_179709",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1643_176489",
@@ -7672,6 +8512,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7688,7 +8529,9 @@
         "departureTime": "16:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1645_176489",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1644_179710",
@@ -7700,6 +8543,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7715,7 +8559,9 @@
         "departureTime": "16:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1611_179710",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1658_176491",
@@ -7726,6 +8572,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7742,7 +8589,9 @@
         "departureTime": "17:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1700_176491",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1659_179712",
@@ -7754,6 +8603,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7769,7 +8619,9 @@
         "departureTime": "17:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1626_179712",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1713_176494",
@@ -7780,6 +8632,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7796,7 +8649,9 @@
         "departureTime": "17:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1715_176494",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1714_179714",
@@ -7808,6 +8663,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7823,7 +8679,9 @@
         "departureTime": "17:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1641_179714",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1728_176495",
@@ -7834,6 +8692,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7850,7 +8709,9 @@
         "departureTime": "17:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1730_176495",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1729_179716",
@@ -7862,6 +8723,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7877,7 +8739,9 @@
         "departureTime": "17:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1656_179716",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1743_176498",
@@ -7888,6 +8752,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7904,7 +8769,9 @@
         "departureTime": "17:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1745_176498",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1744_179718",
@@ -7916,6 +8783,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7931,7 +8799,9 @@
         "departureTime": "17:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1711_179718",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1758_176499",
@@ -7942,6 +8812,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -7958,7 +8829,9 @@
         "departureTime": "18:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1800_176499",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1759_179720",
@@ -7970,6 +8843,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -7985,7 +8859,9 @@
         "departureTime": "18:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1726_179720",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1813_176502",
@@ -7996,6 +8872,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8012,7 +8889,9 @@
         "departureTime": "18:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1815_176502",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1814_179722",
@@ -8024,6 +8903,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8039,7 +8919,9 @@
         "departureTime": "18:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1741_179722",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1828_176503",
@@ -8050,6 +8932,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8066,7 +8949,9 @@
         "departureTime": "18:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1830_176503",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1829_179724",
@@ -8078,6 +8963,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8093,7 +8979,9 @@
         "departureTime": "18:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1756_179724",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1843_176506",
@@ -8104,6 +8992,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8120,7 +9009,9 @@
         "departureTime": "18:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1845_176506",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1844_179726",
@@ -8132,6 +9023,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8147,7 +9039,9 @@
         "departureTime": "18:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1811_179726",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1858_176507",
@@ -8158,6 +9052,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8174,7 +9069,9 @@
         "departureTime": "19:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1900_176507",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1859_179728",
@@ -8186,6 +9083,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8201,7 +9099,9 @@
         "departureTime": "19:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1826_179728",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1913_176510",
@@ -8212,6 +9112,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8228,7 +9129,9 @@
         "departureTime": "19:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1915_176510",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1914_179730",
@@ -8240,6 +9143,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8255,7 +9159,9 @@
         "departureTime": "19:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1841_179730",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1928_176511",
@@ -8266,6 +9172,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8282,7 +9189,9 @@
         "departureTime": "19:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1930_176511",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1929_179732",
@@ -8294,6 +9203,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8309,7 +9219,9 @@
         "departureTime": "19:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1856_179732",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1943_176514",
@@ -8320,6 +9232,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8336,7 +9249,9 @@
         "departureTime": "19:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_1945_176514",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1944_179734",
@@ -8348,6 +9263,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8363,7 +9279,9 @@
         "departureTime": "19:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1911_179734",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_1958_176515",
@@ -8374,6 +9292,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8390,7 +9309,9 @@
         "departureTime": "20:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2000_176515",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_1959_179736",
@@ -8402,6 +9323,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8417,7 +9339,9 @@
         "departureTime": "20:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1926_179736",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2013_176518",
@@ -8428,6 +9352,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8444,7 +9369,9 @@
         "departureTime": "20:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2015_176518",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2014_179738",
@@ -8456,6 +9383,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8471,7 +9399,9 @@
         "departureTime": "20:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1941_179738",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2028_176519",
@@ -8482,6 +9412,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8498,7 +9429,9 @@
         "departureTime": "20:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2030_176519",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2029_179740",
@@ -8510,6 +9443,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8525,7 +9459,9 @@
         "departureTime": "20:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_1956_179740",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2043_176522",
@@ -8536,6 +9472,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8552,7 +9489,9 @@
         "departureTime": "20:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2045_176522",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2044_179742",
@@ -8564,6 +9503,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8579,7 +9519,9 @@
         "departureTime": "20:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2011_179742",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2058_176523",
@@ -8590,6 +9532,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8606,7 +9549,9 @@
         "departureTime": "21:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2100_176523",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2059_179744",
@@ -8618,6 +9563,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8633,7 +9579,9 @@
         "departureTime": "21:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2026_179744",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2113_176525",
@@ -8644,6 +9592,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8660,7 +9609,9 @@
         "departureTime": "21:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2115_176525",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2114_179746",
@@ -8672,6 +9623,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8687,7 +9639,9 @@
         "departureTime": "21:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2041_179746",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2128_176527",
@@ -8698,6 +9652,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8714,7 +9669,9 @@
         "departureTime": "21:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2130_176527",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2129_179748",
@@ -8726,6 +9683,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8741,7 +9699,9 @@
         "departureTime": "21:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2056_179748",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2143_176529",
@@ -8752,6 +9712,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8768,7 +9729,9 @@
         "departureTime": "21:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2145_176529",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2144_179750",
@@ -8780,6 +9743,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8795,7 +9759,9 @@
         "departureTime": "21:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2111_179750",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2158_176414",
@@ -8806,6 +9772,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -8822,7 +9789,9 @@
         "departureTime": "22:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2200_176414",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2159_179752",
@@ -8834,6 +9803,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8849,7 +9819,9 @@
         "departureTime": "22:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2126_179752",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2213_176532",
@@ -8860,6 +9832,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8876,7 +9849,9 @@
         "departureTime": "22:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2215_176532",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2214_179754",
@@ -8888,6 +9863,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8903,7 +9879,9 @@
         "departureTime": "22:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2141_179754",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2228_176415",
@@ -8914,6 +9892,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -8930,7 +9909,9 @@
         "departureTime": "22:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2230_176415",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2229_179756",
@@ -8942,6 +9923,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -8957,7 +9939,9 @@
         "departureTime": "22:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2156_179756",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2243_176536",
@@ -8968,6 +9952,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -8984,7 +9969,9 @@
         "departureTime": "22:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2245_176536",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2244_179789",
@@ -8996,6 +9983,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -9011,7 +9999,9 @@
         "departureTime": "22:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_2229_179789",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2259_176416",
@@ -9022,6 +10012,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -9038,7 +10029,9 @@
         "departureTime": "23:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2301_176416",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2300_179759",
@@ -9050,6 +10043,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -9065,7 +10059,9 @@
         "departureTime": "23:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2227_179759",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2317_176538",
@@ -9076,6 +10072,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -9092,7 +10089,9 @@
         "departureTime": "23:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2319_176538",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2318_179790",
@@ -9104,6 +10103,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -9119,7 +10119,9 @@
         "departureTime": "23:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_2302_179790",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2328_176417",
@@ -9130,6 +10132,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "小牧",
     "cars": 4,
     "isHoliday": true,
@@ -9146,7 +10149,9 @@
         "departureTime": "23:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2330_176417",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2335_179762",
@@ -9158,6 +10163,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "犬山",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -9173,7 +10179,9 @@
         "departureTime": "23:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-14_2304_179762",
+    "prevLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_OUT_NGK-01_2344_176540",
@@ -9184,6 +10192,7 @@
     "direction": "outbound",
     "originStationId": "NGK-01",
     "destinationStationId": "NGK-02",
+    "customOrigin": "平安通",
     "customDestination": "犬山",
     "cars": 4,
     "isHoliday": true,
@@ -9200,7 +10209,9 @@
         "departureTime": "23:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KM-01_2346_176540",
+    "throughLineId": "meitetsu_komaki"
   },
   {
     "tripId": "HD_INB_NGK-02_2355_179791",
@@ -9212,6 +10223,7 @@
     "originStationId": "NGK-02",
     "destinationStationId": "NGK-01",
     "customOrigin": "小牧",
+    "customDestination": "平安通",
     "cars": 4,
     "isHoliday": true,
     "stops": [
@@ -9227,6 +10239,8 @@
         "departureTime": "23:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KM-08_2339_179791",
+    "prevLineId": "meitetsu_komaki"
   }
 ]

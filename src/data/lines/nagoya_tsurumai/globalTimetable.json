@@ -350,6 +350,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -474,7 +475,9 @@
         "departureTime": "06:09:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0609_175577",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0542_180417",
@@ -485,6 +488,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": false,
@@ -609,7 +613,9 @@
         "departureTime": "06:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0623_180417",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0542_179197",
@@ -620,7 +626,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -745,7 +751,11 @@
         "departureTime": "06:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0622_179197",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-08_0531_179197",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0552_175468",
@@ -757,6 +767,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -880,7 +891,9 @@
         "departureTime": "06:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0532_175468",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0553_175579",
@@ -891,6 +904,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -1015,7 +1029,9 @@
         "departureTime": "06:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0634_175579",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0600_180419",
@@ -1026,6 +1042,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": false,
@@ -1150,7 +1167,9 @@
         "departureTime": "06:43:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0643_180419",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0604_175581",
@@ -1161,6 +1180,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -1285,7 +1305,9 @@
         "departureTime": "06:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0646_175581",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0609_73684",
@@ -1430,6 +1452,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -1554,7 +1577,9 @@
         "departureTime": "06:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0656_175582",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0617_175471",
@@ -1566,6 +1591,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -1689,7 +1715,9 @@
         "departureTime": "06:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0557_175471",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0622_180426",
@@ -1700,7 +1728,8 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
-    "customDestination": "岩倉(愛知県)",
+    "customOrigin": "赤池",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -1824,7 +1853,9 @@
         "departureTime": "07:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0704_180426",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0626_179200",
@@ -1835,7 +1866,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -1960,7 +1991,11 @@
         "departureTime": "07:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0707_179200",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-08_0609_179200",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0627_180427",
@@ -1971,6 +2006,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": false,
@@ -2095,7 +2131,9 @@
         "departureTime": "07:09:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0709_180427",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0632_73685",
@@ -2240,6 +2278,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": false,
@@ -2364,7 +2403,9 @@
         "departureTime": "07:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0718_180421",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0636_175583",
@@ -2375,6 +2416,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -2499,7 +2541,9 @@
         "departureTime": "07:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0717_175583",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0641_175473",
@@ -2511,6 +2555,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -2634,7 +2679,9 @@
         "departureTime": "07:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0620_175473",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0644_179212",
@@ -2770,7 +2817,11 @@
         "departureTime": "07:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0726_179212",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-16_0608_179212",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0646_73686",
@@ -3174,7 +3225,11 @@
         "departureTime": "07:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0734_179211",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-12_0629_179211",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0655_175704",
@@ -3186,7 +3241,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -3310,7 +3365,11 @@
         "departureTime": "07:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0738_175704",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_0633_175704",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0700_73688",
@@ -3455,6 +3514,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -3579,7 +3639,9 @@
         "departureTime": "07:43:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0743_175585",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0704_175475",
@@ -3591,6 +3653,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -3714,7 +3777,9 @@
         "departureTime": "07:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0643_175475",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0709_180412",
@@ -3725,7 +3790,8 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
-    "customDestination": "岩倉(愛知県)",
+    "customOrigin": "赤池",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -3849,7 +3915,9 @@
         "departureTime": "07:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0751_180412",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0710_175586",
@@ -3860,6 +3928,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -3984,7 +4053,9 @@
         "departureTime": "07:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0752_175586",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0713_175476",
@@ -3996,6 +4067,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -4119,7 +4191,9 @@
         "departureTime": "07:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0652_175476",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0717_179190",
@@ -4131,6 +4205,7 @@
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
     "customOrigin": "犬山",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -4254,7 +4329,9 @@
         "departureTime": "07:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-16_0636_179190",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0718_180428",
@@ -4265,6 +4342,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": false,
@@ -4389,7 +4467,9 @@
         "departureTime": "08:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0800_180428",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0722_73690",
@@ -4534,6 +4614,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -4658,7 +4739,9 @@
         "departureTime": "08:05:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0805_175587",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0727_175700",
@@ -4794,7 +4877,11 @@
         "departureTime": "08:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0810_175700",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_0705_175700",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0727_73592",
@@ -5073,7 +5160,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -5198,7 +5285,11 @@
         "departureTime": "08:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0816_179202",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-08_0716_179202",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0736_175698",
@@ -5334,7 +5425,11 @@
         "departureTime": "08:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0819_175698",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_0714_175698",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0736_73593",
@@ -5614,6 +5709,7 @@
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
     "customOrigin": "犬山",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -5737,7 +5833,9 @@
         "departureTime": "08:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-16_0704_179191",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0745_175477",
@@ -5749,6 +5847,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -5872,7 +5971,9 @@
         "departureTime": "08:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0722_175477",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0746_175589",
@@ -5883,6 +5984,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -6007,7 +6109,9 @@
         "departureTime": "08:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0828_175589",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0749_175478",
@@ -6019,6 +6123,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -6142,7 +6247,9 @@
         "departureTime": "08:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0728_175478",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0751_179192",
@@ -6154,6 +6261,7 @@
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
     "customOrigin": "犬山",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -6277,7 +6385,9 @@
         "departureTime": "08:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-16_0715_179192",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0754_73695",
@@ -6422,6 +6532,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -6546,7 +6657,9 @@
         "departureTime": "08:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0837_175590",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0758_175702",
@@ -6682,7 +6795,11 @@
         "departureTime": "08:40:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0840_175702",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_0737_175702",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0759_73595",
@@ -6961,6 +7078,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -7085,7 +7203,9 @@
         "departureTime": "08:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0845_175591",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0808_175479",
@@ -7097,6 +7217,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -7220,7 +7341,9 @@
         "departureTime": "08:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0746_175479",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0808_179182",
@@ -7231,7 +7354,8 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -7355,7 +7479,9 @@
         "departureTime": "08:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-08_0755_179182",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0812_175592",
@@ -7366,6 +7492,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -7490,7 +7617,9 @@
         "departureTime": "08:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0855_175592",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0813_73698",
@@ -7636,6 +7765,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -7759,7 +7889,9 @@
         "departureTime": "08:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0756_175481",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0817_179193",
@@ -7771,6 +7903,7 @@
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
     "customOrigin": "犬山",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -7894,7 +8027,9 @@
         "departureTime": "08:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-16_0737_179193",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0821_73598",
@@ -8298,7 +8433,11 @@
         "departureTime": "09:09:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0909_175703",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_0805_175703",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0826_179204",
@@ -8309,7 +8448,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -8434,7 +8573,11 @@
         "departureTime": "09:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0908_179204",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-08_0813_179204",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0830_73599",
@@ -8714,6 +8857,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -8837,7 +8981,9 @@
         "departureTime": "09:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0813_175483",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0835_179194",
@@ -8849,6 +8995,7 @@
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
     "customOrigin": "犬山",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -8972,7 +9119,9 @@
         "departureTime": "09:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-16_0757_179194",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0840_180414",
@@ -8983,7 +9132,8 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
-    "customDestination": "岩倉(愛知県)",
+    "customOrigin": "赤池",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -9107,7 +9257,9 @@
         "departureTime": "09:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_0923_180414",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_0840_175593",
@@ -9118,6 +9270,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -9242,7 +9395,9 @@
         "departureTime": "09:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0922_175593",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0844_73601",
@@ -9388,6 +9543,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -9511,7 +9667,9 @@
         "departureTime": "09:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0823_175484",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0849_73603",
@@ -9790,6 +9948,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -9914,7 +10073,9 @@
         "departureTime": "09:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0936_175594",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0857_175486",
@@ -9926,6 +10087,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -10049,7 +10211,9 @@
         "departureTime": "09:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0835_175486",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0858_73604",
@@ -10587,7 +10751,11 @@
         "departureTime": "09:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0950_179219",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-16_0828_179219",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0909_175487",
@@ -10599,6 +10767,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -10722,7 +10891,9 @@
         "departureTime": "09:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0846_175487",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0911_73607",
@@ -11136,6 +11307,7 @@
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
     "customOrigin": "扶桑",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -11259,7 +11431,9 @@
         "departureTime": "10:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-13_0852_179189",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0922_175489",
@@ -11271,6 +11445,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -11394,7 +11569,9 @@
         "departureTime": "10:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0859_175489",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0925_175595",
@@ -11405,6 +11582,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -11529,7 +11707,9 @@
         "departureTime": "10:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1007_175595",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0929_175491",
@@ -11541,6 +11721,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -11664,7 +11845,9 @@
         "departureTime": "10:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0909_175491",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0929_73610",
@@ -11810,6 +11993,7 @@
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
     "customOrigin": "犬山",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -11933,7 +12117,9 @@
         "departureTime": "10:14:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-16_0857_179195",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_0937_73706",
@@ -12078,6 +12264,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -12202,7 +12389,9 @@
         "departureTime": "10:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1020_175597",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0943_73612",
@@ -12348,6 +12537,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -12471,7 +12661,9 @@
         "departureTime": "10:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0925_175493",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_0947_73614",
@@ -12616,6 +12808,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -12740,7 +12933,9 @@
         "departureTime": "10:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1035_175598",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_0953_73708",
@@ -13020,6 +13215,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -13143,7 +13339,9 @@
         "departureTime": "10:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0941_175495",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1002_179196",
@@ -13155,6 +13353,7 @@
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
     "customOrigin": "犬山",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -13278,7 +13477,9 @@
         "departureTime": "10:43:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-16_0928_179196",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_1008_175599",
@@ -13289,6 +13490,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -13413,7 +13615,9 @@
         "departureTime": "10:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1050_175599",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1009_73709",
@@ -13693,6 +13897,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -13816,7 +14021,9 @@
         "departureTime": "10:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_0955_175497",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1021_175601",
@@ -13827,6 +14034,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -13951,7 +14159,9 @@
         "departureTime": "11:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1104_175601",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1028_175498",
@@ -13963,6 +14173,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -14086,7 +14297,9 @@
         "departureTime": "11:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1008_175498",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1029_73618",
@@ -14231,6 +14444,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -14355,7 +14569,9 @@
         "departureTime": "11:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1120_175602",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1038_73711",
@@ -14635,6 +14851,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -14758,7 +14975,9 @@
         "departureTime": "11:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1025_175500",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1053_175605",
@@ -14769,6 +14988,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -14893,7 +15113,9 @@
         "departureTime": "11:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1136_175605",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1058_175501",
@@ -14905,6 +15127,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -15028,7 +15251,9 @@
         "departureTime": "11:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1038_175501",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1100_73621",
@@ -15307,6 +15532,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -15431,7 +15657,9 @@
         "departureTime": "11:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1152_175606",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1118_175502",
@@ -15443,6 +15671,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -15566,7 +15795,9 @@
         "departureTime": "11:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1055_175502",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1120_175607",
@@ -15577,6 +15808,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -15701,7 +15933,9 @@
         "departureTime": "12:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1204_175607",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1128_175503",
@@ -15713,6 +15947,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -15836,7 +16071,9 @@
         "departureTime": "12:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1108_175503",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1130_73622",
@@ -16115,6 +16352,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -16239,7 +16477,9 @@
         "departureTime": "12:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1222_175608",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1148_175504",
@@ -16251,6 +16491,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -16374,7 +16615,9 @@
         "departureTime": "12:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1125_175504",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1150_175609",
@@ -16385,6 +16628,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -16509,7 +16753,9 @@
         "departureTime": "12:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1234_175609",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1158_175505",
@@ -16521,6 +16767,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -16644,7 +16891,9 @@
         "departureTime": "12:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1138_175505",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1200_73623",
@@ -16923,6 +17172,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -17047,7 +17297,9 @@
         "departureTime": "12:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1252_175610",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1218_175506",
@@ -17059,6 +17311,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -17182,7 +17435,9 @@
         "departureTime": "12:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1155_175506",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1220_175611",
@@ -17193,6 +17448,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -17317,7 +17573,9 @@
         "departureTime": "13:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1304_175611",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1228_175507",
@@ -17329,6 +17587,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -17452,7 +17711,9 @@
         "departureTime": "13:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1208_175507",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1230_73624",
@@ -17731,6 +17992,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -17855,7 +18117,9 @@
         "departureTime": "13:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1322_175612",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1248_175508",
@@ -17867,6 +18131,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -17990,7 +18255,9 @@
         "departureTime": "13:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1225_175508",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1250_175614",
@@ -18001,6 +18268,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -18125,7 +18393,9 @@
         "departureTime": "13:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1334_175614",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1258_175509",
@@ -18137,6 +18407,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -18260,7 +18531,9 @@
         "departureTime": "13:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1238_175509",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1300_73625",
@@ -18539,6 +18812,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -18663,7 +18937,9 @@
         "departureTime": "13:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1352_175615",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1318_175510",
@@ -18675,6 +18951,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -18798,7 +19075,9 @@
         "departureTime": "13:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1255_175510",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1320_175616",
@@ -18809,6 +19088,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -18933,7 +19213,9 @@
         "departureTime": "14:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1404_175616",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1328_175511",
@@ -18945,6 +19227,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -19068,7 +19351,9 @@
         "departureTime": "14:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1308_175511",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1330_73626",
@@ -19347,6 +19632,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -19471,7 +19757,9 @@
         "departureTime": "14:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1422_175617",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1348_175512",
@@ -19483,6 +19771,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -19606,7 +19895,9 @@
         "departureTime": "14:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1325_175512",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1350_175618",
@@ -19617,6 +19908,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -19741,7 +20033,9 @@
         "departureTime": "14:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1434_175618",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1358_175513",
@@ -19753,6 +20047,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -19876,7 +20171,9 @@
         "departureTime": "14:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1338_175513",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1400_73627",
@@ -20155,6 +20452,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -20279,7 +20577,9 @@
         "departureTime": "14:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1452_175619",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1418_175515",
@@ -20291,6 +20591,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -20414,7 +20715,9 @@
         "departureTime": "14:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1356_175515",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1420_175620",
@@ -20425,6 +20728,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -20549,7 +20853,9 @@
         "departureTime": "15:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1504_175620",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1428_175516",
@@ -20561,6 +20867,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -20684,7 +20991,9 @@
         "departureTime": "15:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1408_175516",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1430_73628",
@@ -20963,6 +21272,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -21087,7 +21397,9 @@
         "departureTime": "15:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1522_175621",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1447_175517",
@@ -21099,6 +21411,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -21222,7 +21535,9 @@
         "departureTime": "15:27:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1425_175517",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1450_175622",
@@ -21233,6 +21548,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -21357,7 +21673,9 @@
         "departureTime": "15:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1534_175622",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1456_73720",
@@ -21637,6 +21955,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -21760,7 +22079,9 @@
         "departureTime": "15:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1442_175520",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1510_175623",
@@ -21771,6 +22092,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -21895,7 +22217,9 @@
         "departureTime": "15:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1552_175623",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1511_73722",
@@ -22041,6 +22365,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -22164,7 +22489,9 @@
         "departureTime": "15:59:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1457_175522",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1520_175624",
@@ -22175,6 +22502,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -22299,7 +22627,9 @@
         "departureTime": "16:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1604_175624",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1524_73723",
@@ -22445,6 +22775,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -22568,7 +22899,9 @@
         "departureTime": "16:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1510_175524",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1530_73630",
@@ -22847,6 +23180,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -22971,7 +23305,9 @@
         "departureTime": "16:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1621_175625",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1542_73726",
@@ -23251,6 +23587,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -23374,7 +23711,9 @@
         "departureTime": "16:29:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1527_175526",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1554_73727",
@@ -23519,6 +23858,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -23643,7 +23983,9 @@
         "departureTime": "16:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1636_175628",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1600_175528",
@@ -23655,6 +23997,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -23778,7 +24121,9 @@
         "departureTime": "16:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1540_175528",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1601_73633",
@@ -24057,6 +24402,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -24181,7 +24527,9 @@
         "departureTime": "16:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1651_175629",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1612_73730",
@@ -24461,7 +24809,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -24585,7 +24933,11 @@
         "departureTime": "17:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_1702_175689",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_1557_175689",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1623_175632",
@@ -24596,6 +24948,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -24720,7 +25073,9 @@
         "departureTime": "17:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1706_175632",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1624_73731",
@@ -25000,6 +25355,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -25123,7 +25479,9 @@
         "departureTime": "17:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1610_175531",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1635_73637",
@@ -25402,6 +25760,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -25526,7 +25885,9 @@
         "departureTime": "17:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1723_175634",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1642_73734",
@@ -25806,7 +26167,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -25930,7 +26291,11 @@
         "departureTime": "17:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_1732_175690",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_1627_175690",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1653_175636",
@@ -25941,6 +26306,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -26065,7 +26431,9 @@
         "departureTime": "17:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1736_175636",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1654_73735",
@@ -26345,6 +26713,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -26468,7 +26837,9 @@
         "departureTime": "17:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1640_175534",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1705_73641",
@@ -26747,6 +27118,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -26871,7 +27243,9 @@
         "departureTime": "17:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1753_175638",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1712_73738",
@@ -27151,7 +27525,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -27275,7 +27649,11 @@
         "departureTime": "18:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_1802_175691",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_1657_175691",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1723_175640",
@@ -27286,6 +27664,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -27410,7 +27789,9 @@
         "departureTime": "18:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1806_175640",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1724_73739",
@@ -27690,6 +28071,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -27813,7 +28195,9 @@
         "departureTime": "18:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1710_175537",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1735_179183",
@@ -27824,7 +28208,8 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -27948,7 +28333,9 @@
         "departureTime": "18:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-08_1724_179183",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_1736_73740",
@@ -28093,6 +28480,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -28217,7 +28605,9 @@
         "departureTime": "18:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1823_175642",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1742_73742",
@@ -28497,7 +28887,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -28621,7 +29011,11 @@
         "departureTime": "18:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_1832_175692",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_1727_175692",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1753_175644",
@@ -28632,6 +29026,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -28756,7 +29151,9 @@
         "departureTime": "18:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1836_175644",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1754_73743",
@@ -29036,6 +29433,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -29159,7 +29557,9 @@
         "departureTime": "18:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1740_175540",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1805_179206",
@@ -29170,7 +29570,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -29295,7 +29695,11 @@
         "departureTime": "18:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1848_179206",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-08_1753_179206",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_1806_73744",
@@ -29708,6 +30112,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -29832,7 +30237,9 @@
         "departureTime": "19:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1900_175646",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1818_175693",
@@ -29844,7 +30251,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -29968,7 +30375,11 @@
         "departureTime": "19:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_1902_175693",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_1757_175693",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1823_73649",
@@ -30247,6 +30658,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -30371,7 +30783,9 @@
         "departureTime": "19:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1911_175648",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1830_175543",
@@ -30383,6 +30797,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -30506,7 +30921,9 @@
         "departureTime": "19:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1810_175543",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1835_179184",
@@ -30517,7 +30934,8 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -30641,7 +31059,9 @@
         "departureTime": "19:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-08_1823_179184",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_1836_73748",
@@ -30786,6 +31206,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -30910,7 +31331,9 @@
         "departureTime": "19:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1923_175650",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1842_73750",
@@ -31190,7 +31613,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -31314,7 +31737,11 @@
         "departureTime": "19:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_1932_175694",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_1827_175694",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1853_175652",
@@ -31325,6 +31752,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -31449,7 +31877,9 @@
         "departureTime": "19:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1936_175652",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1854_73751",
@@ -31729,6 +32159,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -31852,7 +32283,9 @@
         "departureTime": "19:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1840_175546",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1905_179185",
@@ -31863,7 +32296,8 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -31987,7 +32421,9 @@
         "departureTime": "19:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-08_1853_179185",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_1907_73752",
@@ -32132,6 +32568,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -32256,7 +32693,9 @@
         "departureTime": "19:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_1953_175654",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1913_175547",
@@ -32268,6 +32707,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -32391,7 +32831,9 @@
         "departureTime": "19:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1853_175547",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1917_73654",
@@ -32536,7 +32978,8 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
-    "customDestination": "岩倉(愛知県)",
+    "customOrigin": "赤池",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -32660,7 +33103,9 @@
         "departureTime": "20:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_2002_180416",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_1923_175656",
@@ -32671,6 +33116,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -32795,7 +33241,9 @@
         "departureTime": "20:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2006_175656",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1927_175549",
@@ -32807,6 +33255,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -32930,7 +33379,9 @@
         "departureTime": "20:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1907_175549",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1929_73655",
@@ -33209,7 +33660,8 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -33333,7 +33785,9 @@
         "departureTime": "20:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-08_1923_179186",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_1941_175658",
@@ -33344,6 +33798,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -33468,7 +33923,9 @@
         "departureTime": "20:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2023_175658",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_1942_175551",
@@ -33480,6 +33937,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -33603,7 +34061,9 @@
         "departureTime": "20:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1920_175551",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1947_73657",
@@ -33749,7 +34209,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -33873,7 +34333,11 @@
         "departureTime": "20:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_2032_175695",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_1930_175695",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_1954_175660",
@@ -33884,6 +34348,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -34008,7 +34473,9 @@
         "departureTime": "20:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2036_175660",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2001_175554",
@@ -34020,6 +34487,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -34143,7 +34611,9 @@
         "departureTime": "20:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1941_175554",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2002_73659",
@@ -34288,7 +34758,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -34413,7 +34883,11 @@
         "departureTime": "20:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2052_179207",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-08_1953_179207",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_2011_73757",
@@ -34693,6 +35167,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -34816,7 +35291,9 @@
         "departureTime": "21:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_1958_175556",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2025_175663",
@@ -34827,6 +35304,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -34951,7 +35429,9 @@
         "departureTime": "21:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2107_175663",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2031_175558",
@@ -34963,6 +35443,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -35086,7 +35567,9 @@
         "departureTime": "21:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2011_175558",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2033_179187",
@@ -35097,7 +35580,8 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -35221,7 +35705,9 @@
         "departureTime": "21:14:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_IY-08_2022_179187",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_2041_73759",
@@ -35366,6 +35852,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -35490,7 +35977,9 @@
         "departureTime": "21:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2123_175665",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2050_175666",
@@ -35501,6 +35990,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -35625,7 +36115,9 @@
         "departureTime": "21:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2134_175666",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2051_175560",
@@ -35637,6 +36129,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -35760,7 +36253,9 @@
         "departureTime": "21:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2028_175560",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2100_73662",
@@ -35906,6 +36401,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -36029,7 +36525,9 @@
         "departureTime": "21:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2041_175562",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2110_179208",
@@ -36040,7 +36538,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -36165,7 +36663,11 @@
         "departureTime": "21:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2152_179208",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "WD_INB_IY-08_2053_179208",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_INB_NGT-20_2111_73761",
@@ -36310,6 +36812,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -36434,7 +36937,9 @@
         "departureTime": "22:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2204_175670",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2121_175564",
@@ -36446,6 +36951,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -36569,7 +37075,9 @@
         "departureTime": "22:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2058_175564",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2130_73663",
@@ -36715,6 +37223,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -36838,7 +37347,9 @@
         "departureTime": "22:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2111_175566",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2140_175671",
@@ -36849,6 +37360,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -36973,7 +37485,9 @@
         "departureTime": "22:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2222_175671",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2142_175567",
@@ -36985,6 +37499,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -37108,7 +37623,9 @@
         "departureTime": "22:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2122_175567",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2151_73664",
@@ -37387,6 +37904,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -37511,7 +38029,9 @@
         "departureTime": "22:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2244_175674",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2205_175568",
@@ -37523,6 +38043,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -37646,7 +38167,9 @@
         "departureTime": "22:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2142_175568",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2214_175676",
@@ -37657,6 +38180,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -37781,7 +38305,9 @@
         "departureTime": "22:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2256_175676",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2217_175569",
@@ -37793,6 +38319,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -37916,7 +38443,9 @@
         "departureTime": "22:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2156_175569",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2226_175677",
@@ -37927,6 +38456,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -38051,7 +38581,9 @@
         "departureTime": "23:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2308_175677",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2229_175696",
@@ -38063,7 +38595,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -38187,7 +38719,11 @@
         "departureTime": "23:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_2311_175696",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "WD_INB_TT-08_2209_175696",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2238_175679",
@@ -38198,6 +38734,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -38322,7 +38859,9 @@
         "departureTime": "23:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2320_175679",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2242_175571",
@@ -38334,6 +38873,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -38457,7 +38997,9 @@
         "departureTime": "23:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2222_175571",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2250_175681",
@@ -38468,6 +39010,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -38592,7 +39135,9 @@
         "departureTime": "23:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2332_175681",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2253_180425",
@@ -38603,6 +39148,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": false,
@@ -38727,7 +39273,9 @@
         "departureTime": "23:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_IY-04_2335_180425",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "WD_OUT_NGT-01_2301_73666",
@@ -38873,6 +39421,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -38996,7 +39545,9 @@
         "departureTime": "23:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2242_175572",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2313_175683",
@@ -39007,6 +39558,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -39131,7 +39683,9 @@
         "departureTime": "23:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_2354_175683",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2316_175573",
@@ -39143,6 +39697,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -39266,7 +39821,9 @@
         "departureTime": "23:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2256_175573",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2326_175684",
@@ -39277,6 +39834,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": false,
@@ -39401,7 +39959,9 @@
         "departureTime": "00:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_TT-01_0007_175684",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_INB_NGT-20_2333_175574",
@@ -39413,6 +39973,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -39536,7 +40097,9 @@
         "departureTime": "00:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2313_175574",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2339_73669",
@@ -39682,6 +40245,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -39805,7 +40369,9 @@
         "departureTime": "00:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2328_175575",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "WD_OUT_NGT-01_2351_73671",
@@ -39951,6 +40517,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-04",
     "customOrigin": "豊田市",
+    "customDestination": "浄心",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -40056,7 +40623,9 @@
         "departureTime": "00:29:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_TT-08_2338_175467",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0001_73585",
@@ -40171,7 +40740,8 @@
     "direction": "inbound",
     "originStationId": "NGT-15",
     "destinationStationId": "NGT-01",
-    "customDestination": "岩倉(愛知県)",
+    "customOrigin": "八事",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -40265,7 +40835,9 @@
         "departureTime": "06:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0600_180429",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0530_73682",
@@ -40410,6 +40982,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -40534,7 +41107,9 @@
         "departureTime": "06:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0610_175578",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_0542_180418",
@@ -40545,6 +41120,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": true,
@@ -40669,7 +41245,9 @@
         "departureTime": "06:24:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0624_180418",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_0542_179198",
@@ -40680,7 +41258,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -40805,7 +41383,11 @@
         "departureTime": "06:24:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0624_179198",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-08_0531_179198",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_0552_73589",
@@ -40951,6 +41533,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -41074,7 +41657,9 @@
         "departureTime": "06:33:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0532_175469",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_0603_180420",
@@ -41085,6 +41670,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": true,
@@ -41209,7 +41795,9 @@
         "departureTime": "06:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0646_180420",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_0603_175580",
@@ -41220,6 +41808,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -41344,7 +41933,9 @@
         "departureTime": "06:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0645_175580",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_0614_175470",
@@ -41356,6 +41947,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -41479,7 +42071,9 @@
         "departureTime": "06:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0554_175470",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0615_179199",
@@ -41490,7 +42084,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -41615,7 +42209,11 @@
         "departureTime": "06:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0656_179199",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-08_0604_179199",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0625_180411",
@@ -41626,7 +42224,8 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
-    "customDestination": "岩倉(愛知県)",
+    "customOrigin": "赤池",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -41750,7 +42349,9 @@
         "departureTime": "07:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0706_180411",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_0625_73590",
@@ -41896,6 +42497,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -42019,7 +42621,9 @@
         "departureTime": "07:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0615_175472",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0635_179201",
@@ -42030,7 +42634,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -42155,7 +42759,11 @@
         "departureTime": "07:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0716_179201",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-08_0623_179201",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0643_180422",
@@ -42166,6 +42774,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": true,
@@ -42290,7 +42899,9 @@
         "departureTime": "07:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0725_180422",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_0645_179213",
@@ -42426,7 +43037,11 @@
         "departureTime": "07:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0726_179213",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-16_0612_179213",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0652_175474",
@@ -42438,6 +43053,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -42561,7 +43177,9 @@
         "departureTime": "07:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0632_175474",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0655_175584",
@@ -42572,6 +43190,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -42696,7 +43315,9 @@
         "departureTime": "07:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0737_175584",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_0700_180423",
@@ -42707,6 +43328,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": true,
@@ -42831,7 +43453,9 @@
         "departureTime": "07:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0741_180423",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_0705_179214",
@@ -42967,7 +43591,11 @@
         "departureTime": "07:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0748_179214",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-16_0627_179214",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0707_175685",
@@ -42979,7 +43607,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -43103,7 +43731,11 @@
         "departureTime": "07:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0749_175685",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "HD_INB_TT-08_0647_175685",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_0715_73689",
@@ -43507,7 +44139,11 @@
         "departureTime": "08:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0804_175699",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "HD_INB_TT-08_0702_175699",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0725_175588",
@@ -43518,6 +44154,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -43642,7 +44279,9 @@
         "departureTime": "08:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0807_175588",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_0730_73691",
@@ -43912,7 +44551,11 @@
         "departureTime": "08:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0818_179215",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-16_0656_179215",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0737_175686",
@@ -43924,7 +44567,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -44048,7 +44691,11 @@
         "departureTime": "08:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0819_175686",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "HD_INB_TT-08_0715_175686",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0744_73594",
@@ -44452,7 +45099,11 @@
         "departureTime": "08:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0834_175701",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "HD_INB_TT-08_0730_175701",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0752_179209",
@@ -44588,7 +45239,11 @@
         "departureTime": "08:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0835_179209",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-10_0731_179209",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0800_73696",
@@ -44868,7 +45523,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -44992,7 +45647,11 @@
         "departureTime": "08:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0849_175687",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "HD_INB_TT-08_0745_175687",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0808_179216",
@@ -45128,7 +45787,11 @@
         "departureTime": "08:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0851_179216",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-16_0726_179216",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0815_175480",
@@ -45140,6 +45803,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -45263,7 +45927,9 @@
         "departureTime": "08:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0755_175480",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0816_73597",
@@ -45542,7 +46208,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -45667,7 +46333,11 @@
         "departureTime": "09:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0906_179203",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-08_0811_179203",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0830_175482",
@@ -45679,6 +46349,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -45802,7 +46473,9 @@
         "departureTime": "09:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0810_175482",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0831_73600",
@@ -45947,7 +46620,8 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
-    "customDestination": "岩倉(愛知県)",
+    "customOrigin": "赤池",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -46071,7 +46745,9 @@
         "departureTime": "09:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0919_180413",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_0838_179217",
@@ -46207,7 +46883,11 @@
         "departureTime": "09:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0921_179217",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-16_0757_179217",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0845_175485",
@@ -46219,6 +46899,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -46342,7 +47023,9 @@
         "departureTime": "09:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0825_175485",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0846_73602",
@@ -46621,7 +47304,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -46746,7 +47429,11 @@
         "departureTime": "09:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0936_179205",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-08_0835_179205",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0900_175688",
@@ -46758,7 +47445,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -46882,7 +47569,11 @@
         "departureTime": "09:42:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_0942_175688",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "HD_INB_TT-08_0839_175688",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0901_73605",
@@ -47152,7 +47843,11 @@
         "departureTime": "09:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_0951_179218",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-16_0827_179218",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0910_175488",
@@ -47164,6 +47859,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -47287,7 +47983,9 @@
         "departureTime": "09:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0850_175488",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0915_73608",
@@ -47432,7 +48130,8 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
-    "customDestination": "岩倉(愛知県)",
+    "customOrigin": "赤池",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -47556,7 +48255,9 @@
         "departureTime": "10:03:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_1003_180415",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_0923_179220",
@@ -47692,7 +48393,11 @@
         "departureTime": "10:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1006_179220",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-16_0843_179220",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_0930_175490",
@@ -47704,6 +48409,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -47827,7 +48533,9 @@
         "departureTime": "10:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0909_175490",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0930_73611",
@@ -47972,6 +48680,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -48096,7 +48805,9 @@
         "departureTime": "10:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1021_175596",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_0940_175492",
@@ -48108,6 +48819,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -48231,7 +48943,9 @@
         "departureTime": "10:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0920_175492",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_0945_73613",
@@ -48635,7 +49349,11 @@
         "departureTime": "10:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1036_179210",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-10_0929_179210",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_1000_175494",
@@ -48647,6 +49365,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -48770,7 +49489,9 @@
         "departureTime": "10:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0939_175494",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1000_73616",
@@ -48916,6 +49637,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -49039,7 +49761,9 @@
         "departureTime": "10:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_0950_175496",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1010_179221",
@@ -49175,7 +49899,11 @@
         "departureTime": "10:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1052_179221",
+    "throughLineId": "meitetsu_toyota",
+    "prevTripId": "HD_INB_IY-16_0926_179221",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_1019_73710",
@@ -49320,6 +50048,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -49444,7 +50173,9 @@
         "departureTime": "11:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1104_175600",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1028_175499",
@@ -49456,6 +50187,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -49579,7 +50311,9 @@
         "departureTime": "11:09:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1008_175499",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1030_73619",
@@ -49858,6 +50592,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -49982,7 +50717,9 @@
         "departureTime": "11:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1122_175603",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1048_175500",
@@ -49994,6 +50731,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -50117,7 +50855,9 @@
         "departureTime": "11:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1025_175500",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1050_175604",
@@ -50128,6 +50868,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -50252,7 +50993,9 @@
         "departureTime": "11:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1134_175604",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1058_175501",
@@ -50264,6 +51007,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -50387,7 +51131,9 @@
         "departureTime": "11:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1038_175501",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1100_73621",
@@ -50666,6 +51412,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -50790,7 +51537,9 @@
         "departureTime": "11:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1152_175606",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1118_175502",
@@ -50802,6 +51551,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -50925,7 +51675,9 @@
         "departureTime": "11:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1055_175502",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1120_175607",
@@ -50936,6 +51688,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -51060,7 +51813,9 @@
         "departureTime": "12:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1204_175607",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1128_175503",
@@ -51072,6 +51827,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -51195,7 +51951,9 @@
         "departureTime": "12:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1108_175503",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1130_73622",
@@ -51474,6 +52232,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -51598,7 +52357,9 @@
         "departureTime": "12:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1222_175608",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1148_175504",
@@ -51610,6 +52371,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -51733,7 +52495,9 @@
         "departureTime": "12:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1125_175504",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1150_175609",
@@ -51744,6 +52508,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -51868,7 +52633,9 @@
         "departureTime": "12:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1234_175609",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1158_175505",
@@ -51880,6 +52647,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -52003,7 +52771,9 @@
         "departureTime": "12:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1138_175505",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1200_73623",
@@ -52282,6 +53052,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -52406,7 +53177,9 @@
         "departureTime": "12:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1252_175610",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1218_175506",
@@ -52418,6 +53191,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -52541,7 +53315,9 @@
         "departureTime": "12:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1155_175506",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1220_175611",
@@ -52552,6 +53328,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -52676,7 +53453,9 @@
         "departureTime": "13:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1304_175611",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1228_175507",
@@ -52688,6 +53467,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -52811,7 +53591,9 @@
         "departureTime": "13:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1208_175507",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1230_73624",
@@ -53090,6 +53872,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -53214,7 +53997,9 @@
         "departureTime": "13:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1322_175612",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1248_175508",
@@ -53226,6 +54011,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -53349,7 +54135,9 @@
         "departureTime": "13:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1225_175508",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1250_175613",
@@ -53360,6 +54148,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -53484,7 +54273,9 @@
         "departureTime": "13:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1334_175613",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1258_175509",
@@ -53496,6 +54287,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -53619,7 +54411,9 @@
         "departureTime": "13:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1238_175509",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1300_73625",
@@ -53898,6 +54692,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -54022,7 +54817,9 @@
         "departureTime": "13:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1352_175615",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1318_175510",
@@ -54034,6 +54831,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -54157,7 +54955,9 @@
         "departureTime": "13:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1255_175510",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1320_175616",
@@ -54168,6 +54968,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -54292,7 +55093,9 @@
         "departureTime": "14:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1404_175616",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1328_175511",
@@ -54304,6 +55107,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -54427,7 +55231,9 @@
         "departureTime": "14:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1308_175511",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1330_73626",
@@ -54706,6 +55512,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -54830,7 +55637,9 @@
         "departureTime": "14:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1422_175617",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1348_175512",
@@ -54842,6 +55651,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -54965,7 +55775,9 @@
         "departureTime": "14:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1325_175512",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1350_175618",
@@ -54976,6 +55788,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -55100,7 +55913,9 @@
         "departureTime": "14:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1434_175618",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1358_175513",
@@ -55112,6 +55927,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -55235,7 +56051,9 @@
         "departureTime": "14:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1338_175513",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1400_73627",
@@ -55514,6 +56332,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -55638,7 +56457,9 @@
         "departureTime": "14:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1452_175619",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1418_175514",
@@ -55650,6 +56471,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -55773,7 +56595,9 @@
         "departureTime": "14:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1355_175514",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1420_175620",
@@ -55784,6 +56608,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -55908,7 +56733,9 @@
         "departureTime": "15:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1504_175620",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1428_175516",
@@ -55920,6 +56747,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -56043,7 +56871,9 @@
         "departureTime": "15:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1408_175516",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1430_73628",
@@ -56322,6 +57152,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -56446,7 +57277,9 @@
         "departureTime": "15:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1522_175621",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1448_175518",
@@ -56458,6 +57291,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -56581,7 +57415,9 @@
         "departureTime": "15:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1425_175518",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1450_175622",
@@ -56592,6 +57428,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -56716,7 +57553,9 @@
         "departureTime": "15:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1534_175622",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1458_175519",
@@ -56728,6 +57567,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -56851,7 +57691,9 @@
         "departureTime": "15:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1438_175519",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1500_73629",
@@ -57130,6 +57972,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -57254,7 +58097,9 @@
         "departureTime": "15:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1552_175623",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1518_175521",
@@ -57266,6 +58111,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -57389,7 +58235,9 @@
         "departureTime": "15:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1455_175521",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1520_175624",
@@ -57400,6 +58248,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -57524,7 +58373,9 @@
         "departureTime": "16:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1604_175624",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1528_175523",
@@ -57536,6 +58387,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -57659,7 +58511,9 @@
         "departureTime": "16:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1508_175523",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1530_73630",
@@ -57938,6 +58792,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -58062,7 +58917,9 @@
         "departureTime": "16:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1622_175626",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1548_175525",
@@ -58074,6 +58931,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -58197,7 +59055,9 @@
         "departureTime": "16:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1525_175525",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1550_175627",
@@ -58208,6 +59068,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -58332,7 +59193,9 @@
         "departureTime": "16:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1634_175627",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1558_175527",
@@ -58344,6 +59207,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -58467,7 +59331,9 @@
         "departureTime": "16:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1538_175527",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1600_73632",
@@ -58746,6 +59612,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -58870,7 +59737,9 @@
         "departureTime": "16:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1652_175630",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1618_175529",
@@ -58882,6 +59751,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -59005,7 +59875,9 @@
         "departureTime": "16:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1555_175529",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1620_175631",
@@ -59016,6 +59888,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -59140,7 +60013,9 @@
         "departureTime": "17:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1704_175631",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1628_175530",
@@ -59152,6 +60027,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -59275,7 +60151,9 @@
         "departureTime": "17:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1608_175530",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1630_73636",
@@ -59554,6 +60432,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -59678,7 +60557,9 @@
         "departureTime": "17:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1722_175633",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1648_175532",
@@ -59690,6 +60571,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -59813,7 +60695,9 @@
         "departureTime": "17:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1625_175532",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1650_175635",
@@ -59824,6 +60708,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -59948,7 +60833,9 @@
         "departureTime": "17:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1734_175635",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1658_175533",
@@ -59960,6 +60847,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -60083,7 +60971,9 @@
         "departureTime": "17:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1638_175533",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1700_73640",
@@ -60362,6 +61252,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -60486,7 +61377,9 @@
         "departureTime": "17:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1752_175637",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1718_175535",
@@ -60498,6 +61391,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -60621,7 +61515,9 @@
         "departureTime": "17:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1655_175535",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1720_175639",
@@ -60632,6 +61528,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -60756,7 +61653,9 @@
         "departureTime": "18:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1804_175639",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1728_175536",
@@ -60768,6 +61667,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -60891,7 +61791,9 @@
         "departureTime": "18:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1708_175536",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1730_73644",
@@ -61170,6 +62072,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -61294,7 +62197,9 @@
         "departureTime": "18:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1822_175641",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1748_175538",
@@ -61306,6 +62211,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -61429,7 +62335,9 @@
         "departureTime": "18:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1725_175538",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1750_175643",
@@ -61440,6 +62348,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -61564,7 +62473,9 @@
         "departureTime": "18:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1834_175643",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1758_175539",
@@ -61576,6 +62487,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -61699,7 +62611,9 @@
         "departureTime": "18:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1738_175539",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1800_73647",
@@ -61978,6 +62892,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -62102,7 +63017,9 @@
         "departureTime": "18:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1852_175645",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1818_175541",
@@ -62114,6 +63031,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -62237,7 +63155,9 @@
         "departureTime": "18:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1755_175541",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1820_175647",
@@ -62248,6 +63168,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -62372,7 +63293,9 @@
         "departureTime": "19:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1904_175647",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1828_175542",
@@ -62384,6 +63307,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -62507,7 +63431,9 @@
         "departureTime": "19:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1808_175542",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1830_73650",
@@ -62786,6 +63712,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -62910,7 +63837,9 @@
         "departureTime": "19:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1922_175649",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1848_175544",
@@ -62922,6 +63851,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -63045,7 +63975,9 @@
         "departureTime": "19:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1825_175544",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1850_175651",
@@ -63056,6 +63988,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -63180,7 +64113,9 @@
         "departureTime": "19:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1934_175651",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1858_175545",
@@ -63192,6 +64127,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -63315,7 +64251,9 @@
         "departureTime": "19:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1838_175545",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1900_73653",
@@ -63594,6 +64532,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -63718,7 +64657,9 @@
         "departureTime": "19:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_1952_175653",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1918_175548",
@@ -63730,6 +64671,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -63853,7 +64795,9 @@
         "departureTime": "19:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1855_175548",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1920_175655",
@@ -63864,6 +64808,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -63988,7 +64933,9 @@
         "departureTime": "20:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2004_175655",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1928_175550",
@@ -64000,6 +64947,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -64123,7 +65071,9 @@
         "departureTime": "20:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1908_175550",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1930_73656",
@@ -64402,6 +65352,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -64526,7 +65477,9 @@
         "departureTime": "20:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2022_175657",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1948_175552",
@@ -64538,6 +65491,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -64661,7 +65615,9 @@
         "departureTime": "20:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1925_175552",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_1950_175659",
@@ -64672,6 +65628,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -64796,7 +65753,9 @@
         "departureTime": "20:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2034_175659",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_1958_175553",
@@ -64808,6 +65767,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -64931,7 +65891,9 @@
         "departureTime": "20:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1938_175553",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2000_73658",
@@ -65210,6 +66172,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -65334,7 +66297,9 @@
         "departureTime": "20:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2052_175661",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2018_175555",
@@ -65346,6 +66311,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -65469,7 +66435,9 @@
         "departureTime": "20:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_1955_175555",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2020_175662",
@@ -65480,6 +66448,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -65604,7 +66573,9 @@
         "departureTime": "21:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2104_175662",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2028_175557",
@@ -65616,6 +66587,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -65739,7 +66711,9 @@
         "departureTime": "21:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2008_175557",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2030_73661",
@@ -66018,6 +66992,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -66142,7 +67117,9 @@
         "departureTime": "21:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2122_175664",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2048_175559",
@@ -66154,6 +67131,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -66277,7 +67255,9 @@
         "departureTime": "21:28:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2025_175559",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2050_175667",
@@ -66288,6 +67268,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -66412,7 +67393,9 @@
         "departureTime": "21:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2134_175667",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2058_175561",
@@ -66424,6 +67407,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -66547,7 +67531,9 @@
         "departureTime": "21:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2038_175561",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2100_73662",
@@ -66826,6 +67812,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -66950,7 +67937,9 @@
         "departureTime": "21:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2152_175668",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2119_175563",
@@ -66962,6 +67951,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -67085,7 +68075,9 @@
         "departureTime": "21:59:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2056_175563",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2120_175669",
@@ -67096,6 +68088,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -67220,7 +68213,9 @@
         "departureTime": "22:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2204_175669",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2130_175565",
@@ -67232,6 +68227,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -67355,7 +68351,9 @@
         "departureTime": "22:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2109_175565",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2130_73663",
@@ -67500,6 +68498,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -67624,7 +68623,9 @@
         "departureTime": "22:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2222_175672",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2142_175567",
@@ -67636,6 +68637,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -67759,7 +68761,9 @@
         "departureTime": "22:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2122_175567",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2151_175673",
@@ -67770,6 +68774,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -67894,7 +68899,9 @@
         "departureTime": "22:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2235_175673",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2153_180424",
@@ -67905,6 +68912,7 @@
     "direction": "inbound",
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
+    "customOrigin": "赤池",
     "customDestination": "犬山",
     "cars": 6,
     "isHoliday": true,
@@ -68029,7 +69037,9 @@
         "departureTime": "22:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_2235_180424",
+    "throughLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_OUT_NGT-01_2203_179188",
@@ -68040,7 +69050,8 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
-    "customOrigin": "岩倉(愛知県)",
+    "customOrigin": "岩倉",
+    "customDestination": "赤池",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -68164,7 +69175,9 @@
         "departureTime": "22:43:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_IY-08_2152_179188",
+    "prevLineId": "meitetsu_inuyama"
   },
   {
     "tripId": "HD_INB_NGT-20_2205_175568",
@@ -68176,6 +69189,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -68299,7 +69313,9 @@
         "departureTime": "22:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2142_175568",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2214_175675",
@@ -68310,6 +69326,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -68434,7 +69451,9 @@
         "departureTime": "22:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2256_175675",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2217_175569",
@@ -68446,6 +69465,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -68569,7 +69589,9 @@
         "departureTime": "22:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2156_175569",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2226_175678",
@@ -68580,6 +69602,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -68704,7 +69727,9 @@
         "departureTime": "23:09:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2309_175678",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2229_175570",
@@ -68716,6 +69741,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -68839,7 +69865,9 @@
         "departureTime": "23:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2209_175570",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2238_73665",
@@ -68985,7 +70013,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
-    "customDestination": "岩倉(愛知県)",
+    "customDestination": "岩倉",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -69109,7 +70137,11 @@
         "departureTime": "23:24:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_IY-04_2324_175697",
+    "throughLineId": "meitetsu_inuyama",
+    "prevTripId": "HD_INB_TT-08_2222_175697",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2250_175680",
@@ -69120,6 +70152,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -69244,7 +70277,9 @@
         "departureTime": "23:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2332_175680",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2253_73763",
@@ -69524,6 +70559,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -69647,7 +70683,9 @@
         "departureTime": "23:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2242_175572",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2313_175682",
@@ -69658,6 +70696,7 @@
     "direction": "outbound",
     "originStationId": "NGT-01",
     "destinationStationId": "NGT-20",
+    "customOrigin": "上小田井",
     "customDestination": "豊田市",
     "cars": 6,
     "isHoliday": true,
@@ -69782,7 +70821,9 @@
         "departureTime": "23:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_TT-01_2354_175682",
+    "throughLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_INB_NGT-20_2316_175573",
@@ -69794,6 +70835,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -69917,7 +70959,9 @@
         "departureTime": "23:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2256_175573",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2326_73667",
@@ -70331,6 +71375,7 @@
     "originStationId": "NGT-20",
     "destinationStationId": "NGT-01",
     "customOrigin": "豊田市",
+    "customDestination": "上小田井",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -70454,7 +71499,9 @@
         "departureTime": "00:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_TT-08_2328_175576",
+    "prevLineId": "meitetsu_toyota"
   },
   {
     "tripId": "HD_OUT_NGT-01_2351_73670",

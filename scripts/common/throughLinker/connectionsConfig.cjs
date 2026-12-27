@@ -5244,6 +5244,366 @@ module.exports = {
       "dirA": "inbound",
       "dirB": "outbound",
       "maxTimeDiff": 480
+    },
+    {
+      "name": "鶴舞線・名鉄犬山線直通 (nagoya_tsurumai -> meitetsu_inuyama)",
+      "lineA": "nagoya_tsurumai",
+      "lineB": "meitetsu_inuyama",
+      "stationA": "NGT-01",
+      "stationB": "IY-04",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "鶴舞線・名鉄犬山線直通 (meitetsu_inuyama -> nagoya_tsurumai)",
+      "lineA": "meitetsu_inuyama",
+      "lineB": "nagoya_tsurumai",
+      "stationA": "IY-04",
+      "stationB": "NGT-01",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "鶴舞線・名鉄豊田線直通 (nagoya_tsurumai -> meitetsu_toyota)",
+      "lineA": "nagoya_tsurumai",
+      "lineB": "meitetsu_toyota",
+      "stationA": "NGT-20",
+      "stationB": "TT-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "鶴舞線・名鉄豊田線直通 (meitetsu_toyota -> nagoya_tsurumai)",
+      "lineA": "meitetsu_toyota",
+      "lineB": "nagoya_tsurumai",
+      "stationA": "TT-01",
+      "stationB": "NGT-20",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄豊田線・三河線直通 (meitetsu_toyota -> meitetsu_mikawa_yama)",
+      "lineA": "meitetsu_toyota",
+      "lineB": "meitetsu_mikawa_yama",
+      "stationA": "TT-08",
+      "stationB": "MY-09",
+      "dirA": "outbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄豊田線・三河線直通 (meitetsu_mikawa_yama -> meitetsu_toyota)",
+      "lineA": "meitetsu_mikawa_yama",
+      "lineB": "meitetsu_toyota",
+      "stationA": "MY-09",
+      "stationB": "TT-08",
+      "dirA": "outbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "上飯田線・名鉄小牧線直通 (nagoya_kamiiida -> meitetsu_komaki)",
+      "lineA": "nagoya_kamiiida",
+      "lineB": "meitetsu_komaki",
+      "stationA": "NGK-02",
+      "stationB": "KM-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "上飯田線・名鉄小牧線直通 (meitetsu_komaki -> nagoya_kamiiida)",
+      "lineA": "meitetsu_komaki",
+      "lineB": "nagoya_kamiiida",
+      "stationA": "KM-01",
+      "stationB": "NGK-02",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・豊川線直通 (meitetsu_nagoya -> meitetsu_toyokawa)",
+      "lineA": "meitetsu_nagoya",
+      "lineB": "meitetsu_toyokawa",
+      "stationA": "NH-04",
+      "stationB": "TK-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・豊川線直通 (meitetsu_toyokawa -> meitetsu_nagoya)",
+      "lineA": "meitetsu_toyokawa",
+      "lineB": "meitetsu_nagoya",
+      "stationA": "TK-01",
+      "stationB": "NH-04",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・西尾線直通 (meitetsu_nagoya -> meitetsu_nishio)",
+      "lineA": "meitetsu_nagoya",
+      "lineB": "meitetsu_nishio",
+      "stationA": "NH-17",
+      "stationB": "GN-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・西尾線直通 (meitetsu_nishio -> meitetsu_nagoya)",
+      "lineA": "meitetsu_nishio",
+      "lineB": "meitetsu_nagoya",
+      "stationA": "GN-01",
+      "stationB": "NH-17",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・常滑線直通 (meitetsu_nagoya -> meitetsu_tokoname)",
+      "lineA": "meitetsu_nagoya",
+      "lineB": "meitetsu_tokoname",
+      "stationA": "NH-33",
+      "stationB": "TA-01",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・常滑線直通 (meitetsu_tokoname -> meitetsu_nagoya)",
+      "lineA": "meitetsu_tokoname",
+      "lineB": "meitetsu_nagoya",
+      "stationA": "TA-01",
+      "stationB": "NH-33",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線(岐阜発)・常滑線直通 (meitetsu_nagoya -> meitetsu_tokoname)",
+      "lineA": "meitetsu_nagoya",
+      "lineB": "meitetsu_tokoname",
+      "stationA": "NH-33",
+      "stationB": "TA-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線(岐阜発)・常滑線直通 (meitetsu_tokoname -> meitetsu_nagoya)",
+      "lineA": "meitetsu_tokoname",
+      "lineB": "meitetsu_nagoya",
+      "stationA": "TA-01",
+      "stationB": "NH-33",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄常滑線・空港線直通 (meitetsu_tokoname -> meitetsu_airport)",
+      "lineA": "meitetsu_tokoname",
+      "lineB": "meitetsu_airport",
+      "stationA": "TA-23",
+      "stationB": "TAA-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄常滑線・空港線直通 (meitetsu_airport -> meitetsu_tokoname)",
+      "lineA": "meitetsu_airport",
+      "lineB": "meitetsu_tokoname",
+      "stationA": "TAA-01",
+      "stationB": "TA-23",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄常滑線・河和線直通 (meitetsu_tokoname -> meitetsu_kowa)",
+      "lineA": "meitetsu_tokoname",
+      "lineB": "meitetsu_kowa",
+      "stationA": "TA-10",
+      "stationB": "KC-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄常滑線・河和線直通 (meitetsu_kowa -> meitetsu_tokoname)",
+      "lineA": "meitetsu_kowa",
+      "lineB": "meitetsu_tokoname",
+      "stationA": "KC-01",
+      "stationB": "TA-10",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄河和線・知多新線直通 (meitetsu_kowa -> meitetsu_chita_new)",
+      "lineA": "meitetsu_kowa",
+      "lineB": "meitetsu_chita_new",
+      "stationA": "KC-18",
+      "stationB": "KCN-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄河和線・知多新線直通 (meitetsu_chita_new -> meitetsu_kowa)",
+      "lineA": "meitetsu_chita_new",
+      "lineB": "meitetsu_kowa",
+      "stationA": "KCN-01",
+      "stationB": "KC-18",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・津島線直通 (meitetsu_nagoya -> meitetsu_tsushima)",
+      "lineA": "meitetsu_nagoya",
+      "lineB": "meitetsu_tsushima",
+      "stationA": "NH-42",
+      "stationB": "TB-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・津島線直通 (meitetsu_tsushima -> meitetsu_nagoya)",
+      "lineA": "meitetsu_tsushima",
+      "lineB": "meitetsu_nagoya",
+      "stationA": "TB-01",
+      "stationB": "NH-42",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄津島線・尾西線直通 (meitetsu_tsushima -> meitetsu_bisai)",
+      "lineA": "meitetsu_tsushima",
+      "lineB": "meitetsu_bisai",
+      "stationA": "TB-08",
+      "stationB": "BS-05",
+      "dirA": "outbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄津島線・尾西線直通 (meitetsu_bisai -> meitetsu_tsushima)",
+      "lineA": "meitetsu_bisai",
+      "lineB": "meitetsu_tsushima",
+      "stationA": "BS-05",
+      "stationB": "TB-08",
+      "dirA": "outbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・犬山線直通 (meitetsu_nagoya -> meitetsu_inuyama)",
+      "lineA": "meitetsu_nagoya",
+      "lineB": "meitetsu_inuyama",
+      "stationA": "NH-38",
+      "stationB": "IY-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・犬山線直通 (meitetsu_inuyama -> meitetsu_nagoya)",
+      "lineA": "meitetsu_inuyama",
+      "lineB": "meitetsu_nagoya",
+      "stationA": "IY-01",
+      "stationB": "NH-38",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄犬山線・各務原線直通 (meitetsu_inuyama -> meitetsu_kakamigahara)",
+      "lineA": "meitetsu_inuyama",
+      "lineB": "meitetsu_kakamigahara",
+      "stationA": "IY-18",
+      "stationB": "KG-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄犬山線・各務原線直通 (meitetsu_kakamigahara -> meitetsu_inuyama)",
+      "lineA": "meitetsu_kakamigahara",
+      "lineB": "meitetsu_inuyama",
+      "stationA": "KG-01",
+      "stationB": "IY-18",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄犬山線・広見線直通 (meitetsu_inuyama -> meitetsu_hiromi)",
+      "lineA": "meitetsu_inuyama",
+      "lineB": "meitetsu_hiromi",
+      "stationA": "IY-16",
+      "stationB": "HM-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄犬山線・広見線直通 (meitetsu_hiromi -> meitetsu_inuyama)",
+      "lineA": "meitetsu_hiromi",
+      "lineB": "meitetsu_inuyama",
+      "stationA": "HM-01",
+      "stationB": "IY-16",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・竹鼻線直通 (meitetsu_nagoya -> meitetsu_takehana)",
+      "lineA": "meitetsu_nagoya",
+      "lineB": "meitetsu_takehana",
+      "stationA": "NH-56",
+      "stationB": "TH-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄名古屋本線・竹鼻線直通 (meitetsu_takehana -> meitetsu_nagoya)",
+      "lineA": "meitetsu_takehana",
+      "lineB": "meitetsu_nagoya",
+      "stationA": "TH-01",
+      "stationB": "NH-56",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄竹鼻線・羽島線直通 (meitetsu_takehana -> meitetsu_hashima)",
+      "lineA": "meitetsu_takehana",
+      "lineB": "meitetsu_hashima",
+      "stationA": "TH-09",
+      "stationB": "THH-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "名鉄竹鼻線・羽島線直通 (meitetsu_hashima -> meitetsu_takehana)",
+      "lineA": "meitetsu_hashima",
+      "lineB": "meitetsu_takehana",
+      "stationA": "THH-01",
+      "stationB": "TH-09",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
     }
   ],
   "destinationCompatibilityGroups": [

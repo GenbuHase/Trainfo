@@ -100,11 +100,11 @@ const WAVE3_MEITETSU_SPECS = [
     lineColor: '#6f42c1',
     accentColor: '#6f42c1',
     directionNames: { inbound: '新安城・名鉄名古屋方面', outbound: '西尾・吉良吉田方面', inboundFull: '新安城・名鉄名古屋方面', outboundFull: '西尾・吉良吉田方面', inboundShort: '上り（新安城方面）', outboundShort: '下り（吉良吉田方面）' },
-    osmBbox: [34.77, 137.01, 34.97, 137.11],
+    osmBbox: [34.77, 137.01, 35.00, 137.11],
     osmHints: ['西尾線', '名鉄'],
     yahoo: { railKeywords: ['西尾線'], companyKeywords: ['名古屋鉄道', '名鉄'], inboundKeywords: ['新安城', '名古屋', '佐屋', '弥富'], outboundKeywords: ['吉良吉田', '西尾'] },
     stations: mkStations('GN', ['新安城', '北安城', '南安城', '碧海古井', '堀内公園', '桜井', '南桜井', '米津', '桜町前', '西尾口', '西尾', '福地', '上横須賀', '吉良吉田'], {
-      '新安城': { isMajor: true, transfers: ['名鉄名古屋本線'] },
+      '新安城': { lat: 34.987094, lng: 137.085284, isMajor: true, transfers: ['名鉄名古屋本線'] },
       '西尾': { isMajor: true },
       '吉良吉田': { isMajor: true, transfers: ['名鉄蒲郡線'] },
     }),
@@ -325,6 +325,8 @@ const WAVE3_MEITETSU_SPECS = [
     directionNames: { inbound: '弥富・津島方面', outbound: '名鉄一宮・玉ノ井方面', inboundFull: '津島・弥富方面', outboundFull: '名鉄一宮・玉ノ井方面', inboundShort: '上り（弥富方面）', outboundShort: '下り（玉ノ井方面）' },
     osmBbox: [35.10, 136.71, 35.35, 136.81],
     osmHints: ['尾西線', '名鉄'],
+    wayFilter: (w) => w.tags?.railway === 'rail' && /尾西|津島/.test(w.tags?.name || ''),
+    snapGapMeters: 80,
     yahoo: { railKeywords: ['尾西線'], companyKeywords: ['名古屋鉄道', '名鉄'], inboundKeywords: ['弥富', '佐屋', '津島', '森上', '一宮'], outboundKeywords: ['玉ノ井', '一宮', '津島', '森上'] },
     stations: mkStations('BS', ['弥富', '五ノ三', '佐屋', '日比野', '津島', '町方', '六輪', '渕高', '丸渕', '上丸渕', '森上', '山崎', '玉野', '萩原', '二子', '苅安賀', '観音寺', '名鉄一宮', '西一宮', '開明', '奥町', '玉ノ井'], {
       '弥富': { isMajor: true, transfers: ['JR関西本線（名古屋～亀山）', '近鉄名古屋線'] },

@@ -305,6 +305,27 @@ import { hokutetsuIshikawaLine } from './lines/hokutetsu_ishikawa';
 import { echizenKatsuyamaEiheijiLine } from './lines/echizen_katsuyama_eiheiji';
 import { echizenMikuniAwaraLine } from './lines/echizen_mikuni_awara';
 import { fukuiFukubuLine } from './lines/fukui_fukubu';
+import { meitetsuAirportLine } from './lines/meitetsu_airport';
+import { meitetsuBisaiLine } from './lines/meitetsu_bisai';
+import { meitetsuChikkoLine } from './lines/meitetsu_chikko';
+import { meitetsuChitaNewLine } from './lines/meitetsu_chita_new';
+import { meitetsuGamagoriLine } from './lines/meitetsu_gamagori';
+import { meitetsuHashimaLine } from './lines/meitetsu_hashima';
+import { meitetsuHiromiLine } from './lines/meitetsu_hiromi';
+import { meitetsuInuyamaLine } from './lines/meitetsu_inuyama';
+import { meitetsuKakamigaharaLine } from './lines/meitetsu_kakamigahara';
+import { meitetsuKomakiLine } from './lines/meitetsu_komaki';
+import { meitetsuKowaLine } from './lines/meitetsu_kowa';
+import { meitetsuMikawaUmiLine } from './lines/meitetsu_mikawa_umi';
+import { meitetsuMikawaYamaLine } from './lines/meitetsu_mikawa_yama';
+import { meitetsuNagoyaLine } from './lines/meitetsu_nagoya';
+import { meitetsuNishioLine } from './lines/meitetsu_nishio';
+import { meitetsuSetoLine } from './lines/meitetsu_seto';
+import { meitetsuTakehanaLine } from './lines/meitetsu_takehana';
+import { meitetsuTokonameLine } from './lines/meitetsu_tokoname';
+import { meitetsuToyokawaLine } from './lines/meitetsu_toyokawa';
+import { meitetsuToyotaLine } from './lines/meitetsu_toyota';
+import { meitetsuTsushimaLine } from './lines/meitetsu_tsushima';
 import { nagoyaHigashiyamaLine } from './lines/nagoya_higashiyama';
 import { nagoyaKamiiidaLine } from './lines/nagoya_kamiiida';
 import { nagoyaMeijoLine } from './lines/nagoya_meijo';
@@ -808,6 +829,29 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   // === 福井鉄道 ===
   fukui_fukubu: fukuiFukubuLine,
 
+  // === 名古屋鉄道 ===
+  meitetsu_airport: meitetsuAirportLine,
+  meitetsu_bisai: meitetsuBisaiLine,
+  meitetsu_chikko: meitetsuChikkoLine,
+  meitetsu_chita_new: meitetsuChitaNewLine,
+  meitetsu_gamagori: meitetsuGamagoriLine,
+  meitetsu_hashima: meitetsuHashimaLine,
+  meitetsu_hiromi: meitetsuHiromiLine,
+  meitetsu_inuyama: meitetsuInuyamaLine,
+  meitetsu_kakamigahara: meitetsuKakamigaharaLine,
+  meitetsu_komaki: meitetsuKomakiLine,
+  meitetsu_kowa: meitetsuKowaLine,
+  meitetsu_mikawa_umi: meitetsuMikawaUmiLine,
+  meitetsu_mikawa_yama: meitetsuMikawaYamaLine,
+  meitetsu_nagoya: meitetsuNagoyaLine,
+  meitetsu_nishio: meitetsuNishioLine,
+  meitetsu_seto: meitetsuSetoLine,
+  meitetsu_takehana: meitetsuTakehanaLine,
+  meitetsu_tokoname: meitetsuTokonameLine,
+  meitetsu_toyokawa: meitetsuToyokawaLine,
+  meitetsu_toyota: meitetsuToyotaLine,
+  meitetsu_tsushima: meitetsuTsushimaLine,
+
   // === 名古屋市交通局 ===
   nagoya_higashiyama: nagoyaHigashiyamaLine,
   nagoya_kamiiida: nagoyaKamiiidaLine,
@@ -975,6 +1019,7 @@ export const OPERATOR_DISPLAY_ORDER = [
   '北陸鉄道',
   'えちぜん鉄道',
   '福井鉄道',
+  '名古屋鉄道',
   '名古屋市交通局',
   '名古屋臨海高速鉄道',
   '愛知高速交通',
@@ -1334,6 +1379,27 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   echizen_katsuyama_eiheiji: 'hokuriku',
   echizen_mikuni_awara: 'hokuriku',
   fukui_fukubu: 'hokuriku',
+  meitetsu_airport: 'tokai',
+  meitetsu_bisai: 'tokai',
+  meitetsu_chikko: 'tokai',
+  meitetsu_chita_new: 'tokai',
+  meitetsu_gamagori: 'tokai',
+  meitetsu_hashima: 'tokai',
+  meitetsu_hiromi: 'tokai',
+  meitetsu_inuyama: 'tokai',
+  meitetsu_kakamigahara: 'tokai',
+  meitetsu_komaki: 'tokai',
+  meitetsu_kowa: 'tokai',
+  meitetsu_mikawa_umi: 'tokai',
+  meitetsu_mikawa_yama: 'tokai',
+  meitetsu_nagoya: 'tokai',
+  meitetsu_nishio: 'tokai',
+  meitetsu_seto: 'tokai',
+  meitetsu_takehana: 'tokai',
+  meitetsu_tokoname: 'tokai',
+  meitetsu_toyokawa: 'tokai',
+  meitetsu_toyota: 'tokai',
+  meitetsu_tsushima: 'tokai',
   nagoya_higashiyama: 'tokai',
   nagoya_kamiiida: 'tokai',
   nagoya_meijo: 'tokai',
@@ -1478,6 +1544,7 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     'JR東海',
     'JR東日本',
     'JR東海交通事業',
+    '名古屋鉄道',
     '名古屋市交通局',
     '名古屋臨海高速鉄道',
     '愛知高速交通',
