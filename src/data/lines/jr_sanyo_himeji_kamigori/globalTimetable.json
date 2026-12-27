@@ -248,6 +248,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -306,7 +307,9 @@
         "departureTime": "06:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_0601_15889",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_0535_4276",
@@ -862,6 +865,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -920,7 +924,9 @@
         "departureTime": "07:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_0707_15890",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_0636_39730",
@@ -1306,6 +1312,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "三原",
     "cars": 6,
     "isHoliday": false,
@@ -1364,7 +1371,9 @@
         "departureTime": "07:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_0738_11240",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-09_0707_14527",
@@ -1376,6 +1385,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "福山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -1433,7 +1443,9 @@
         "departureTime": "07:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_0614_11429",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-07_0714_10397",
@@ -1798,6 +1810,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "新見",
     "cars": 6,
     "isHoliday": false,
@@ -1856,7 +1869,9 @@
         "departureTime": "08:05:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_0805_20376",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-09_0751_41841",
@@ -1929,7 +1944,9 @@
       }
     ],
     "throughTripId": "WD_INB_JR-A85_0814_40512",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_CHZ-14_0707_40512",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_0752_40771",
@@ -2003,6 +2020,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "福山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -2060,7 +2078,9 @@
         "departureTime": "08:33:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_0707_11431",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_0802_20768",
@@ -2071,6 +2091,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -2129,7 +2150,9 @@
         "departureTime": "08:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_0835_15892",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_0807_10372",
@@ -2515,6 +2538,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_CHZ-01_0902_21076",
+    "throughLineId": "chizu_express",
     "prevTripId": "WD_OUT_JR-A47_0738_21076",
     "prevLineId": "jr_kobe"
   },
@@ -2528,6 +2553,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "新見",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -2549,7 +2575,9 @@
         "departureTime": "08:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_0743_29105",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_0841_20984",
@@ -2809,6 +2837,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "備中高梁",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -2830,7 +2859,9 @@
         "departureTime": "09:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_0809_29101",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_0909_20985",
@@ -3057,6 +3088,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -3079,7 +3111,9 @@
         "departureTime": "09:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_0944_15901",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_0939_20986",
@@ -3352,7 +3386,9 @@
       }
     ],
     "throughTripId": "WD_INB_JR-A85_1025_40514",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_CHZ-14_0921_40514",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1009_20989",
@@ -3424,6 +3460,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "三原",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -3445,7 +3482,9 @@
         "departureTime": "10:24:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_0919_11451",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1023_21555",
@@ -3517,6 +3556,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_CHZ-01_1048_21078",
+    "throughLineId": "chizu_express",
     "prevTripId": "WD_OUT_JR-A47_0926_21078",
     "prevLineId": "jr_kobe"
   },
@@ -3637,6 +3678,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "三原",
     "cars": 6,
     "isHoliday": false,
@@ -3659,7 +3701,9 @@
         "departureTime": "10:42:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1042_11242",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1032_38119",
@@ -3935,6 +3979,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "福山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -3956,7 +4001,9 @@
         "departureTime": "11:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1013_11427",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1119_10305",
@@ -4075,6 +4122,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -4097,7 +4145,9 @@
         "departureTime": "11:42:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1142_15902",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_1144_4291",
@@ -4265,6 +4315,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_CHZ-01_1216_40505",
+    "throughLineId": "chizu_express",
     "prevTripId": "WD_OUT_JR-A47_1056_40505",
     "prevLineId": "jr_kobe"
   },
@@ -4410,7 +4462,9 @@
       }
     ],
     "throughTripId": "WD_INB_JR-A85_1225_40518",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_CHZ-14_1115_40518",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1204_20991",
@@ -4482,6 +4536,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "三原",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -4503,7 +4558,9 @@
         "departureTime": "12:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1112_11452",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1213_10307",
@@ -4670,6 +4727,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -4692,7 +4750,9 @@
         "departureTime": "12:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1238_15903",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_1248_4296",
@@ -4860,6 +4920,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "岡山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -4881,7 +4942,9 @@
         "departureTime": "13:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1213_20437",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_1313_4298",
@@ -5110,7 +5173,9 @@
       }
     ],
     "throughTripId": "WD_INB_JR-A85_1354_40515",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_CHZ-14_1250_40515",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-07_1332_20780",
@@ -5121,6 +5186,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -5143,7 +5209,9 @@
         "departureTime": "13:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1344_15904",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1346_10345",
@@ -5311,6 +5379,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_CHZ-01_1416_40507",
+    "throughLineId": "chizu_express",
     "prevTripId": "WD_OUT_JR-A47_1256_40507",
     "prevLineId": "jr_kobe"
   },
@@ -5384,6 +5454,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "三原",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -5405,7 +5476,9 @@
         "departureTime": "14:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1310_11453",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1413_10346",
@@ -5572,6 +5645,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "三原",
     "cars": 6,
     "isHoliday": false,
@@ -5594,7 +5668,9 @@
         "departureTime": "14:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1437_11243",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1433_20994",
@@ -5854,6 +5930,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "岡山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -5875,7 +5952,9 @@
         "departureTime": "15:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1412_20438",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_1510_4311",
@@ -6042,6 +6121,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "備中高梁",
     "cars": 6,
     "isHoliday": false,
@@ -6064,7 +6144,9 @@
         "departureTime": "15:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1538_20377",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-09_1529_41845",
@@ -6137,7 +6219,9 @@
       }
     ],
     "throughTripId": "WD_INB_JR-A85_1554_40516",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_CHZ-14_1450_40516",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-09_1533_21046",
@@ -6457,6 +6541,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_CHZ-01_1616_40509",
+    "throughLineId": "chizu_express",
     "prevTripId": "WD_OUT_JR-A47_1456_40509",
     "prevLineId": "jr_kobe"
   },
@@ -6469,6 +6555,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -6491,7 +6578,9 @@
         "departureTime": "16:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1607_15905",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-09_1604_14586",
@@ -6503,6 +6592,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "糸崎",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -6524,7 +6614,9 @@
         "departureTime": "16:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1511_11484",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1604_20998",
@@ -6753,6 +6845,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -6775,7 +6868,9 @@
         "departureTime": "16:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1637_15906",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1628_10312",
@@ -6896,7 +6991,9 @@
       }
     ],
     "throughTripId": "WD_INB_JR-A85_1654_40517",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_CHZ-14_1546_40517",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-09_1635_21039",
@@ -6908,6 +7005,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "岡山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -6929,7 +7027,9 @@
         "departureTime": "16:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1542_20440",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1635_21000",
@@ -7204,6 +7304,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "糸崎",
     "cars": 6,
     "isHoliday": false,
@@ -7226,7 +7327,9 @@
         "departureTime": "17:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1711_11241",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_1702_4315",
@@ -7286,6 +7389,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "岡山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -7307,7 +7411,9 @@
         "departureTime": "17:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1612_20441",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1707_10389",
@@ -7586,6 +7692,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "新見",
     "cars": 6,
     "isHoliday": false,
@@ -7608,7 +7715,9 @@
         "departureTime": "17:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1741_20378",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-09_1737_21042",
@@ -7620,6 +7729,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "岡山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -7677,7 +7787,9 @@
         "departureTime": "18:09:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1644_20443",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_1746_4302",
@@ -8137,7 +8249,9 @@
       }
     ],
     "throughTripId": "WD_INB_JR-A85_1828_40519",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_CHZ-14_1724_40519",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-09_1810_14587",
@@ -8149,6 +8263,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "糸崎",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -8206,7 +8321,9 @@
         "departureTime": "18:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1710_11485",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1813_20805",
@@ -8217,6 +8334,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "糸崎",
     "cars": 6,
     "isHoliday": false,
@@ -8275,7 +8393,9 @@
         "departureTime": "18:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1845_11238",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-07_1815_20776",
@@ -8797,6 +8917,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "備中高梁",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -8854,7 +8975,9 @@
         "departureTime": "19:29:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1803_29102",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_1902_4321",
@@ -8913,6 +9036,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -8971,7 +9095,9 @@
         "departureTime": "19:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_1937_15893",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1911_10320",
@@ -9609,7 +9735,9 @@
       }
     ],
     "throughTripId": "WD_INB_JR-A85_2010_40521",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_CHZ-14_1909_40521",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1947_20770",
@@ -9620,6 +9748,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -9678,7 +9807,9 @@
         "departureTime": "20:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_2018_15894",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_1953_39752",
@@ -9849,6 +9980,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "三原",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -9906,7 +10038,9 @@
         "departureTime": "20:40:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1917_11454",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_2010_4322",
@@ -10026,6 +10160,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_CHZ-01_2034_40504",
+    "throughLineId": "chizu_express",
     "prevTripId": "WD_OUT_JR-A47_1906_40504",
     "prevLineId": "jr_kobe"
   },
@@ -10258,6 +10394,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -10316,7 +10453,9 @@
         "departureTime": "21:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_2110_15895",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_2040_4279",
@@ -10486,6 +10625,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "糸崎",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -10543,7 +10683,9 @@
         "departureTime": "21:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_1959_11486",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_2052_39754",
@@ -10870,6 +11012,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "糸崎",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -10927,7 +11070,9 @@
         "departureTime": "21:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_2028_11487",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_2123_21002",
@@ -11106,6 +11251,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": false,
@@ -11164,7 +11310,9 @@
         "departureTime": "22:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSY1-01_2216_15897",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_OUT_jr_sanyo_himeji_kamigori-01_2156_10370",
@@ -11224,6 +11372,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "岡山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -11281,7 +11430,9 @@
         "departureTime": "22:33:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_2110_20444",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-05_2203_27928",
@@ -11523,6 +11674,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "岡山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -11580,7 +11732,9 @@
         "departureTime": "23:12:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSY1-12_2150_20445",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "WD_INB_jr_sanyo_himeji_kamigori-07_2248_21030",
@@ -12215,6 +12369,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -12273,7 +12428,9 @@
         "departureTime": "06:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_0601_15889",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_0546_4286",
@@ -12684,6 +12841,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -12742,7 +12900,9 @@
         "departureTime": "07:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_0707_15891",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_0636_39731",
@@ -13031,6 +13191,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "三原",
     "cars": 6,
     "isHoliday": true,
@@ -13089,7 +13250,9 @@
         "departureTime": "07:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_0738_11239",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-09_0707_14526",
@@ -13101,6 +13264,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "福山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -13158,7 +13322,9 @@
         "departureTime": "07:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_0614_11428",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-07_0710_39729",
@@ -13427,6 +13593,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "新見",
     "cars": 6,
     "isHoliday": true,
@@ -13485,7 +13652,9 @@
         "departureTime": "08:05:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_0805_20375",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_0738_10371",
@@ -13668,7 +13837,9 @@
       }
     ],
     "throughTripId": "HD_INB_JR-A85_0814_40513",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_CHZ-14_0707_40513",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-09_0800_14528",
@@ -13680,6 +13851,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "福山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -13737,7 +13909,9 @@
         "departureTime": "08:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_0707_11430",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-07_0802_21006",
@@ -13808,6 +13982,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -13866,7 +14041,9 @@
         "departureTime": "08:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_0835_15892",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_0807_39708",
@@ -14142,6 +14319,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_CHZ-01_0902_21076",
+    "throughLineId": "chizu_express",
     "prevTripId": "HD_OUT_JR-A47_0738_21076",
     "prevLineId": "jr_kobe"
   },
@@ -14215,6 +14394,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "新見",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -14236,7 +14416,9 @@
         "departureTime": "08:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_0743_29105",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_0842_4288",
@@ -14484,6 +14666,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "備中高梁",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -14505,7 +14688,9 @@
         "departureTime": "09:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_0809_29101",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_0910_39582",
@@ -14782,6 +14967,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -14804,7 +14990,9 @@
         "departureTime": "09:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_0944_15901",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_0940_20987",
@@ -15125,7 +15313,9 @@
       }
     ],
     "throughTripId": "HD_INB_JR-A85_1025_40514",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_CHZ-14_0921_40514",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1008_20988",
@@ -15197,6 +15387,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "三原",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -15218,7 +15409,9 @@
         "departureTime": "10:24:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_0919_11451",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1023_21556",
@@ -15290,6 +15483,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_CHZ-01_1048_21079",
+    "throughLineId": "chizu_express",
     "prevTripId": "HD_OUT_JR-A47_0925_21079",
     "prevLineId": "jr_kobe"
   },
@@ -15460,6 +15655,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "三原",
     "cars": 6,
     "isHoliday": true,
@@ -15482,7 +15678,9 @@
         "departureTime": "10:42:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1042_11242",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_1043_4263",
@@ -15710,6 +15908,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "福山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -15731,7 +15930,9 @@
         "departureTime": "11:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1013_11427",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_1113_4290",
@@ -15898,6 +16099,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -15920,7 +16122,9 @@
         "departureTime": "11:42:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1142_15902",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_1144_4292",
@@ -16088,6 +16292,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_CHZ-01_1216_40506",
+    "throughLineId": "chizu_express",
     "prevTripId": "HD_OUT_JR-A47_1056_40506",
     "prevLineId": "jr_kobe"
   },
@@ -16233,7 +16439,9 @@
       }
     ],
     "throughTripId": "HD_INB_JR-A85_1225_40518",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_CHZ-14_1115_40518",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1204_20991",
@@ -16305,6 +16513,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "三原",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -16326,7 +16535,9 @@
         "departureTime": "12:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1112_11452",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1213_10306",
@@ -16493,6 +16704,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -16515,7 +16727,9 @@
         "departureTime": "12:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1238_15903",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_1244_4295",
@@ -16683,6 +16897,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "岡山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -16704,7 +16919,9 @@
         "departureTime": "13:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1213_20437",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_1313_4297",
@@ -16933,7 +17150,9 @@
       }
     ],
     "throughTripId": "HD_INB_JR-A85_1354_40515",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_CHZ-14_1250_40515",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-07_1332_20780",
@@ -16944,6 +17163,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -16966,7 +17186,9 @@
         "departureTime": "13:44:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1344_15904",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1346_10345",
@@ -17134,6 +17356,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_CHZ-01_1416_40507",
+    "throughLineId": "chizu_express",
     "prevTripId": "HD_OUT_JR-A47_1256_40507",
     "prevLineId": "jr_kobe"
   },
@@ -17207,6 +17431,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "三原",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -17228,7 +17453,9 @@
         "departureTime": "14:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1310_11453",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_1416_4307",
@@ -17395,6 +17622,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "三原",
     "cars": 6,
     "isHoliday": true,
@@ -17417,7 +17645,9 @@
         "departureTime": "14:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1437_11243",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1433_20994",
@@ -17677,6 +17907,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "岡山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -17698,7 +17929,9 @@
         "departureTime": "15:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1412_20438",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_1510_4312",
@@ -17865,6 +18098,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "備中高梁",
     "cars": 6,
     "isHoliday": true,
@@ -17887,7 +18121,9 @@
         "departureTime": "15:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1538_20377",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-09_1529_41845",
@@ -17960,7 +18196,9 @@
       }
     ],
     "throughTripId": "HD_INB_JR-A85_1554_40516",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_CHZ-14_1450_40516",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-09_1533_21046",
@@ -18219,6 +18457,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -18241,7 +18480,9 @@
         "departureTime": "16:07:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1607_15905",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-09_1604_14586",
@@ -18253,6 +18494,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "糸崎",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -18274,7 +18516,9 @@
         "departureTime": "16:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1511_11484",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1604_20997",
@@ -18503,6 +18747,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -18525,7 +18770,9 @@
         "departureTime": "16:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1637_15906",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1628_10311",
@@ -18646,7 +18893,9 @@
       }
     ],
     "throughTripId": "HD_INB_JR-A85_1654_40517",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_CHZ-14_1546_40517",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1634_20999",
@@ -18718,6 +18967,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "岡山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -18739,7 +18989,9 @@
         "departureTime": "16:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1542_20440",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1643_10355",
@@ -18906,6 +19158,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "糸崎",
     "cars": 6,
     "isHoliday": true,
@@ -18928,7 +19181,9 @@
         "departureTime": "17:11:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1711_11241",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1700_10313",
@@ -19036,6 +19291,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-07",
     "customOrigin": "岡山",
+    "customDestination": "相生",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -19057,7 +19313,9 @@
         "departureTime": "17:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1612_20441",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1707_10388",
@@ -19288,6 +19546,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-07",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "相生",
     "customDestination": "新見",
     "cars": 6,
     "isHoliday": true,
@@ -19310,7 +19569,9 @@
         "departureTime": "17:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1741_20378",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-09_1737_21041",
@@ -19322,6 +19583,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "岡山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -19379,7 +19641,9 @@
         "departureTime": "18:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1644_20442",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1738_38605",
@@ -19839,7 +20103,9 @@
       }
     ],
     "throughTripId": "HD_INB_JR-A85_1828_40519",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_CHZ-14_1724_40519",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-09_1810_14587",
@@ -19851,6 +20117,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "糸崎",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -19908,7 +20175,9 @@
         "departureTime": "18:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1710_11485",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1813_20806",
@@ -19919,6 +20188,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "糸崎",
     "cars": 6,
     "isHoliday": true,
@@ -19977,7 +20247,9 @@
         "departureTime": "18:45:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1845_11237",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-07_1815_20776",
@@ -20499,6 +20771,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "備中高梁",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -20556,7 +20829,9 @@
         "departureTime": "19:29:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1803_29102",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_1902_4320",
@@ -20615,6 +20890,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -20673,7 +20949,9 @@
         "departureTime": "19:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_1937_15893",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-07_1916_10403",
@@ -21165,7 +21443,9 @@
       }
     ],
     "throughTripId": "HD_INB_JR-A85_2010_40521",
-    "throughLineId": "jr_kobe"
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_CHZ-14_1909_40521",
+    "prevLineId": "chizu_express"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1947_20770",
@@ -21176,6 +21456,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -21234,7 +21515,9 @@
         "departureTime": "20:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_2018_15894",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_1952_39751",
@@ -21404,6 +21687,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "三原",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -21461,7 +21745,9 @@
         "departureTime": "20:40:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1917_11455",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_2011_41836",
@@ -21533,6 +21819,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_CHZ-01_2034_40503",
+    "throughLineId": "chizu_express",
     "prevTripId": "HD_OUT_JR-A47_1906_40503",
     "prevLineId": "jr_kobe"
   },
@@ -21765,6 +22053,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -21823,7 +22112,9 @@
         "departureTime": "21:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_2110_15896",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-07_2043_21027",
@@ -21943,6 +22234,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "糸崎",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -22000,7 +22292,9 @@
         "departureTime": "21:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_1959_11486",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_2051_39753",
@@ -22232,6 +22526,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "糸崎",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -22289,7 +22584,9 @@
         "departureTime": "21:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_2028_11487",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_2123_21001",
@@ -22469,6 +22766,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_CHZ-01_2203_40508",
+    "throughLineId": "chizu_express",
     "prevTripId": "HD_OUT_JR-A47_2036_40508",
     "prevLineId": "jr_kobe"
   },
@@ -22543,6 +22842,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanyo_himeji_kamigori-01",
     "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "姫路",
     "customDestination": "岡山",
     "cars": 6,
     "isHoliday": true,
@@ -22601,7 +22901,9 @@
         "departureTime": "22:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSY1-01_2216_15897",
+    "throughLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_2156_10369",
@@ -22661,6 +22963,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "岡山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -22718,7 +23021,9 @@
         "departureTime": "22:33:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_2110_20444",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_OUT_jr_sanyo_himeji_kamigori-01_2207_10384",
@@ -22912,6 +23217,7 @@
     "originStationId": "jr_sanyo_himeji_kamigori-09",
     "destinationStationId": "jr_sanyo_himeji_kamigori-01",
     "customOrigin": "岡山",
+    "customDestination": "姫路",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -22969,7 +23275,9 @@
         "departureTime": "23:12:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSY1-12_2150_20445",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   },
   {
     "tripId": "HD_INB_jr_sanyo_himeji_kamigori-05_2242_27929",

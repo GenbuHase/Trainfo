@@ -146,6 +146,34 @@ import { jrEtsumiHokuLine } from './lines/jr_etsumi_hoku';
 import { jrHimiLine } from './lines/jr_himi';
 import { jrJohanaLine } from './lines/jr_johana';
 import { jrNanaoLine } from './lines/jr_nanao';
+import { jrFukuenLine } from './lines/jr_fukuen';
+import { jrGantokuLine } from './lines/jr_gantoku';
+import { jrGeibiLine } from './lines/jr_geibi';
+import { jrHakubiLine } from './lines/jr_hakubi';
+import { jrInbiLine } from './lines/jr_inbi';
+import { jrKabeLine } from './lines/jr_kabe';
+import { jrKibiLine } from './lines/jr_kibi';
+import { jrKishinWestLine } from './lines/jr_kishin_west';
+import { jrKisukiLine } from './lines/jr_kisuki';
+import { jrKureLine } from './lines/jr_kure';
+import { jrMineLine } from './lines/jr_mine';
+import { jrOnodaLine } from './lines/jr_onoda';
+import { jrSakaiLine } from './lines/jr_sakai';
+import { jrSaninIzumoshiMasudaLine } from './lines/jr_sanin_izumoshi_masuda';
+import { jrSaninKinosakiTottoriLine } from './lines/jr_sanin_kinosaki_tottori';
+import { jrSaninMasudaShimonosekiLine } from './lines/jr_sanin_masuda_shimonoseki';
+import { jrSaninSenzakiLine } from './lines/jr_sanin_senzaki';
+import { jrSaninTottoriYonagoLine } from './lines/jr_sanin_tottori_yonago';
+import { jrSaninYonagoIzumoshiLine } from './lines/jr_sanin_yonago_izumoshi';
+import { jrSanyoItozakiIwakuniLine } from './lines/jr_sanyo_itozaki_iwakuni';
+import { jrSanyoIwakuniShimonosekiLine } from './lines/jr_sanyo_iwakuni_shimonoseki';
+import { jrSanyoKamigoriOkayamaLine } from './lines/jr_sanyo_kamigori_okayama';
+import { jrSanyoOkayamaItozakiLine } from './lines/jr_sanyo_okayama_itozaki';
+import { jrSetoOhashiLine } from './lines/jr_seto_ohashi';
+import { jrTsuyamaLine } from './lines/jr_tsuyama';
+import { jrUbeLine } from './lines/jr_ube';
+import { jrUnoLine } from './lines/jr_uno';
+import { jrYamaguchiLine } from './lines/jr_yamaguchi';
 import { tkjJohokuLine } from './lines/tkj_johoku';
 import { ginzaLine } from './lines/tokyo_metro_ginza';
 import { marunouchiLine } from './lines/tokyo_metro_marunouchi';
@@ -457,6 +485,24 @@ import { ohmiYokaichiLine } from './lines/ohmi_yokaichi';
 import { shigarakiLine } from './lines/shigaraki';
 import { wakayamaKishigawaLine } from './lines/wakayama_kishigawa';
 import { kishuRailwayLine } from './lines/kishu_railway';
+import { chizuExpressLine } from './lines/chizu_express';
+import { wakasaRailwayLine } from './lines/wakasa_railway';
+import { ichibataKitaMatsueLine } from './lines/ichibata_kita_matsue';
+import { ichibataTaishaLine } from './lines/ichibata_taisha';
+import { okadenHigashiyamaLine } from './lines/okaden_higashiyama';
+import { okadenSeikibashiLine } from './lines/okaden_seikibashi';
+import { mizushimaRinkaiLine } from './lines/mizushima_rinkai';
+import { ibaraRailwayLine } from './lines/ibara_railway';
+import { hiroden1Line } from './lines/hiroden_1';
+import { hiroden2Line } from './lines/hiroden_2';
+import { hiroden3Line } from './lines/hiroden_3';
+import { hiroden5Line } from './lines/hiroden_5';
+import { hiroden6Line } from './lines/hiroden_6';
+import { hiroden7Line } from './lines/hiroden_7';
+import { hiroden8Line } from './lines/hiroden_8';
+import { hiroden9Line } from './lines/hiroden_9';
+import { astramLineLine } from './lines/astram_line';
+import { nishikigawaLine } from './lines/nishikigawa';
 
 
 
@@ -616,6 +662,34 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   jr_himi: jrHimiLine,
   jr_johana: jrJohanaLine,
   jr_nanao: jrNanaoLine,
+  jr_fukuen: jrFukuenLine,
+  jr_gantoku: jrGantokuLine,
+  jr_geibi: jrGeibiLine,
+  jr_hakubi: jrHakubiLine,
+  jr_inbi: jrInbiLine,
+  jr_kabe: jrKabeLine,
+  jr_kibi: jrKibiLine,
+  jr_kishin_west: jrKishinWestLine,
+  jr_kisuki: jrKisukiLine,
+  jr_kure: jrKureLine,
+  jr_mine: jrMineLine,
+  jr_onoda: jrOnodaLine,
+  jr_sakai: jrSakaiLine,
+  jr_sanin_izumoshi_masuda: jrSaninIzumoshiMasudaLine,
+  jr_sanin_kinosaki_tottori: jrSaninKinosakiTottoriLine,
+  jr_sanin_masuda_shimonoseki: jrSaninMasudaShimonosekiLine,
+  jr_sanin_senzaki: jrSaninSenzakiLine,
+  jr_sanin_tottori_yonago: jrSaninTottoriYonagoLine,
+  jr_sanin_yonago_izumoshi: jrSaninYonagoIzumoshiLine,
+  jr_sanyo_itozaki_iwakuni: jrSanyoItozakiIwakuniLine,
+  jr_sanyo_iwakuni_shimonoseki: jrSanyoIwakuniShimonosekiLine,
+  jr_sanyo_kamigori_okayama: jrSanyoKamigoriOkayamaLine,
+  jr_sanyo_okayama_itozaki: jrSanyoOkayamaItozakiLine,
+  jr_seto_ohashi: jrSetoOhashiLine,
+  jr_tsuyama: jrTsuyamaLine,
+  jr_ube: jrUbeLine,
+  jr_uno: jrUnoLine,
+  jr_yamaguchi: jrYamaguchiLine,
 
   // === JR東海交通事業 ===
   tkj_johoku: tkjJohokuLine,
@@ -1173,6 +1247,42 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
 
   // === 紀州鉄道 ===
   kishu_railway: kishuRailwayLine,
+
+  // === 智頭急行 ===
+  chizu_express: chizuExpressLine,
+
+  // === 若桜鉄道 ===
+  wakasa_railway: wakasaRailwayLine,
+
+  // === 一畑電車 ===
+  ichibata_kita_matsue: ichibataKitaMatsueLine,
+  ichibata_taisha: ichibataTaishaLine,
+
+  // === 岡山電気軌道 ===
+  okaden_higashiyama: okadenHigashiyamaLine,
+  okaden_seikibashi: okadenSeikibashiLine,
+
+  // === 水島臨海鉄道 ===
+  mizushima_rinkai: mizushimaRinkaiLine,
+
+  // === 井原鉄道 ===
+  ibara_railway: ibaraRailwayLine,
+
+  // === 広島電鉄 ===
+  hiroden_1: hiroden1Line,
+  hiroden_2: hiroden2Line,
+  hiroden_3: hiroden3Line,
+  hiroden_5: hiroden5Line,
+  hiroden_6: hiroden6Line,
+  hiroden_7: hiroden7Line,
+  hiroden_8: hiroden8Line,
+  hiroden_9: hiroden9Line,
+
+  // === 広島高速交通 ===
+  astram_line: astramLineLine,
+
+  // === 錦川鉄道 ===
+  nishikigawa: nishikigawaLine,
 };
 
 // 登録されている全路線の配列を取得
@@ -1320,6 +1430,15 @@ export const OPERATOR_DISPLAY_ORDER = [
   '信楽高原鐵道',
   '和歌山電鐵',
   '紀州鉄道',
+  '智頭急行',
+  '若桜鉄道',
+  '一畑電車',
+  '岡山電気軌道',
+  '水島臨海鉄道',
+  '井原鉄道',
+  '広島電鉄',
+  '広島高速交通',
+  '錦川鉄道',
 ];
 
 // 運行会社ごとにグループ化した路線リストを取得
@@ -1501,6 +1620,34 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   jr_himi: 'hokuriku',
   jr_johana: 'hokuriku',
   jr_nanao: 'hokuriku',
+  jr_fukuen: 'chugoku',
+  jr_gantoku: 'chugoku',
+  jr_geibi: 'chugoku',
+  jr_hakubi: 'chugoku',
+  jr_inbi: 'chugoku',
+  jr_kabe: 'chugoku',
+  jr_kibi: 'chugoku',
+  jr_kishin_west: 'chugoku',
+  jr_kisuki: 'chugoku',
+  jr_kure: 'chugoku',
+  jr_mine: 'chugoku',
+  jr_onoda: 'chugoku',
+  jr_sakai: 'chugoku',
+  jr_sanin_izumoshi_masuda: 'chugoku',
+  jr_sanin_kinosaki_tottori: 'chugoku',
+  jr_sanin_masuda_shimonoseki: 'chugoku',
+  jr_sanin_senzaki: 'chugoku',
+  jr_sanin_tottori_yonago: 'chugoku',
+  jr_sanin_yonago_izumoshi: 'chugoku',
+  jr_sanyo_itozaki_iwakuni: 'chugoku',
+  jr_sanyo_iwakuni_shimonoseki: 'chugoku',
+  jr_sanyo_kamigori_okayama: 'chugoku',
+  jr_sanyo_okayama_itozaki: 'chugoku',
+  jr_seto_ohashi: 'chugoku',
+  jr_tsuyama: 'chugoku',
+  jr_ube: 'chugoku',
+  jr_uno: 'chugoku',
+  jr_yamaguchi: 'chugoku',
   tkj_johoku: 'tokai',
   tokyo_metro_ginza: 'kanto',
   tokyo_metro_marunouchi: 'kanto',
@@ -1812,6 +1959,24 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   shigaraki: 'kansai',
   wakayama_kishigawa: 'kansai',
   kishu_railway: 'kansai',
+  chizu_express: 'chugoku',
+  wakasa_railway: 'chugoku',
+  ichibata_kita_matsue: 'chugoku',
+  ichibata_taisha: 'chugoku',
+  okaden_higashiyama: 'chugoku',
+  okaden_seikibashi: 'chugoku',
+  mizushima_rinkai: 'chugoku',
+  ibara_railway: 'chugoku',
+  hiroden_1: 'chugoku',
+  hiroden_2: 'chugoku',
+  hiroden_3: 'chugoku',
+  hiroden_5: 'chugoku',
+  hiroden_6: 'chugoku',
+  hiroden_7: 'chugoku',
+  hiroden_8: 'chugoku',
+  hiroden_9: 'chugoku',
+  astram_line: 'chugoku',
+  nishikigawa: 'chugoku',
 };
 
 export const AREA_INFO: Record<RegionArea, { name: string; icon: string }> = {
@@ -1983,6 +2148,15 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
   ],
   chugoku: [
     'JR西日本',
+    '智頭急行',
+    '若桜鉄道',
+    '一畑電車',
+    '岡山電気軌道',
+    '水島臨海鉄道',
+    '井原鉄道',
+    '広島電鉄',
+    '広島高速交通',
+    '錦川鉄道',
   ],
 };
 

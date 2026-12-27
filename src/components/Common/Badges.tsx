@@ -622,6 +622,16 @@ const LINE_STATION_BADGE_COLORS: Partial<Record<string, StationBadgeColor>> = {
   kintetsu_yoshino: { borderColor: '#16a34a', prefixColor: '#16a34a', numColor: '#107535' },
   kintetsu_ikoma_cable: { borderColor: '#e65100', prefixColor: '#e65100', numColor: '#a63a00' },
   kintetsu_nishishigi_cable: { borderColor: '#005bac', prefixColor: '#005bac', numColor: '#00427c' },
+  okaden_higashiyama: { borderColor: '#0073bc', prefixColor: '#0073bc', numColor: '#005387' },
+  okaden_seikibashi: { borderColor: '#f39800', prefixColor: '#f39800', numColor: '#af6d00' },
+  hiroden_1: { borderColor: '#007f4e', prefixColor: '#007f4e', numColor: '#005b38' },
+  hiroden_2: { borderColor: '#007f4e', prefixColor: '#007f4e', numColor: '#005b38' },
+  hiroden_3: { borderColor: '#007f4e', prefixColor: '#007f4e', numColor: '#005b38' },
+  hiroden_5: { borderColor: '#007f4e', prefixColor: '#007f4e', numColor: '#005b38' },
+  hiroden_6: { borderColor: '#007f4e', prefixColor: '#007f4e', numColor: '#005b38' },
+  hiroden_7: { borderColor: '#007f4e', prefixColor: '#007f4e', numColor: '#005b38' },
+  hiroden_8: { borderColor: '#007f4e', prefixColor: '#007f4e', numColor: '#005b38' },
+  hiroden_9: { borderColor: '#007f4e', prefixColor: '#007f4e', numColor: '#005b38' },
 };
 
 
