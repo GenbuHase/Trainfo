@@ -5884,6 +5884,586 @@ module.exports = {
       "dirA": "inbound",
       "dirB": "inbound",
       "maxTimeDiff": 600
+    },
+    {
+      "name": "阪神本線・なんば線直通 (hanshin_main -> hanshin_namba)",
+      "lineA": "hanshin_main",
+      "lineB": "hanshin_namba",
+      "stationA": "HS-09",
+      "stationB": "HSN-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪神本線・なんば線直通 (hanshin_namba -> hanshin_main)",
+      "lineA": "hanshin_namba",
+      "lineB": "hanshin_main",
+      "stationA": "HSN-01",
+      "stationB": "HS-09",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪神なんば線・近鉄難波線直通 (hanshin_namba -> kintetsu_namba)",
+      "lineA": "hanshin_namba",
+      "lineB": "kintetsu_namba",
+      "stationA": "HSN-11",
+      "stationB": "KNA-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪神なんば線・近鉄難波線直通 (kintetsu_namba -> hanshin_namba)",
+      "lineA": "kintetsu_namba",
+      "lineB": "hanshin_namba",
+      "stationA": "KNA-01",
+      "stationB": "HSN-11",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪神本線・神戸高速線直通 (hanshin_main -> hanshin_kobe_kosoku)",
+      "lineA": "hanshin_main",
+      "lineB": "hanshin_kobe_kosoku",
+      "stationA": "HS-32",
+      "stationB": "HSK-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪神本線・神戸高速線直通 (hanshin_kobe_kosoku -> hanshin_main)",
+      "lineA": "hanshin_kobe_kosoku",
+      "lineB": "hanshin_main",
+      "stationA": "HSK-01",
+      "stationB": "HS-32",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪神神戸高速・山陽電鉄直通 (hanshin_kobe_kosoku -> sanyo_main)",
+      "lineA": "hanshin_kobe_kosoku",
+      "lineB": "sanyo_main",
+      "stationA": "HSK-07",
+      "stationB": "SY-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪神神戸高速・山陽電鉄直通 (sanyo_main -> hanshin_kobe_kosoku)",
+      "lineA": "sanyo_main",
+      "lineB": "hanshin_kobe_kosoku",
+      "stationA": "SY-01",
+      "stationB": "HSK-07",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪急神戸本線・神戸高速線直通 (hankyu_kobe -> hankyu_kobe_kosoku)",
+      "lineA": "hankyu_kobe",
+      "lineB": "hankyu_kobe_kosoku",
+      "stationA": "HK-16",
+      "stationB": "HKKK-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪急神戸本線・神戸高速線直通 (hankyu_kobe_kosoku -> hankyu_kobe)",
+      "lineA": "hankyu_kobe_kosoku",
+      "lineB": "hankyu_kobe",
+      "stationA": "HKKK-01",
+      "stationB": "HK-16",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪急宝塚線・能勢電鉄直通 (hankyu_takarazuka -> noseden_myoken)",
+      "lineA": "hankyu_takarazuka",
+      "lineB": "noseden_myoken",
+      "stationA": "HKT-13",
+      "stationB": "NS2-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪急宝塚線・能勢電鉄直通 (noseden_myoken -> hankyu_takarazuka)",
+      "lineA": "noseden_myoken",
+      "lineB": "hankyu_takarazuka",
+      "stationA": "NS2-01",
+      "stationB": "HKT-13",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "堺筋線・阪急千里線直通 (osaka_metro_sakaisuji -> hankyu_senri)",
+      "lineA": "osaka_metro_sakaisuji",
+      "lineB": "hankyu_senri",
+      "stationA": "OMK-01",
+      "stationB": "HKS-01",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "堺筋線・阪急千里線直通 (hankyu_senri -> osaka_metro_sakaisuji)",
+      "lineA": "hankyu_senri",
+      "lineB": "osaka_metro_sakaisuji",
+      "stationA": "HKS-01",
+      "stationB": "OMK-01",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪急千里線・京都本線直通 (hankyu_senri -> hankyu_kyoto)",
+      "lineA": "hankyu_senri",
+      "lineB": "hankyu_kyoto",
+      "stationA": "HKS-03",
+      "stationB": "HKK-05",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "阪急千里線・京都本線直通 (hankyu_kyoto -> hankyu_senri)",
+      "lineA": "hankyu_kyoto",
+      "lineB": "hankyu_senri",
+      "stationA": "HKK-05",
+      "stationB": "HKS-03",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "Osaka Metro中央線・近鉄けいはんな線直通 (osaka_metro_chuo -> kintetsu_keihanna)",
+      "lineA": "osaka_metro_chuo",
+      "lineB": "kintetsu_keihanna",
+      "stationA": "OMC-15",
+      "stationB": "KCK-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "Osaka Metro中央線・近鉄けいはんな線直通 (kintetsu_keihanna -> osaka_metro_chuo)",
+      "lineA": "kintetsu_keihanna",
+      "lineB": "osaka_metro_chuo",
+      "stationA": "KCK-01",
+      "stationB": "OMC-15",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "京都市営烏丸線・近鉄京都線直通 (kyoto_karasuma -> kintetsu_kyoto)",
+      "lineA": "kyoto_karasuma",
+      "lineB": "kintetsu_kyoto",
+      "stationA": "KYK-15",
+      "stationB": "KBK-05",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "京都市営烏丸線・近鉄京都線直通 (kintetsu_kyoto -> kyoto_karasuma)",
+      "lineA": "kintetsu_kyoto",
+      "lineB": "kyoto_karasuma",
+      "stationA": "KBK-05",
+      "stationB": "KYK-15",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄京都線・橿原線直通 (kintetsu_kyoto -> kintetsu_kashihara)",
+      "lineA": "kintetsu_kyoto",
+      "lineB": "kintetsu_kashihara",
+      "stationA": "KBK-26",
+      "stationB": "KBH2-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄京都線・橿原線直通 (kintetsu_kashihara -> kintetsu_kyoto)",
+      "lineA": "kintetsu_kashihara",
+      "lineB": "kintetsu_kyoto",
+      "stationA": "KBH2-01",
+      "stationB": "KBK-26",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄京都線・奈良線直通 (kintetsu_kyoto -> kintetsu_nara)",
+      "lineA": "kintetsu_kyoto",
+      "lineB": "kintetsu_nara",
+      "stationA": "KBK-26",
+      "stationB": "KNR-17",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄京都線・奈良線直通 (kintetsu_nara -> kintetsu_kyoto)",
+      "lineA": "kintetsu_nara",
+      "lineB": "kintetsu_kyoto",
+      "stationA": "KNR-17",
+      "stationB": "KBK-26",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄難波線・大阪線直通 (kintetsu_namba -> kintetsu_osaka)",
+      "lineA": "kintetsu_namba",
+      "lineB": "kintetsu_osaka",
+      "stationA": "KNA-03",
+      "stationB": "KDO-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄難波線・大阪線直通 (kintetsu_osaka -> kintetsu_namba)",
+      "lineA": "kintetsu_osaka",
+      "lineB": "kintetsu_namba",
+      "stationA": "KDO-01",
+      "stationB": "KNA-03",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄大阪線・奈良線直通 (kintetsu_osaka -> kintetsu_nara)",
+      "lineA": "kintetsu_osaka",
+      "lineB": "kintetsu_nara",
+      "stationA": "KDO-04",
+      "stationB": "KNR-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄大阪線・奈良線直通 (kintetsu_nara -> kintetsu_osaka)",
+      "lineA": "kintetsu_nara",
+      "lineB": "kintetsu_osaka",
+      "stationA": "KNR-01",
+      "stationB": "KDO-04",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄大阪線・山田線直通 (kintetsu_osaka -> kintetsu_yamada)",
+      "lineA": "kintetsu_osaka",
+      "lineB": "kintetsu_yamada",
+      "stationA": "KDO-48",
+      "stationB": "KMY-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄大阪線・山田線直通 (kintetsu_yamada -> kintetsu_osaka)",
+      "lineA": "kintetsu_yamada",
+      "lineB": "kintetsu_osaka",
+      "stationA": "KMY-01",
+      "stationB": "KDO-48",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄名古屋線・山田線直通 (kintetsu_nagoya -> kintetsu_yamada)",
+      "lineA": "kintetsu_nagoya",
+      "lineB": "kintetsu_yamada",
+      "stationA": "KEN-44",
+      "stationB": "KMY-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄名古屋線・山田線直通 (kintetsu_yamada -> kintetsu_nagoya)",
+      "lineA": "kintetsu_yamada",
+      "lineB": "kintetsu_nagoya",
+      "stationA": "KMY-01",
+      "stationB": "KEN-44",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄山田線・鳥羽線直通 (kintetsu_yamada -> kintetsu_toba)",
+      "lineA": "kintetsu_yamada",
+      "lineB": "kintetsu_toba",
+      "stationA": "KMY-14",
+      "stationB": "KMT-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄山田線・鳥羽線直通 (kintetsu_toba -> kintetsu_yamada)",
+      "lineA": "kintetsu_toba",
+      "lineB": "kintetsu_yamada",
+      "stationA": "KMT-01",
+      "stationB": "KMY-14",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄鳥羽線・志摩線直通 (kintetsu_toba -> kintetsu_shima)",
+      "lineA": "kintetsu_toba",
+      "lineB": "kintetsu_shima",
+      "stationA": "KMT-05",
+      "stationB": "KMS-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄鳥羽線・志摩線直通 (kintetsu_shima -> kintetsu_toba)",
+      "lineA": "kintetsu_shima",
+      "lineB": "kintetsu_toba",
+      "stationA": "KMS-01",
+      "stationB": "KMT-05",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄橿原線・天理線直通 (kintetsu_kashihara -> kintetsu_tenri)",
+      "lineA": "kintetsu_kashihara",
+      "lineB": "kintetsu_tenri",
+      "stationA": "KBH2-07",
+      "stationB": "KHT-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄橿原線・天理線直通 (kintetsu_tenri -> kintetsu_kashihara)",
+      "lineA": "kintetsu_tenri",
+      "lineB": "kintetsu_kashihara",
+      "stationA": "KHT-01",
+      "stationB": "KBH2-07",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄南大阪線・吉野線直通 (kintetsu_minami_osaka -> kintetsu_yoshino)",
+      "lineA": "kintetsu_minami_osaka",
+      "lineB": "kintetsu_yoshino",
+      "stationA": "KFM-28",
+      "stationB": "KFY-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄南大阪線・吉野線直通 (kintetsu_yoshino -> kintetsu_minami_osaka)",
+      "lineA": "kintetsu_yoshino",
+      "lineB": "kintetsu_minami_osaka",
+      "stationA": "KFY-01",
+      "stationB": "KFM-28",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄南大阪線・長野線直通 (kintetsu_minami_osaka -> kintetsu_nagano)",
+      "lineA": "kintetsu_minami_osaka",
+      "lineB": "kintetsu_nagano",
+      "stationA": "KFM-16",
+      "stationB": "KON-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄南大阪線・長野線直通 (kintetsu_nagano -> kintetsu_minami_osaka)",
+      "lineA": "kintetsu_nagano",
+      "lineB": "kintetsu_minami_osaka",
+      "stationA": "KON-01",
+      "stationB": "KFM-16",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄南大阪線・御所線直通 (kintetsu_minami_osaka -> kintetsu_gose)",
+      "lineA": "kintetsu_minami_osaka",
+      "lineB": "kintetsu_gose",
+      "stationA": "KFM-23",
+      "stationB": "KPG-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "近鉄南大阪線・御所線直通 (kintetsu_gose -> kintetsu_minami_osaka)",
+      "lineA": "kintetsu_gose",
+      "lineB": "kintetsu_minami_osaka",
+      "stationA": "KPG-01",
+      "stationB": "KFM-23",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "京都市営東西線・京阪京津線直通 (kyoto_tozai -> keihan_keishin)",
+      "lineA": "kyoto_tozai",
+      "lineB": "keihan_keishin",
+      "stationA": "KYT-08",
+      "stationB": "OT-01",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "京都市営東西線・京阪京津線直通 (keihan_keishin -> kyoto_tozai)",
+      "lineA": "keihan_keishin",
+      "lineB": "kyoto_tozai",
+      "stationA": "OT-01",
+      "stationB": "KYT-08",
+      "dirA": "inbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "京阪本線・鴨東線直通 (keihan_main -> keihan_oto)",
+      "lineA": "keihan_main",
+      "lineB": "keihan_oto",
+      "stationA": "KH-40",
+      "stationB": "KHO-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "京阪本線・鴨東線直通 (keihan_oto -> keihan_main)",
+      "lineA": "keihan_oto",
+      "lineB": "keihan_main",
+      "stationA": "KHO-01",
+      "stationB": "KH-40",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "京阪中之島線・本線直通 (keihan_nakanoshima -> keihan_main)",
+      "lineA": "keihan_nakanoshima",
+      "lineB": "keihan_main",
+      "stationA": "KHN-05",
+      "stationB": "KH-03",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "京阪中之島線・本線直通 (keihan_main -> keihan_nakanoshima)",
+      "lineA": "keihan_main",
+      "lineB": "keihan_nakanoshima",
+      "stationA": "KH-03",
+      "stationB": "KHN-05",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "南海高野線・泉北線直通 (nankai_koya -> nankai_semboku)",
+      "lineA": "nankai_koya",
+      "lineB": "nankai_semboku",
+      "stationA": "NKK-15",
+      "stationB": "NKSB-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "南海高野線・泉北線直通 (nankai_semboku -> nankai_koya)",
+      "lineA": "nankai_semboku",
+      "lineB": "nankai_koya",
+      "stationA": "NKSB-01",
+      "stationB": "NKK-15",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "南海本線・空港線直通 (nankai_main -> nankai_airport)",
+      "lineA": "nankai_main",
+      "lineB": "nankai_airport",
+      "stationA": "NK-28",
+      "stationB": "NKA-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "南海本線・空港線直通 (nankai_airport -> nankai_main)",
+      "lineA": "nankai_airport",
+      "lineB": "nankai_main",
+      "stationA": "NKA-01",
+      "stationB": "NK-28",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "南海本線・和歌山港線直通 (nankai_main -> nankai_wakayamako)",
+      "lineA": "nankai_main",
+      "lineB": "nankai_wakayamako",
+      "stationA": "NK-41",
+      "stationB": "NKWP-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "南海本線・和歌山港線直通 (nankai_wakayamako -> nankai_main)",
+      "lineA": "nankai_wakayamako",
+      "lineB": "nankai_main",
+      "stationA": "NKWP-01",
+      "stationB": "NK-41",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "南海本線・加太線直通 (nankai_main -> nankai_kada)",
+      "lineA": "nankai_main",
+      "lineB": "nankai_kada",
+      "stationA": "NK-40",
+      "stationB": "NKKD-01",
+      "dirA": "outbound",
+      "dirB": "outbound",
+      "maxTimeDiff": 480
+    },
+    {
+      "name": "南海本線・加太線直通 (nankai_kada -> nankai_main)",
+      "lineA": "nankai_kada",
+      "lineB": "nankai_main",
+      "stationA": "NKKD-01",
+      "stationB": "NK-40",
+      "dirA": "inbound",
+      "dirB": "inbound",
+      "maxTimeDiff": 480
     }
   ],
   "destinationCompatibilityGroups": [

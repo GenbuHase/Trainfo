@@ -1,0 +1,1327 @@
+[
+  {
+    "tripId": "WD_INB_NKWP-02_0541_67532",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67532",
+    "trainNumber": "67532",
+    "trainType": "express",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "05:41:00",
+        "departureTime": "05:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "05:46:00",
+        "departureTime": "05:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_0647_66926",
+    "lineId": "nankai_wakayamako",
+    "trainId": "66926",
+    "trainNumber": "66926",
+    "trainType": "express",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "customOrigin": "難波",
+    "customDestination": "和歌山港",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "06:46:00",
+        "departureTime": "06:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "06:51:00",
+        "departureTime": "06:51:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_NK-01_0540_66926",
+    "prevLineId": "nankai_main"
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_0703_67533",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67533",
+    "trainNumber": "67533",
+    "trainType": "express",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "07:03:00",
+        "departureTime": "07:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "07:08:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_0750_67753",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67753",
+    "trainNumber": "67753",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "07:50:00",
+        "departureTime": "07:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "07:54:00",
+        "departureTime": "07:54:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_0800_67767",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67767",
+    "trainNumber": "67767",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "08:05:00",
+        "departureTime": "08:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_0813_67754",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67754",
+    "trainNumber": "67754",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "08:13:00",
+        "departureTime": "08:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "08:17:00",
+        "departureTime": "08:17:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_0822_67768",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67768",
+    "trainNumber": "67768",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "08:22:00",
+        "departureTime": "08:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "08:27:00",
+        "departureTime": "08:27:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_1010_66930",
+    "lineId": "nankai_wakayamako",
+    "trainId": "66930",
+    "trainNumber": "66930",
+    "trainType": "limited_exp",
+    "trainName": "サザン9号",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "customOrigin": "難波",
+    "customDestination": "和歌山港",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "10:09:00",
+        "departureTime": "10:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "10:15:00",
+        "departureTime": "10:15:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_NK-01_0910_66930",
+    "prevLineId": "nankai_main"
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_1023_67529",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67529",
+    "trainNumber": "67529",
+    "trainType": "limited_exp",
+    "trainName": "サザン20号",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "10:23:00",
+        "departureTime": "10:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "10:28:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_1305_67755",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67755",
+    "trainNumber": "67755",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "13:05:00",
+        "departureTime": "13:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "13:09:00",
+        "departureTime": "13:09:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_1314_67769",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67769",
+    "trainNumber": "67769",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "13:14:00",
+        "departureTime": "13:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "13:19:00",
+        "departureTime": "13:19:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_1324_67756",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67756",
+    "trainNumber": "67756",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "13:24:00",
+        "departureTime": "13:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_1335_67770",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67770",
+    "trainNumber": "67770",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "13:35:00",
+        "departureTime": "13:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_1539_67757",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67757",
+    "trainNumber": "67757",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "15:39:00",
+        "departureTime": "15:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "15:43:00",
+        "departureTime": "15:43:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_1550_67771",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67771",
+    "trainNumber": "67771",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:55:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_1603_67759",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67759",
+    "trainNumber": "67759",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "16:03:00",
+        "departureTime": "16:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "16:07:00",
+        "departureTime": "16:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_1615_67772",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67772",
+    "trainNumber": "67772",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "16:15:00",
+        "departureTime": "16:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_1730_67761",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67761",
+    "trainNumber": "67761",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "17:34:00",
+        "departureTime": "17:34:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_1742_67773",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67773",
+    "trainNumber": "67773",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "17:42:00",
+        "departureTime": "17:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "17:47:00",
+        "departureTime": "17:47:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_1841_66932",
+    "lineId": "nankai_wakayamako",
+    "trainId": "66932",
+    "trainNumber": "66932",
+    "trainType": "limited_exp",
+    "trainName": "サザン43号",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "customOrigin": "難波",
+    "customDestination": "和歌山港",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "18:39:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "18:45:00",
+        "departureTime": "18:45:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_NK-01_1740_66932",
+    "prevLineId": "nankai_main"
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_1853_67530",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67530",
+    "trainNumber": "67530",
+    "trainType": "limited_exp",
+    "trainName": "サザン54号",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "18:53:00",
+        "departureTime": "18:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "18:58:00",
+        "departureTime": "19:00:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_1926_66927",
+    "lineId": "nankai_wakayamako",
+    "trainId": "66927",
+    "trainNumber": "66927",
+    "trainType": "express",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "customOrigin": "難波",
+    "customDestination": "和歌山港",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "19:25:00",
+        "departureTime": "19:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_NK-01_1819_66927",
+    "prevLineId": "nankai_main"
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_1935_67534",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67534",
+    "trainNumber": "67534",
+    "trainType": "express",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "19:35:00",
+        "departureTime": "19:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "19:40:00",
+        "departureTime": "19:41:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_2025_66928",
+    "lineId": "nankai_wakayamako",
+    "trainId": "66928",
+    "trainNumber": "66928",
+    "trainType": "express",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "customOrigin": "難波",
+    "customDestination": "和歌山港",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "20:24:00",
+        "departureTime": "20:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:29:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_NK-01_1920_66928",
+    "prevLineId": "nankai_main"
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_2035_67535",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67535",
+    "trainNumber": "67535",
+    "trainType": "express",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "20:35:00",
+        "departureTime": "20:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "20:40:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_NKWP-01_2113_66933",
+    "lineId": "nankai_wakayamako",
+    "trainId": "66933",
+    "trainNumber": "66933",
+    "trainType": "limited_exp",
+    "trainName": "サザン53号",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "customOrigin": "難波",
+    "customDestination": "和歌山港",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "21:12:00",
+        "departureTime": "21:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "21:17:00",
+        "departureTime": "21:17:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_NK-01_2010_66933",
+    "prevLineId": "nankai_main"
+  },
+  {
+    "tripId": "WD_INB_NKWP-02_2125_67531",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67531",
+    "trainNumber": "67531",
+    "trainType": "limited_exp",
+    "trainName": "サザン64号",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "21:25:00",
+        "departureTime": "21:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "21:30:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_0535_67752",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67752",
+    "trainNumber": "67752",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "05:35:00",
+        "departureTime": "05:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "05:39:00",
+        "departureTime": "05:39:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_0545_67766",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67766",
+    "trainNumber": "67766",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "05:45:00",
+        "departureTime": "05:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "05:50:00",
+        "departureTime": "05:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_0810_66929",
+    "lineId": "nankai_wakayamako",
+    "trainId": "66929",
+    "trainNumber": "66929",
+    "trainType": "limited_exp",
+    "trainName": "サザン1号",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "customOrigin": "難波",
+    "customDestination": "和歌山港",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "08:09:00",
+        "departureTime": "08:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "08:14:00",
+        "departureTime": "08:14:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_NK-01_0710_66929",
+    "prevLineId": "nankai_main"
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_0823_67527",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67527",
+    "trainNumber": "67527",
+    "trainType": "limited_exp",
+    "trainName": "サザン12号",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "08:23:00",
+        "departureTime": "08:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "08:28:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_1011_66931",
+    "lineId": "nankai_wakayamako",
+    "trainId": "66931",
+    "trainNumber": "66931",
+    "trainType": "limited_exp",
+    "trainName": "サザン9号",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "customOrigin": "難波",
+    "customDestination": "和歌山港",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "10:10:00",
+        "departureTime": "10:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "10:15:00",
+        "departureTime": "10:15:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_NK-01_0910_66931",
+    "prevLineId": "nankai_main"
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_1023_67528",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67528",
+    "trainNumber": "67528",
+    "trainType": "limited_exp",
+    "trainName": "サザン20号",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "customDestination": "なんば(南海線)",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "10:23:00",
+        "departureTime": "10:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "10:28:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_1305_67755",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67755",
+    "trainNumber": "67755",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "13:05:00",
+        "departureTime": "13:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "13:09:00",
+        "departureTime": "13:09:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_1314_67769",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67769",
+    "trainNumber": "67769",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "13:14:00",
+        "departureTime": "13:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "13:19:00",
+        "departureTime": "13:19:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_1324_67756",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67756",
+    "trainNumber": "67756",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "13:24:00",
+        "departureTime": "13:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_1335_67770",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67770",
+    "trainNumber": "67770",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "13:35:00",
+        "departureTime": "13:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_1541_67758",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67758",
+    "trainNumber": "67758",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "15:41:00",
+        "departureTime": "15:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_1550_67771",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67771",
+    "trainNumber": "67771",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:55:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_1605_67760",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67760",
+    "trainNumber": "67760",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "16:05:00",
+        "departureTime": "16:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "16:09:00",
+        "departureTime": "16:09:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_1615_67772",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67772",
+    "trainNumber": "67772",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "16:15:00",
+        "departureTime": "16:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_1836_67762",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67762",
+    "trainNumber": "67762",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "18:36:00",
+        "departureTime": "18:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:40:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_1845_67774",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67774",
+    "trainNumber": "67774",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "18:45:00",
+        "departureTime": "18:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_1859_67763",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67763",
+    "trainNumber": "67763",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "18:59:00",
+        "departureTime": "18:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "19:03:00",
+        "departureTime": "19:03:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_1909_67775",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67775",
+    "trainNumber": "67775",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "19:09:00",
+        "departureTime": "19:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "19:14:00",
+        "departureTime": "19:14:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_2105_67764",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67764",
+    "trainNumber": "67764",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "21:05:00",
+        "departureTime": "21:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "21:09:00",
+        "departureTime": "21:09:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_2114_67776",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67776",
+    "trainNumber": "67776",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "21:14:00",
+        "departureTime": "21:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "21:19:00",
+        "departureTime": "21:19:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_NKWP-01_2124_67765",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67765",
+    "trainNumber": "67765",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "NKWP-01",
+    "destinationStationId": "NKWP-02",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "21:24:00",
+        "departureTime": "21:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "21:28:00",
+        "departureTime": "21:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_NKWP-02_2134_67777",
+    "lineId": "nankai_wakayamako",
+    "trainId": "67777",
+    "trainNumber": "67777",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "NKWP-02",
+    "destinationStationId": "NKWP-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "NKWP-02",
+        "arrivalTime": "21:34:00",
+        "departureTime": "21:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "NKWP-01",
+        "arrivalTime": "21:39:00",
+        "departureTime": "21:39:00",
+        "isPassing": false
+      }
+    ]
+  }
+]

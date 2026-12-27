@@ -63,6 +63,7 @@ const WAVE5_OTHER4_SPECS = [
     ...NANKAI_BASE, lineId: 'nankai_main', name: '南海本線', shortName: '南海本線', lineColor: '#003f8e',
     directionNames: { inbound: '難波方面', outbound: '関西空港・和歌山市方面', inboundFull: '堺・天下茶屋・難波方面', outboundFull: '泉佐野・関西空港・和歌山市方面', inboundShort: '上り（難波方面）', outboundShort: '下り（和歌山市方面）' },
     osmBbox: [34.22, 135.12, 34.67, 135.51], osmHints: ['南海本線', '南海電鉄'],
+    stationNameAliases: { 'なんば(南海線)': '難波', 'なんば': '難波' },
     yahoo: { railKeywords: ['南海本線'], companyKeywords: ['南海'], inboundKeywords: ['なんば', '難波', '住ノ江', '羽倉崎', '泉佐野', '堺'], outboundKeywords: ['和歌山市', '和歌山港', '関西空港', '泉佐野', '羽倉崎', '樽井', '尾崎', 'みさき公園', '住ノ江'] },
     stations: mkStations('NK', [
       '難波', '新今宮', '天下茶屋', '岸里玉出', '粉浜', '住吉大社', '住ノ江', '七道', '堺', '湊', '石津川', '諏訪ノ森', '浜寺公園', '羽衣', '高石', '北助松', '松ノ浜', '泉大津', '忠岡', '春木', '和泉大宮', '岸和田', '蛸地蔵', '貝塚', '二色浜', '鶴原', '井原里', '泉佐野', '羽倉崎', '吉見ノ里', '岡田浦', '樽井', '尾崎', '鳥取ノ荘', '箱作', '淡輪', 'みさき公園', '孝子', '和歌山大学前', '紀ノ川', '和歌山市',
@@ -85,8 +86,11 @@ const WAVE5_OTHER4_SPECS = [
   {
     ...NANKAI_BASE, lineId: 'nankai_airport', name: '南海空港線', shortName: '空港線', lineColor: '#0073bc',
     directionNames: { inbound: '泉佐野・難波方面', outbound: '関西空港方面', inboundFull: '泉佐野・難波方面', outboundFull: '関西空港方面', inboundShort: '上り（泉佐野方面）', outboundShort: '下り（関西空港方面）' },
-    osmBbox: [34.42, 135.23, 34.47, 135.34], osmHints: ['空港線', '南海'],
-    yahoo: { railKeywords: ['南海空港線'], companyKeywords: ['南海'], inboundKeywords: ['なんば', '難波', '泉佐野'], outboundKeywords: ['関西空港'] },
+    osmBbox: [34.39, 135.22, 34.47, 135.35], osmHints: ['空港線', '南海'],
+    wayFilter: (w) => /空港線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
+    yahoo: { railKeywords: ['南海空港線', '空港線'], companyKeywords: ['南海'], inboundKeywords: ['なんば', '難波', '泉佐野'], outboundKeywords: ['関西空港'] },
     stations: mkStations('NKA', ['泉佐野', 'りんくうタウン', '関西空港'], {
       '泉佐野': { isMajor: true, transfers: ['南海本線'] },
       'りんくうタウン': { isMajor: true, transfers: ['JR関西空港線'] },
@@ -137,6 +141,7 @@ const WAVE5_OTHER4_SPECS = [
     ...NANKAI_BASE, lineId: 'nankai_koya', name: '南海高野線', shortName: '高野線', lineColor: '#009944',
     directionNames: { inbound: '難波方面', outbound: '橋本・極楽橋方面', inboundFull: '天下茶屋・難波方面', outboundFull: '中百舌鳥・河内長野・橋本・極楽橋方面', inboundShort: '上り（難波方面）', outboundShort: '下り（極楽橋方面）' },
     osmBbox: [34.22, 135.48, 34.67, 135.63], osmHints: ['高野線', '南海'],
+    stationNameAliases: { 'なんば(南海線)': '難波', 'なんば': '難波' },
     yahoo: { railKeywords: ['南海高野線'], companyKeywords: ['南海'], inboundKeywords: ['なんば', '難波', '橋本', '河内長野', '三日市町', '堺東', '金剛'], outboundKeywords: ['極楽橋', '高野下', '橋本', '林間田園都市', '三日市町', '河内長野', '金剛', '北野田', '堺東', '和泉中央'] },
     stations: mkStations('NKK', [
       '難波', '今宮戎', '新今宮', '萩ノ茶屋', '天下茶屋', '岸里玉出', '帝塚山', '住吉東', '沢ノ町', '我孫子前', '浅香山', '堺東', '三国ヶ丘', '百舌鳥八幡', '中百舌鳥', '白鷺', '初芝', '萩原天神', '北野田', '狭山', '大阪狭山市', '金剛', '滝谷', '千代田', '河内長野', '三日市町', '美加の台', '千早口', '天見', '紀見峠', '林間田園都市', '御幸辻', '橋本', '紀伊清水', '学文路', '九度山', '高野下', '下古沢', '上古沢', '紀伊細川', '紀伊神谷', '極楽橋',
@@ -166,7 +171,10 @@ const WAVE5_OTHER4_SPECS = [
   {
     ...NANKAI_BASE, lineId: 'nankai_semboku', name: '南海泉北線', shortName: '泉北線', lineColor: '#0073bc', defaultCars: 6, avgSpeedKmh: 58,
     directionNames: { inbound: '中百舌鳥・難波方面', outbound: '和泉中央方面', inboundFull: '中百舌鳥・天下茶屋・難波方面', outboundFull: '光明池・和泉中央方面', inboundShort: '上り（中百舌鳥方面）', outboundShort: '下り（和泉中央方面）' },
-    osmBbox: [34.47, 135.45, 34.56, 135.52], osmHints: ['泉北高速', '泉北線', '南海'],
+    osmBbox: [34.44, 135.44, 34.56, 135.52], osmHints: ['泉北高速', '泉北線', '南海'],
+    wayFilter: (w) => /泉北/.test((w.tags?.name || '') + (w.tags?.operator || '')),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['泉北'], companyKeywords: ['南海', '泉北'], inboundKeywords: ['中百舌鳥', 'なんば', '難波'], outboundKeywords: ['和泉中央', '光明池'] },
     stations: mkStations('NKSB', ['中百舌鳥', '深井', '泉ケ丘', '栂・美木多', '光明池', '和泉中央'], {
       '中百舌鳥': { isMajor: true, transfers: ['南海高野線', 'Osaka Metro御堂筋線'] },
@@ -179,7 +187,10 @@ const WAVE5_OTHER4_SPECS = [
     ...NANKAI_BASE, lineId: 'nankai_cable', name: '南海高野山ケーブル', shortName: '高野山ケーブル', lineColor: '#009944', defaultCars: 1, avgSpeedKmh: 10,
     skipYahoo: true, staticTimetable: { startHour: 5, endHour: 22, intervalMin: 20, runSeconds: 300, dwellSeconds: 120 },
     directionNames: { inbound: '極楽橋方面', outbound: '高野山方面', inboundFull: '極楽橋方面', outboundFull: '高野山方面', inboundShort: '上り（極楽橋方面）', outboundShort: '下り（高野山方面）' },
-    osmBbox: [34.21, 135.56, 34.23, 135.58], osmHints: ['高野山ケーブル', '鋼索線', '南海'],
+    osmBbox: [34.20, 135.55, 34.24, 135.59], osmHints: ['高野山ケーブル', '鋼索線', '南海'],
+    wayFilter: (w) => w.tags?.railway === 'funicular' && /南海/.test((w.tags?.operator || '') + (w.tags?.name || '')),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     stations: mkStations('NKC', ['極楽橋', '高野山'], {
       '極楽橋': { lat: 34.2288, lng: 135.5714, isMajor: true, transfers: ['南海高野線'] },
       '高野山': { lat: 34.2216, lng: 135.5670, isMajor: true },
@@ -191,6 +202,9 @@ const WAVE5_OTHER4_SPECS = [
     ...HANKYU_BASE, lineId: 'hankyu_kobe', name: '阪急神戸本線', shortName: '神戸本線', lineColor: '#0073bc',
     directionNames: { inbound: '大阪梅田方面', outbound: '神戸三宮・新開地方面', inboundFull: '西宮北口・十三・大阪梅田方面', outboundFull: '西宮北口・神戸三宮・新開地方面', inboundShort: '上り（大阪梅田方面）', outboundShort: '下り（神戸三宮方面）' },
     osmBbox: [34.68, 135.18, 34.76, 135.51], osmHints: ['阪急神戸本線', '神戸本線', '阪急'],
+    wayFilter: (w) => /阪急.*神戸線/.test(w.tags?.name || '') && !/神戸高速/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['阪急神戸本線', '神戸本線'], companyKeywords: ['阪急'], inboundKeywords: ['梅田', '西宮北口'], outboundKeywords: ['三宮', '新開地', '高速神戸', '西宮北口', '姫路', '須磨浦公園'] },
     stations: mkStations('HK', ['大阪梅田', '中津', '十三', '神崎川', '園田', '塚口', '武庫之荘', '西宮北口', '夙川', '芦屋川', '岡本', '御影', '六甲', '王子公園', '春日野道', '神戸三宮'], {
       '大阪梅田': { isMajor: true, transfers: ['阪急宝塚本線', '阪急京都本線', 'JR大阪環状線', 'JR京都線', 'JR神戸線', 'Osaka Metro御堂筋線', 'Osaka Metro谷町線', 'Osaka Metro四つ橋線', '阪神本線'] },
@@ -236,6 +250,9 @@ const WAVE5_OTHER4_SPECS = [
     ...HANKYU_BASE, lineId: 'hankyu_imazu_south', name: '阪急今津線（南線）', shortName: '今津南線', lineColor: '#0073bc', defaultCars: 3, avgSpeedKmh: 38,
     directionNames: { inbound: '西宮北口方面', outbound: '今津方面', inboundFull: '西宮北口方面', outboundFull: '今津方面', inboundShort: '上り（西宮北口方面）', outboundShort: '下り（今津方面）' },
     osmBbox: [34.72, 135.34, 34.76, 135.37], osmHints: ['今津線', '阪急'],
+    wayFilter: (w) => /今津線/.test(w.tags?.name || '') || (!w.tags?.name && /阪急/.test(w.tags?.operator || '')),
+    strictLineGraph: true,
+    snapGapMeters: 120,
     yahoo: { railKeywords: ['今津線'], companyKeywords: ['阪急'], inboundKeywords: ['西宮北口'], outboundKeywords: ['今津'] },
     stations: mkStations('HKIS', ['西宮北口', '阪神国道', '今津'], {
       '西宮北口': { isMajor: true, transfers: ['阪急神戸本線', '阪急今津線（北線）'] },
@@ -256,6 +273,9 @@ const WAVE5_OTHER4_SPECS = [
     ...HANKYU_BASE, lineId: 'hankyu_takarazuka', name: '阪急宝塚本線', shortName: '宝塚本線', lineColor: '#e65100',
     directionNames: { inbound: '大阪梅田方面', outbound: '川西能勢口・宝塚方面', inboundFull: '十三・大阪梅田方面', outboundFull: '石橋阪大前・川西能勢口・宝塚方面', inboundShort: '上り（大阪梅田方面）', outboundShort: '下り（宝塚方面）' },
     osmBbox: [34.69, 135.33, 34.84, 135.51], osmHints: ['阪急宝塚本線', '宝塚本線', '阪急'],
+    wayFilter: (w) => /宝塚(本)?線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['阪急宝塚本線', '宝塚本線'], companyKeywords: ['阪急'], inboundKeywords: ['梅田', '豊中', '池田', '雲雀丘花屋敷'], outboundKeywords: ['宝塚', '雲雀丘花屋敷', '川西能勢口', '日生中央', '池田', '豊中'] },
     stations: mkStations('HKT', ['大阪梅田', '中津', '十三', '三国', '庄内', '服部天神', '曽根', '岡町', '豊中', '蛍池', '石橋阪大前', '池田', '川西能勢口', '雲雀丘花屋敷', '山本', '中山観音', '売布神社', '清荒神', '宝塚'], {
       '大阪梅田': { isMajor: true, transfers: ['阪急神戸本線', '阪急京都本線', 'JR大阪環状線', 'JR京都線', 'JR神戸線', 'Osaka Metro御堂筋線', '阪神本線'] },
@@ -361,6 +381,9 @@ const WAVE5_OTHER4_SPECS = [
     ...HANSHIN_BASE, lineId: 'hanshin_mukogawa', name: '阪神武庫川線', shortName: '武庫川線', lineColor: '#0073bc', defaultCars: 2, avgSpeedKmh: 36,
     directionNames: { inbound: '武庫川方面', outbound: '武庫川団地前方面', inboundFull: '武庫川方面', outboundFull: '武庫川団地前方面', inboundShort: '上り（武庫川方面）', outboundShort: '下り（武庫川団地前方面）' },
     osmBbox: [34.70, 135.36, 34.73, 135.40], osmHints: ['武庫川線', '阪神'],
+    wayFilter: (w) => /武庫川線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['武庫川線'], companyKeywords: ['阪神'], inboundKeywords: ['武庫川'], outboundKeywords: ['武庫川団地前'] },
     stations: mkStations('HSM', ['武庫川', '東鳴尾', '洲先', '武庫川団地前'], {
       '武庫川': { isMajor: true, transfers: ['阪神本線'] },

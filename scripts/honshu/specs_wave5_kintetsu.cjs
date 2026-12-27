@@ -70,7 +70,10 @@ const WAVE5_KINTETSU_SPECS = [
   {
     ...BASE, area: 'kansai', lineId: 'kintetsu_osaka', name: '近鉄大阪線', shortName: '大阪線', lineColor: '#005bac',
     directionNames: { inbound: '大阪上本町方面', outbound: '大和八木・名張・伊勢中川方面', inboundFull: '布施・鶴橋・大阪上本町方面', outboundFull: '大和八木・榛原・名張・伊勢中川方面', inboundShort: '上り（大阪上本町方面）', outboundShort: '下り（伊勢中川方面）' },
-    osmBbox: [34.48, 135.51, 34.68, 136.50], osmHints: ['近鉄大阪線', '近畿日本鉄道'],
+    osmBbox: [34.48, 135.51, 34.71, 136.50], osmHints: ['近鉄大阪線', '近畿日本鉄道'],
+    wayFilter: (w) => /大阪線/.test(w.tags?.name || '') && !/南大阪/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['近鉄大阪線', '大阪線'], companyKeywords: ['近畿日本鉄道', '近鉄'], inboundKeywords: ['大阪上本町', '上本町', '大阪難波', '高安', '河内国分', '大和朝倉', '名張', '五位堂'], outboundKeywords: ['伊勢中川', '名古屋', '宇治山田', '鳥羽', '五十鈴川', '賢島', '青山町', '名張', '榛原', '大和八木', '五位堂', '河内国分', '高安'] },
     stations: mkStations('KDO', [
       '大阪上本町', '鶴橋', '今里', '布施', '俊徳道', '長瀬', '弥刀', '久宝寺口', '近鉄八尾', '河内山本', '高安', '恩智', '法善寺', '堅下', '安堂', '河内国分', '大阪教育大前', '関屋', '二上', '近鉄下田', '五位堂', '築山', '大和高田', '松塚', '真菅', '大和八木', '耳成', '大福', '桜井', '大和朝倉', '長谷寺', '榛原', '室生口大野', '三本松', '赤目口', '名張', '桔梗が丘', '美旗', '伊賀神戸', '青山町', '伊賀上津', '西青山', '東青山', '榊原温泉口', '大三', '伊勢石橋', '川合高岡', '伊勢中川',
@@ -197,6 +200,9 @@ const WAVE5_KINTETSU_SPECS = [
     ...BASE, area: 'kansai', lineId: 'kintetsu_kashihara', name: '近鉄橿原線', shortName: '橿原線', lineColor: '#f39800', defaultCars: 4,
     directionNames: { inbound: '大和西大寺・京都方面', outbound: '大和八木・橿原神宮前方面', inboundFull: '大和西大寺・京都方面', outboundFull: '平端・大和八木・橿原神宮前方面', inboundShort: '上り（大和西大寺方面）', outboundShort: '下り（橿原神宮前方面）' },
     osmBbox: [34.47, 135.77, 34.70, 135.81], osmHints: ['橿原線', '近鉄'],
+    wayFilter: (w) => /橿原線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['橿原線'], companyKeywords: ['近畿日本鉄道', '近鉄'], inboundKeywords: ['大和西大寺', '京都', '国際会館', '新田辺', '平端'], outboundKeywords: ['橿原神宮前', '大和八木', '天理', '吉野', '伊勢中川', '賢島'] },
     stations: mkStations('KBH2', ['大和西大寺', '尼ヶ辻', '西ノ京', '九条', '近鉄郡山', '筒井', '平端', 'ファミリー公園前', '結崎', '石見', '田原本', '笠縫', '新ノ口', '大和八木', '八木西口', '畝傍御陵前', '橿原神宮前'], {
       '大和西大寺': { isMajor: true, transfers: ['近鉄奈良線', '近鉄京都線'] },
@@ -267,6 +273,9 @@ const WAVE5_KINTETSU_SPECS = [
     ...BASE, area: 'kansai', lineId: 'kintetsu_domyoji', name: '近鉄道明寺線', shortName: '道明寺線', lineColor: '#16a34a', defaultCars: 2, avgSpeedKmh: 38,
     directionNames: { inbound: '道明寺方面', outbound: '柏原方面', inboundFull: '道明寺方面', outboundFull: '柏原方面', inboundShort: '上り（道明寺方面）', outboundShort: '下り（柏原方面）' },
     osmBbox: [34.56, 135.60, 34.59, 135.63], osmHints: ['道明寺線', '近鉄'],
+    wayFilter: (w) => /道明寺線/.test(w.tags?.name || ''),
+    strictLineGraph: true,
+    snapGapMeters: 40,
     yahoo: { railKeywords: ['道明寺線'], companyKeywords: ['近畿日本鉄道', '近鉄'], inboundKeywords: ['道明寺'], outboundKeywords: ['柏原'] },
     stations: mkStations('KND', ['道明寺', '柏原南口', '柏原'], {
       '道明寺': { isMajor: true, transfers: ['近鉄南大阪線'] },

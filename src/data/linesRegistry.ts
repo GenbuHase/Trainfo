@@ -354,6 +354,62 @@ import { sangiSangiLine } from './lines/sangi_sangi';
 import { asunarouHachiojiLine } from './lines/asunarou_hachioji';
 import { asunarouUtsubeLine } from './lines/asunarou_utsube';
 import { igaRailwayLine } from './lines/iga_railway';
+import { kintetsuDomyojiLine } from './lines/kintetsu_domyoji';
+import { kintetsuGoseLine } from './lines/kintetsu_gose';
+import { kintetsuIkomaLine } from './lines/kintetsu_ikoma';
+import { kintetsuIkomaCableLine } from './lines/kintetsu_ikoma_cable';
+import { kintetsuKashiharaLine } from './lines/kintetsu_kashihara';
+import { kintetsuKeihannaLine } from './lines/kintetsu_keihanna';
+import { kintetsuKyotoLine } from './lines/kintetsu_kyoto';
+import { kintetsuMinamiOsakaLine } from './lines/kintetsu_minami_osaka';
+import { kintetsuNaganoLine } from './lines/kintetsu_nagano';
+import { kintetsuNagoyaLine } from './lines/kintetsu_nagoya';
+import { kintetsuNambaLine } from './lines/kintetsu_namba';
+import { kintetsuNaraLine } from './lines/kintetsu_nara';
+import { kintetsuNishishigiCableLine } from './lines/kintetsu_nishishigi_cable';
+import { kintetsuOsakaLine } from './lines/kintetsu_osaka';
+import { kintetsuShigiLine } from './lines/kintetsu_shigi';
+import { kintetsuShimaLine } from './lines/kintetsu_shima';
+import { kintetsuSuzukaLine } from './lines/kintetsu_suzuka';
+import { kintetsuTawaramotoLine } from './lines/kintetsu_tawaramoto';
+import { kintetsuTenriLine } from './lines/kintetsu_tenri';
+import { kintetsuTobaLine } from './lines/kintetsu_toba';
+import { kintetsuYamadaLine } from './lines/kintetsu_yamada';
+import { kintetsuYoshinoLine } from './lines/kintetsu_yoshino';
+import { kintetsuYunoyamaLine } from './lines/kintetsu_yunoyama';
+import { hankyuArashiyamaLine } from './lines/hankyu_arashiyama';
+import { hankyuImazuNorthLine } from './lines/hankyu_imazu_north';
+import { hankyuImazuSouthLine } from './lines/hankyu_imazu_south';
+import { hankyuItamiLine } from './lines/hankyu_itami';
+import { hankyuKobeLine } from './lines/hankyu_kobe';
+import { hankyuKobeKosokuLine } from './lines/hankyu_kobe_kosoku';
+import { hankyuKoyoLine } from './lines/hankyu_koyo';
+import { hankyuKyotoLine } from './lines/hankyu_kyoto';
+import { hankyuMinooLine } from './lines/hankyu_minoo';
+import { hankyuSenriLine } from './lines/hankyu_senri';
+import { hankyuTakarazukaLine } from './lines/hankyu_takarazuka';
+import { hanshinKobeKosokuLine } from './lines/hanshin_kobe_kosoku';
+import { hanshinMainLine } from './lines/hanshin_main';
+import { hanshinMukogawaLine } from './lines/hanshin_mukogawa';
+import { hanshinNambaLine } from './lines/hanshin_namba';
+import { keihanCableLine } from './lines/keihan_cable';
+import { keihanIshiyamaSakamotoLine } from './lines/keihan_ishiyama_sakamoto';
+import { keihanKatanoLine } from './lines/keihan_katano';
+import { keihanKeishinLine } from './lines/keihan_keishin';
+import { keihanMainLine } from './lines/keihan_main';
+import { keihanNakanoshimaLine } from './lines/keihan_nakanoshima';
+import { keihanOtoLine } from './lines/keihan_oto';
+import { keihanUjiLine } from './lines/keihan_uji';
+import { nankaiAirportLine } from './lines/nankai_airport';
+import { nankaiCableLine } from './lines/nankai_cable';
+import { nankaiKadaLine } from './lines/nankai_kada';
+import { nankaiKoyaLine } from './lines/nankai_koya';
+import { nankaiMainLine } from './lines/nankai_main';
+import { nankaiSembokuLine } from './lines/nankai_semboku';
+import { nankaiShiomibashiLine } from './lines/nankai_shiomibashi';
+import { nankaiTakashinohamaLine } from './lines/nankai_takashinohama';
+import { nankaiTanagawaLine } from './lines/nankai_tanagawa';
+import { nankaiWakayamakoLine } from './lines/nankai_wakayamako';
 import { osakaMetroChuoLine } from './lines/osaka_metro_chuo';
 import { osakaMetroImazatosujiLine } from './lines/osaka_metro_imazatosuji';
 import { osakaMetroMidosujiLine } from './lines/osaka_metro_midosuji';
@@ -965,6 +1021,72 @@ export const LINES_REGISTRY: Record<string, LineDefinition> = {
   // === 伊賀鉄道 ===
   iga_railway: igaRailwayLine,
 
+  // === 近畿日本鉄道 ===
+  kintetsu_domyoji: kintetsuDomyojiLine,
+  kintetsu_gose: kintetsuGoseLine,
+  kintetsu_ikoma: kintetsuIkomaLine,
+  kintetsu_ikoma_cable: kintetsuIkomaCableLine,
+  kintetsu_kashihara: kintetsuKashiharaLine,
+  kintetsu_keihanna: kintetsuKeihannaLine,
+  kintetsu_kyoto: kintetsuKyotoLine,
+  kintetsu_minami_osaka: kintetsuMinamiOsakaLine,
+  kintetsu_nagano: kintetsuNaganoLine,
+  kintetsu_nagoya: kintetsuNagoyaLine,
+  kintetsu_namba: kintetsuNambaLine,
+  kintetsu_nara: kintetsuNaraLine,
+  kintetsu_nishishigi_cable: kintetsuNishishigiCableLine,
+  kintetsu_osaka: kintetsuOsakaLine,
+  kintetsu_shigi: kintetsuShigiLine,
+  kintetsu_shima: kintetsuShimaLine,
+  kintetsu_suzuka: kintetsuSuzukaLine,
+  kintetsu_tawaramoto: kintetsuTawaramotoLine,
+  kintetsu_tenri: kintetsuTenriLine,
+  kintetsu_toba: kintetsuTobaLine,
+  kintetsu_yamada: kintetsuYamadaLine,
+  kintetsu_yoshino: kintetsuYoshinoLine,
+  kintetsu_yunoyama: kintetsuYunoyamaLine,
+
+  // === 阪急電鉄 ===
+  hankyu_arashiyama: hankyuArashiyamaLine,
+  hankyu_imazu_north: hankyuImazuNorthLine,
+  hankyu_imazu_south: hankyuImazuSouthLine,
+  hankyu_itami: hankyuItamiLine,
+  hankyu_kobe: hankyuKobeLine,
+  hankyu_kobe_kosoku: hankyuKobeKosokuLine,
+  hankyu_koyo: hankyuKoyoLine,
+  hankyu_kyoto: hankyuKyotoLine,
+  hankyu_minoo: hankyuMinooLine,
+  hankyu_senri: hankyuSenriLine,
+  hankyu_takarazuka: hankyuTakarazukaLine,
+
+  // === 阪神電気鉄道 ===
+  hanshin_kobe_kosoku: hanshinKobeKosokuLine,
+  hanshin_main: hanshinMainLine,
+  hanshin_mukogawa: hanshinMukogawaLine,
+  hanshin_namba: hanshinNambaLine,
+
+  // === 京阪電気鉄道 ===
+  keihan_cable: keihanCableLine,
+  keihan_ishiyama_sakamoto: keihanIshiyamaSakamotoLine,
+  keihan_katano: keihanKatanoLine,
+  keihan_keishin: keihanKeishinLine,
+  keihan_main: keihanMainLine,
+  keihan_nakanoshima: keihanNakanoshimaLine,
+  keihan_oto: keihanOtoLine,
+  keihan_uji: keihanUjiLine,
+
+  // === 南海電気鉄道 ===
+  nankai_airport: nankaiAirportLine,
+  nankai_cable: nankaiCableLine,
+  nankai_kada: nankaiKadaLine,
+  nankai_koya: nankaiKoyaLine,
+  nankai_main: nankaiMainLine,
+  nankai_semboku: nankaiSembokuLine,
+  nankai_shiomibashi: nankaiShiomibashiLine,
+  nankai_takashinohama: nankaiTakashinohamaLine,
+  nankai_tanagawa: nankaiTanagawaLine,
+  nankai_wakayamako: nankaiWakayamakoLine,
+
   // === Osaka Metro ===
   osaka_metro_chuo: osakaMetroChuoLine,
   osaka_metro_imazatosuji: osakaMetroImazatosujiLine,
@@ -1173,6 +1295,11 @@ export const OPERATOR_DISPLAY_ORDER = [
   '三岐鉄道',
   '四日市あすなろう鉄道',
   '伊賀鉄道',
+  '近畿日本鉄道',
+  '阪急電鉄',
+  '阪神電気鉄道',
+  '京阪電気鉄道',
+  '南海電気鉄道',
   'Osaka Metro',
   '京都市交通局',
   '神戸市交通局',
@@ -1582,6 +1709,62 @@ export const LINE_AREA_MAP: Record<string, RegionArea> = {
   asunarou_hachioji: 'tokai',
   asunarou_utsube: 'tokai',
   iga_railway: 'tokai',
+  kintetsu_domyoji: 'kansai',
+  kintetsu_gose: 'kansai',
+  kintetsu_ikoma: 'kansai',
+  kintetsu_ikoma_cable: 'kansai',
+  kintetsu_kashihara: 'kansai',
+  kintetsu_keihanna: 'kansai',
+  kintetsu_kyoto: 'kansai',
+  kintetsu_minami_osaka: 'kansai',
+  kintetsu_nagano: 'kansai',
+  kintetsu_nagoya: 'tokai',
+  kintetsu_namba: 'kansai',
+  kintetsu_nara: 'kansai',
+  kintetsu_nishishigi_cable: 'kansai',
+  kintetsu_osaka: 'kansai',
+  kintetsu_shigi: 'kansai',
+  kintetsu_shima: 'tokai',
+  kintetsu_suzuka: 'tokai',
+  kintetsu_tawaramoto: 'kansai',
+  kintetsu_tenri: 'kansai',
+  kintetsu_toba: 'tokai',
+  kintetsu_yamada: 'tokai',
+  kintetsu_yoshino: 'kansai',
+  kintetsu_yunoyama: 'tokai',
+  hankyu_arashiyama: 'kansai',
+  hankyu_imazu_north: 'kansai',
+  hankyu_imazu_south: 'kansai',
+  hankyu_itami: 'kansai',
+  hankyu_kobe: 'kansai',
+  hankyu_kobe_kosoku: 'kansai',
+  hankyu_koyo: 'kansai',
+  hankyu_kyoto: 'kansai',
+  hankyu_minoo: 'kansai',
+  hankyu_senri: 'kansai',
+  hankyu_takarazuka: 'kansai',
+  hanshin_kobe_kosoku: 'kansai',
+  hanshin_main: 'kansai',
+  hanshin_mukogawa: 'kansai',
+  hanshin_namba: 'kansai',
+  keihan_cable: 'kansai',
+  keihan_ishiyama_sakamoto: 'kansai',
+  keihan_katano: 'kansai',
+  keihan_keishin: 'kansai',
+  keihan_main: 'kansai',
+  keihan_nakanoshima: 'kansai',
+  keihan_oto: 'kansai',
+  keihan_uji: 'kansai',
+  nankai_airport: 'kansai',
+  nankai_cable: 'kansai',
+  nankai_kada: 'kansai',
+  nankai_koya: 'kansai',
+  nankai_main: 'kansai',
+  nankai_semboku: 'kansai',
+  nankai_shiomibashi: 'kansai',
+  nankai_takashinohama: 'kansai',
+  nankai_tanagawa: 'kansai',
+  nankai_wakayamako: 'kansai',
   osaka_metro_chuo: 'kansai',
   osaka_metro_imazatosuji: 'kansai',
   osaka_metro_midosuji: 'kansai',
@@ -1746,6 +1929,7 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
     'JR東日本',
     'JR東海交通事業',
     '名古屋鉄道',
+    '近畿日本鉄道',
     '名古屋市交通局',
     '名古屋臨海高速鉄道',
     '愛知高速交通',
@@ -1771,6 +1955,11 @@ export const AREA_OPERATOR_ORDER: Record<RegionArea, string[]> = {
   ],
   kansai: [
     'JR西日本',
+    '近畿日本鉄道',
+    '阪急電鉄',
+    '阪神電気鉄道',
+    '京阪電気鉄道',
+    '南海電気鉄道',
     'Osaka Metro',
     '京都市交通局',
     '神戸市交通局',

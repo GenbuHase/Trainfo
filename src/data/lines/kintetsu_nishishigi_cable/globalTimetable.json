@@ -1,0 +1,2354 @@
+[
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_0800_1",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_0800_2",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_0830_3",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "08:37:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_0830_4",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "08:37:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_0900_5",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "09:07:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_0900_6",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "09:07:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_0930_7",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "09:37:00",
+        "departureTime": "09:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_0930_8",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "09:37:00",
+        "departureTime": "09:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1000_9",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "10:07:00",
+        "departureTime": "10:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1000_10",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "10:07:00",
+        "departureTime": "10:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1030_11",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1030_12",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1100_13",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "11:07:00",
+        "departureTime": "11:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1100_14",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "11:07:00",
+        "departureTime": "11:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1130_15",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "11:30:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "11:37:00",
+        "departureTime": "11:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1130_16",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "11:30:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "11:37:00",
+        "departureTime": "11:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1200_17",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "12:07:00",
+        "departureTime": "12:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1200_18",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "12:07:00",
+        "departureTime": "12:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1230_19",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "12:30:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1230_20",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "12:30:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1300_21",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "13:07:00",
+        "departureTime": "13:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1300_22",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "13:07:00",
+        "departureTime": "13:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1330_23",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1330_24",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1400_25",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "14:07:00",
+        "departureTime": "14:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1400_26",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "14:07:00",
+        "departureTime": "14:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1430_27",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "14:37:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1430_28",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "14:37:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1500_29",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "15:07:00",
+        "departureTime": "15:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1500_30",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "15:07:00",
+        "departureTime": "15:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1530_31",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "15:37:00",
+        "departureTime": "15:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1530_32",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "15:37:00",
+        "departureTime": "15:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1600_33",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "16:07:00",
+        "departureTime": "16:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1600_34",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "16:07:00",
+        "departureTime": "16:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1630_35",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "16:37:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1630_36",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "16:37:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1700_37",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "17:07:00",
+        "departureTime": "17:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1700_38",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "17:07:00",
+        "departureTime": "17:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1730_39",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "17:37:00",
+        "departureTime": "17:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1730_40",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "17:37:00",
+        "departureTime": "17:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kintetsu_nishishigi_cable_1800_41",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "18:07:00",
+        "departureTime": "18:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kintetsu_nishishigi_cable_1800_42",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "WD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "18:07:00",
+        "departureTime": "18:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_0800_1",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_0800_2",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_0830_3",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "08:37:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_0830_4",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "08:37:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_0900_5",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "09:07:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_0900_6",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "09:07:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_0930_7",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "09:37:00",
+        "departureTime": "09:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_0930_8",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "09:37:00",
+        "departureTime": "09:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1000_9",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "10:07:00",
+        "departureTime": "10:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1000_10",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "10:07:00",
+        "departureTime": "10:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1030_11",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1030_12",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1100_13",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "11:07:00",
+        "departureTime": "11:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1100_14",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "11:07:00",
+        "departureTime": "11:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1130_15",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "11:30:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "11:37:00",
+        "departureTime": "11:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1130_16",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "11:30:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "11:37:00",
+        "departureTime": "11:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1200_17",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "12:07:00",
+        "departureTime": "12:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1200_18",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "12:07:00",
+        "departureTime": "12:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1230_19",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "12:30:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1230_20",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "12:30:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1300_21",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "13:07:00",
+        "departureTime": "13:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1300_22",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "13:07:00",
+        "departureTime": "13:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1330_23",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1330_24",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1400_25",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "14:07:00",
+        "departureTime": "14:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1400_26",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "14:07:00",
+        "departureTime": "14:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1430_27",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "14:37:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1430_28",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "14:37:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1500_29",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "15:07:00",
+        "departureTime": "15:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1500_30",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "15:07:00",
+        "departureTime": "15:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1530_31",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "15:37:00",
+        "departureTime": "15:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1530_32",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "15:37:00",
+        "departureTime": "15:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1600_33",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "16:07:00",
+        "departureTime": "16:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1600_34",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "16:07:00",
+        "departureTime": "16:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1630_35",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "16:37:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1630_36",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "16:37:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1700_37",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "17:07:00",
+        "departureTime": "17:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1700_38",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "17:07:00",
+        "departureTime": "17:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1730_39",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "17:37:00",
+        "departureTime": "17:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1730_40",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "17:37:00",
+        "departureTime": "17:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kintetsu_nishishigi_cable_1800_41",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KYS-01",
+    "destinationStationId": "KYS-02",
+    "customOrigin": "信貴山口",
+    "customDestination": "高安山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "18:07:00",
+        "departureTime": "18:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kintetsu_nishishigi_cable_1800_42",
+    "lineId": "kintetsu_nishishigi_cable",
+    "trainId": "HD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KYS-02",
+    "destinationStationId": "KYS-01",
+    "customOrigin": "高安山",
+    "customDestination": "信貴山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KYS-02",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KYS-01",
+        "arrivalTime": "18:07:00",
+        "departureTime": "18:07:00",
+        "isPassing": false
+      }
+    ]
+  }
+]

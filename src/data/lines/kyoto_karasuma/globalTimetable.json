@@ -523,11 +523,12 @@
     "tripId": "WD_OUT_KYK-01_0554_58169",
     "lineId": "kyoto_karasuma",
     "trainId": "58169",
-    "trainNumber": "58169",
+    "trainNumber": "671レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -622,7 +623,9 @@
         "departureTime": "06:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_0621_58169",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_0603_58212",
@@ -1252,11 +1255,12 @@
     "tripId": "WD_OUT_KYK-01_0633_58150",
     "lineId": "kyoto_karasuma",
     "trainId": "58150",
-    "trainNumber": "58150",
+    "trainNumber": "6621レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -1351,7 +1355,9 @@
         "departureTime": "07:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_0700_58150",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_0638_58218",
@@ -2709,12 +2715,13 @@
     "tripId": "WD_INB_KYK-15_0723_155081",
     "lineId": "kyoto_karasuma",
     "trainId": "155081",
-    "trainNumber": "155081",
+    "trainNumber": "670レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -2808,7 +2815,9 @@
         "departureTime": "07:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_0652_155081",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_0723_57976",
@@ -4166,11 +4175,12 @@
     "tripId": "WD_OUT_KYK-01_0754_58152",
     "lineId": "kyoto_karasuma",
     "trainId": "58152",
-    "trainNumber": "58152",
+    "trainNumber": "6821レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -4265,7 +4275,9 @@
         "departureTime": "08:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_0822_58152",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_0756_58243",
@@ -4583,12 +4595,13 @@
     "tripId": "WD_INB_KYK-15_0803_155083",
     "lineId": "kyoto_karasuma",
     "trainId": "155083",
-    "trainNumber": "155083",
+    "trainNumber": "770レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -4682,7 +4695,9 @@
         "departureTime": "08:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_0730_155083",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_0804_57987",
@@ -5520,12 +5535,13 @@
     "tripId": "WD_INB_KYK-15_0821_155085",
     "lineId": "kyoto_karasuma",
     "trainId": "155085",
-    "trainNumber": "155085",
+    "trainNumber": "772レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -5619,7 +5635,9 @@
         "departureTime": "08:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_0752_155085",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_0821_57994",
@@ -6041,12 +6059,13 @@
     "tripId": "WD_INB_KYK-15_0829_155131",
     "lineId": "kyoto_karasuma",
     "trainId": "155131",
-    "trainNumber": "155131",
+    "trainNumber": "6720レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -6140,7 +6159,9 @@
         "departureTime": "08:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_0753_155131",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_0831_57997",
@@ -6354,11 +6375,12 @@
     "tripId": "WD_OUT_KYK-01_0835_58171",
     "lineId": "kyoto_karasuma",
     "trainId": "58171",
-    "trainNumber": "58171",
+    "trainNumber": "971レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -6453,7 +6475,9 @@
         "departureTime": "09:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_0902_58171",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_0837_58256",
@@ -6979,11 +7003,12 @@
     "tripId": "WD_OUT_KYK-01_0846_58154",
     "lineId": "kyoto_karasuma",
     "trainId": "58154",
-    "trainNumber": "58154",
+    "trainNumber": "6921レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -7078,7 +7103,9 @@
         "departureTime": "09:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_0915_58154",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_0850_58002",
@@ -7708,12 +7735,13 @@
     "tripId": "WD_INB_KYK-15_0902_155087",
     "lineId": "kyoto_karasuma",
     "trainId": "155087",
-    "trainNumber": "155087",
+    "trainNumber": "870レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -7807,7 +7835,9 @@
         "departureTime": "09:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_0832_155087",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_0902_58007",
@@ -7917,11 +7947,12 @@
     "tripId": "WD_OUT_KYK-01_0906_58173",
     "lineId": "kyoto_karasuma",
     "trainId": "58173",
-    "trainNumber": "58173",
+    "trainNumber": "973レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -8016,7 +8047,9 @@
         "departureTime": "09:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_0934_58173",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_0908_58266",
@@ -8750,12 +8783,13 @@
     "tripId": "WD_INB_KYK-15_0923_155129",
     "lineId": "kyoto_karasuma",
     "trainId": "155129",
-    "trainNumber": "155129",
+    "trainNumber": "872レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄宮津",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -8849,7 +8883,9 @@
         "departureTime": "09:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-19_0846_155129",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_0927_58015",
@@ -9063,11 +9099,12 @@
     "tripId": "WD_OUT_KYK-01_0932_58174",
     "lineId": "kyoto_karasuma",
     "trainId": "58174",
-    "trainNumber": "58174",
+    "trainNumber": "975レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -9162,7 +9199,9 @@
         "departureTime": "09:59:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_0959_58174",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_0933_58272",
@@ -9272,11 +9311,12 @@
     "tripId": "WD_OUT_KYK-01_0937_58156",
     "lineId": "kyoto_karasuma",
     "trainId": "58156",
-    "trainNumber": "58156",
+    "trainNumber": "7021レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -9371,7 +9411,9 @@
         "departureTime": "10:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1006_58156",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_0938_58273",
@@ -10001,12 +10043,13 @@
     "tripId": "WD_INB_KYK-15_0955_155133",
     "lineId": "kyoto_karasuma",
     "trainId": "155133",
-    "trainNumber": "155133",
+    "trainNumber": "6920レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -10100,7 +10143,9 @@
         "departureTime": "10:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_0918_155133",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_0957_58021",
@@ -10522,11 +10567,12 @@
     "tripId": "WD_OUT_KYK-01_1007_58176",
     "lineId": "kyoto_karasuma",
     "trainId": "58176",
-    "trainNumber": "58176",
+    "trainNumber": "1071レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -10621,18 +10667,21 @@
         "departureTime": "10:34:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1034_58176",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1010_155091",
     "lineId": "kyoto_karasuma",
     "trainId": "155091",
-    "trainNumber": "155091",
+    "trainNumber": "970レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -10726,7 +10775,9 @@
         "departureTime": "10:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_0941_155091",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1012_58024",
@@ -11148,11 +11199,12 @@
     "tripId": "WD_OUT_KYK-01_1023_58178",
     "lineId": "kyoto_karasuma",
     "trainId": "58178",
-    "trainNumber": "58178",
+    "trainNumber": "1073レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -11247,7 +11299,9 @@
         "departureTime": "10:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1050_58178",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1028_58027",
@@ -11877,12 +11931,13 @@
     "tripId": "WD_INB_KYK-15_1044_155092",
     "lineId": "kyoto_karasuma",
     "trainId": "155092",
-    "trainNumber": "155092",
+    "trainNumber": "1070レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -11976,7 +12031,9 @@
         "departureTime": "11:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1014_155092",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1047_58034",
@@ -12190,11 +12247,12 @@
     "tripId": "WD_OUT_KYK-01_1053_58180",
     "lineId": "kyoto_karasuma",
     "trainId": "58180",
-    "trainNumber": "58180",
+    "trainNumber": "1171レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -12289,18 +12347,21 @@
         "departureTime": "11:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1120_58180",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1059_155135",
     "lineId": "kyoto_karasuma",
     "trainId": "155135",
-    "trainNumber": "155135",
+    "trainNumber": "7020レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -12394,7 +12455,9 @@
         "departureTime": "11:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1022_155135",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1059_58035",
@@ -13024,11 +13087,12 @@
     "tripId": "WD_OUT_KYK-01_1122_58181",
     "lineId": "kyoto_karasuma",
     "trainId": "58181",
-    "trainNumber": "58181",
+    "trainNumber": "1173レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -13123,18 +13187,21 @@
         "departureTime": "11:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1149_58181",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1129_155095",
     "lineId": "kyoto_karasuma",
     "trainId": "155095",
-    "trainNumber": "155095",
+    "trainNumber": "1072レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -13228,7 +13295,9 @@
         "departureTime": "11:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1059_155095",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1129_58038",
@@ -13858,11 +13927,12 @@
     "tripId": "WD_OUT_KYK-01_1152_58182",
     "lineId": "kyoto_karasuma",
     "trainId": "58182",
-    "trainNumber": "58182",
+    "trainNumber": "1271レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -13957,18 +14027,21 @@
         "departureTime": "12:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1219_58182",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1159_155097",
     "lineId": "kyoto_karasuma",
     "trainId": "155097",
-    "trainNumber": "155097",
+    "trainNumber": "1170レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -14062,7 +14135,9 @@
         "departureTime": "12:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1129_155097",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1159_58041",
@@ -14692,11 +14767,12 @@
     "tripId": "WD_OUT_KYK-01_1222_58183",
     "lineId": "kyoto_karasuma",
     "trainId": "58183",
-    "trainNumber": "58183",
+    "trainNumber": "1273レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -14791,18 +14867,21 @@
         "departureTime": "12:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1249_58183",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1229_155099",
     "lineId": "kyoto_karasuma",
     "trainId": "155099",
-    "trainNumber": "155099",
+    "trainNumber": "1172レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -14896,7 +14975,9 @@
         "departureTime": "12:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1159_155099",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1229_58044",
@@ -15526,11 +15607,12 @@
     "tripId": "WD_OUT_KYK-01_1252_58184",
     "lineId": "kyoto_karasuma",
     "trainId": "58184",
-    "trainNumber": "58184",
+    "trainNumber": "1371レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -15625,18 +15707,21 @@
         "departureTime": "13:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1319_58184",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1259_155101",
     "lineId": "kyoto_karasuma",
     "trainId": "155101",
-    "trainNumber": "155101",
+    "trainNumber": "1270レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -15730,7 +15815,9 @@
         "departureTime": "13:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1229_155101",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1259_58047",
@@ -16360,11 +16447,12 @@
     "tripId": "WD_OUT_KYK-01_1322_58185",
     "lineId": "kyoto_karasuma",
     "trainId": "58185",
-    "trainNumber": "58185",
+    "trainNumber": "1373レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -16459,18 +16547,21 @@
         "departureTime": "13:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1349_58185",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1329_155103",
     "lineId": "kyoto_karasuma",
     "trainId": "155103",
-    "trainNumber": "155103",
+    "trainNumber": "1272レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -16564,7 +16655,9 @@
         "departureTime": "13:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1259_155103",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1329_58050",
@@ -17194,11 +17287,12 @@
     "tripId": "WD_OUT_KYK-01_1352_58186",
     "lineId": "kyoto_karasuma",
     "trainId": "58186",
-    "trainNumber": "58186",
+    "trainNumber": "1471レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -17293,18 +17387,21 @@
         "departureTime": "14:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1419_58186",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1359_155105",
     "lineId": "kyoto_karasuma",
     "trainId": "155105",
-    "trainNumber": "155105",
+    "trainNumber": "1370レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -17398,7 +17495,9 @@
         "departureTime": "14:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1329_155105",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1359_58053",
@@ -18028,11 +18127,12 @@
     "tripId": "WD_OUT_KYK-01_1422_58187",
     "lineId": "kyoto_karasuma",
     "trainId": "58187",
-    "trainNumber": "58187",
+    "trainNumber": "1473レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -18127,18 +18227,21 @@
         "departureTime": "14:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1449_58187",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1429_155106",
     "lineId": "kyoto_karasuma",
     "trainId": "155106",
-    "trainNumber": "155106",
+    "trainNumber": "1372レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -18232,7 +18335,9 @@
         "departureTime": "14:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1358_155106",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1429_58056",
@@ -18862,11 +18967,12 @@
     "tripId": "WD_OUT_KYK-01_1452_58188",
     "lineId": "kyoto_karasuma",
     "trainId": "58188",
-    "trainNumber": "58188",
+    "trainNumber": "1571レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -18961,18 +19067,21 @@
         "departureTime": "15:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1519_58188",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1459_155109",
     "lineId": "kyoto_karasuma",
     "trainId": "155109",
-    "trainNumber": "155109",
+    "trainNumber": "1470レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -19066,7 +19175,9 @@
         "departureTime": "15:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1428_155109",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1459_58059",
@@ -19696,11 +19807,12 @@
     "tripId": "WD_OUT_KYK-01_1522_58190",
     "lineId": "kyoto_karasuma",
     "trainId": "58190",
-    "trainNumber": "58190",
+    "trainNumber": "1573レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -19795,7 +19907,9 @@
         "departureTime": "15:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1550_58190",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1523_58320",
@@ -20321,12 +20435,13 @@
     "tripId": "WD_INB_KYK-15_1541_155111",
     "lineId": "kyoto_karasuma",
     "trainId": "155111",
-    "trainNumber": "155111",
+    "trainNumber": "1570レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -20420,17 +20535,20 @@
         "departureTime": "16:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1512_155111",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1544_58159",
     "lineId": "kyoto_karasuma",
     "trainId": "58159",
-    "trainNumber": "58159",
+    "trainNumber": "7621レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -20525,7 +20643,9 @@
         "departureTime": "16:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1616_58159",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1546_58324",
@@ -20843,12 +20963,13 @@
     "tripId": "WD_INB_KYK-15_1556_155137",
     "lineId": "kyoto_karasuma",
     "trainId": "155137",
-    "trainNumber": "155137",
+    "trainNumber": "7520レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -20942,7 +21063,9 @@
         "departureTime": "16:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1518_155137",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1556_58069",
@@ -21364,11 +21487,12 @@
     "tripId": "WD_OUT_KYK-01_1608_58192",
     "lineId": "kyoto_karasuma",
     "trainId": "58192",
-    "trainNumber": "58192",
+    "trainNumber": "1671レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -21463,18 +21587,21 @@
         "departureTime": "16:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1637_58192",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1611_155113",
     "lineId": "kyoto_karasuma",
     "trainId": "155113",
-    "trainNumber": "155113",
+    "trainNumber": "1572レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -21568,7 +21695,9 @@
         "departureTime": "16:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1538_155113",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1613_58073",
@@ -21782,11 +21911,12 @@
     "tripId": "WD_OUT_KYK-01_1619_58160",
     "lineId": "kyoto_karasuma",
     "trainId": "58160",
-    "trainNumber": "58160",
+    "trainNumber": "7623レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -21881,7 +22011,9 @@
         "departureTime": "16:47:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1647_58160",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1621_58332",
@@ -22095,12 +22227,13 @@
     "tripId": "WD_INB_KYK-15_1626_155138",
     "lineId": "kyoto_karasuma",
     "trainId": "155138",
-    "trainNumber": "155138",
+    "trainNumber": "7522レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -22194,7 +22327,9 @@
         "departureTime": "16:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1547_155138",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1629_58076",
@@ -22512,12 +22647,13 @@
     "tripId": "WD_INB_KYK-15_1636_155115",
     "lineId": "kyoto_karasuma",
     "trainId": "155115",
-    "trainNumber": "155115",
+    "trainNumber": "1670レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -22611,17 +22747,20 @@
         "departureTime": "17:03:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1607_155115",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1639_58194",
     "lineId": "kyoto_karasuma",
     "trainId": "58194",
-    "trainNumber": "58194",
+    "trainNumber": "1771レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -22716,7 +22855,9 @@
         "departureTime": "17:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1708_58194",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1641_58336",
@@ -23034,11 +23175,12 @@
     "tripId": "WD_OUT_KYK-01_1649_58162",
     "lineId": "kyoto_karasuma",
     "trainId": "58162",
-    "trainNumber": "58162",
+    "trainNumber": "7721レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -23133,7 +23275,9 @@
         "departureTime": "17:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1717_58162",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1651_58340",
@@ -23347,12 +23491,13 @@
     "tripId": "WD_INB_KYK-15_1656_155117",
     "lineId": "kyoto_karasuma",
     "trainId": "155117",
-    "trainNumber": "155117",
+    "trainNumber": "1672レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -23446,7 +23591,9 @@
         "departureTime": "17:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1628_155117",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1659_58083",
@@ -23868,11 +24015,12 @@
     "tripId": "WD_OUT_KYK-01_1709_58196",
     "lineId": "kyoto_karasuma",
     "trainId": "58196",
-    "trainNumber": "58196",
+    "trainNumber": "1773レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -23967,7 +24115,9 @@
         "departureTime": "17:37:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1737_58196",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1711_58344",
@@ -24285,11 +24435,12 @@
     "tripId": "WD_OUT_KYK-01_1719_58164",
     "lineId": "kyoto_karasuma",
     "trainId": "58164",
-    "trainNumber": "58164",
+    "trainNumber": "7723レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -24384,7 +24535,9 @@
         "departureTime": "17:47:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1747_58164",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1721_58348",
@@ -24598,12 +24751,13 @@
     "tripId": "WD_INB_KYK-15_1726_155119",
     "lineId": "kyoto_karasuma",
     "trainId": "155119",
-    "trainNumber": "155119",
+    "trainNumber": "1674レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -24697,7 +24851,9 @@
         "departureTime": "17:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1659_155119",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1729_58089",
@@ -25119,11 +25275,12 @@
     "tripId": "WD_OUT_KYK-01_1739_58198",
     "lineId": "kyoto_karasuma",
     "trainId": "58198",
-    "trainNumber": "58198",
+    "trainNumber": "1871レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -25218,18 +25375,21 @@
         "departureTime": "18:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1808_58198",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1741_155140",
     "lineId": "kyoto_karasuma",
     "trainId": "155140",
-    "trainNumber": "155140",
+    "trainNumber": "7620レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -25323,7 +25483,9 @@
         "departureTime": "18:08:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1705_155140",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1744_58093",
@@ -25537,11 +25699,12 @@
     "tripId": "WD_OUT_KYK-01_1749_58166",
     "lineId": "kyoto_karasuma",
     "trainId": "58166",
-    "trainNumber": "58166",
+    "trainNumber": "7821レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -25636,7 +25799,9 @@
         "departureTime": "18:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1817_58166",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1751_58354",
@@ -25850,12 +26015,13 @@
     "tripId": "WD_INB_KYK-15_1756_155121",
     "lineId": "kyoto_karasuma",
     "trainId": "155121",
-    "trainNumber": "155121",
+    "trainNumber": "1770レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -25949,7 +26115,9 @@
         "departureTime": "18:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1729_155121",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1759_58096",
@@ -26371,11 +26539,12 @@
     "tripId": "WD_OUT_KYK-01_1809_58200",
     "lineId": "kyoto_karasuma",
     "trainId": "58200",
-    "trainNumber": "58200",
+    "trainNumber": "1873レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -26470,7 +26639,9 @@
         "departureTime": "18:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1838_58200",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1811_58359",
@@ -26684,12 +26855,13 @@
     "tripId": "WD_INB_KYK-15_1816_155122",
     "lineId": "kyoto_karasuma",
     "trainId": "155122",
-    "trainNumber": "155122",
+    "trainNumber": "1772レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -26783,17 +26955,20 @@
         "departureTime": "18:43:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1746_155122",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1819_58168",
     "lineId": "kyoto_karasuma",
     "trainId": "58168",
-    "trainNumber": "58168",
+    "trainNumber": "7823レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": false,
@@ -26888,18 +27063,21 @@
         "departureTime": "18:47:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1847_58168",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1821_155141",
     "lineId": "kyoto_karasuma",
     "trainId": "155141",
-    "trainNumber": "155141",
+    "trainNumber": "7720レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -26993,17 +27171,20 @@
         "departureTime": "18:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1745_155141",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1824_58201",
     "lineId": "kyoto_karasuma",
     "trainId": "58201",
-    "trainNumber": "58201",
+    "trainNumber": "1875レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -27098,7 +27279,9 @@
         "departureTime": "18:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1854_58201",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1826_58361",
@@ -27936,11 +28119,12 @@
     "tripId": "WD_OUT_KYK-01_1849_58202",
     "lineId": "kyoto_karasuma",
     "trainId": "58202",
-    "trainNumber": "58202",
+    "trainNumber": "1971レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -28035,18 +28219,21 @@
         "departureTime": "19:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1919_58202",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1850_155143",
     "lineId": "kyoto_karasuma",
     "trainId": "155143",
-    "trainNumber": "155143",
+    "trainNumber": "7820レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -28140,7 +28327,9 @@
         "departureTime": "19:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1815_155143",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1854_58108",
@@ -28458,12 +28647,13 @@
     "tripId": "WD_INB_KYK-15_1903_155125",
     "lineId": "kyoto_karasuma",
     "trainId": "155125",
-    "trainNumber": "155125",
+    "trainNumber": "1870レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -28557,17 +28747,20 @@
         "departureTime": "19:30:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1833_155125",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1904_58204",
     "lineId": "kyoto_karasuma",
     "trainId": "58204",
-    "trainNumber": "58204",
+    "trainNumber": "1973レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -28662,7 +28855,9 @@
         "departureTime": "19:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_1935_58204",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_INB_KYK-15_1909_58369",
@@ -28980,12 +29175,13 @@
     "tripId": "WD_INB_KYK-15_1916_155144",
     "lineId": "kyoto_karasuma",
     "trainId": "155144",
-    "trainNumber": "155144",
+    "trainNumber": "7822レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -29079,7 +29275,9 @@
         "departureTime": "19:43:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1837_155144",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1921_58115",
@@ -30021,12 +30219,13 @@
     "tripId": "WD_INB_KYK-15_1954_155147",
     "lineId": "kyoto_karasuma",
     "trainId": "155147",
-    "trainNumber": "155147",
+    "trainNumber": "7920レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -30120,7 +30319,9 @@
         "departureTime": "20:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1915_155147",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_1955_58125",
@@ -30438,12 +30639,13 @@
     "tripId": "WD_INB_KYK-15_2009_155126",
     "lineId": "kyoto_karasuma",
     "trainId": "155126",
-    "trainNumber": "155126",
+    "trainNumber": "1970レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -30537,7 +30739,9 @@
         "departureTime": "20:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_1942_155126",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_2009_58127",
@@ -31063,12 +31267,13 @@
     "tripId": "WD_INB_KYK-15_2031_155148",
     "lineId": "kyoto_karasuma",
     "trainId": "155148",
-    "trainNumber": "155148",
+    "trainNumber": "7922レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -31162,17 +31367,20 @@
         "departureTime": "20:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-26_1954_155148",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_2032_58206",
     "lineId": "kyoto_karasuma",
     "trainId": "58206",
-    "trainNumber": "58206",
+    "trainNumber": "2171レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -31267,7 +31475,9 @@
         "departureTime": "21:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_2101_58206",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_2039_58130",
@@ -32313,11 +32523,12 @@
     "tripId": "WD_OUT_KYK-01_2120_58208",
     "lineId": "kyoto_karasuma",
     "trainId": "58208",
-    "trainNumber": "58208",
+    "trainNumber": "2173レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": false,
@@ -32412,7 +32623,9 @@
         "departureTime": "21:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_KBK-05_2150_58208",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_2130_58135",
@@ -32522,12 +32735,13 @@
     "tripId": "WD_INB_KYK-15_2132_155128",
     "lineId": "kyoto_karasuma",
     "trainId": "155128",
-    "trainNumber": "155128",
+    "trainNumber": "2170レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -32621,7 +32835,9 @@
         "departureTime": "21:58:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_KBK-16_2102_155128",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "WD_OUT_KYK-01_2141_58136",
@@ -35851,11 +36067,12 @@
     "tripId": "HD_OUT_KYK-01_0633_58149",
     "lineId": "kyoto_karasuma",
     "trainId": "58149",
-    "trainNumber": "58149",
+    "trainNumber": "6721レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -35950,7 +36167,9 @@
         "departureTime": "07:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_0700_58149",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_0640_58219",
@@ -36684,11 +36903,12 @@
     "tripId": "HD_OUT_KYK-01_0711_58170",
     "lineId": "kyoto_karasuma",
     "trainId": "58170",
-    "trainNumber": "58170",
+    "trainNumber": "771レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -36783,7 +37003,9 @@
         "departureTime": "07:40:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_0740_58170",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_0716_58229",
@@ -37101,12 +37323,13 @@
     "tripId": "HD_INB_KYK-15_0729_155082",
     "lineId": "kyoto_karasuma",
     "trainId": "155082",
-    "trainNumber": "155082",
+    "trainNumber": "770レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -37200,7 +37423,9 @@
         "departureTime": "07:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_0700_155082",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_0730_57978",
@@ -37934,11 +38159,12 @@
     "tripId": "HD_OUT_KYK-01_0754_58151",
     "lineId": "kyoto_karasuma",
     "trainId": "58151",
-    "trainNumber": "58151",
+    "trainNumber": "6821レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -38033,7 +38259,9 @@
         "departureTime": "08:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_0822_58151",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_0800_58245",
@@ -38455,12 +38683,13 @@
     "tripId": "HD_INB_KYK-15_0812_155084",
     "lineId": "kyoto_karasuma",
     "trainId": "155084",
-    "trainNumber": "155084",
+    "trainNumber": "772レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -38554,7 +38783,9 @@
         "departureTime": "08:39:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_0741_155084",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_0813_57991",
@@ -38872,12 +39103,13 @@
     "tripId": "HD_INB_KYK-15_0824_155130",
     "lineId": "kyoto_karasuma",
     "trainId": "155130",
-    "trainNumber": "155130",
+    "trainNumber": "6720レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -38971,17 +39203,20 @@
         "departureTime": "08:51:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-26_0748_155130",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_0825_58153",
     "lineId": "kyoto_karasuma",
     "trainId": "58153",
-    "trainNumber": "58153",
+    "trainNumber": "6823レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -39076,7 +39311,9 @@
         "departureTime": "08:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_0853_58153",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_0830_58253",
@@ -39394,11 +39631,12 @@
     "tripId": "HD_OUT_KYK-01_0837_58172",
     "lineId": "kyoto_karasuma",
     "trainId": "58172",
-    "trainNumber": "58172",
+    "trainNumber": "971レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -39493,7 +39731,9 @@
         "departureTime": "09:05:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_0905_58172",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_0842_58257",
@@ -39915,12 +40155,13 @@
     "tripId": "HD_INB_KYK-15_0854_155086",
     "lineId": "kyoto_karasuma",
     "trainId": "155086",
-    "trainNumber": "155086",
+    "trainNumber": "870レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -40014,7 +40255,9 @@
         "departureTime": "09:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_0822_155086",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_0855_58004",
@@ -40436,11 +40679,12 @@
     "tripId": "HD_OUT_KYK-01_0907_58155",
     "lineId": "kyoto_karasuma",
     "trainId": "58155",
-    "trainNumber": "58155",
+    "trainNumber": "6921レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -40535,7 +40779,9 @@
         "departureTime": "09:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_0936_58155",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_0913_58009",
@@ -40853,12 +41099,13 @@
     "tripId": "HD_INB_KYK-15_0921_155088",
     "lineId": "kyoto_karasuma",
     "trainId": "155088",
-    "trainNumber": "155088",
+    "trainNumber": "872レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -40952,7 +41199,9 @@
         "departureTime": "09:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_0852_155088",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_0926_58014",
@@ -41270,12 +41519,13 @@
     "tripId": "HD_INB_KYK-15_0936_155089",
     "lineId": "kyoto_karasuma",
     "trainId": "155089",
-    "trainNumber": "155089",
+    "trainNumber": "970レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -41369,17 +41619,20 @@
         "departureTime": "10:03:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_0906_155089",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_0938_58157",
     "lineId": "kyoto_karasuma",
     "trainId": "58157",
-    "trainNumber": "58157",
+    "trainNumber": "7021レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -41474,7 +41727,9 @@
         "departureTime": "10:06:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1006_58157",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_0944_58274",
@@ -41688,12 +41943,13 @@
     "tripId": "HD_INB_KYK-15_0951_155132",
     "lineId": "kyoto_karasuma",
     "trainId": "155132",
-    "trainNumber": "155132",
+    "trainNumber": "6920レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -41787,17 +42043,20 @@
         "departureTime": "10:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-26_0912_155132",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_0953_58175",
     "lineId": "kyoto_karasuma",
     "trainId": "58175",
-    "trainNumber": "58175",
+    "trainNumber": "1071レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -41892,7 +42151,9 @@
         "departureTime": "10:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1020_58175",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_0959_58277",
@@ -42210,11 +42471,12 @@
     "tripId": "HD_OUT_KYK-01_1007_58158",
     "lineId": "kyoto_karasuma",
     "trainId": "58158",
-    "trainNumber": "58158",
+    "trainNumber": "7023レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -42309,18 +42571,21 @@
         "departureTime": "10:38:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1038_58158",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1014_155090",
     "lineId": "kyoto_karasuma",
     "trainId": "155090",
-    "trainNumber": "155090",
+    "trainNumber": "972レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -42414,7 +42679,9 @@
         "departureTime": "10:40:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_0940_155090",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1014_58025",
@@ -42628,11 +42895,12 @@
     "tripId": "HD_OUT_KYK-01_1022_58177",
     "lineId": "kyoto_karasuma",
     "trainId": "58177",
-    "trainNumber": "58177",
+    "trainNumber": "1073レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -42727,7 +42995,9 @@
         "departureTime": "10:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1049_58177",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1029_58284",
@@ -42941,12 +43211,13 @@
     "tripId": "HD_INB_KYK-15_1036_155134",
     "lineId": "kyoto_karasuma",
     "trainId": "155134",
-    "trainNumber": "155134",
+    "trainNumber": "6922レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -43040,7 +43311,9 @@
         "departureTime": "11:02:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-26_0957_155134",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1037_58030",
@@ -43462,11 +43735,12 @@
     "tripId": "HD_OUT_KYK-01_1052_58179",
     "lineId": "kyoto_karasuma",
     "trainId": "58179",
-    "trainNumber": "58179",
+    "trainNumber": "1171レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -43561,18 +43835,21 @@
         "departureTime": "11:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1119_58179",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1059_155093",
     "lineId": "kyoto_karasuma",
     "trainId": "155093",
-    "trainNumber": "155093",
+    "trainNumber": "1070レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -43666,7 +43943,9 @@
         "departureTime": "11:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1031_155093",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1059_58035",
@@ -44296,11 +44575,12 @@
     "tripId": "HD_OUT_KYK-01_1122_58181",
     "lineId": "kyoto_karasuma",
     "trainId": "58181",
-    "trainNumber": "58181",
+    "trainNumber": "1173レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -44395,18 +44675,21 @@
         "departureTime": "11:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1149_58181",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1129_155094",
     "lineId": "kyoto_karasuma",
     "trainId": "155094",
-    "trainNumber": "155094",
+    "trainNumber": "1072レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -44500,7 +44783,9 @@
         "departureTime": "11:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1059_155094",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1129_58038",
@@ -44610,12 +44895,13 @@
     "tripId": "HD_INB_KYK-15_1136_155136",
     "lineId": "kyoto_karasuma",
     "trainId": "155136",
-    "trainNumber": "155136",
+    "trainNumber": "7020レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -44709,7 +44995,9 @@
         "departureTime": "12:03:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-26_1100_155136",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1137_58039",
@@ -45131,11 +45419,12 @@
     "tripId": "HD_OUT_KYK-01_1152_58182",
     "lineId": "kyoto_karasuma",
     "trainId": "58182",
-    "trainNumber": "58182",
+    "trainNumber": "1271レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -45230,18 +45519,21 @@
         "departureTime": "12:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1219_58182",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1159_155096",
     "lineId": "kyoto_karasuma",
     "trainId": "155096",
-    "trainNumber": "155096",
+    "trainNumber": "1170レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -45335,7 +45627,9 @@
         "departureTime": "12:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1129_155096",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1159_58041",
@@ -45965,11 +46259,12 @@
     "tripId": "HD_OUT_KYK-01_1222_58183",
     "lineId": "kyoto_karasuma",
     "trainId": "58183",
-    "trainNumber": "58183",
+    "trainNumber": "1273レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -46064,18 +46359,21 @@
         "departureTime": "12:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1249_58183",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1229_155098",
     "lineId": "kyoto_karasuma",
     "trainId": "155098",
-    "trainNumber": "155098",
+    "trainNumber": "1172レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -46169,7 +46467,9 @@
         "departureTime": "12:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1159_155098",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1229_58044",
@@ -46799,11 +47099,12 @@
     "tripId": "HD_OUT_KYK-01_1252_58184",
     "lineId": "kyoto_karasuma",
     "trainId": "58184",
-    "trainNumber": "58184",
+    "trainNumber": "1371レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -46898,18 +47199,21 @@
         "departureTime": "13:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1319_58184",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1259_155100",
     "lineId": "kyoto_karasuma",
     "trainId": "155100",
-    "trainNumber": "155100",
+    "trainNumber": "1270レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -47003,7 +47307,9 @@
         "departureTime": "13:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1228_155100",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1259_58047",
@@ -47633,11 +47939,12 @@
     "tripId": "HD_OUT_KYK-01_1322_58185",
     "lineId": "kyoto_karasuma",
     "trainId": "58185",
-    "trainNumber": "58185",
+    "trainNumber": "1373レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -47732,18 +48039,21 @@
         "departureTime": "13:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1349_58185",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1329_155102",
     "lineId": "kyoto_karasuma",
     "trainId": "155102",
-    "trainNumber": "155102",
+    "trainNumber": "1272レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -47837,7 +48147,9 @@
         "departureTime": "13:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1259_155102",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1329_58050",
@@ -48467,11 +48779,12 @@
     "tripId": "HD_OUT_KYK-01_1352_58186",
     "lineId": "kyoto_karasuma",
     "trainId": "58186",
-    "trainNumber": "58186",
+    "trainNumber": "1471レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -48566,18 +48879,21 @@
         "departureTime": "14:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1419_58186",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1359_155104",
     "lineId": "kyoto_karasuma",
     "trainId": "155104",
-    "trainNumber": "155104",
+    "trainNumber": "1370レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -48671,7 +48987,9 @@
         "departureTime": "14:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1329_155104",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1359_58053",
@@ -49301,11 +49619,12 @@
     "tripId": "HD_OUT_KYK-01_1422_58187",
     "lineId": "kyoto_karasuma",
     "trainId": "58187",
-    "trainNumber": "58187",
+    "trainNumber": "1473レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -49400,18 +49719,21 @@
         "departureTime": "14:49:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1449_58187",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1429_155107",
     "lineId": "kyoto_karasuma",
     "trainId": "155107",
-    "trainNumber": "155107",
+    "trainNumber": "1372レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -49505,7 +49827,9 @@
         "departureTime": "14:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1359_155107",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1429_58056",
@@ -50135,11 +50459,12 @@
     "tripId": "HD_OUT_KYK-01_1452_58188",
     "lineId": "kyoto_karasuma",
     "trainId": "58188",
-    "trainNumber": "58188",
+    "trainNumber": "1571レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -50234,18 +50559,21 @@
         "departureTime": "15:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1519_58188",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1458_155108",
     "lineId": "kyoto_karasuma",
     "trainId": "155108",
-    "trainNumber": "155108",
+    "trainNumber": "1470レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -50339,7 +50667,9 @@
         "departureTime": "15:25:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1428_155108",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1459_58059",
@@ -50969,11 +51299,12 @@
     "tripId": "HD_OUT_KYK-01_1521_58189",
     "lineId": "kyoto_karasuma",
     "trainId": "58189",
-    "trainNumber": "58189",
+    "trainNumber": "1573レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -51068,18 +51399,21 @@
         "departureTime": "15:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1550_58189",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1528_155110",
     "lineId": "kyoto_karasuma",
     "trainId": "155110",
-    "trainNumber": "155110",
+    "trainNumber": "1472レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -51173,7 +51507,9 @@
         "departureTime": "15:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1459_155110",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1529_58063",
@@ -51803,11 +52139,12 @@
     "tripId": "HD_OUT_KYK-01_1552_58191",
     "lineId": "kyoto_karasuma",
     "trainId": "58191",
-    "trainNumber": "58191",
+    "trainNumber": "1671レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -51902,18 +52239,21 @@
         "departureTime": "16:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1620_58191",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1557_155112",
     "lineId": "kyoto_karasuma",
     "trainId": "155112",
-    "trainNumber": "155112",
+    "trainNumber": "1570レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -52007,7 +52347,9 @@
         "departureTime": "16:24:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1529_155112",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1559_58070",
@@ -52637,11 +52979,12 @@
     "tripId": "HD_OUT_KYK-01_1622_58193",
     "lineId": "kyoto_karasuma",
     "trainId": "58193",
-    "trainNumber": "58193",
+    "trainNumber": "1673レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -52736,18 +53079,21 @@
         "departureTime": "16:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1650_58193",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1624_155114",
     "lineId": "kyoto_karasuma",
     "trainId": "155114",
-    "trainNumber": "155114",
+    "trainNumber": "1572レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -52841,7 +53187,9 @@
         "departureTime": "16:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1557_155114",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1629_58077",
@@ -53367,11 +53715,12 @@
     "tripId": "HD_OUT_KYK-01_1644_58161",
     "lineId": "kyoto_karasuma",
     "trainId": "58161",
-    "trainNumber": "58161",
+    "trainNumber": "7721レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -53466,7 +53815,9 @@
         "departureTime": "17:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1715_58161",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1650_58339",
@@ -53680,12 +54031,13 @@
     "tripId": "HD_INB_KYK-15_1656_155116",
     "lineId": "kyoto_karasuma",
     "trainId": "155116",
-    "trainNumber": "155116",
+    "trainNumber": "1670レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -53779,7 +54131,9 @@
         "departureTime": "17:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1627_155116",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1659_58084",
@@ -53889,12 +54243,13 @@
     "tripId": "HD_INB_KYK-15_1703_155139",
     "lineId": "kyoto_karasuma",
     "trainId": "155139",
-    "trainNumber": "155139",
+    "trainNumber": "7620レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -53988,17 +54343,20 @@
         "departureTime": "17:29:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-26_1626_155139",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1706_58195",
     "lineId": "kyoto_karasuma",
     "trainId": "58195",
-    "trainNumber": "58195",
+    "trainNumber": "1771レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -54093,7 +54451,9 @@
         "departureTime": "17:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1735_58195",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1709_58343",
@@ -54411,11 +54771,12 @@
     "tripId": "HD_OUT_KYK-01_1718_58163",
     "lineId": "kyoto_karasuma",
     "trainId": "58163",
-    "trainNumber": "58163",
+    "trainNumber": "7723レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -54510,7 +54871,9 @@
         "departureTime": "17:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1746_58163",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1721_58347",
@@ -54724,12 +55087,13 @@
     "tripId": "HD_INB_KYK-15_1727_155118",
     "lineId": "kyoto_karasuma",
     "trainId": "155118",
-    "trainNumber": "155118",
+    "trainNumber": "1672レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -54823,7 +55187,9 @@
         "departureTime": "17:53:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1659_155118",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1730_58090",
@@ -55037,11 +55403,12 @@
     "tripId": "HD_OUT_KYK-01_1736_58197",
     "lineId": "kyoto_karasuma",
     "trainId": "58197",
-    "trainNumber": "58197",
+    "trainNumber": "1871レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -55136,7 +55503,9 @@
         "departureTime": "18:05:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1805_58197",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1739_58352",
@@ -55454,11 +55823,12 @@
     "tripId": "HD_OUT_KYK-01_1748_58165",
     "lineId": "kyoto_karasuma",
     "trainId": "58165",
-    "trainNumber": "58165",
+    "trainNumber": "7821レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -55553,18 +55923,21 @@
         "departureTime": "18:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1816_58165",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1753_155120",
     "lineId": "kyoto_karasuma",
     "trainId": "155120",
-    "trainNumber": "155120",
+    "trainNumber": "1770レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -55658,7 +56031,9 @@
         "departureTime": "18:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1727_155120",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1754_58095",
@@ -55976,11 +56351,12 @@
     "tripId": "HD_OUT_KYK-01_1806_58199",
     "lineId": "kyoto_karasuma",
     "trainId": "58199",
-    "trainNumber": "58199",
+    "trainNumber": "1873レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -56075,7 +56451,9 @@
         "departureTime": "18:35:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1835_58199",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1808_58358",
@@ -56393,11 +56771,12 @@
     "tripId": "HD_OUT_KYK-01_1818_58167",
     "lineId": "kyoto_karasuma",
     "trainId": "58167",
-    "trainNumber": "58167",
+    "trainNumber": "7823レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "近鉄奈良",
     "cars": 6,
     "isHoliday": true,
@@ -56492,18 +56871,21 @@
         "departureTime": "18:46:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1846_58167",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1823_155123",
     "lineId": "kyoto_karasuma",
     "trainId": "155123",
-    "trainNumber": "155123",
+    "trainNumber": "1772レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -56597,7 +56979,9 @@
         "departureTime": "18:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1758_155123",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1824_58101",
@@ -57123,12 +57507,13 @@
     "tripId": "HD_INB_KYK-15_1846_155142",
     "lineId": "kyoto_karasuma",
     "trainId": "155142",
-    "trainNumber": "155142",
+    "trainNumber": "7820レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -57222,7 +57607,9 @@
         "departureTime": "19:13:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-26_1810_155142",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1847_58107",
@@ -57332,12 +57719,13 @@
     "tripId": "HD_INB_KYK-15_1854_155124",
     "lineId": "kyoto_karasuma",
     "trainId": "155124",
-    "trainNumber": "155124",
+    "trainNumber": "1870レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -57431,17 +57819,20 @@
         "departureTime": "19:20:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_1822_155124",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1854_58203",
     "lineId": "kyoto_karasuma",
     "trainId": "58203",
-    "trainNumber": "58203",
+    "trainNumber": "1971レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -57536,7 +57927,9 @@
         "departureTime": "19:22:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_1922_58203",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_INB_KYK-15_1901_58368",
@@ -58166,12 +58559,13 @@
     "tripId": "HD_INB_KYK-15_1924_155145",
     "lineId": "kyoto_karasuma",
     "trainId": "155145",
-    "trainNumber": "155145",
+    "trainNumber": "7822レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -58265,7 +58659,9 @@
         "departureTime": "19:50:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-26_1847_155145",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1924_58116",
@@ -58791,12 +59187,13 @@
     "tripId": "HD_INB_KYK-15_1946_155146",
     "lineId": "kyoto_karasuma",
     "trainId": "155146",
-    "trainNumber": "155146",
+    "trainNumber": "7920レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "近鉄奈良",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -58890,7 +59287,9 @@
         "departureTime": "20:12:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-26_1908_155146",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_1947_58122",
@@ -60144,11 +60543,12 @@
     "tripId": "HD_OUT_KYK-01_2032_58205",
     "lineId": "kyoto_karasuma",
     "trainId": "58205",
-    "trainNumber": "58205",
+    "trainNumber": "2171レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -60243,7 +60643,9 @@
         "departureTime": "21:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_2101_58205",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_2039_58130",
@@ -60561,12 +60963,13 @@
     "tripId": "HD_INB_KYK-15_2050_155127",
     "lineId": "kyoto_karasuma",
     "trainId": "155127",
-    "trainNumber": "155127",
+    "trainNumber": "2070レ",
     "trainType": "local",
     "direction": "inbound",
     "originStationId": "KYK-15",
     "destinationStationId": "KYK-01",
     "customOrigin": "新田辺",
+    "customDestination": "国際会館",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -60660,7 +61063,9 @@
         "departureTime": "21:16:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_KBK-16_2021_155127",
+    "prevLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_2055_58132",
@@ -61290,11 +61695,12 @@
     "tripId": "HD_OUT_KYK-01_2120_58207",
     "lineId": "kyoto_karasuma",
     "trainId": "58207",
-    "trainNumber": "58207",
+    "trainNumber": "2173レ",
     "trainType": "local",
     "direction": "outbound",
     "originStationId": "KYK-01",
     "destinationStationId": "KYK-15",
+    "customOrigin": "国際会館",
     "customDestination": "新田辺",
     "cars": 6,
     "isHoliday": true,
@@ -61389,7 +61795,9 @@
         "departureTime": "21:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_KBK-05_2148_58207",
+    "throughLineId": "kintetsu_kyoto"
   },
   {
     "tripId": "HD_OUT_KYK-01_2130_58135",
