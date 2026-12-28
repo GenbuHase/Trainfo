@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEISEI_HIGASHI_NARITA_STATIONS } from './stations';
-import { KEISEI_HIGASHI_NARITA_TRACK_SEGMENTS } from './trackGeometry';
 import { KEISEI_HIGASHI_NARITA_TRAIN_TYPES } from './trainTypes';
 
 export const keiseiHigashiNaritaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keiseiHigashiNaritaLine: LineDefinition = {
     "outboundShort": "下り（東成田・芝山千代田方面）"
 },
   stations: KEISEI_HIGASHI_NARITA_STATIONS,
-  trackSegments: KEISEI_HIGASHI_NARITA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEISEI_HIGASHI_NARITA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_KIRYU_STATIONS } from './stations';
-import { TOBU_KIRYU_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuKiryuLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tobuKiryuLine: LineDefinition = {
       "outboundShort": "下り（赤城方面）"
   },
   stations: TOBU_KIRYU_STATIONS,
-  trackSegments: TOBU_KIRYU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

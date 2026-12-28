@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HANZOMON_STATIONS } from './stations';
-import { HANZOMON_TRACK_SEGMENTS } from './trackGeometry';
 import { HANZOMON_TRAIN_TYPES } from './trainTypes';
 
 export const hanzomonLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const hanzomonLine: LineDefinition = {
     outboundShort: '下り（押上方面）',
   },
   stations: HANZOMON_STATIONS,
-  trackSegments: HANZOMON_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HANZOMON_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

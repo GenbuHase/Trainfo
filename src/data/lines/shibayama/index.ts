@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SHIBAYAMA_STATIONS } from './stations';
-import { SHIBAYAMA_TRACK_SEGMENTS } from './trackGeometry';
 import { SHIBAYAMA_TRAIN_TYPES } from './trainTypes';
 
 export const shibayamaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const shibayamaLine: LineDefinition = {
     "outboundShort": "下り（芝山千代田方面）"
 },
   stations: SHIBAYAMA_STATIONS,
-  trackSegments: SHIBAYAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SHIBAYAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

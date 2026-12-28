@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIKYU_MAIN_STATIONS } from './stations';
-import { KEIKYU_MAIN_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIKYU_MAIN_TRAIN_TYPES } from './trainTypes';
 
 export const keikyuMainLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keikyuMainLine: LineDefinition = {
     "outboundShort": "下り（浦賀方面）"
 },
   stations: KEIKYU_MAIN_STATIONS,
-  trackSegments: KEIKYU_MAIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIKYU_MAIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

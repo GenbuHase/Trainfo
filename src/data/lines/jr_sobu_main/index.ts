@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { SOBU_MAIN_STATIONS } from './stations';
 import { SOBU_MAIN_TRAIN_TYPES } from './trainTypes';
-import { SOBU_MAIN_TRACK_SEGMENTS } from './trackGeometry';
 
 export const sobuMainLine: LineDefinition = {
   id: 'jr_sobu_main',
@@ -21,7 +20,7 @@ export const sobuMainLine: LineDefinition = {
   "outboundShort": "下り（銚子方面）"
 },
   stations: SOBU_MAIN_STATIONS,
-  trackSegments: SOBU_MAIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SOBU_MAIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

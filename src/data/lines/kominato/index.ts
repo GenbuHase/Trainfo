@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KOMINATO_STATIONS } from './stations';
-import { KOMINATO_TRACK_SEGMENTS } from './trackGeometry';
 import { KOMINATO_TRAIN_TYPES } from './trainTypes';
 
 export const kominatoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const kominatoLine: LineDefinition = {
     "outboundShort": "下り（上総中野方面）"
 },
   stations: KOMINATO_STATIONS,
-  trackSegments: KOMINATO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KOMINATO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

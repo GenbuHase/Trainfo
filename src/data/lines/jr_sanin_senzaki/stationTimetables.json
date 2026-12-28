@@ -1,0 +1,155 @@
+{
+  "weekday": {
+    "JRSNZ-01": {
+      "outbound": [],
+      "inbound": []
+    },
+    "JRSNZ-02": {
+      "outbound": [],
+      "inbound": [
+        {
+          "h": 6,
+          "m": 42,
+          "time": "42",
+          "sec": 24120,
+          "t": "local",
+          "d": "滝部",
+          "no": "1622D",
+          "tripId": "WD_INB_JRSNZ-02_0642_25888"
+        },
+        {
+          "h": 8,
+          "m": 7,
+          "time": "07",
+          "sec": 29220,
+          "t": "local",
+          "d": "長門市",
+          "no": "1624D",
+          "tripId": "WD_INB_JRSNZ-02_0807_28702"
+        },
+        {
+          "h": 10,
+          "m": 21,
+          "time": "21",
+          "sec": 37260,
+          "t": "local",
+          "d": "長門市",
+          "no": "1626D",
+          "tripId": "WD_INB_JRSNZ-02_1021_28703"
+        },
+        {
+          "h": 12,
+          "m": 32,
+          "time": "32",
+          "sec": 45120,
+          "t": "local",
+          "d": "長門市",
+          "no": "1628D",
+          "tripId": "WD_INB_JRSNZ-02_1232_28704"
+        },
+        {
+          "h": 16,
+          "m": 6,
+          "time": "06",
+          "sec": 57960,
+          "t": "local",
+          "d": "長門市",
+          "no": "1632D",
+          "tripId": "WD_INB_JRSNZ-02_1606_28705"
+        },
+        {
+          "h": 18,
+          "m": 2,
+          "time": "02",
+          "sec": 64920,
+          "t": "local",
+          "d": "長門市",
+          "no": "1634D",
+          "tripId": "WD_INB_JRSNZ-02_1802_28706"
+        }
+      ]
+    }
+  },
+  "holiday": {
+    "JRSNZ-01": {
+      "outbound": [],
+      "inbound": []
+    },
+    "JRSNZ-02": {
+      "outbound": [],
+      "inbound": [
+        {
+          "h": 6,
+          "m": 42,
+          "time": "42",
+          "sec": 24120,
+          "t": "local",
+          "d": "滝部",
+          "no": "1622D",
+          "tripId": "HD_INB_JRSNZ-02_0642_25888"
+        },
+        {
+          "h": 8,
+          "m": 7,
+          "time": "07",
+          "sec": 29220,
+          "t": "local",
+          "d": "長門市",
+          "no": "1624D",
+          "tripId": "HD_INB_JRSNZ-02_0807_28702"
+        },
+        {
+          "h": 10,
+          "m": 21,
+          "time": "21",
+          "sec": 37260,
+          "t": "local",
+          "d": "長門市",
+          "no": "1626D",
+          "tripId": "HD_INB_JRSNZ-02_1021_28703"
+        },
+        {
+          "h": 12,
+          "m": 32,
+          "time": "32",
+          "sec": 45120,
+          "t": "local",
+          "d": "長門市",
+          "no": "1628D",
+          "tripId": "HD_INB_JRSNZ-02_1232_28704"
+        },
+        {
+          "h": 15,
+          "m": 27,
+          "time": "27",
+          "sec": 55620,
+          "t": "rapid",
+          "d": "新下関",
+          "no": "8630D",
+          "tripId": "HD_INB_JRSNZ-02_1527_39754",
+          "trainName": "○○のはなし"
+        },
+        {
+          "h": 16,
+          "m": 6,
+          "time": "06",
+          "sec": 57960,
+          "t": "local",
+          "d": "長門市",
+          "no": "1632D",
+          "tripId": "HD_INB_JRSNZ-02_1606_28705"
+        },
+        {
+          "h": 18,
+          "m": 2,
+          "time": "02",
+          "sec": 64920,
+          "t": "local",
+          "d": "長門市",
+          "no": "1634D",
+          "tripId": "HD_INB_JRSNZ-02_1802_28706"
+        }
+      ]
+    }
+  }
+}

@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { UENO_TOKYO_STATIONS } from './stations';
 import { UENO_TOKYO_TRAIN_TYPES } from './trainTypes';
-import { UENO_TOKYO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const uenoTokyoLine: LineDefinition = {
   id: 'jr_ueno_tokyo',
@@ -24,7 +23,7 @@ export const uenoTokyoLine: LineDefinition = {
     outboundShort: '下り（上野方面）',
   },
   stations: UENO_TOKYO_STATIONS,
-  trackSegments: UENO_TOKYO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: UENO_TOKYO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

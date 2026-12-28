@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_FUKUCHIYAMA_NORTH_STATIONS } from './stations';
 import { JR_FUKUCHIYAMA_NORTH_TRAIN_TYPES } from './trainTypes';
-import { JR_FUKUCHIYAMA_NORTH_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrFukuchiyamaNorthLine: LineDefinition = {
   id: 'jr_fukuchiyama_north',
@@ -21,7 +20,7 @@ export const jrFukuchiyamaNorthLine: LineDefinition = {
     "outboundShort": "下り（福知山方面）"
 },
   stations: JR_FUKUCHIYAMA_NORTH_STATIONS,
-  trackSegments: JR_FUKUCHIYAMA_NORTH_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_FUKUCHIYAMA_NORTH_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

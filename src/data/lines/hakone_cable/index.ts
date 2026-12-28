@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HAKONE_CABLE_STATIONS } from './stations';
-import { HAKONE_CABLE_TRACK_SEGMENTS } from './trackGeometry';
 import { HAKONE_CABLE_TRAIN_TYPES } from './trainTypes';
 
 export const hakoneCableLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const hakoneCableLine: LineDefinition = {
     "outboundShort": "下り（早雲山方面）"
 },
   stations: HAKONE_CABLE_STATIONS,
-  trackSegments: HAKONE_CABLE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HAKONE_CABLE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

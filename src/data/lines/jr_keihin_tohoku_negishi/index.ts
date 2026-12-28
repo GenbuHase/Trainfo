@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { KEIHIN_TOHOKU_NEGISHI_STATIONS } from './stations';
 import { KEIHIN_TOHOKU_NEGISHI_TRAIN_TYPES } from './trainTypes';
-import { KEIHIN_TOHOKU_NEGISHI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const keihinTohokuNegishiLine: LineDefinition = {
   id: 'jr_keihin_tohoku_negishi',
@@ -21,7 +20,7 @@ export const keihinTohokuNegishiLine: LineDefinition = {
   "outboundShort": "下り（大船方面）"
 },
   stations: KEIHIN_TOHOKU_NEGISHI_STATIONS,
-  trackSegments: KEIHIN_TOHOKU_NEGISHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIHIN_TOHOKU_NEGISHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

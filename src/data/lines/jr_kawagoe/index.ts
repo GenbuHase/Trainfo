@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KAWAGOE_STATIONS } from './stations';
-import { KAWAGOE_TRACK_SEGMENTS } from './trackGeometry';
 import { KAWAGOE_TRAIN_TYPES } from './trainTypes';
 
 export const kawagoeLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const kawagoeLine: LineDefinition = {
     outboundShort: '下り（高麗川方面）',
   },
   stations: KAWAGOE_STATIONS,
-  trackSegments: KAWAGOE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KAWAGOE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

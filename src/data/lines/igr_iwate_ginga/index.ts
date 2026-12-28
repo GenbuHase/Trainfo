@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { IGR_IWATE_GINGA_STATIONS } from './stations';
-import { IGR_IWATE_GINGA_TRACK_SEGMENTS } from './trackGeometry';
 import { IGR_IWATE_GINGA_TRAIN_TYPES } from './trainTypes';
 
 export const igrIwateGingaLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const igrIwateGingaLine: LineDefinition = {
     "outboundShort": "下り（八戸方面）"
 },
   stations: IGR_IWATE_GINGA_STATIONS,
-  trackSegments: IGR_IWATE_GINGA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: IGR_IWATE_GINGA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

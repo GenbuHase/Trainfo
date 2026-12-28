@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SENSEKI_STATIONS } from './stations';
-import { SENSEKI_TRACK_SEGMENTS } from './trackGeometry';
 import { SENSEKI_TRAIN_TYPES } from './trainTypes';
 
 export const sensekiLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const sensekiLine: LineDefinition = {
     "outboundShort": "下り（石巻方面）"
 },
   stations: SENSEKI_STATIONS,
-  trackSegments: SENSEKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SENSEKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

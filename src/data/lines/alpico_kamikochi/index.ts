@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ALPICO_KAMIKOCHI_STATIONS } from './stations';
-import { ALPICO_KAMIKOCHI_TRACK_SEGMENTS } from './trackGeometry';
 import { ALPICO_KAMIKOCHI_TRAIN_TYPES } from './trainTypes';
 
 export const alpicoKamikochiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const alpicoKamikochiLine: LineDefinition = {
     "outboundShort": "下り（新島々方面）"
 },
   stations: ALPICO_KAMIKOCHI_STATIONS,
-  trackSegments: ALPICO_KAMIKOCHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ALPICO_KAMIKOCHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

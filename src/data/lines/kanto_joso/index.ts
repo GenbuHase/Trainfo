@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KANTO_JOSO_STATIONS } from './stations';
-import { KANTO_JOSO_TRACK_SEGMENTS } from './trackGeometry';
 import { KANTO_JOSO_TRAIN_TYPES } from './trainTypes';
 
 export const kantoJosoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const kantoJosoLine: LineDefinition = {
     "outboundShort": "下り（下館方面）"
 },
   stations: KANTO_JOSO_STATIONS,
-  trackSegments: KANTO_JOSO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KANTO_JOSO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

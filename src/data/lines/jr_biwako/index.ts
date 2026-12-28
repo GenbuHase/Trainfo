@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_BIWAKO_STATIONS } from './stations';
 import { JR_BIWAKO_TRAIN_TYPES } from './trainTypes';
-import { JR_BIWAKO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrBiwakoLine: LineDefinition = {
   id: 'jr_biwako',
@@ -21,7 +20,7 @@ export const jrBiwakoLine: LineDefinition = {
       "outboundShort": "下り（京都方面）"
   },
   stations: JR_BIWAKO_STATIONS,
-  trackSegments: JR_BIWAKO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_BIWAKO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

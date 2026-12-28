@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KANTO_RYUGASAKI_STATIONS } from './stations';
-import { KANTO_RYUGASAKI_TRACK_SEGMENTS } from './trackGeometry';
 import { KANTO_RYUGASAKI_TRAIN_TYPES } from './trainTypes';
 
 export const kantoRyugasakiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const kantoRyugasakiLine: LineDefinition = {
     "outboundShort": "下り（竜ヶ崎方面）"
 },
   stations: KANTO_RYUGASAKI_STATIONS,
-  trackSegments: KANTO_RYUGASAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KANTO_RYUGASAKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

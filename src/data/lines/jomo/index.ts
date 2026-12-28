@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JOMO_STATIONS } from './stations';
-import { JOMO_TRACK_SEGMENTS } from './trackGeometry';
 import { JOMO_TRAIN_TYPES } from './trainTypes';
 
 export const jomoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const jomoLine: LineDefinition = {
     "outboundShort": "下り（西桐生方面）"
 },
   stations: JOMO_STATIONS,
-  trackSegments: JOMO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOMO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,7 +1,7 @@
 # Trainfo 路線追加プレイブック（標準手順書とチェックリスト）
 
 本ドキュメントは Trainfo に新しい路線を追加する際の標準ワークフロー、データ構造、実装手順、不具合防止策をまとめたマニュアルです。
-各事業者・各路線の実装と、Yahoo! 乗換案内データソース共通基盤・駅探公式列車番号突合基盤・汎用直通リンカー基盤（391接続ペア）・併結運転リンカー基盤・オンデマンド動的時刻表ローダーで得られた知見を集約しています。
+各事業者・各路線の実装（本州全域・全514路線・146事業者）と、Yahoo! 乗換案内データソース共通基盤・駅探公式列車番号突合基盤・汎用直通リンカー基盤（609接続ペア）・併結運転リンカー基盤・オンデマンド動的時刻表／軌道ジオメトリローダーで得られた知見を集約しています。
 
 ---
 
@@ -30,8 +30,17 @@ Trainfo/
 │   │   │   ├── YahooTrainDetailScraper.cjs    # 列車詳細（着発時刻）スクレイパー
 │   │   │   └── YahooTimetableBuilder.cjs      # ダイヤ合成と通過・秒補間
 │   │   └── throughLinker/                     # 汎用直通リンカー基盤
-│   │       ├── connectionsConfig.cjs          # 全路線の直通ペア設定（391接続ペア）
+│   │       ├── connectionsConfig.cjs          # 全路線の直通ペア設定（609接続ペア）
 │   │       └── throughLinkerEngine.cjs        # 直通トリップ探索・時刻補正エンジン
+│   ├── honshu/                                # 本州全域拡張パイプライン（OSM取得・軌道生成・一括検証）
+│   │   ├── osmFetcher.cjs / geometryBuilder.cjs # OSMデータ取得・厳格軌道構築（trackGeometry.json）
+│   │   ├── waveRunner.cjs / yahooAutoConfig.cjs # Wave別一括生成ランナー・Yahoo設定自動生成
+│   │   ├── fixAllSpikes.cjs                   # トゲ頂点除去（スイッチバック保護）
+│   │   ├── cleanBranchTimetable.cjs / buildCircularTimetable.cjs # 分岐・環状ダイヤ正規化
+│   │   ├── syncStoppingTypesFromTimetable.cjs # stoppingTypes同期（対象lineId明示必須）
+│   │   ├── enrichStationMetadata.cjs / enrichOfficialStationNumbers.cjs # 駅属性・公式駅番補完
+│   │   ├── registerAllHonshuLines.cjs / honshuConnections.cjs # レジストリ整列登録・接続定義
+│   │   └── run_wave0.cjs 〜 run_wave7_cables.cjs # Wave別実行エントリ（--only対応）
 │   ├── lines/
 │   │   └── <lineId>/
 │   │       └── config.cjs                     # 路線固有のスクレイパー・ダイヤ設定
@@ -51,7 +60,7 @@ Trainfo/
 │   │       └── <lineId>/                      # 各路線のデータモジュール
 │   │           ├── index.ts                   # LineDefinition（路線メタデータ統合）
 │   │           ├── stations.ts                # 駅メタデータ（Station[]）
-│   │           ├── trackGeometry.ts           # 線路幾何データ（TrackSegment[]）
+│   │           ├── trackGeometry.json         # 線路幾何データ（TrackSegment[]・動的ロード対象）
 │   │           ├── trainTypes.ts              # 列車種別設定（TrainTypeConfig）
 │   │           ├── stationTimetables.json     # 各駅時刻表（動的ロード対象）
 │   │           └── globalTimetable.json       # 全列車ダイヤ（動的ロード対象）
@@ -137,7 +146,7 @@ flowchart TD
    リレーション内のウェイから端点ノードの隣接グラフを構築し、起点駅から終点駅までを順番に走査して1本の連続本線座標配列を生成します。駅間を始点と終点の2点だけで結んだり、等間隔に4〜5分割した直線補間座標で代替したりする実装は禁止します。駅構内や高架区間で接続が切れる場合は構内分岐ウェイや高架橋・橋梁ウェイのIDを明示的に連結し、必ず実線路に沿ったポリラインを生成してください。
 
 3. 駅座標の配置と線路ポリラインへのスナップ（`stations.ts`）
-   - 各路線の `stations.ts` の駅座標（`lat`, `lng`）は必ずその路線の線路セグメント（`TrackSegment`）の接続端点ノード（`coordinates[0]` または `coordinates[coordinates.length - 1]`）と一致（距離誤差 0.0m）させます。
+   - 各路線の `stations.ts` の駅座標（`lat`, `lng`）は必ずその路線の線路セグメント（`trackGeometry.json` 内の `TrackSegment`）の接続端点ノード（`coordinates[0]` または `coordinates[coordinates.length - 1]`）と一致（距離誤差 0.0m）させます。
    - `transfers` 配列には乗り換え可能な他社線・他路線名のみを記載し、自路線の名称を含めないでください。
    - ターミナル駅や乗換駅では同一駅名であっても路線ごとにホーム位置が数十〜数百メートル異なるため、他社線・JRの代表点や駅前広場ノードへ上書きせず、自路線の軌道ノード上に配置してください。
    - OSMデータから駅ノードを抽出する際は `n.startsWith(s.name)` のような前方一致を使わず（例えば「上野」検索時に「上野広小路」が誤マッチしてセグメント長が0mに退化します）、完全一致（`n === s.name` または `n === `${s.name}駅``）で判定してください。
@@ -240,10 +249,10 @@ Trainfo では `scripts/common/yahoo/` のデータソース共通基盤を採�
 初期バンドルサイズを抑えるため、時刻表JSONは路線モジュール内で静的インポートせず `src/data/timetableLoader.ts` でオンデマンド読み込みを行います。
 
 1. モジュール定義ファイルの作成（`src/data/lines/<lineId>/index.ts`）
+   ※初期バンドル肥大化を防ぐため、軌道ジオメトリは `trackGeometry.json` として分離し、`index.ts` では `trackSegments: []` で初期化します。
    ```typescript
    import type { LineDefinition } from '../../../types';
    import { TOKYU_TOYOKO_STATIONS } from './stations';
-   import { TOKYU_TOYOKO_TRACK_SEGMENTS } from './trackGeometry';
    import { TOKYU_TOYOKO_TRAIN_TYPES } from './trainTypes';
 
    export const tokyuToyokoLine: LineDefinition = {
@@ -267,7 +276,7 @@ Trainfo では `scripts/common/yahoo/` のデータソース共通基盤を採�
        outboundShort: '下り（横浜方面）',
      },
      stations: TOKYU_TOYOKO_STATIONS,
-     trackSegments: TOKYU_TOYOKO_TRACK_SEGMENTS,
+     trackSegments: [],
      trainTypes: TOKYU_TOYOKO_TRAIN_TYPES,
      stationTimetables: { weekday: {}, holiday: {} },
      globalTimetable: [],
@@ -275,11 +284,11 @@ Trainfo では `scripts/common/yahoo/` のデータソース共通基盤を採�
    ```
 
 2. 集約レジストリへの追加（`src/data/linesRegistry.ts`）
-   作成した路線オブジェクトを `LINES_REGISTRY` に登録し、表示路線セレクターのエリア別分類（`kanto` / `koshinetsu` / `tohoku` / `tokai` / `kansai`）として `LINE_AREA_MAP` に追加します。新規事業者の場合は `OPERATOR_DISPLAY_ORDER`（会社別）および `AREA_OPERATOR_ORDER[area]`（エリア別）の双方にも追加します。
+   作成した路線オブジェクトを `LINES_REGISTRY` に登録し、表示路線セレクターのエリア別分類（`kanto` / `koshinetsu` / `tohoku` / `hokuriku` / `tokai` / `kansai` / `chugoku` の7エリア）として `LINE_AREA_MAP` に追加します。新規事業者の場合は `OPERATOR_DISPLAY_ORDER`（会社別）および `AREA_OPERATOR_ORDER[area]`（エリア別）の双方にも追加します。
    この際、**配列やオブジェクトの末尾へ機械的に追記するのではなく、必ず「第37条」の順序規約に従い、系統順（幹線→支線・ローカル）および地理的順序（都市圏・公営・主要三セク→南から北／東から西・沿線接続順）に沿った適切なブロック位置へ挿入し、会社別とエリア別の並び順を一致させてください。**
 
 3. オンデマンド動的ローダーの確認（`src/data/timetableLoader.ts`）
-   `timetableLoader.ts` は Vite の `import.meta.glob('./lines/*/globalTimetable.json')` と `import.meta.glob('./lines/*/stationTimetables.json')`（Node.js `tsx` 実行時は動的 `import()` フォールバック）を使用しているため、`src/data/lines/<lineId>/` 配下に JSON を配置して `LINES_REGISTRY` に登録するだけで自動的に路線別チャンクへ分割・遅延ロードされます。
+   `timetableLoader.ts` は Vite の `import.meta.glob('./lines/*/{globalTimetable,stationTimetables,trackGeometry}.json', { query: '?url', import: 'default' })`（実コードでは3ファイル個別のURL辞書、Node.js `tsx` 実行時は `fs/promises` フォールバック）を使用しているため、`src/data/lines/<lineId>/` 配下に JSON を配置して `LINES_REGISTRY` に登録するだけで自動的にアセット分離・オンデマンド遅延ロードされます。
 
 ---
 
@@ -325,7 +334,7 @@ flowchart LR
      maxTimeDiff: 300,
    },
    ```
-   `runThroughLinker.cjs` を実行すると、全276路線の `stations.ts` からの駅名マスタ収集、併結・分割運転リンク（`coupleAllExpress.cjs`）の構築、境界駅での時刻一致処理、直通チェーン最先端までの探索による `customDestination` と `customOrigin` の一括統一が自動処理されます。
+   `runThroughLinker.cjs` を実行すると、全514路線の `stations.ts` からの駅名マスタ収集、併結・分割運転リンク（`coupleAllExpress.cjs`）の構築、境界駅での時刻一致処理、直通チェーン最先端までの探索による `customDestination` と `customOrigin` の一括統一が自動処理されます。
 
 3. 異なる駅コードを持つ境界接続駅の物理同一性対応と乗換案内
    路線ごとに駅IDが異なる境界駅でも、`src/services/trainSimulation.ts` の `isSamePhysicalStation` が駅名一致または距離 500m 以内を同一物理駅として判定し、境界停車中の引き継ぎを行います。境界駅の `stations.ts` の `transfers` 配列には相互の路線名を追加してください。
@@ -423,14 +432,14 @@ OSMのルートリレーションに含まれるウェイは必ずしも起点�
 [各駅旅客ホーム座標のスナップ (snapStation)]
        |
        v
-[駅間 TrackSegment の生成 (trackGeometry.ts)]
+[駅間 TrackSegment の生成 (trackGeometry.json)]
 ```
 
 ウェイの端点（`nodes[0]` と `nodes[nodes.length - 1]`）が一致するウェイのみを連続して辿り、生成された全セグメントの点間距離を走査して 300m 以上の不自然なジャンプや 150度超の方位反転がないかを自動監査します。
 
 ---
 
-## 5. 設計標準と不具合防止策 36箇条
+## 5. 設計標準と不具合防止策 41箇条
 
 これまでの路線実装とダイヤデータ移行で確立した、遵守すべき設計標準です。
 
@@ -556,7 +565,7 @@ Leaflet の `fadeAnimation: false` と `preferCanvas: true` を設定してタ�
 
 ### 31. 動的時刻表ローディングと統合時刻表メモ化
 
-全路線の `stationTimetables.json` と `globalTimetable.json` は `index.ts` で静的インポートせず `src/data/timetableLoader.ts` の `import.meta.glob` により動的チャンク分割し、選択路線と直通先路線のみオンデマンド読み込みします。`SimulationContext.tsx` でも統合時刻表配列をメモ化し、毎フレームの再結合を避けます。
+全路線の `stationTimetables.json`・`globalTimetable.json`・`trackGeometry.json` は `index.ts` で静的インポートせず `src/data/timetableLoader.ts` の `import.meta.glob(..., { query: '?url', import: 'default' })` によりアセット分離し、選択路線と直通先路線のみオンデマンド読み込みします。`SimulationContext.tsx` でも統合時刻表配列をメモ化し、毎フレームの再結合を避けます。
 
 ### 32. 駅探スクレイピングにおける曜日パラメータ `dw` の規定
 
@@ -589,6 +598,25 @@ UI（`DisplayFilterDock.tsx` 等）でユーザーに表示される路線順・
 3. **ドキュメントとの順序一致**:
    `README.md` の「収録路線一覧」および末尾の事業者一覧の記載順も、`LINES_REGISTRY`・`OPERATOR_DISPLAY_ORDER` と一致させます。
 
+### 38. 軌道ジオメトリの `trackGeometry.json` 遅延ロード化と `LINE_STATION_BADGE_COLORS` による記号衝突回避
+
+大規模路線網（500路線超）では軌道データだけで JS バンドルが肥大化するため、`trackGeometry.ts` ではなく `trackGeometry.json` として分離し、`index.ts` は `trackSegments: []` としたうえで `timetableLoader.ts` が `?url` 動的ロードします。また、全国展開により他社間で駅ナンバリング記号（例: `N`, `T`, `M`, `K`, `A`, `S`, `I`, `H` 等）が重複するため、`Badges.tsx` では `STATION_BADGE_COLORS` に優先して路線ID単位の `LINE_STATION_BADGE_COLORS` を参照する設計を標準とします。
+
+### 39. 広域OSM抽出の厳格化（`strictLineGraph`・単線化・`disused` 活用・スイッチバック保護）
+
+地下鉄・都市鉄道・並行区間が密集するエリアでは他社線ウェイへの誤吸着を防ぐため、`waveRunner.cjs` の `spec.strictLineGraph: true` と `wayFilter` の組み合わせで探索グラフを自路線のみに制限します。また、上下線分離（`oneway=yes`）された新交通や路面電車（例: アストラムライン）で渡り線への大回りやトゲが生じる場合は下り本線ウェイ列に固定して単線化します。豪雨等で長期運休中により OSM 上で `railway=disused` タグが付与された線区（例: JR美祢線）は `disused` ウェイを取得し `rail` として読み替えて実線路化します。なお、`fixAllSpikes.cjs` による鋭角トゲ除去時は木次線のような実在スイッチバック区間を `KNOWN_SWITCHBACKS` で保護します。
+
+### 40. 分岐・環状・路面電車のダイヤ正規化と異体字・0停車スキャン
+
+- 分岐路線（例: 神戸ポートライナー、JR小野田線本山支線）で本線・支線トリップが誤通過駅を含む場合は `cleanBranchTimetable.cjs` で正規化します。
+- 環状線（例: 名古屋市営名城線等）は `buildCircularTimetable.cjs` 等で1周トリップと進行方向を正しく抽出します。
+- `YahooTimetableBuilder.cjs` の `resolveStation()` で異体字正規化（`鴬→鶯`, `櫻→桜`, `澤→沢`, `﨑→崎`, `髙→高`, `濱→浜`, `邊/邉→辺`, `遙→遥`, `祗→祇`）を行い、駅名表記揺れ（例: `なんば(南海線) → 難波`、広電の中黒表記等）は各路線 `config.cjs` の `stationNameAliases` に永続化します。
+- 路線追加後は全駅の「0停車スキャン」を必ず実施し、エイリアス漏れや bbox 端切れによる欠落（臨時駅除く）がゼロであることを確認します。
+
+### 41. バッチ後処理の対象路線ID明示ルール
+
+`syncStoppingTypesFromTimetable.cjs` や `fixAllSpikes.cjs` などの後処理スクリプトは、引数なしで全路線実行すると既存安定路線の `stations.ts` / `trackGeometry.json` を意図せず書き換えるおそれがあります。Wave 別や個別修正時の後処理では、必ず対象の `lineId` を引数で明示指定し、実行後に `git status` で既存路線への波及がないことを確認します。
+
 ---
 
 ## 6. 新路線追加 クイックチェックリスト
@@ -608,7 +636,7 @@ UI（`DisplayFilterDock.tsx` 等）でユーザーに表示される路線順・
 - [ ] 自線ホーム軌道上に駅座標を配置し、セグメント端点との距離誤差 0m（`0.0m`）を確認する
 - [ ] 駅名照合で前方一致（`startsWith`）による誤マッチがないことを確認する
 - [ ] 直通路線の場合は直通境界駅で先行路線終点と後続路線始点が `0.0000m`（0m）で直結していることを確認する
-- [ ] `src/data/lines/<lineId>/stations.ts`（`lineId` と `stoppingTypes` 必須）と `trackGeometry.ts` を出力する
+- [ ] `src/data/lines/<lineId>/stations.ts`（`lineId` と `stoppingTypes` 必須）と `trackGeometry.json` を出力する
 - [ ] 軌道セグメントの点間距離監査（300m以上のジャンプ、往復トゲ、退化セグメント不在）を通過する
 
 ### Phase 3: Yahoo! データ連携とダイヤ生成
@@ -638,7 +666,7 @@ UI（`DisplayFilterDock.tsx` 等）でユーザーに表示される路線順・
 
 ### Phase 7: UIとコンポーネント最適化
 
-- [ ] 公式制定路線のみ `src/components/Common/Badges.tsx` の `STATION_BADGE_COLORS` に記号と配色を追加する
+- [ ] 公式制定路線のみ `src/components/Common/Badges.tsx` の `STATION_BADGE_COLORS`（記号重複がある場合は `LINE_STATION_BADGE_COLORS`）に配色を追加する
 - [ ] `stations.ts` の主要駅に `isMajor: true` を設定し、乗換駅の駅名表記が一致していることを確認する
 
 ### Phase 8: 検証とテスト
@@ -649,7 +677,7 @@ UI（`DisplayFilterDock.tsx` 等）でユーザーに表示される路線順・
 
 ### Phase 9: ドキュメント更新と完了
 
-- [ ] `README.md`、`docs/LINE_COLORS_GUIDELINES.md`、`docs/MAINTENANCE_GUIDE.md`、`docs/ROUTE_EXPANSION_PLAYBOOK.md` の総路線数（全276路線等）・駅数・路線一覧（記載順は `linesRegistry.ts` に揃える）を更新する
+- [ ] `README.md`、`docs/LINE_COLORS_GUIDELINES.md`、`docs/MAINTENANCE_GUIDE.md`、`docs/ROUTE_EXPANSION_PLAYBOOK.md` の総路線数（全514路線等）・駅数・7エリア統計・路線一覧（記載順は `linesRegistry.ts` に揃える）を更新する
 - [ ] `git status` と `git diff` で不要な差分がないことを確認する
 
 ---

@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { TOKAIDO_SHINKANSEN_STATIONS } from './stations';
 import { TOKAIDO_SHINKANSEN_TRAIN_TYPES } from './trainTypes';
-import { TOKAIDO_SHINKANSEN_TRACK_SEGMENTS } from './trackGeometry';
 
 export const tokaidoShinkansenLine: LineDefinition = {
   id: 'jr_tokaido_shinkansen',
@@ -21,7 +20,7 @@ export const tokaidoShinkansenLine: LineDefinition = {
       "outboundShort": "下り（新大阪方面）"
   },
   stations: TOKAIDO_SHINKANSEN_STATIONS,
-  trackSegments: TOKAIDO_SHINKANSEN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKAIDO_SHINKANSEN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

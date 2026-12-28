@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_WADAMISAKI_STATIONS } from './stations';
 import { JR_WADAMISAKI_TRAIN_TYPES } from './trainTypes';
-import { JR_WADAMISAKI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrWadamisakiLine: LineDefinition = {
   id: 'jr_wadamisaki',
@@ -21,7 +20,7 @@ export const jrWadamisakiLine: LineDefinition = {
   "outboundShort": "下り（和田岬方面）"
 },
   stations: JR_WADAMISAKI_STATIONS,
-  trackSegments: JR_WADAMISAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_WADAMISAKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

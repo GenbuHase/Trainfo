@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SHINETSU_TAKASAKI_STATIONS } from './stations';
-import { SHINETSU_TAKASAKI_TRACK_SEGMENTS } from './trackGeometry';
 import { SHINETSU_TAKASAKI_TRAIN_TYPES } from './trainTypes';
 
 export const shinetsuTakasakiYokokawaLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const shinetsuTakasakiYokokawaLine: LineDefinition = {
     outboundShort: '下り（横川方面）',
   },
   stations: SHINETSU_TAKASAKI_STATIONS,
-  trackSegments: SHINETSU_TAKASAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SHINETSU_TAKASAKI_TRAIN_TYPES,
   // 時刻表データは初期状態では空とし、timetableLoader.ts により動的ロード
   stationTimetables: { weekday: {}, holiday: {} },

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOKYU_OIMACHI_STATIONS } from './stations';
-import { TOKYU_OIMACHI_TRACK_SEGMENTS } from './trackGeometry';
 import { TOKYU_OIMACHI_TRAIN_TYPES } from './trainTypes';
 
 export const tokyuOimachiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const tokyuOimachiLine: LineDefinition = {
     "outboundShort": "下り（溝の口方面）"
 },
   stations: TOKYU_OIMACHI_STATIONS,
-  trackSegments: TOKYU_OIMACHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKYU_OIMACHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

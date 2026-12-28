@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIO_SAGAMIHARA_STATIONS } from './stations';
-import { KEIO_SAGAMIHARA_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIO_SAGAMIHARA_TRAIN_TYPES } from './trainTypes';
 
 export const keioSagamiharaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keioSagamiharaLine: LineDefinition = {
     "outboundShort": "下り（橋本方面）"
 },
   stations: KEIO_SAGAMIHARA_STATIONS,
-  trackSegments: KEIO_SAGAMIHARA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIO_SAGAMIHARA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

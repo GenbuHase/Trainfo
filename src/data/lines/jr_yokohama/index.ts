@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { YOKOHAMA_STATIONS } from './stations';
 import { YOKOHAMA_TRAIN_TYPES } from './trainTypes';
-import { YOKOHAMA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const yokohamaLine: LineDefinition = {
   id: 'jr_yokohama',
@@ -21,7 +20,7 @@ export const yokohamaLine: LineDefinition = {
   "outboundShort": "下り（八王子方面）"
 },
   stations: YOKOHAMA_STATIONS,
-  trackSegments: YOKOHAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YOKOHAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

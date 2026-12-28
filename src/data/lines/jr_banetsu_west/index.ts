@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { BANETSU_WEST_STATIONS } from './stations';
-import { BANETSU_WEST_TRACK_SEGMENTS } from './trackGeometry';
 import { BANETSU_WEST_TRAIN_TYPES } from './trainTypes';
 
 export const banetsuWestLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const banetsuWestLine: LineDefinition = {
     outboundShort: '下り（新津方面）',
   },
   stations: BANETSU_WEST_STATIONS,
-  trackSegments: BANETSU_WEST_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: BANETSU_WEST_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

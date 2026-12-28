@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_SANO_STATIONS } from './stations';
-import { TOBU_SANO_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuSanoLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tobuSanoLine: LineDefinition = {
       "outboundShort": "下り（葛生方面）"
   },
   stations: TOBU_SANO_STATIONS,
-  trackSegments: TOBU_SANO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

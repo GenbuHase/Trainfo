@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JOBAN_IWAKI_SENDAI_STATIONS } from './stations';
 import { JOBAN_IWAKI_SENDAI_TRAIN_TYPES } from './trainTypes';
-import { JOBAN_IWAKI_SENDAI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jobanIwakiSendaiLine: LineDefinition = {
   id: 'jr_joban_iwaki_sendai',
@@ -24,7 +23,7 @@ export const jobanIwakiSendaiLine: LineDefinition = {
     outboundShort: '下り（仙台方面）',
   },
   stations: JOBAN_IWAKI_SENDAI_STATIONS,
-  trackSegments: JOBAN_IWAKI_SENDAI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOBAN_IWAKI_SENDAI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIO_DOBUTSUEN_STATIONS } from './stations';
-import { KEIO_DOBUTSUEN_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIO_DOBUTSUEN_TRAIN_TYPES } from './trainTypes';
 
 export const keioDobutsuenLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keioDobutsuenLine: LineDefinition = {
     "outboundShort": "下り（多摩動物公園方面）"
 },
   stations: KEIO_DOBUTSUEN_STATIONS,
-  trackSegments: KEIO_DOBUTSUEN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIO_DOBUTSUEN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

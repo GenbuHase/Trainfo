@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { CHOSHI_STATIONS } from './stations';
-import { CHOSHI_TRACK_SEGMENTS } from './trackGeometry';
 import { CHOSHI_TRAIN_TYPES } from './trainTypes';
 
 export const choshiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const choshiLine: LineDefinition = {
     "outboundShort": "下り（外川方面）"
 },
   stations: CHOSHI_STATIONS,
-  trackSegments: CHOSHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHOSHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

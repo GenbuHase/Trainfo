@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SOTETSU_JR_DIRECT_STATIONS } from './stations';
-import { SOTETSU_JR_DIRECT_TRACK_SEGMENTS } from './trackGeometry';
 import { SOTETSU_JR_DIRECT_TRAIN_TYPES } from './trainTypes';
 
 export const sotetsuJrDirectLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const sotetsuJrDirectLine: LineDefinition = {
     outboundShort: '下り（新宿方面）',
   },
   stations: SOTETSU_JR_DIRECT_STATIONS,
-  trackSegments: SOTETSU_JR_DIRECT_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SOTETSU_JR_DIRECT_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

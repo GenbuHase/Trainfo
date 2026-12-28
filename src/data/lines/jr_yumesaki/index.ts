@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_YUMESAKI_STATIONS } from './stations';
 import { JR_YUMESAKI_TRAIN_TYPES } from './trainTypes';
-import { JR_YUMESAKI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrYumesakiLine: LineDefinition = {
   id: 'jr_yumesaki',
@@ -21,7 +20,7 @@ export const jrYumesakiLine: LineDefinition = {
     "outboundShort": "下り（桜島方面）"
 },
   stations: JR_YUMESAKI_STATIONS,
-  trackSegments: JR_YUMESAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_YUMESAKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

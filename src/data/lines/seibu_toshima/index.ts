@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEIBU_TOSHIMA_STATIONS } from './stations';
-import { SEIBU_TOSHIMA_TRACK_SEGMENTS } from './trackGeometry';
 import { SEIBU_TOSHIMA_TRAIN_TYPES } from './trainTypes';
 
 export const seibuToshimaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const seibuToshimaLine: LineDefinition = {
     "outboundShort": "下り（豊島園方面）"
 },
   stations: SEIBU_TOSHIMA_STATIONS,
-  trackSegments: SEIBU_TOSHIMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEIBU_TOSHIMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

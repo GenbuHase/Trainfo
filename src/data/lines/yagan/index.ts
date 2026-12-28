@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YAGAN_STATIONS } from './stations';
-import { YAGAN_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const yaganLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const yaganLine: LineDefinition = {
       "outboundShort": "下り（会津田島方面）"
   },
   stations: YAGAN_STATIONS,
-  trackSegments: YAGAN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

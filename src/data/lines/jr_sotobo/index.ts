@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { SOTOBO_STATIONS } from './stations';
 import { SOTOBO_TRAIN_TYPES } from './trainTypes';
-import { SOTOBO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const sotoboLine: LineDefinition = {
   id: 'jr_sotobo',
@@ -21,7 +20,7 @@ export const sotoboLine: LineDefinition = {
   "outboundShort": "下り（安房鴨川方面）"
 },
   stations: SOTOBO_STATIONS,
-  trackSegments: SOTOBO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SOTOBO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

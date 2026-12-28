@@ -961,6 +961,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": false,
@@ -983,7 +984,9 @@
         "departureTime": "06:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_0641_25769",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-14_0642_29592",
@@ -1451,6 +1454,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -1472,7 +1476,9 @@
         "departureTime": "07:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-09_0610_24291",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-11_0712_16588",
@@ -1882,6 +1888,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": false,
@@ -1904,7 +1911,9 @@
         "departureTime": "07:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_0757_25770",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-24_0742_13389",
@@ -2450,6 +2459,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -2471,7 +2481,9 @@
         "departureTime": "08:09:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-09_0702_24292",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-01_0802_13371",
@@ -3222,6 +3234,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -3243,7 +3256,9 @@
         "departureTime": "09:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-09_0802_24293",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-01_0907_29900",
@@ -4138,6 +4153,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_JRSN1-01_1049_36784",
+    "throughLineId": "jr_sanin_kinosaki_tottori",
     "prevTripId": "WD_OUT_jr_bantan-01_0858_37452",
     "prevLineId": "jr_bantan"
   },
@@ -4242,6 +4259,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": false,
@@ -4264,7 +4282,9 @@
         "departureTime": "10:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_1026_25772",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-24_1016_29615",
@@ -4778,7 +4798,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_sagano-16_1138_29908",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "WD_INB_KTR-F-14_1005_29961",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-01_1046_26538",
@@ -5014,6 +5036,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "香住",
     "cars": 6,
     "isHoliday": false,
@@ -5036,7 +5059,9 @@
         "departureTime": "11:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_1110_25767",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-11_1100_16583",
@@ -5683,6 +5708,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_JRSN1-01_1228_36785",
+    "throughLineId": "jr_sanin_kinosaki_tottori",
     "prevTripId": "WD_OUT_jr_bantan-01_1044_37449",
     "prevLineId": "jr_bantan"
   },
@@ -6124,6 +6151,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "香住",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -6145,7 +6173,9 @@
         "departureTime": "12:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-05_1150_24288",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-14_1243_13382",
@@ -6629,6 +6659,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "香住",
     "cars": 6,
     "isHoliday": false,
@@ -6651,7 +6682,9 @@
         "departureTime": "13:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_1317_25768",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-26_1305_24665",
@@ -6663,6 +6696,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -6684,7 +6718,9 @@
         "departureTime": "13:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-09_1205_24294",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-14_1306_15353",
@@ -7046,6 +7082,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": false,
@@ -7068,7 +7105,9 @@
         "departureTime": "14:12:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_1412_25773",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-01_1355_13373",
@@ -7349,7 +7388,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_bantan-18_1459_37872",
-    "throughLineId": "jr_bantan"
+    "throughLineId": "jr_bantan",
+    "prevTripId": "WD_INB_JRSN1-16_1256_37172",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-14_1418_15354",
@@ -7454,6 +7495,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_JRSN1-01_1509_36780",
+    "throughLineId": "jr_sanin_kinosaki_tottori",
     "prevTripId": "WD_OUT_jr_bantan-01_1325_37442",
     "prevLineId": "jr_bantan"
   },
@@ -7733,7 +7776,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_sagano-16_1537_29910",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "WD_INB_KTR-F-14_1357_29963",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-26_1442_26499",
@@ -8485,6 +8530,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "鳥取",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -8506,7 +8552,9 @@
         "departureTime": "15:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-16_1333_24320",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-01_1546_26544",
@@ -9038,7 +9086,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_bantan-18_1636_37869",
-    "throughLineId": "jr_bantan"
+    "throughLineId": "jr_bantan",
+    "prevTripId": "WD_INB_JRSN1-09_1514_37169",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-24_1607_19450",
@@ -9049,6 +9099,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "鳥取",
     "cars": 6,
     "isHoliday": false,
@@ -9071,7 +9122,9 @@
         "departureTime": "16:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_1621_25779",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-26_1620_24658",
@@ -9083,6 +9136,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "香住",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -9104,7 +9158,9 @@
         "departureTime": "16:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-05_1545_24289",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-24_1621_29609",
@@ -9462,7 +9518,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_sagano-16_1738_29911",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "WD_INB_KTR-F-14_1602_29964",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-01_1646_26545",
@@ -9848,6 +9906,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -9869,7 +9928,9 @@
         "departureTime": "17:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-09_1606_24295",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-26_1717_37867",
@@ -9936,7 +9997,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_bantan-18_1756_37867",
-    "throughLineId": "jr_bantan"
+    "throughLineId": "jr_bantan",
+    "prevTripId": "WD_INB_JRSN1-05_1652_37166",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-24_1729_19445",
@@ -9947,6 +10010,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": false,
@@ -9969,7 +10033,9 @@
         "departureTime": "17:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_1741_25774",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-24_1733_29610",
@@ -10560,6 +10626,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "鳥取",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -10581,7 +10648,9 @@
         "departureTime": "18:33:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-16_1621_24322",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-01_1822_13377",
@@ -10893,6 +10962,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": false,
@@ -10915,7 +10985,9 @@
         "departureTime": "18:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_1854_25775",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-26_1853_29948",
@@ -11112,7 +11184,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_sagano-16_1952_29909",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "WD_INB_KTR-F-14_1820_29962",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-14_1902_29926",
@@ -11823,6 +11897,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -11844,7 +11919,9 @@
         "departureTime": "19:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-09_1844_24296",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-24_1958_29612",
@@ -12022,6 +12099,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": false,
@@ -12044,7 +12122,9 @@
         "departureTime": "20:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_2018_25776",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-14_2005_29912",
@@ -12147,7 +12227,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_sagano-16_2051_29912",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "WD_INB_KTR-F-14_1921_29965",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-01_2007_26547",
@@ -12865,6 +12947,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": false,
@@ -12887,7 +12970,9 @@
         "departureTime": "21:33:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_JRSN1-01_2133_25777",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_OUT_jr_sanin_sonobe_kinosaki-11_2122_15370",
@@ -12938,6 +13023,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": false,
     "stops": [
@@ -12959,7 +13045,9 @@
         "departureTime": "21:47:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_JRSN1-09_2025_24297",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "WD_INB_jr_sanin_sonobe_kinosaki-14_2140_29602",
@@ -14229,6 +14317,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": true,
@@ -14251,7 +14340,9 @@
         "departureTime": "06:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_0641_25769",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-14_0642_29592",
@@ -14663,6 +14754,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -14684,7 +14776,9 @@
         "departureTime": "07:19:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-09_0610_24291",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-11_0712_16588",
@@ -15312,6 +15406,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": true,
@@ -15334,7 +15429,9 @@
         "departureTime": "07:57:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_0757_25771",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-14_0748_29593",
@@ -15522,6 +15619,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -15543,7 +15641,9 @@
         "departureTime": "08:09:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-09_0702_24292",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-01_0802_13371",
@@ -16335,6 +16435,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -16356,7 +16457,9 @@
         "departureTime": "09:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-09_0802_24293",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-01_0907_29900",
@@ -17171,6 +17274,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_JRSN1-01_1049_36783",
+    "throughLineId": "jr_sanin_kinosaki_tottori",
     "prevTripId": "HD_OUT_jr_bantan-01_0858_37450",
     "prevLineId": "jr_bantan"
   },
@@ -17275,6 +17380,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": true,
@@ -17297,7 +17403,9 @@
         "departureTime": "10:26:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_1026_25772",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-24_1016_29615",
@@ -17811,7 +17919,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_sagano-16_1138_29908",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "HD_INB_KTR-F-14_1005_29961",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-01_1046_26538",
@@ -18047,6 +18157,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "香住",
     "cars": 6,
     "isHoliday": true,
@@ -18069,7 +18180,9 @@
         "departureTime": "11:10:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_1110_25767",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-11_1100_16583",
@@ -18716,6 +18829,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_JRSN1-01_1228_36785",
+    "throughLineId": "jr_sanin_kinosaki_tottori",
     "prevTripId": "HD_OUT_jr_bantan-01_1044_37449",
     "prevLineId": "jr_bantan"
   },
@@ -19157,6 +19272,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "香住",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -19178,7 +19294,9 @@
         "departureTime": "12:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-05_1150_24288",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-14_1243_13382",
@@ -19662,6 +19780,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "香住",
     "cars": 6,
     "isHoliday": true,
@@ -19684,7 +19803,9 @@
         "departureTime": "13:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_1317_25768",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-26_1305_24665",
@@ -19696,6 +19817,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -19717,7 +19839,9 @@
         "departureTime": "13:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-09_1205_24294",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-14_1306_15353",
@@ -20079,6 +20203,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": true,
@@ -20101,7 +20226,9 @@
         "departureTime": "14:12:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_1412_25773",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-01_1355_13373",
@@ -20382,7 +20509,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_bantan-18_1459_37872",
-    "throughLineId": "jr_bantan"
+    "throughLineId": "jr_bantan",
+    "prevTripId": "HD_INB_JRSN1-16_1256_37172",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-14_1418_15354",
@@ -20487,6 +20616,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_JRSN1-01_1509_36780",
+    "throughLineId": "jr_sanin_kinosaki_tottori",
     "prevTripId": "HD_OUT_jr_bantan-01_1325_37442",
     "prevLineId": "jr_bantan"
   },
@@ -20766,7 +20897,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_sagano-16_1537_29910",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "HD_INB_KTR-F-14_1357_29963",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-26_1442_26499",
@@ -21518,6 +21651,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "鳥取",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -21539,7 +21673,9 @@
         "departureTime": "15:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-16_1333_24321",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-01_1546_26544",
@@ -22071,7 +22207,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_bantan-18_1636_37869",
-    "throughLineId": "jr_bantan"
+    "throughLineId": "jr_bantan",
+    "prevTripId": "HD_INB_JRSN1-09_1514_37169",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-24_1607_19449",
@@ -22082,6 +22220,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "鳥取",
     "cars": 6,
     "isHoliday": true,
@@ -22104,7 +22243,9 @@
         "departureTime": "16:21:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_1621_25778",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-26_1620_24658",
@@ -22116,6 +22257,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "香住",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -22137,7 +22279,9 @@
         "departureTime": "16:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-05_1545_24289",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-24_1621_29609",
@@ -22495,7 +22639,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_sagano-16_1738_29911",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "HD_INB_KTR-F-14_1602_29964",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-01_1646_26545",
@@ -22881,6 +23027,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -22902,7 +23049,9 @@
         "departureTime": "17:15:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-09_1606_24295",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-26_1717_37867",
@@ -22969,7 +23118,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_bantan-18_1756_37867",
-    "throughLineId": "jr_bantan"
+    "throughLineId": "jr_bantan",
+    "prevTripId": "HD_INB_JRSN1-05_1652_37166",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-24_1729_19445",
@@ -22980,6 +23131,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": true,
@@ -23002,7 +23154,9 @@
         "departureTime": "17:41:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_1741_25774",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-24_1733_29610",
@@ -23593,6 +23747,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "鳥取",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -23614,7 +23769,9 @@
         "departureTime": "18:33:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-16_1621_24323",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-01_1822_13377",
@@ -23926,6 +24083,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": true,
@@ -23948,7 +24106,9 @@
         "departureTime": "18:54:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_1854_25775",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-26_1853_29947",
@@ -24145,7 +24305,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_sagano-16_1952_29909",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "HD_INB_KTR-F-14_1820_29962",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-14_1902_29926",
@@ -24856,6 +25018,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -24877,7 +25040,9 @@
         "departureTime": "19:55:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-09_1844_24296",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-24_1958_29612",
@@ -25055,6 +25220,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": true,
@@ -25077,7 +25243,9 @@
         "departureTime": "20:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_2018_25776",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-14_2005_29912",
@@ -25180,7 +25348,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_sagano-16_2051_29912",
-    "throughLineId": "jr_sagano"
+    "throughLineId": "jr_sagano",
+    "prevTripId": "HD_INB_KTR-F-14_1921_29965",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-01_2007_26547",
@@ -25898,6 +26068,7 @@
     "direction": "outbound",
     "originStationId": "jr_sanin_sonobe_kinosaki-24",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-26",
+    "customOrigin": "豊岡",
     "customDestination": "浜坂",
     "cars": 6,
     "isHoliday": true,
@@ -25920,7 +26091,9 @@
         "departureTime": "21:33:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_JRSN1-01_2133_25777",
+    "throughLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_OUT_jr_sanin_sonobe_kinosaki-11_2122_15370",
@@ -25971,6 +26144,7 @@
     "originStationId": "jr_sanin_sonobe_kinosaki-26",
     "destinationStationId": "jr_sanin_sonobe_kinosaki-24",
     "customOrigin": "浜坂",
+    "customDestination": "豊岡",
     "cars": 6,
     "isHoliday": true,
     "stops": [
@@ -25992,7 +26166,9 @@
         "departureTime": "21:47:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_JRSN1-09_2025_24297",
+    "prevLineId": "jr_sanin_kinosaki_tottori"
   },
   {
     "tripId": "HD_INB_jr_sanin_sonobe_kinosaki-14_2140_29602",

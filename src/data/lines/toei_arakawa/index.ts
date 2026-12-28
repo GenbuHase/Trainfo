@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOEI_ARAKAWA_STATIONS } from './stations';
-import { TOEI_ARAKAWA_TRACK_SEGMENTS } from './trackGeometry';
 import { TOEI_ARAKAWA_TRAIN_TYPES } from './trainTypes';
 
 export const toeiArakawaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const toeiArakawaLine: LineDefinition = {
     "outboundShort": "下り（早稲田方面）"
 },
   stations: TOEI_ARAKAWA_STATIONS,
-  trackSegments: TOEI_ARAKAWA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOEI_ARAKAWA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

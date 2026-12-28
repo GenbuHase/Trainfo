@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { IZUHAKONE_SUNZU_STATIONS } from './stations';
 import { IZUHAKONE_SUNZU_TRAIN_TYPES } from './trainTypes';
-import { IZUHAKONE_SUNZU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const izuhakoneSunzuLine: LineDefinition = {
   id: 'izuhakone_sunzu',
@@ -21,7 +20,7 @@ export const izuhakoneSunzuLine: LineDefinition = {
   "outboundShort": "下り（修善寺方面）"
 },
   stations: IZUHAKONE_SUNZU_STATIONS,
-  trackSegments: IZUHAKONE_SUNZU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: IZUHAKONE_SUNZU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { CHIYODA_STATIONS } from './stations';
-import { CHIYODA_TRACK_SEGMENTS } from './trackGeometry';
 import { CHIYODA_TRAIN_TYPES } from './trainTypes';
 
 export const chiyodaLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const chiyodaLine: LineDefinition = {
     outboundShort: '下り（北綾瀬・我孫子方面）',
   },
   stations: CHIYODA_STATIONS,
-  trackSegments: CHIYODA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHIYODA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

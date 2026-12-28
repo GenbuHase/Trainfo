@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_SAGANO_STATIONS } from './stations';
 import { JR_SAGANO_TRAIN_TYPES } from './trainTypes';
-import { JR_SAGANO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrSaganoLine: LineDefinition = {
   id: 'jr_sagano',
@@ -21,7 +20,7 @@ export const jrSaganoLine: LineDefinition = {
   "outboundShort": "下り（園部方面）"
 },
   stations: JR_SAGANO_STATIONS,
-  trackSegments: JR_SAGANO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_SAGANO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

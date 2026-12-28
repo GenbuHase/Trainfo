@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ISUMI_STATIONS } from './stations';
-import { ISUMI_TRACK_SEGMENTS } from './trackGeometry';
 import { ISUMI_TRAIN_TYPES } from './trainTypes';
 
 export const isumiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const isumiLine: LineDefinition = {
     "outboundShort": "下り（上総中野方面）"
 },
   stations: ISUMI_STATIONS,
-  trackSegments: ISUMI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ISUMI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

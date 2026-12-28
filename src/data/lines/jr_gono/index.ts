@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { GONO_STATIONS } from './stations';
-import { GONO_TRACK_SEGMENTS } from './trackGeometry';
 import { GONO_TRAIN_TYPES } from './trainTypes';
 
 export const gonoLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const gonoLine: LineDefinition = {
     "outboundShort": "下り（川部方面）"
 },
   stations: GONO_STATIONS,
-  trackSegments: GONO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: GONO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YAMAGATA_FLOWER_NAGAI_STATIONS } from './stations';
-import { YAMAGATA_FLOWER_NAGAI_TRACK_SEGMENTS } from './trackGeometry';
 import { YAMAGATA_FLOWER_NAGAI_TRAIN_TYPES } from './trainTypes';
 
 export const yamagataFlowerNagaiLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const yamagataFlowerNagaiLine: LineDefinition = {
     "outboundShort": "下り（荒砥方面）"
 },
   stations: YAMAGATA_FLOWER_NAGAI_STATIONS,
-  trackSegments: YAMAGATA_FLOWER_NAGAI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YAMAGATA_FLOWER_NAGAI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

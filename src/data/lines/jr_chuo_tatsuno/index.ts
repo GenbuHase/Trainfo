@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JR_CHUO_TATSUNO_STATIONS } from './stations';
-import { JR_CHUO_TATSUNO_TRACK_SEGMENTS } from './trackGeometry';
 import { JR_CHUO_TATSUNO_TRAIN_TYPES } from './trainTypes';
 
 export const jrChuoTatsunoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const jrChuoTatsunoLine: LineDefinition = {
     "outboundShort": "下り（塩尻方面）"
 },
   stations: JR_CHUO_TATSUNO_STATIONS,
-  trackSegments: JR_CHUO_TATSUNO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_CHUO_TATSUNO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

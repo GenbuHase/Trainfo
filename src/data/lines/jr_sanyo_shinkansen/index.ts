@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { SANYO_SHINKANSEN_STATIONS } from './stations';
 import { SANYO_SHINKANSEN_TRAIN_TYPES } from './trainTypes';
-import { SANYO_SHINKANSEN_TRACK_SEGMENTS } from './trackGeometry';
 
 export const sanyoShinkansenLine: LineDefinition = {
   id: 'jr_sanyo_shinkansen',
@@ -21,7 +20,7 @@ export const sanyoShinkansenLine: LineDefinition = {
       "outboundShort": "下り（博多方面）"
   },
   stations: SANYO_SHINKANSEN_STATIONS,
-  trackSegments: SANYO_SHINKANSEN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SANYO_SHINKANSEN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

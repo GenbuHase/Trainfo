@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TSUGARU_RAILWAY_STATIONS } from './stations';
-import { TSUGARU_RAILWAY_TRACK_SEGMENTS } from './trackGeometry';
 import { TSUGARU_RAILWAY_TRAIN_TYPES } from './trainTypes';
 
 export const tsugaruRailwayLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const tsugaruRailwayLine: LineDefinition = {
     "outboundShort": "下り（津軽中里方面）"
 },
   stations: TSUGARU_RAILWAY_STATIONS,
-  trackSegments: TSUGARU_RAILWAY_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TSUGARU_RAILWAY_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

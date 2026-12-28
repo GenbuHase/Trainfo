@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JR_KOUMI_STATIONS } from './stations';
-import { JR_KOUMI_TRACK_SEGMENTS } from './trackGeometry';
 import { JR_KOUMI_TRAIN_TYPES } from './trainTypes';
 
 export const jrKoumiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const jrKoumiLine: LineDefinition = {
     "outboundShort": "下り（小諸方面）"
 },
   stations: JR_KOUMI_STATIONS,
-  trackSegments: JR_KOUMI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_KOUMI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

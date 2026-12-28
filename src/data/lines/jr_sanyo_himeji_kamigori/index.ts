@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_SANYO_HIMEJI_KAMIGORI_STATIONS } from './stations';
 import { JR_SANYO_HIMEJI_KAMIGORI_TRAIN_TYPES } from './trainTypes';
-import { JR_SANYO_HIMEJI_KAMIGORI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrSanyoHimejiKamigoriLine: LineDefinition = {
   id: 'jr_sanyo_himeji_kamigori',
@@ -21,7 +20,7 @@ export const jrSanyoHimejiKamigoriLine: LineDefinition = {
   "outboundShort": "下り（上郡方面）"
 },
   stations: JR_SANYO_HIMEJI_KAMIGORI_STATIONS,
-  trackSegments: JR_SANYO_HIMEJI_KAMIGORI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_SANYO_HIMEJI_KAMIGORI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

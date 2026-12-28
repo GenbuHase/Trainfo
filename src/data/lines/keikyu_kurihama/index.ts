@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIKYU_KURIHAMA_STATIONS } from './stations';
-import { KEIKYU_KURIHAMA_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIKYU_KURIHAMA_TRAIN_TYPES } from './trainTypes';
 
 export const keikyuKurihamaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keikyuKurihamaLine: LineDefinition = {
     "outboundShort": "下り（三崎口方面）"
 },
   stations: KEIKYU_KURIHAMA_STATIONS,
-  trackSegments: KEIKYU_KURIHAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIKYU_KURIHAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

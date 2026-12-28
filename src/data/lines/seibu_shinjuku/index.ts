@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEIBU_SHINJUKU_STATIONS } from './stations';
-import { SEIBU_SHINJUKU_TRACK_SEGMENTS } from './trackGeometry';
 import { SEIBU_SHINJUKU_TRAIN_TYPES } from './trainTypes';
 
 export const seibuShinjukuLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const seibuShinjukuLine: LineDefinition = {
     "outboundShort": "下り（本川越方面）"
 },
   stations: SEIBU_SHINJUKU_STATIONS,
-  trackSegments: SEIBU_SHINJUKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEIBU_SHINJUKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

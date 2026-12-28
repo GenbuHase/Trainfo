@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SAIKYO_STATIONS } from './stations';
-import { SAIKYO_TRACK_SEGMENTS } from './trackGeometry';
 import { SAIKYO_TRAIN_TYPES } from './trainTypes';
 
 export const saikyoLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const saikyoLine: LineDefinition = {
     outboundShort: '下り（大宮方面）',
   },
   stations: SAIKYO_STATIONS,
-  trackSegments: SAIKYO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SAIKYO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

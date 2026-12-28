@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOEI_SHINJUKU_STATIONS } from './stations';
-import { TOEI_SHINJUKU_TRACK_SEGMENTS } from './trackGeometry';
 import { TOEI_SHINJUKU_TRAIN_TYPES } from './trainTypes';
 
 export const toeiShinjukuLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const toeiShinjukuLine: LineDefinition = {
     "outboundShort": "下り（本八幡方面）"
 },
   stations: TOEI_SHINJUKU_STATIONS,
-  trackSegments: TOEI_SHINJUKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOEI_SHINJUKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

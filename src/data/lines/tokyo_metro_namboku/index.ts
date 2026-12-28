@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { NAMBOKU_STATIONS } from './stations';
-import { NAMBOKU_TRACK_SEGMENTS } from './trackGeometry';
 import { NAMBOKU_TRAIN_TYPES } from './trainTypes';
 
 export const nambokuLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const nambokuLine: LineDefinition = {
     outboundShort: '下り（赤羽岩淵方面）',
   },
   stations: NAMBOKU_STATIONS,
-  trackSegments: NAMBOKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: NAMBOKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

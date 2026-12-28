@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_NIKKO_STATIONS } from './stations';
-import { TOBU_NIKKO_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuNikkoLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tobuNikkoLine: LineDefinition = {
       "outboundShort": "下り（東武日光方面）"
   },
   stations: TOBU_NIKKO_STATIONS,
-  trackSegments: TOBU_NIKKO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

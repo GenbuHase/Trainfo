@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_KUSATSU_STATIONS } from './stations';
 import { JR_KUSATSU_TRAIN_TYPES } from './trainTypes';
-import { JR_KUSATSU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrKusatsuLine: LineDefinition = {
   id: 'jr_kusatsu',
@@ -21,7 +20,7 @@ export const jrKusatsuLine: LineDefinition = {
   "outboundShort": "下り（草津方面）"
 },
   stations: JR_KUSATSU_STATIONS,
-  trackSegments: JR_KUSATSU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_KUSATSU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HIBIYA_STATIONS } from './stations';
-import { HIBIYA_TRACK_SEGMENTS } from './trackGeometry';
 import { HIBIYA_TRAIN_TYPES } from './trainTypes';
 
 export const hibiyaLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const hibiyaLine: LineDefinition = {
     outboundShort: '下り（北千住方面）',
   },
   stations: HIBIYA_STATIONS,
-  trackSegments: HIBIYA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HIBIYA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

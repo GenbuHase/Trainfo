@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HANAWA_STATIONS } from './stations';
-import { HANAWA_TRACK_SEGMENTS } from './trackGeometry';
 import { HANAWA_TRAIN_TYPES } from './trainTypes';
 
 export const hanawaLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const hanawaLine: LineDefinition = {
     "outboundShort": "下り（大館方面）"
 },
   stations: HANAWA_STATIONS,
-  trackSegments: HANAWA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HANAWA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOHOKU_KUROISO_FUKUSHIMA_STATIONS } from './stations';
-import { TOHOKU_KUROISO_FUKUSHIMA_TRACK_SEGMENTS } from './trackGeometry';
 import { TOHOKU_KUROISO_FUKUSHIMA_TRAIN_TYPES } from './trainTypes';
 
 export const tohokuKuroisoFukushimaLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const tohokuKuroisoFukushimaLine: LineDefinition = {
     "outboundShort": "下り（福島方面）"
 },
   stations: TOHOKU_KUROISO_FUKUSHIMA_STATIONS,
-  trackSegments: TOHOKU_KUROISO_FUKUSHIMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOHOKU_KUROISO_FUKUSHIMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

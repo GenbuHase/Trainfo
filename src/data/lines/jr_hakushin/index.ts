@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HAKUSHIN_STATIONS } from './stations';
-import { HAKUSHIN_TRACK_SEGMENTS } from './trackGeometry';
 import { HAKUSHIN_TRAIN_TYPES } from './trainTypes';
 
 export const hakushinLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const hakushinLine: LineDefinition = {
     outboundShort: '下り（新発田方面）',
   },
   stations: HAKUSHIN_STATIONS,
-  trackSegments: HAKUSHIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HAKUSHIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

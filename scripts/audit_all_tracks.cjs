@@ -32,17 +32,14 @@ const linesDir = path.resolve(__dirname, '../src/data/lines');
 
 for (const lineId of targetLines) {
   const stationsFile = path.join(linesDir, lineId, 'stations.ts');
-  const trackFile = path.join(linesDir, lineId, 'trackGeometry.ts');
+  const trackJsonFile = path.join(linesDir, lineId, 'trackGeometry.json');
+  const trackTsFile = path.join(linesDir, lineId, 'trackGeometry.ts');
 
-  if (!fs.existsSync(stationsFile) || !fs.existsSync(trackFile)) continue;
+  if (!fs.existsSync(stationsFile) || (!fs.existsSync(trackJsonFile) && !fs.existsSync(trackTsFile))) continue;
 
   const stationsContent = fs.readFileSync(stationsFile, 'utf8');
-  const trackContent = fs.readFileSync(trackFile, 'utf8');
-
   const stMatch = stationsContent.match(/=\s*(\[[\s\S]*\]);/);
-  const trMatch = trackContent.match(/=\s*(\[[\s\S]*\]);/);
-
-  if (!stMatch || !trMatch) {
+  if (!stMatch) {
     console.warn(`No match in ${lineId}`);
     continue;
   }
@@ -50,7 +47,14 @@ for (const lineId of targetLines) {
   let stations, segments;
   try {
     eval('stations = ' + stMatch[1]);
-    eval('segments = ' + trMatch[1]);
+    if (fs.existsSync(trackJsonFile)) {
+      segments = JSON.parse(fs.readFileSync(trackJsonFile, 'utf8'));
+    } else {
+      const trackContent = fs.readFileSync(trackTsFile, 'utf8');
+      const trMatch = trackContent.match(/=\s*(\[[\s\S]*\]);/);
+      if (!trMatch) continue;
+      eval('segments = ' + trMatch[1]);
+    }
   } catch (e) {
     console.error(`Parse error in ${lineId}:`, e.message);
     continue;

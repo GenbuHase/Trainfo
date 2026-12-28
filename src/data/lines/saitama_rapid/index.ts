@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SAITAMA_RAPID_STATIONS } from './stations';
-import { SAITAMA_RAPID_TRACK_SEGMENTS } from './trackGeometry';
 import { SAITAMA_RAPID_TRAIN_TYPES } from './trainTypes';
 
 export const saitamaRapidLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const saitamaRapidLine: LineDefinition = {
     "outboundShort": "下り（浦和美園方面）"
 },
   stations: SAITAMA_RAPID_STATIONS,
-  trackSegments: SAITAMA_RAPID_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SAITAMA_RAPID_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

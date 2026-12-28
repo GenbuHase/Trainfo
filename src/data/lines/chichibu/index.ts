@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { CHICHIBU_STATIONS } from './stations';
-import { CHICHIBU_TRACK_SEGMENTS } from './trackGeometry';
 import { CHICHIBU_TRAIN_TYPES } from './trainTypes';
 
 export const chichibuLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const chichibuLine: LineDefinition = {
     outboundShort: '下り（三峰口方面）',
   },
   stations: CHICHIBU_STATIONS,
-  trackSegments: CHICHIBU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHICHIBU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

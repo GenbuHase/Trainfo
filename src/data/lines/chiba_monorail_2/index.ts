@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { CHIBA_MONORAIL_2_STATIONS } from './stations';
-import { CHIBA_MONORAIL_2_TRACK_SEGMENTS } from './trackGeometry';
 import { CHIBA_MONORAIL_2_TRAIN_TYPES } from './trainTypes';
 
 export const chibaMonorail2Line: LineDefinition = {
@@ -25,7 +24,7 @@ export const chibaMonorail2Line: LineDefinition = {
     "outboundShort": "下り（千城台方面）"
 },
   stations: CHIBA_MONORAIL_2_STATIONS,
-  trackSegments: CHIBA_MONORAIL_2_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHIBA_MONORAIL_2_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

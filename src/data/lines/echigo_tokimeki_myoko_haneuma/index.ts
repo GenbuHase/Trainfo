@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { MYOKO_HANEUMA_STATIONS } from './stations';
-import { MYOKO_HANEUMA_TRACK_SEGMENTS } from './trackGeometry';
 import { MYOKO_HANEUMA_TRAIN_TYPES } from './trainTypes';
 
 export const myokoHaneumaLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const myokoHaneumaLine: LineDefinition = {
     outboundShort: '下り（直江津方面）',
   },
   stations: MYOKO_HANEUMA_STATIONS,
-  trackSegments: MYOKO_HANEUMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: MYOKO_HANEUMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { AOIMORI_STATIONS } from './stations';
-import { AOIMORI_TRACK_SEGMENTS } from './trackGeometry';
 import { AOIMORI_TRAIN_TYPES } from './trainTypes';
 
 export const aoimoriLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const aoimoriLine: LineDefinition = {
     "outboundShort": "下り（青森方面）"
 },
   stations: AOIMORI_STATIONS,
-  trackSegments: AOIMORI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: AOIMORI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

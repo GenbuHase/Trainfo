@@ -182,7 +182,7 @@ function addPlatformElements(
             border-color: #ffffff;
           "></div>
           <div class="station-label absolute top-4 pointer-events-none whitespace-nowrap bg-white/95 backdrop-blur-xs px-1.5 py-0.5 rounded shadow-sm border border-slate-200 text-[11px] font-bold text-slate-800 transition-opacity flex items-center gap-1 opacity-100">
-            ${st.stationNumber ? `<span class="font-mono text-[9px] px-1 py-0.2 rounded text-white font-semibold" style="background-color: ${stationColor}">${st.stationNumber.replace('-', '')}</span>` : ''}
+            ${st.stationNumber ? `<span class="font-mono text-[9px] px-1 py-0.2 rounded text-white font-semibold" style="background-color: ${stationColor}">${st.stationNumber.replace(/^JR-/, '').replace('-', '')}</span>` : ''}
             <span>${st.name} (${sub.dirLabel})</span>
           </div>
         </div>
@@ -364,7 +364,7 @@ export function useStationMarkers({
                 ? 'opacity-100'
                 : 'opacity-0 group-hover:opacity-100'
             }">
-              ${st.stationNumber ? `<span class="font-mono text-[9px] px-1 py-0.2 rounded text-white font-semibold" style="background-color: ${stationColor}">${st.stationNumber.replace('-', '')}</span>` : ''}
+              ${st.stationNumber ? `<span class="font-mono text-[9px] px-1 py-0.2 rounded text-white font-semibold" style="background-color: ${stationColor}">${st.stationNumber.replace(/^JR-/, '').replace('-', '')}</span>` : ''}
               <span class="station-name-text">${displayName}</span>
             </div>
           </div>

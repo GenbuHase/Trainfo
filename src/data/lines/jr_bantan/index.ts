@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_BANTAN_STATIONS } from './stations';
 import { JR_BANTAN_TRAIN_TYPES } from './trainTypes';
-import { JR_BANTAN_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrBantanLine: LineDefinition = {
   id: 'jr_bantan',
@@ -21,7 +20,7 @@ export const jrBantanLine: LineDefinition = {
   "outboundShort": "下り（和田山方面）"
 },
   stations: JR_BANTAN_STATIONS,
-  trackSegments: JR_BANTAN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_BANTAN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

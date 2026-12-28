@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OITO_WEST_STATIONS } from './stations';
-import { OITO_WEST_TRACK_SEGMENTS } from './trackGeometry';
 import { OITO_WEST_TRAIN_TYPES } from './trainTypes';
 
 export const oitoWestLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const oitoWestLine: LineDefinition = {
     outboundShort: '下り（糸魚川方面）',
   },
   stations: OITO_WEST_STATIONS,
-  trackSegments: OITO_WEST_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OITO_WEST_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

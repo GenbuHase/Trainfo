@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { AKITA_NAIRIKU_STATIONS } from './stations';
-import { AKITA_NAIRIKU_TRACK_SEGMENTS } from './trackGeometry';
 import { AKITA_NAIRIKU_TRAIN_TYPES } from './trainTypes';
 
 export const akitaNairikuLine: LineDefinition = {
@@ -22,7 +21,7 @@ export const akitaNairikuLine: LineDefinition = {
     "outboundShort": "下り（角館方面）"
 },
   stations: AKITA_NAIRIKU_STATIONS,
-  trackSegments: AKITA_NAIRIKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: AKITA_NAIRIKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

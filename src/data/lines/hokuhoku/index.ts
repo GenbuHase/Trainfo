@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HOKUHOKU_STATIONS } from './stations';
-import { HOKUHOKU_TRACK_SEGMENTS } from './trackGeometry';
 import { HOKUHOKU_TRAIN_TYPES } from './trainTypes';
 
 export const hokuhokuLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const hokuhokuLine: LineDefinition = {
     outboundShort: '下り（犀潟・直江津方面）',
   },
   stations: HOKUHOKU_STATIONS,
-  trackSegments: HOKUHOKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HOKUHOKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

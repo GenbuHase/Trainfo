@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_AKO_STATIONS } from './stations';
 import { JR_AKO_TRAIN_TYPES } from './trainTypes';
-import { JR_AKO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrAkoLine: LineDefinition = {
   id: 'jr_ako',
@@ -21,7 +20,7 @@ export const jrAkoLine: LineDefinition = {
   "outboundShort": "下り（東岡山方面）"
 },
   stations: JR_AKO_STATIONS,
-  trackSegments: JR_AKO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_AKO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

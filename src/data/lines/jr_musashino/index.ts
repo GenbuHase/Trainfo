@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { MUSASHINO_STATIONS } from './stations';
-import { MUSASHINO_TRACK_SEGMENTS } from './trackGeometry';
 import { MUSASHINO_TRAIN_TYPES } from './trainTypes';
 
 export const musashinoLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const musashinoLine: LineDefinition = {
     outboundShort: '下り（西船橋方面）',
   },
   stations: MUSASHINO_STATIONS,
-  trackSegments: MUSASHINO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: MUSASHINO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -153,6 +153,10 @@ export function useTrainTracker({
       );
 
       if (primaryCandidate) {
+        // 複数路線にまたがる連続併結では、現在走行中の PRIMARY に直接紐付く自編成トリップを優先選択
+        const matchedInfo =
+          couplingConfigs.find((c) => c.coupling.coupledTripId === primaryCandidate.tripId) || info;
+
         // 自列車が SECONDARY の場合：
         // 1) 自列車が activeTrains に存在しない（除外済み）
         // 2) 自列車が既に isCoupledActive === true
@@ -161,14 +165,14 @@ export function useTrainTracker({
         if (
           !selfActive ||
           selfActive.isCoupledActive ||
-          (info.coupling.role === 'SECONDARY' &&
-            selfActive.currentStationId === info.coupling.fromStationId)
+          (matchedInfo.coupling.role === 'SECONDARY' &&
+            selfActive.currentStationId === matchedInfo.coupling.fromStationId)
         ) {
           // 自列車（SECONDARY）本来の始発駅・終着駅・トリップ情報を探索
           const selfChain = getThroughChainTrips(selectedTrainId);
           const firstSelfTrip = selfChain[0];
           const lastSelfTrip = selfChain[selfChain.length - 1];
-          const secondaryTrip = tripMap.get(info.tripId) || tripMap.get(selectedTrainId);
+          const secondaryTrip = tripMap.get(matchedInfo.tripId) || tripMap.get(selectedTrainId);
 
           const selfOrigin =
             firstSelfTrip?.customOrigin ||

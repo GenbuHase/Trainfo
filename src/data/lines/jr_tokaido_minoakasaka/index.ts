@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { TOKAIDO_MINOAKASAKA_STATIONS } from './stations';
 import { TOKAIDO_MINOAKASAKA_TRAIN_TYPES } from './trainTypes';
-import { TOKAIDO_MINOAKASAKA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const tokaidoMinoakasakaLine: LineDefinition = {
   id: 'jr_tokaido_minoakasaka',
@@ -21,7 +20,7 @@ export const tokaidoMinoakasakaLine: LineDefinition = {
       "outboundShort": "下り（美濃赤坂方面）"
   },
   stations: TOKAIDO_MINOAKASAKA_STATIONS,
-  trackSegments: TOKAIDO_MINOAKASAKA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKAIDO_MINOAKASAKA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

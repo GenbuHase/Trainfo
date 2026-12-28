@@ -1,0 +1,2802 @@
+[
+  {
+    "tripId": "WD_OUT_tsukuba_cable_0900_1",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:08:00",
+        "departureTime": "09:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_0900_2",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:08:00",
+        "departureTime": "09:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_0920_3",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:28:00",
+        "departureTime": "09:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_0920_4",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:28:00",
+        "departureTime": "09:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_0940_5",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:48:00",
+        "departureTime": "09:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_0940_6",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:48:00",
+        "departureTime": "09:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1000_7",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:08:00",
+        "departureTime": "10:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1000_8",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:08:00",
+        "departureTime": "10:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1020_9",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:28:00",
+        "departureTime": "10:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1020_10",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:28:00",
+        "departureTime": "10:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1040_11",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:48:00",
+        "departureTime": "10:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1040_12",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:48:00",
+        "departureTime": "10:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1100_13",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:08:00",
+        "departureTime": "11:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1100_14",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:08:00",
+        "departureTime": "11:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1120_15",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:28:00",
+        "departureTime": "11:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1120_16",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:28:00",
+        "departureTime": "11:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1140_17",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:48:00",
+        "departureTime": "11:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1140_18",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:48:00",
+        "departureTime": "11:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1200_19",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1200_20",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1220_21",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:28:00",
+        "departureTime": "12:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1220_22",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:28:00",
+        "departureTime": "12:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1240_23",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:48:00",
+        "departureTime": "12:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1240_24",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:48:00",
+        "departureTime": "12:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1300_25",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:08:00",
+        "departureTime": "13:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1300_26",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:08:00",
+        "departureTime": "13:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1320_27",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1320_28",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1340_29",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:48:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1340_30",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:48:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1400_31",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:08:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1400_32",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:08:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1420_33",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:28:00",
+        "departureTime": "14:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1420_34",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:28:00",
+        "departureTime": "14:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1440_35",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1440_36",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1500_37",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:08:00",
+        "departureTime": "15:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1500_38",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:08:00",
+        "departureTime": "15:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1520_39",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:28:00",
+        "departureTime": "15:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1520_40",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:28:00",
+        "departureTime": "15:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1540_41",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:48:00",
+        "departureTime": "15:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1540_42",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:48:00",
+        "departureTime": "15:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1600_43",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:08:00",
+        "departureTime": "16:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1600_44",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:08:00",
+        "departureTime": "16:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1620_45",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_45",
+    "trainNumber": "45レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1620_46",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_46",
+    "trainNumber": "46レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1640_47",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_47",
+    "trainNumber": "47レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:48:00",
+        "departureTime": "16:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1640_48",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_48",
+    "trainNumber": "48レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:48:00",
+        "departureTime": "16:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_tsukuba_cable_1700_49",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_O_49",
+    "trainNumber": "49レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "17:08:00",
+        "departureTime": "17:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_tsukuba_cable_1700_50",
+    "lineId": "tsukuba_cable",
+    "trainId": "WD_I_50",
+    "trainNumber": "50レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "17:08:00",
+        "departureTime": "17:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_0900_1",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:08:00",
+        "departureTime": "09:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_0900_2",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:08:00",
+        "departureTime": "09:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_0920_3",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:28:00",
+        "departureTime": "09:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_0920_4",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:28:00",
+        "departureTime": "09:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_0940_5",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:48:00",
+        "departureTime": "09:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_0940_6",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "09:48:00",
+        "departureTime": "09:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1000_7",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:08:00",
+        "departureTime": "10:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1000_8",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:08:00",
+        "departureTime": "10:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1020_9",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:28:00",
+        "departureTime": "10:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1020_10",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:28:00",
+        "departureTime": "10:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1040_11",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:48:00",
+        "departureTime": "10:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1040_12",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "10:48:00",
+        "departureTime": "10:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1100_13",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:08:00",
+        "departureTime": "11:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1100_14",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:08:00",
+        "departureTime": "11:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1120_15",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:28:00",
+        "departureTime": "11:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1120_16",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:28:00",
+        "departureTime": "11:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1140_17",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:48:00",
+        "departureTime": "11:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1140_18",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "11:48:00",
+        "departureTime": "11:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1200_19",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1200_20",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1220_21",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:28:00",
+        "departureTime": "12:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1220_22",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:28:00",
+        "departureTime": "12:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1240_23",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:48:00",
+        "departureTime": "12:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1240_24",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "12:48:00",
+        "departureTime": "12:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1300_25",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:08:00",
+        "departureTime": "13:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1300_26",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:08:00",
+        "departureTime": "13:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1320_27",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1320_28",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1340_29",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:48:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1340_30",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "13:48:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1400_31",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:08:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1400_32",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:08:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1420_33",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:28:00",
+        "departureTime": "14:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1420_34",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:28:00",
+        "departureTime": "14:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1440_35",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1440_36",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1500_37",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:08:00",
+        "departureTime": "15:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1500_38",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:08:00",
+        "departureTime": "15:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1520_39",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:28:00",
+        "departureTime": "15:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1520_40",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:28:00",
+        "departureTime": "15:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1540_41",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:48:00",
+        "departureTime": "15:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1540_42",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "15:48:00",
+        "departureTime": "15:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1600_43",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:08:00",
+        "departureTime": "16:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1600_44",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:08:00",
+        "departureTime": "16:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1620_45",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_45",
+    "trainNumber": "45レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1620_46",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_46",
+    "trainNumber": "46レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1640_47",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_47",
+    "trainNumber": "47レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:48:00",
+        "departureTime": "16:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1640_48",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_48",
+    "trainNumber": "48レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "16:48:00",
+        "departureTime": "16:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_tsukuba_cable_1700_49",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_O_49",
+    "trainNumber": "49レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "TKC-01",
+    "destinationStationId": "TKC-02",
+    "customOrigin": "宮脇",
+    "customDestination": "筑波山頂",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "17:08:00",
+        "departureTime": "17:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_tsukuba_cable_1700_50",
+    "lineId": "tsukuba_cable",
+    "trainId": "HD_I_50",
+    "trainNumber": "50レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "TKC-02",
+    "destinationStationId": "TKC-01",
+    "customOrigin": "筑波山頂",
+    "customDestination": "宮脇",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "TKC-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "TKC-01",
+        "arrivalTime": "17:08:00",
+        "departureTime": "17:08:00",
+        "isPassing": false
+      }
+    ]
+  }
+]

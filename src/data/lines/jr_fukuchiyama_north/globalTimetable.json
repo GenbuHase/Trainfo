@@ -3221,14 +3221,14 @@
     "direction": "inbound",
     "originStationId": "jr_fukuchiyama_north-10",
     "destinationStationId": "jr_fukuchiyama_north-01",
-    "customOrigin": "福知山",
+    "customOrigin": "天橋立",
     "customDestination": "新大阪",
     "cars": 4,
     "isHoliday": false,
     "stops": [
       {
         "stationId": "jr_fukuchiyama_north-10",
-        "arrivalTime": "15:45:00",
+        "arrivalTime": "15:36:00",
         "departureTime": "15:45:00",
         "isPassing": false
       },
@@ -3288,7 +3288,9 @@
       }
     ],
     "throughTripId": "WD_INB_jr_takarazuka-21_1625_29934",
-    "throughLineId": "jr_takarazuka"
+    "throughLineId": "jr_takarazuka",
+    "prevTripId": "WD_INB_KTR-F-14_1507_3558",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "WD_OUT_jr_fukuchiyama_north-01_1603_29916",
@@ -8367,14 +8369,14 @@
     "direction": "inbound",
     "originStationId": "jr_fukuchiyama_north-10",
     "destinationStationId": "jr_fukuchiyama_north-01",
-    "customOrigin": "福知山",
+    "customOrigin": "天橋立",
     "customDestination": "新大阪",
     "cars": 4,
     "isHoliday": true,
     "stops": [
       {
         "stationId": "jr_fukuchiyama_north-10",
-        "arrivalTime": "15:45:00",
+        "arrivalTime": "15:36:00",
         "departureTime": "15:45:00",
         "isPassing": false
       },
@@ -8434,7 +8436,9 @@
       }
     ],
     "throughTripId": "HD_INB_jr_takarazuka-21_1625_29934",
-    "throughLineId": "jr_takarazuka"
+    "throughLineId": "jr_takarazuka",
+    "prevTripId": "HD_INB_KTR-F-14_1507_3558",
+    "prevLineId": "tantetsu_miyafuku"
   },
   {
     "tripId": "HD_OUT_jr_fukuchiyama_north-01_1603_29916",

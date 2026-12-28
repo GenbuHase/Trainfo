@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { CHUO_MAIN_STATIONS } from './stations';
-import { CHUO_MAIN_TRACK_SEGMENTS } from './trackGeometry';
 import { CHUO_MAIN_TRAIN_TYPES } from './trainTypes';
 
 export const chuoMainLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const chuoMainLine: LineDefinition = {
     outboundShort: '下り（塩尻方面）',
   },
   stations: CHUO_MAIN_STATIONS,
-  trackSegments: CHUO_MAIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHUO_MAIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

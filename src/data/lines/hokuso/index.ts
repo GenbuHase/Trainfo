@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HOKUSO_STATIONS } from './stations';
-import { HOKUSO_TRACK_SEGMENTS } from './trackGeometry';
 import { HOKUSO_TRAIN_TYPES } from './trainTypes';
 
 export const hokusoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const hokusoLine: LineDefinition = {
     "outboundShort": "下り（印旛日本医大方面）"
 },
   stations: HOKUSO_STATIONS,
-  trackSegments: HOKUSO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HOKUSO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

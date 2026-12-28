@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OME_STATIONS } from './stations';
-import { OME_TRACK_SEGMENTS } from './trackGeometry';
 import { OME_TRAIN_TYPES } from './trainTypes';
 
 export const omeLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const omeLine: LineDefinition = {
     outboundShort: '下り（奥多摩方面）',
   },
   stations: OME_STATIONS,
-  trackSegments: OME_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OME_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

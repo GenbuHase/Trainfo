@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JOBAN_LOCAL_STATIONS } from './stations';
-import { JOBAN_LOCAL_TRACK_SEGMENTS } from './trackGeometry';
 import { JOBAN_LOCAL_TRAIN_TYPES } from './trainTypes';
 
 export const jobanLocalLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const jobanLocalLine: LineDefinition = {
     outboundShort: '下り（取手方面）',
   },
   stations: JOBAN_LOCAL_STATIONS,
-  trackSegments: JOBAN_LOCAL_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOBAN_LOCAL_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEIBU_TAMAGAWA_STATIONS } from './stations';
-import { SEIBU_TAMAGAWA_TRACK_SEGMENTS } from './trackGeometry';
 import { SEIBU_TAMAGAWA_TRAIN_TYPES } from './trainTypes';
 
 export const seibuTamagawaLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const seibuTamagawaLine: LineDefinition = {
     "outboundShort": "下り（是政方面）"
 },
   stations: SEIBU_TAMAGAWA_STATIONS,
-  trackSegments: SEIBU_TAMAGAWA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEIBU_TAMAGAWA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

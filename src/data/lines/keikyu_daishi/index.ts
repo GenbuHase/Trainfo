@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIKYU_DAISHI_STATIONS } from './stations';
-import { KEIKYU_DAISHI_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIKYU_DAISHI_TRAIN_TYPES } from './trainTypes';
 
 export const keikyuDaishiLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const keikyuDaishiLine: LineDefinition = {
     "outboundShort": "下り（小島新田方面）"
 },
   stations: KEIKYU_DAISHI_STATIONS,
-  trackSegments: KEIKYU_DAISHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIKYU_DAISHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

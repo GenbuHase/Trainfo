@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_GAKKEN_TOSHI_STATIONS } from './stations';
 import { JR_GAKKEN_TOSHI_TRAIN_TYPES } from './trainTypes';
-import { JR_GAKKEN_TOSHI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrGakkenToshiLine: LineDefinition = {
   id: 'jr_gakken_toshi',
@@ -21,7 +20,7 @@ export const jrGakkenToshiLine: LineDefinition = {
     "outboundShort": "下り（木津方面）"
 },
   stations: JR_GAKKEN_TOSHI_STATIONS,
-  trackSegments: JR_GAKKEN_TOSHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_GAKKEN_TOSHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

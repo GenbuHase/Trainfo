@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SOTETSU_SHIN_YOKOHAMA_STATIONS } from './stations';
-import { SOTETSU_SHIN_YOKOHAMA_TRACK_SEGMENTS } from './trackGeometry';
 import { SOTETSU_SHIN_YOKOHAMA_TRAIN_TYPES } from './trainTypes';
 
 export const sotetsuShinYokohamaLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const sotetsuShinYokohamaLine: LineDefinition = {
     outboundShort: '下り（西谷方面）',
   },
   stations: SOTETSU_SHIN_YOKOHAMA_STATIONS,
-  trackSegments: SOTETSU_SHIN_YOKOHAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SOTETSU_SHIN_YOKOHAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

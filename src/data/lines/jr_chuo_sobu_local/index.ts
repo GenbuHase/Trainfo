@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { CHUO_SOBU_LOCAL_STATIONS } from './stations';
 import { CHUO_SOBU_LOCAL_TRAIN_TYPES } from './trainTypes';
-import { CHUO_SOBU_LOCAL_TRACK_SEGMENTS } from './trackGeometry';
 
 export const chuoSobuLocalLine: LineDefinition = {
   id: 'jr_chuo_sobu_local',
@@ -21,7 +20,7 @@ export const chuoSobuLocalLine: LineDefinition = {
   "outboundShort": "下り（千葉方面）"
 },
   stations: CHUO_SOBU_LOCAL_STATIONS,
-  trackSegments: CHUO_SOBU_LOCAL_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHUO_SOBU_LOCAL_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

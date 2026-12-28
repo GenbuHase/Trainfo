@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOEI_OEDO_STATIONS } from './stations';
-import { TOEI_OEDO_TRACK_SEGMENTS } from './trackGeometry';
 import { TOEI_OEDO_TRAIN_TYPES } from './trainTypes';
 
 export const toeiOedoLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const toeiOedoLine: LineDefinition = {
     "outboundShort": "下り（光が丘方面）"
 },
   stations: TOEI_OEDO_STATIONS,
-  trackSegments: TOEI_OEDO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOEI_OEDO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

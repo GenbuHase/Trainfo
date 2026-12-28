@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { UCHIBO_STATIONS } from './stations';
 import { UCHIBO_TRAIN_TYPES } from './trainTypes';
-import { UCHIBO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const uchiboLine: LineDefinition = {
   id: 'jr_uchibo',
@@ -21,7 +20,7 @@ export const uchiboLine: LineDefinition = {
   "outboundShort": "下り（館山方面）"
 },
   stations: UCHIBO_STATIONS,
-  trackSegments: UCHIBO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: UCHIBO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

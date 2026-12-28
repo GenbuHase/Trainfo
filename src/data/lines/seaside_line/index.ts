@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEASIDE_LINE_STATIONS } from './stations';
-import { SEASIDE_LINE_TRACK_SEGMENTS } from './trackGeometry';
 import { SEASIDE_LINE_TRAIN_TYPES } from './trainTypes';
 
 export const seasideLineLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const seasideLineLine: LineDefinition = {
     "outboundShort": "下り（金沢八景方面）"
 },
   stations: SEASIDE_LINE_STATIONS,
-  trackSegments: SEASIDE_LINE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEASIDE_LINE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SENZAN_STATIONS } from './stations';
-import { SENZAN_TRACK_SEGMENTS } from './trackGeometry';
 import { SENZAN_TRAIN_TYPES } from './trainTypes';
 
 export const senzanLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const senzanLine: LineDefinition = {
     "outboundShort": "下り（山形方面）"
 },
   stations: SENZAN_STATIONS,
-  trackSegments: SENZAN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SENZAN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOZAI_STATIONS } from './stations';
-import { TOZAI_TRACK_SEGMENTS } from './trackGeometry';
 import { TOZAI_TRAIN_TYPES } from './trainTypes';
 
 export const tozaiLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const tozaiLine: LineDefinition = {
     outboundShort: '下り（西船橋方面）',
   },
   stations: TOZAI_STATIONS,
-  trackSegments: TOZAI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOZAI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

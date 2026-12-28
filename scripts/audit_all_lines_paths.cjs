@@ -46,10 +46,17 @@ function calculateHeading(lat1, lon1, lat2, lon2) {
   return ((Math.atan2(y, x) * 180) / Math.PI + 360) % 360;
 }
 
-// trackGeometry.ts ファイルからセグメント配列を抽出
+// trackGeometry.json（優先）または trackGeometry.ts ファイルからセグメント配列を抽出
 function extractTrackSegments(filePath) {
   if (!fs.existsSync(filePath)) return null;
   const content = fs.readFileSync(filePath, 'utf8');
+  if (filePath.endsWith('.json')) {
+    try {
+      return JSON.parse(content);
+    } catch (e) {
+      return null;
+    }
+  }
   const eqBracket = content.indexOf('= [');
   const jsonStart = eqBracket !== -1 ? eqBracket + 2 : content.indexOf('[');
   if (jsonStart === -1) return null;
@@ -234,7 +241,9 @@ function auditAllLines(options = {}) {
   for (const lineId of lineDirs) {
     const linePath = path.join(linesDir, lineId);
     const stations = extractStations(path.join(linePath, 'stations.ts'));
-    const segments = extractTrackSegments(path.join(linePath, 'trackGeometry.ts'));
+    const trackJsonPath = path.join(linePath, 'trackGeometry.json');
+    const trackTsPath = path.join(linePath, 'trackGeometry.ts');
+    const segments = extractTrackSegments(fs.existsSync(trackJsonPath) ? trackJsonPath : trackTsPath);
     const timetable = loadTimetable(path.join(linePath, 'globalTimetable.json'));
 
     summary.totalStations += stations.length;
@@ -245,7 +254,7 @@ function auditAllLines(options = {}) {
     const lineWarnings = [];
 
     if (!segments || segments.length === 0) {
-      lineErrors.push({ type: 'FATAL', msg: 'trackGeometry.ts が存在しないかパースできません' });
+      lineErrors.push({ type: 'FATAL', msg: 'trackGeometry.json / .ts が存在しないかパースできません' });
       summary.linesWithErrors++;
       continue;
     }

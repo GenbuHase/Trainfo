@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { RYOMO_STATIONS } from './stations';
 import { RYOMO_TRAIN_TYPES } from './trainTypes';
-import { RYOMO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const ryomoLine: LineDefinition = {
   id: 'jr_ryomo',
@@ -21,7 +20,7 @@ export const ryomoLine: LineDefinition = {
     'outboundShort': '下り（前橋方面）',
   },
   stations: RYOMO_STATIONS,
-  trackSegments: RYOMO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: RYOMO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

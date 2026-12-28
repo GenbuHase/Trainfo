@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ITSUKAICHI_STATIONS } from './stations';
-import { ITSUKAICHI_TRACK_SEGMENTS } from './trackGeometry';
 import { ITSUKAICHI_TRAIN_TYPES } from './trainTypes';
 
 export const itsukaichiLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const itsukaichiLine: LineDefinition = {
     outboundShort: '下り（五日市方面）',
   },
   stations: ITSUKAICHI_STATIONS,
-  trackSegments: ITSUKAICHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ITSUKAICHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OGA_STATIONS } from './stations';
-import { OGA_TRACK_SEGMENTS } from './trackGeometry';
 import { OGA_TRAIN_TYPES } from './trainTypes';
 
 export const ogaLine: LineDefinition = {
@@ -21,7 +20,7 @@ export const ogaLine: LineDefinition = {
     "outboundShort": "下り（男鹿方面）"
 },
   stations: OGA_STATIONS,
-  trackSegments: OGA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OGA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

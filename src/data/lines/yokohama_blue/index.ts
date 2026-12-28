@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YOKOHAMA_BLUE_STATIONS } from './stations';
-import { YOKOHAMA_BLUE_TRACK_SEGMENTS } from './trackGeometry';
 import { YOKOHAMA_BLUE_TRAIN_TYPES } from './trainTypes';
 
 export const yokohamaBlueLine: LineDefinition = {
@@ -25,7 +24,7 @@ export const yokohamaBlueLine: LineDefinition = {
     "outboundShort": "下り（あざみ野方面）"
 },
   stations: YOKOHAMA_BLUE_STATIONS,
-  trackSegments: YOKOHAMA_BLUE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YOKOHAMA_BLUE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

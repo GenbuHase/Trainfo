@@ -1,0 +1,3874 @@
+[
+  {
+    "tripId": "WD_OUT_jr_mine_0600_1",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "06:00:00",
+        "departureTime": "06:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "06:05:27",
+        "departureTime": "06:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "06:11:24",
+        "departureTime": "06:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "06:17:21",
+        "departureTime": "06:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "06:23:18",
+        "departureTime": "06:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "06:29:15",
+        "departureTime": "06:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "06:35:12",
+        "departureTime": "06:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "06:41:09",
+        "departureTime": "06:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "06:47:06",
+        "departureTime": "06:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "06:53:03",
+        "departureTime": "06:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "06:59:00",
+        "departureTime": "06:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "07:04:57",
+        "departureTime": "07:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_0600_2",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "06:00:00",
+        "departureTime": "06:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "06:05:27",
+        "departureTime": "06:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "06:11:24",
+        "departureTime": "06:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "06:17:21",
+        "departureTime": "06:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "06:23:18",
+        "departureTime": "06:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "06:29:15",
+        "departureTime": "06:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "06:35:12",
+        "departureTime": "06:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "06:41:09",
+        "departureTime": "06:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "06:47:06",
+        "departureTime": "06:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "06:53:03",
+        "departureTime": "06:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "06:59:00",
+        "departureTime": "06:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "07:04:57",
+        "departureTime": "07:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_0730_3",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "07:35:27",
+        "departureTime": "07:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "07:41:24",
+        "departureTime": "07:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "07:47:21",
+        "departureTime": "07:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "07:53:18",
+        "departureTime": "07:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "07:59:15",
+        "departureTime": "07:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "08:05:12",
+        "departureTime": "08:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "08:11:09",
+        "departureTime": "08:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "08:17:06",
+        "departureTime": "08:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "08:23:03",
+        "departureTime": "08:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "08:29:00",
+        "departureTime": "08:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "08:34:57",
+        "departureTime": "08:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_0730_4",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "07:35:27",
+        "departureTime": "07:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "07:41:24",
+        "departureTime": "07:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "07:47:21",
+        "departureTime": "07:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "07:53:18",
+        "departureTime": "07:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "07:59:15",
+        "departureTime": "07:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "08:05:12",
+        "departureTime": "08:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "08:11:09",
+        "departureTime": "08:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "08:17:06",
+        "departureTime": "08:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "08:23:03",
+        "departureTime": "08:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "08:29:00",
+        "departureTime": "08:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "08:34:57",
+        "departureTime": "08:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_0900_5",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "09:05:27",
+        "departureTime": "09:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "09:11:24",
+        "departureTime": "09:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "09:17:21",
+        "departureTime": "09:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "09:23:18",
+        "departureTime": "09:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "09:29:15",
+        "departureTime": "09:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "09:35:12",
+        "departureTime": "09:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "09:41:09",
+        "departureTime": "09:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "09:47:06",
+        "departureTime": "09:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "09:53:03",
+        "departureTime": "09:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "09:59:00",
+        "departureTime": "09:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "10:04:57",
+        "departureTime": "10:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_0900_6",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "09:05:27",
+        "departureTime": "09:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "09:11:24",
+        "departureTime": "09:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "09:17:21",
+        "departureTime": "09:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "09:23:18",
+        "departureTime": "09:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "09:29:15",
+        "departureTime": "09:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "09:35:12",
+        "departureTime": "09:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "09:41:09",
+        "departureTime": "09:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "09:47:06",
+        "departureTime": "09:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "09:53:03",
+        "departureTime": "09:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "09:59:00",
+        "departureTime": "09:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "10:04:57",
+        "departureTime": "10:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_1030_7",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "10:35:27",
+        "departureTime": "10:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "10:41:24",
+        "departureTime": "10:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "10:47:21",
+        "departureTime": "10:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "10:53:18",
+        "departureTime": "10:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "10:59:15",
+        "departureTime": "10:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "11:05:12",
+        "departureTime": "11:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "11:11:09",
+        "departureTime": "11:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "11:17:06",
+        "departureTime": "11:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "11:23:03",
+        "departureTime": "11:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "11:29:00",
+        "departureTime": "11:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "11:34:57",
+        "departureTime": "11:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_1030_8",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "10:35:27",
+        "departureTime": "10:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "10:41:24",
+        "departureTime": "10:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "10:47:21",
+        "departureTime": "10:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "10:53:18",
+        "departureTime": "10:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "10:59:15",
+        "departureTime": "10:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "11:05:12",
+        "departureTime": "11:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "11:11:09",
+        "departureTime": "11:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "11:17:06",
+        "departureTime": "11:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "11:23:03",
+        "departureTime": "11:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "11:29:00",
+        "departureTime": "11:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "11:34:57",
+        "departureTime": "11:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_1200_9",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "12:05:27",
+        "departureTime": "12:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "12:11:24",
+        "departureTime": "12:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "12:17:21",
+        "departureTime": "12:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "12:23:18",
+        "departureTime": "12:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "12:29:15",
+        "departureTime": "12:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "12:35:12",
+        "departureTime": "12:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "12:41:09",
+        "departureTime": "12:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "12:47:06",
+        "departureTime": "12:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "12:53:03",
+        "departureTime": "12:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "12:59:00",
+        "departureTime": "12:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "13:04:57",
+        "departureTime": "13:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_1200_10",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "12:05:27",
+        "departureTime": "12:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "12:11:24",
+        "departureTime": "12:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "12:17:21",
+        "departureTime": "12:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "12:23:18",
+        "departureTime": "12:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "12:29:15",
+        "departureTime": "12:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "12:35:12",
+        "departureTime": "12:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "12:41:09",
+        "departureTime": "12:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "12:47:06",
+        "departureTime": "12:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "12:53:03",
+        "departureTime": "12:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "12:59:00",
+        "departureTime": "12:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "13:04:57",
+        "departureTime": "13:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_1330_11",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "13:35:27",
+        "departureTime": "13:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "13:41:24",
+        "departureTime": "13:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "13:47:21",
+        "departureTime": "13:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "13:53:18",
+        "departureTime": "13:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "13:59:15",
+        "departureTime": "13:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "14:05:12",
+        "departureTime": "14:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "14:11:09",
+        "departureTime": "14:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "14:17:06",
+        "departureTime": "14:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "14:23:03",
+        "departureTime": "14:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "14:29:00",
+        "departureTime": "14:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "14:34:57",
+        "departureTime": "14:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_1330_12",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "13:35:27",
+        "departureTime": "13:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "13:41:24",
+        "departureTime": "13:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "13:47:21",
+        "departureTime": "13:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "13:53:18",
+        "departureTime": "13:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "13:59:15",
+        "departureTime": "13:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "14:05:12",
+        "departureTime": "14:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "14:11:09",
+        "departureTime": "14:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "14:17:06",
+        "departureTime": "14:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "14:23:03",
+        "departureTime": "14:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "14:29:00",
+        "departureTime": "14:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "14:34:57",
+        "departureTime": "14:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_1500_13",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "15:05:27",
+        "departureTime": "15:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "15:11:24",
+        "departureTime": "15:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "15:17:21",
+        "departureTime": "15:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "15:23:18",
+        "departureTime": "15:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "15:29:15",
+        "departureTime": "15:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "15:35:12",
+        "departureTime": "15:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "15:41:09",
+        "departureTime": "15:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "15:47:06",
+        "departureTime": "15:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "15:53:03",
+        "departureTime": "15:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "15:59:00",
+        "departureTime": "15:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "16:04:57",
+        "departureTime": "16:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_1500_14",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "15:05:27",
+        "departureTime": "15:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "15:11:24",
+        "departureTime": "15:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "15:17:21",
+        "departureTime": "15:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "15:23:18",
+        "departureTime": "15:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "15:29:15",
+        "departureTime": "15:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "15:35:12",
+        "departureTime": "15:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "15:41:09",
+        "departureTime": "15:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "15:47:06",
+        "departureTime": "15:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "15:53:03",
+        "departureTime": "15:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "15:59:00",
+        "departureTime": "15:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "16:04:57",
+        "departureTime": "16:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_1630_15",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "16:35:27",
+        "departureTime": "16:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "16:41:24",
+        "departureTime": "16:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "16:47:21",
+        "departureTime": "16:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "16:53:18",
+        "departureTime": "16:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "16:59:15",
+        "departureTime": "16:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "17:05:12",
+        "departureTime": "17:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "17:11:09",
+        "departureTime": "17:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "17:17:06",
+        "departureTime": "17:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "17:23:03",
+        "departureTime": "17:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "17:29:00",
+        "departureTime": "17:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "17:34:57",
+        "departureTime": "17:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_1630_16",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "16:35:27",
+        "departureTime": "16:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "16:41:24",
+        "departureTime": "16:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "16:47:21",
+        "departureTime": "16:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "16:53:18",
+        "departureTime": "16:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "16:59:15",
+        "departureTime": "16:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "17:05:12",
+        "departureTime": "17:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "17:11:09",
+        "departureTime": "17:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "17:17:06",
+        "departureTime": "17:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "17:23:03",
+        "departureTime": "17:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "17:29:00",
+        "departureTime": "17:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "17:34:57",
+        "departureTime": "17:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_1800_17",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "18:05:27",
+        "departureTime": "18:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "18:11:24",
+        "departureTime": "18:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "18:17:21",
+        "departureTime": "18:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "18:23:18",
+        "departureTime": "18:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "18:29:15",
+        "departureTime": "18:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "18:35:12",
+        "departureTime": "18:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "18:41:09",
+        "departureTime": "18:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "18:47:06",
+        "departureTime": "18:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "18:53:03",
+        "departureTime": "18:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "18:59:00",
+        "departureTime": "18:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "19:04:57",
+        "departureTime": "19:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_1800_18",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "18:05:27",
+        "departureTime": "18:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "18:11:24",
+        "departureTime": "18:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "18:17:21",
+        "departureTime": "18:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "18:23:18",
+        "departureTime": "18:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "18:29:15",
+        "departureTime": "18:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "18:35:12",
+        "departureTime": "18:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "18:41:09",
+        "departureTime": "18:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "18:47:06",
+        "departureTime": "18:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "18:53:03",
+        "departureTime": "18:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "18:59:00",
+        "departureTime": "18:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "19:04:57",
+        "departureTime": "19:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_1930_19",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "19:35:27",
+        "departureTime": "19:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "19:41:24",
+        "departureTime": "19:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "19:47:21",
+        "departureTime": "19:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "19:53:18",
+        "departureTime": "19:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "19:59:15",
+        "departureTime": "19:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "20:05:12",
+        "departureTime": "20:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "20:11:09",
+        "departureTime": "20:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "20:17:06",
+        "departureTime": "20:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "20:23:03",
+        "departureTime": "20:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "20:34:57",
+        "departureTime": "20:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_1930_20",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "19:35:27",
+        "departureTime": "19:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "19:41:24",
+        "departureTime": "19:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "19:47:21",
+        "departureTime": "19:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "19:53:18",
+        "departureTime": "19:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "19:59:15",
+        "departureTime": "19:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "20:05:12",
+        "departureTime": "20:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "20:11:09",
+        "departureTime": "20:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "20:17:06",
+        "departureTime": "20:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "20:23:03",
+        "departureTime": "20:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "20:34:57",
+        "departureTime": "20:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_jr_mine_2100_21",
+    "lineId": "jr_mine",
+    "trainId": "WD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "21:00:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "21:05:27",
+        "departureTime": "21:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "21:11:24",
+        "departureTime": "21:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "21:17:21",
+        "departureTime": "21:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "21:23:18",
+        "departureTime": "21:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "21:29:15",
+        "departureTime": "21:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "21:35:12",
+        "departureTime": "21:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "21:41:09",
+        "departureTime": "21:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "21:47:06",
+        "departureTime": "21:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "21:53:03",
+        "departureTime": "21:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "21:59:00",
+        "departureTime": "21:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "22:04:57",
+        "departureTime": "22:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_jr_mine_2100_22",
+    "lineId": "jr_mine",
+    "trainId": "WD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "21:00:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "21:05:27",
+        "departureTime": "21:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "21:11:24",
+        "departureTime": "21:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "21:17:21",
+        "departureTime": "21:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "21:23:18",
+        "departureTime": "21:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "21:29:15",
+        "departureTime": "21:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "21:35:12",
+        "departureTime": "21:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "21:41:09",
+        "departureTime": "21:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "21:47:06",
+        "departureTime": "21:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "21:53:03",
+        "departureTime": "21:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "21:59:00",
+        "departureTime": "21:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "22:04:57",
+        "departureTime": "22:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_0600_1",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "06:00:00",
+        "departureTime": "06:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "06:05:27",
+        "departureTime": "06:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "06:11:24",
+        "departureTime": "06:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "06:17:21",
+        "departureTime": "06:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "06:23:18",
+        "departureTime": "06:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "06:29:15",
+        "departureTime": "06:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "06:35:12",
+        "departureTime": "06:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "06:41:09",
+        "departureTime": "06:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "06:47:06",
+        "departureTime": "06:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "06:53:03",
+        "departureTime": "06:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "06:59:00",
+        "departureTime": "06:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "07:04:57",
+        "departureTime": "07:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_0600_2",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "06:00:00",
+        "departureTime": "06:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "06:05:27",
+        "departureTime": "06:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "06:11:24",
+        "departureTime": "06:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "06:17:21",
+        "departureTime": "06:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "06:23:18",
+        "departureTime": "06:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "06:29:15",
+        "departureTime": "06:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "06:35:12",
+        "departureTime": "06:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "06:41:09",
+        "departureTime": "06:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "06:47:06",
+        "departureTime": "06:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "06:53:03",
+        "departureTime": "06:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "06:59:00",
+        "departureTime": "06:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "07:04:57",
+        "departureTime": "07:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_0730_3",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "07:35:27",
+        "departureTime": "07:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "07:41:24",
+        "departureTime": "07:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "07:47:21",
+        "departureTime": "07:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "07:53:18",
+        "departureTime": "07:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "07:59:15",
+        "departureTime": "07:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "08:05:12",
+        "departureTime": "08:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "08:11:09",
+        "departureTime": "08:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "08:17:06",
+        "departureTime": "08:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "08:23:03",
+        "departureTime": "08:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "08:29:00",
+        "departureTime": "08:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "08:34:57",
+        "departureTime": "08:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_0730_4",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "07:35:27",
+        "departureTime": "07:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "07:41:24",
+        "departureTime": "07:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "07:47:21",
+        "departureTime": "07:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "07:53:18",
+        "departureTime": "07:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "07:59:15",
+        "departureTime": "07:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "08:05:12",
+        "departureTime": "08:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "08:11:09",
+        "departureTime": "08:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "08:17:06",
+        "departureTime": "08:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "08:23:03",
+        "departureTime": "08:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "08:29:00",
+        "departureTime": "08:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "08:34:57",
+        "departureTime": "08:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_0900_5",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "09:05:27",
+        "departureTime": "09:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "09:11:24",
+        "departureTime": "09:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "09:17:21",
+        "departureTime": "09:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "09:23:18",
+        "departureTime": "09:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "09:29:15",
+        "departureTime": "09:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "09:35:12",
+        "departureTime": "09:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "09:41:09",
+        "departureTime": "09:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "09:47:06",
+        "departureTime": "09:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "09:53:03",
+        "departureTime": "09:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "09:59:00",
+        "departureTime": "09:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "10:04:57",
+        "departureTime": "10:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_0900_6",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "09:05:27",
+        "departureTime": "09:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "09:11:24",
+        "departureTime": "09:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "09:17:21",
+        "departureTime": "09:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "09:23:18",
+        "departureTime": "09:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "09:29:15",
+        "departureTime": "09:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "09:35:12",
+        "departureTime": "09:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "09:41:09",
+        "departureTime": "09:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "09:47:06",
+        "departureTime": "09:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "09:53:03",
+        "departureTime": "09:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "09:59:00",
+        "departureTime": "09:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "10:04:57",
+        "departureTime": "10:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_1030_7",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "10:35:27",
+        "departureTime": "10:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "10:41:24",
+        "departureTime": "10:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "10:47:21",
+        "departureTime": "10:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "10:53:18",
+        "departureTime": "10:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "10:59:15",
+        "departureTime": "10:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "11:05:12",
+        "departureTime": "11:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "11:11:09",
+        "departureTime": "11:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "11:17:06",
+        "departureTime": "11:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "11:23:03",
+        "departureTime": "11:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "11:29:00",
+        "departureTime": "11:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "11:34:57",
+        "departureTime": "11:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_1030_8",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "10:35:27",
+        "departureTime": "10:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "10:41:24",
+        "departureTime": "10:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "10:47:21",
+        "departureTime": "10:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "10:53:18",
+        "departureTime": "10:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "10:59:15",
+        "departureTime": "10:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "11:05:12",
+        "departureTime": "11:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "11:11:09",
+        "departureTime": "11:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "11:17:06",
+        "departureTime": "11:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "11:23:03",
+        "departureTime": "11:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "11:29:00",
+        "departureTime": "11:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "11:34:57",
+        "departureTime": "11:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_1200_9",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "12:05:27",
+        "departureTime": "12:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "12:11:24",
+        "departureTime": "12:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "12:17:21",
+        "departureTime": "12:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "12:23:18",
+        "departureTime": "12:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "12:29:15",
+        "departureTime": "12:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "12:35:12",
+        "departureTime": "12:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "12:41:09",
+        "departureTime": "12:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "12:47:06",
+        "departureTime": "12:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "12:53:03",
+        "departureTime": "12:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "12:59:00",
+        "departureTime": "12:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "13:04:57",
+        "departureTime": "13:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_1200_10",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "12:05:27",
+        "departureTime": "12:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "12:11:24",
+        "departureTime": "12:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "12:17:21",
+        "departureTime": "12:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "12:23:18",
+        "departureTime": "12:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "12:29:15",
+        "departureTime": "12:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "12:35:12",
+        "departureTime": "12:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "12:41:09",
+        "departureTime": "12:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "12:47:06",
+        "departureTime": "12:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "12:53:03",
+        "departureTime": "12:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "12:59:00",
+        "departureTime": "12:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "13:04:57",
+        "departureTime": "13:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_1330_11",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "13:35:27",
+        "departureTime": "13:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "13:41:24",
+        "departureTime": "13:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "13:47:21",
+        "departureTime": "13:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "13:53:18",
+        "departureTime": "13:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "13:59:15",
+        "departureTime": "13:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "14:05:12",
+        "departureTime": "14:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "14:11:09",
+        "departureTime": "14:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "14:17:06",
+        "departureTime": "14:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "14:23:03",
+        "departureTime": "14:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "14:29:00",
+        "departureTime": "14:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "14:34:57",
+        "departureTime": "14:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_1330_12",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "13:35:27",
+        "departureTime": "13:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "13:41:24",
+        "departureTime": "13:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "13:47:21",
+        "departureTime": "13:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "13:53:18",
+        "departureTime": "13:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "13:59:15",
+        "departureTime": "13:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "14:05:12",
+        "departureTime": "14:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "14:11:09",
+        "departureTime": "14:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "14:17:06",
+        "departureTime": "14:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "14:23:03",
+        "departureTime": "14:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "14:29:00",
+        "departureTime": "14:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "14:34:57",
+        "departureTime": "14:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_1500_13",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "15:05:27",
+        "departureTime": "15:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "15:11:24",
+        "departureTime": "15:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "15:17:21",
+        "departureTime": "15:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "15:23:18",
+        "departureTime": "15:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "15:29:15",
+        "departureTime": "15:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "15:35:12",
+        "departureTime": "15:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "15:41:09",
+        "departureTime": "15:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "15:47:06",
+        "departureTime": "15:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "15:53:03",
+        "departureTime": "15:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "15:59:00",
+        "departureTime": "15:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "16:04:57",
+        "departureTime": "16:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_1500_14",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "15:05:27",
+        "departureTime": "15:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "15:11:24",
+        "departureTime": "15:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "15:17:21",
+        "departureTime": "15:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "15:23:18",
+        "departureTime": "15:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "15:29:15",
+        "departureTime": "15:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "15:35:12",
+        "departureTime": "15:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "15:41:09",
+        "departureTime": "15:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "15:47:06",
+        "departureTime": "15:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "15:53:03",
+        "departureTime": "15:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "15:59:00",
+        "departureTime": "15:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "16:04:57",
+        "departureTime": "16:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_1630_15",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "16:35:27",
+        "departureTime": "16:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "16:41:24",
+        "departureTime": "16:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "16:47:21",
+        "departureTime": "16:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "16:53:18",
+        "departureTime": "16:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "16:59:15",
+        "departureTime": "16:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "17:05:12",
+        "departureTime": "17:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "17:11:09",
+        "departureTime": "17:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "17:17:06",
+        "departureTime": "17:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "17:23:03",
+        "departureTime": "17:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "17:29:00",
+        "departureTime": "17:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "17:34:57",
+        "departureTime": "17:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_1630_16",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "16:35:27",
+        "departureTime": "16:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "16:41:24",
+        "departureTime": "16:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "16:47:21",
+        "departureTime": "16:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "16:53:18",
+        "departureTime": "16:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "16:59:15",
+        "departureTime": "16:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "17:05:12",
+        "departureTime": "17:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "17:11:09",
+        "departureTime": "17:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "17:17:06",
+        "departureTime": "17:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "17:23:03",
+        "departureTime": "17:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "17:29:00",
+        "departureTime": "17:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "17:34:57",
+        "departureTime": "17:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_1800_17",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "18:05:27",
+        "departureTime": "18:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "18:11:24",
+        "departureTime": "18:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "18:17:21",
+        "departureTime": "18:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "18:23:18",
+        "departureTime": "18:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "18:29:15",
+        "departureTime": "18:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "18:35:12",
+        "departureTime": "18:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "18:41:09",
+        "departureTime": "18:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "18:47:06",
+        "departureTime": "18:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "18:53:03",
+        "departureTime": "18:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "18:59:00",
+        "departureTime": "18:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "19:04:57",
+        "departureTime": "19:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_1800_18",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "18:05:27",
+        "departureTime": "18:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "18:11:24",
+        "departureTime": "18:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "18:17:21",
+        "departureTime": "18:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "18:23:18",
+        "departureTime": "18:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "18:29:15",
+        "departureTime": "18:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "18:35:12",
+        "departureTime": "18:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "18:41:09",
+        "departureTime": "18:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "18:47:06",
+        "departureTime": "18:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "18:53:03",
+        "departureTime": "18:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "18:59:00",
+        "departureTime": "18:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "19:04:57",
+        "departureTime": "19:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_1930_19",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "19:35:27",
+        "departureTime": "19:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "19:41:24",
+        "departureTime": "19:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "19:47:21",
+        "departureTime": "19:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "19:53:18",
+        "departureTime": "19:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "19:59:15",
+        "departureTime": "19:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "20:05:12",
+        "departureTime": "20:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "20:11:09",
+        "departureTime": "20:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "20:17:06",
+        "departureTime": "20:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "20:23:03",
+        "departureTime": "20:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "20:34:57",
+        "departureTime": "20:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_1930_20",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "19:30:00",
+        "departureTime": "19:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "19:35:27",
+        "departureTime": "19:35:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "19:41:24",
+        "departureTime": "19:41:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "19:47:21",
+        "departureTime": "19:47:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "19:53:18",
+        "departureTime": "19:53:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "19:59:15",
+        "departureTime": "19:59:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "20:05:12",
+        "departureTime": "20:05:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "20:11:09",
+        "departureTime": "20:11:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "20:17:06",
+        "departureTime": "20:17:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "20:23:03",
+        "departureTime": "20:23:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:29:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "20:34:57",
+        "departureTime": "20:34:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_jr_mine_2100_21",
+    "lineId": "jr_mine",
+    "trainId": "HD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "substitution_bus",
+    "direction": "outbound",
+    "originStationId": "JRMN-01",
+    "destinationStationId": "JRMN-12",
+    "customOrigin": "厚狭",
+    "customDestination": "長門市",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "21:00:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "21:05:27",
+        "departureTime": "21:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "21:11:24",
+        "departureTime": "21:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "21:17:21",
+        "departureTime": "21:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "21:23:18",
+        "departureTime": "21:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "21:29:15",
+        "departureTime": "21:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "21:35:12",
+        "departureTime": "21:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "21:41:09",
+        "departureTime": "21:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "21:47:06",
+        "departureTime": "21:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "21:53:03",
+        "departureTime": "21:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "21:59:00",
+        "departureTime": "21:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "22:04:57",
+        "departureTime": "22:04:57",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_jr_mine_2100_22",
+    "lineId": "jr_mine",
+    "trainId": "HD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "substitution_bus",
+    "direction": "inbound",
+    "originStationId": "JRMN-12",
+    "destinationStationId": "JRMN-01",
+    "customOrigin": "長門市",
+    "customDestination": "厚狭",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRMN-12",
+        "arrivalTime": "21:00:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-11",
+        "arrivalTime": "21:05:27",
+        "departureTime": "21:05:57",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-10",
+        "arrivalTime": "21:11:24",
+        "departureTime": "21:11:54",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-09",
+        "arrivalTime": "21:17:21",
+        "departureTime": "21:17:51",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-08",
+        "arrivalTime": "21:23:18",
+        "departureTime": "21:23:48",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-07",
+        "arrivalTime": "21:29:15",
+        "departureTime": "21:29:45",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-06",
+        "arrivalTime": "21:35:12",
+        "departureTime": "21:35:42",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-05",
+        "arrivalTime": "21:41:09",
+        "departureTime": "21:41:39",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-04",
+        "arrivalTime": "21:47:06",
+        "departureTime": "21:47:36",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-03",
+        "arrivalTime": "21:53:03",
+        "departureTime": "21:53:33",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-02",
+        "arrivalTime": "21:59:00",
+        "departureTime": "21:59:30",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRMN-01",
+        "arrivalTime": "22:04:57",
+        "departureTime": "22:04:57",
+        "isPassing": false
+      }
+    ]
+  }
+]

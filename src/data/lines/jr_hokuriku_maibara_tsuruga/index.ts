@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_HOKURIKU_MAIBARA_TSURUGA_STATIONS } from './stations';
 import { JR_HOKURIKU_MAIBARA_TSURUGA_TRAIN_TYPES } from './trainTypes';
-import { JR_HOKURIKU_MAIBARA_TSURUGA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrHokurikuMaibaraTsurugaLine: LineDefinition = {
   id: 'jr_hokuriku_maibara_tsuruga',
@@ -21,7 +20,7 @@ export const jrHokurikuMaibaraTsurugaLine: LineDefinition = {
     "outboundShort": "下り（敦賀方面）"
 },
   stations: JR_HOKURIKU_MAIBARA_TSURUGA_STATIONS,
-  trackSegments: JR_HOKURIKU_MAIBARA_TSURUGA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_HOKURIKU_MAIBARA_TSURUGA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

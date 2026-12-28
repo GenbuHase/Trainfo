@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { FUJIKYU_STATIONS } from './stations';
 import { FUJIKYU_TRAIN_TYPES } from './trainTypes';
-import { FUJIKYU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const fujikyuLine: LineDefinition = {
   id: 'fujikyu',
@@ -21,7 +20,7 @@ export const fujikyuLine: LineDefinition = {
   "outboundShort": "下り（河口湖方面）"
 },
   stations: FUJIKYU_STATIONS,
-  trackSegments: FUJIKYU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: FUJIKYU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

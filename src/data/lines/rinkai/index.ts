@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { RINKAI_STATIONS } from './stations';
-import { RINKAI_TRACK_SEGMENTS } from './trackGeometry';
 import { RINKAI_TRAIN_TYPES } from './trainTypes';
 
 export const rinkaiLine: LineDefinition = {
@@ -24,7 +23,7 @@ export const rinkaiLine: LineDefinition = {
     outboundShort: '下り（大崎方面）',
   },
   stations: RINKAI_STATIONS,
-  trackSegments: RINKAI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: RINKAI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

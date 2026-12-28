@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_MAIZURU_STATIONS } from './stations';
 import { JR_MAIZURU_TRAIN_TYPES } from './trainTypes';
-import { JR_MAIZURU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrMaizuruLine: LineDefinition = {
   id: 'jr_maizuru',
@@ -21,7 +20,7 @@ export const jrMaizuruLine: LineDefinition = {
   "outboundShort": "下り（東舞鶴方面）"
 },
   stations: JR_MAIZURU_STATIONS,
-  trackSegments: JR_MAIZURU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_MAIZURU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],
