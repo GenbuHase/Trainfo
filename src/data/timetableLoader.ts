@@ -1,5 +1,10 @@
 import type { LineId, TimetableTrip, StationTimetableStore, TrackSegment } from '../types';
-import type { AnyTimetableTrip, CompactTimetableTrip } from '../utils/compactTimetable';
+import {
+  type AnyTimetableTrip,
+  type CompactTimetableTrip,
+  type PackedTimetableTrip,
+  packLineTimetable,
+} from '../utils/compactTimetable';
 import { LINES_REGISTRY } from './linesRegistry';
 import { invalidateGlobalTripMaps } from './timetableData';
 import { invalidateTrackGeometryCache } from './trackGeometry';
@@ -23,8 +28,8 @@ let activeDayMode: DayMode = 'all';
 // 路線ごとの globalTimetable がどのダイヤ種別で保持されているかを記録
 const loadedLineDayMode = new Map<string, DayMode>();
 
-// 省メモリなコンパクト形式（stops タプル化・時刻秒数整数化）の路線別保持マップ
-const compactGlobalTimetables = new Map<string, CompactTimetableTrip[]>();
+// 省メモリな路線単位 Int32Array プール形式（stops 配列を持たず GC スキャン対象外）の路線別保持マップ
+const compactGlobalTimetables = new Map<string, PackedTimetableTrip[]>();
 
 function isBrowserFetchAvailable(): boolean {
   return typeof window !== 'undefined' && typeof fetch === 'function';
@@ -62,7 +67,8 @@ try {
 
 /**
  * 指定された路線IDの走行ダイヤのみをオンデマンドで読み込む。
- * ブラウザ環境では Vite プラグインで物理分割＋stopsタプル化された JSON を直接取得し、展開せずそのまま保持する。
+ * ブラウザ環境では読みやすい JSON（平日/土休日分割＋stopsタプル化）を取得し、
+ * 直後に路線単位の Int32Array プールへ詰め替えて小配列を即座に破棄する。
  */
 async function loadLineGlobalTimetableOnly(lineId: LineId, mode: DayMode): Promise<AnyTimetableTrip[]> {
   if (isBrowserFetchAvailable() && trackGeometryUrls) {
@@ -78,14 +84,15 @@ async function loadLineGlobalTimetableOnly(lineId: LineId, mode: DayMode): Promi
         wdRes.json() as Promise<CompactTimetableTrip[]>,
         hdRes.json() as Promise<CompactTimetableTrip[]>,
       ]);
-      return [...wd, ...hd];
+      return packLineTimetable([...wd, ...hd]);
     }
 
     const res = await fetch(getCompactTimetableUrl(lineId, mode));
     if (!res.ok) {
       throw new Error(`Failed to fetch compact ${mode} timetable JSON for line ${lineId}: ${res.status}`);
     }
-    return (await res.json()) as CompactTimetableTrip[];
+    const rawTrips = (await res.json()) as CompactTimetableTrip[];
+    return packLineTimetable(rawTrips);
   }
 
   const dynamicFs = 'fs/promises';
@@ -272,7 +279,7 @@ function storeLoadedGlobalTimetable(lineId: LineId, trips: AnyTimetableTrip[]): 
   const line = LINES_REGISTRY[lineId];
   if (!line) return;
   if (isBrowserFetchAvailable() && trackGeometryUrls) {
-    compactGlobalTimetables.set(lineId, trips as CompactTimetableTrip[]);
+    compactGlobalTimetables.set(lineId, trips as PackedTimetableTrip[]);
     line.globalTimetable = [];
   } else {
     compactGlobalTimetables.delete(lineId);

@@ -142,19 +142,21 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     setActiveDayMode(targetDayMode);
 
     const loadNeeded = async () => {
+      // 切り替え中の「旧エリア＋新エリア同時滞在」によるピークメモリ膨張を防ぐため、
+      // 新規ロードを開始する前に不要な旧路線を解放する
+      const keepLineIds = Array.from(new Set<LineId>([...selectedLineIds, ...protectedLineIdsRef.current]));
+      const keepSet = new Set<string>(keepLineIds);
+      const unusedCount = getLoadedLineIds().filter((id) => !keepSet.has(id)).length;
+      if (unusedCount > 5) {
+        unloadUnusedLines(keepLineIds);
+      }
+
       if (!areAllLinesLoaded(selectedLineIds)) {
         setIsLoadingTimetables(true);
       }
       await loadLinesTimetables(selectedLineIds);
       if (isMounted) {
         setIsLoadingTimetables(!areAllLinesLoaded(selectedLineIds));
-        // 選択解除された不要路線がバッファ（5路線）を超えたらメモリを解放する
-        const keepLineIds = Array.from(new Set<LineId>([...selectedLineIds, ...protectedLineIdsRef.current]));
-        const keepSet = new Set<string>(keepLineIds);
-        const unusedCount = getLoadedLineIds().filter((id) => !keepSet.has(id)).length;
-        if (unusedCount > 5) {
-          unloadUnusedLines(keepLineIds);
-        }
       }
     };
     loadNeeded();

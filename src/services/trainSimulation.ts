@@ -14,13 +14,15 @@ import {
 import { getCombinedCompactTimetable } from '../data/timetableLoader';
 import {
   type AnyTimetableTrip,
-  expandStops,
-  getStopStationId,
-  getStopArrSec,
-  getStopDepSec,
-  getStopIsPassing,
-  getStopArrTimeString,
-  getStopDepTimeString,
+  expandTripStops,
+  getTripStopCount,
+  getTripStopStationId,
+  getTripStopArrSec,
+  getTripStopDepSec,
+  getTripStopIsPassing,
+  getTripStopArrTimeString,
+  getTripStopDepTimeString,
+  tripFindStopIndex,
 } from '../utils/compactTimetable';
 import { getRealCurrentSeconds } from '../utils/timeUtils';
 
@@ -68,10 +70,10 @@ export function resolveActiveTrainInfo(
 
   // 1. 区間別列車番号（trainNumberSections）の解決
   if (trip.trainNumberSections && trip.trainNumberSections.length > 0 && currentStationId) {
-    const stopIndex = trip.stops.findIndex((s) => getStopStationId(s) === currentStationId);
+    const stopIndex = tripFindStopIndex(trip, currentStationId);
     if (stopIndex !== -1) {
       for (const sec of trip.trainNumberSections) {
-        const secStartIndex = trip.stops.findIndex((s) => getStopStationId(s) === sec.fromStationId);
+        const secStartIndex = tripFindStopIndex(trip, sec.fromStationId);
         if (secStartIndex !== -1 && stopIndex >= secStartIndex) {
           resolvedNumber = sec.trainNumber;
           if (sec.trainType) {
@@ -84,9 +86,9 @@ export function resolveActiveTrainInfo(
 
   // 2. 併結運転（coupling）の解決
   if (trip.coupling && currentStationId) {
-    const fromIdx = trip.stops.findIndex((s) => getStopStationId(s) === trip.coupling!.fromStationId);
-    const toIdx = trip.stops.findIndex((s) => getStopStationId(s) === trip.coupling!.toStationId);
-    const curIdx = trip.stops.findIndex((s) => getStopStationId(s) === currentStationId);
+    const fromIdx = tripFindStopIndex(trip, trip.coupling!.fromStationId);
+    const toIdx = tripFindStopIndex(trip, trip.coupling!.toStationId);
+    const curIdx = tripFindStopIndex(trip, currentStationId);
 
     if (fromIdx !== -1 && toIdx !== -1 && curIdx !== -1) {
       const minIdx = Math.min(fromIdx, toIdx);
@@ -105,7 +107,7 @@ export function resolveActiveTrainInfo(
       } else if (curIdx === maxIdx) {
         // 解結駅に到着・停車中、または解結駅を出発後
         const isRunningBeyond = nextStationId
-          ? trip.stops.findIndex((s) => getStopStationId(s) === nextStationId) > maxIdx
+          ? tripFindStopIndex(trip, nextStationId) > maxIdx
           : false;
 
         if (isRunningBeyond) {
@@ -301,8 +303,9 @@ function computeNormalizedStopSec(
 }
 
 function getCachedTripBounds(trip: AnyTimetableTrip): CachedTripBounds {
+  const stopCount = getTripStopCount(trip);
   const cached = TRIP_BOUNDS_CACHE.get(trip);
-  if (cached && cached.stopCount === trip.stops.length) {
+  if (cached && cached.stopCount === stopCount) {
     return cached;
   }
 
@@ -313,16 +316,20 @@ function getCachedTripBounds(trip: AnyTimetableTrip): CachedTripBounds {
   let lastArr = 0;
   let lastDep = 0;
 
-  for (let i = 0; i < trip.stops.length; i++) {
-    const s = trip.stops[i];
-    const norm = computeNormalizedStopSec(getStopArrSec(s), getStopDepSec(s), prevStopSec, dayOffset);
+  for (let i = 0; i < stopCount; i++) {
+    const norm = computeNormalizedStopSec(
+      getTripStopArrSec(trip, i),
+      getTripStopDepSec(trip, i),
+      prevStopSec,
+      dayOffset
+    );
     dayOffset = norm.nextDayOffset;
     prevStopSec = norm.depSec;
     if (i === 0) {
       firstArr = norm.arrSec;
       firstDep = norm.depSec;
     }
-    if (i === trip.stops.length - 1) {
+    if (i === stopCount - 1) {
       lastArr = norm.arrSec;
       lastDep = norm.depSec;
     }
@@ -331,7 +338,7 @@ function getCachedTripBounds(trip: AnyTimetableTrip): CachedTripBounds {
   const tripStartSec = Math.min(firstArr, firstDep);
   const tripEndSec = lastDep || lastArr;
   const entry: CachedTripBounds = {
-    stopCount: trip.stops.length,
+    stopCount,
     tripStartSec,
     tripEndSec,
   };
@@ -352,7 +359,8 @@ export function calculateActiveTrains(
 
   for (const trip of timetable) {
     if (trip.isHoliday !== isHoliday) continue;
-    if (trip.stops.length < 2) continue;
+    const stopCount = getTripStopCount(trip);
+    if (stopCount < 2) continue;
 
     const lineId: LineId = trip.lineId;
     if (selectedLineIdSet && !selectedLineIdSet.has(lineId)) {
@@ -380,29 +388,27 @@ export function calculateActiveTrains(
     }
 
     // 運行時間帯内のトリップのみ、配列を作らず単調増加時刻をその場で算出して精査
-    const stops = trip.stops;
     let prevStopSec = -1;
     let dayOffset = 0;
     let curNorm = computeNormalizedStopSec(
-      getStopArrSec(stops[0]),
-      getStopDepSec(stops[0]),
+      getTripStopArrSec(trip, 0),
+      getTripStopDepSec(trip, 0),
       prevStopSec,
       dayOffset
     );
     prevStopSec = curNorm.depSec;
     dayOffset = curNorm.nextDayOffset;
 
-    for (let i = 0; i < stops.length; i++) {
-      const curStop = stops[i];
-      const curStopId = getStopStationId(curStop);
+    for (let i = 0; i < stopCount; i++) {
+      const curStopId = getTripStopStationId(trip, i);
       const curArrSec = curNorm.arrSec;
       const curDepSec = curNorm.depSec;
 
-      const nextStop = i < stops.length - 1 ? stops[i + 1] : undefined;
-      const nextNorm = nextStop
+      const hasNext = i < stopCount - 1;
+      const nextNorm = hasNext
         ? computeNormalizedStopSec(
-            getStopArrSec(nextStop),
-            getStopDepSec(nextStop),
+            getTripStopArrSec(trip, i + 1),
+            getTripStopDepSec(trip, i + 1),
             prevStopSec,
             dayOffset
           )
@@ -421,8 +427,8 @@ export function calculateActiveTrains(
       // 1. 駅停車中（または通過駅での通過中）の判定
       if (checkSec >= curArrSec && checkSec <= curDepSec) {
         let heading = 0;
-        const nextStopId = nextStop ? getStopStationId(nextStop) : curStopId;
-        if (nextStop) {
+        const nextStopId = hasNext ? getTripStopStationId(trip, i + 1) : curStopId;
+        if (hasNext) {
           // これから進む実線路の向き（発車時の進行方向）に同期させることで発車時の角度跳ねを防止
           const trackPos = interpolateTrackPosition(curStopId, nextStopId, 0, trip.direction);
           heading = trackPos.heading;
@@ -434,9 +440,8 @@ export function calculateActiveTrains(
           }
         } else {
           // 終着駅では入線時の線路進入角度を維持
-          const prevStop = stops[i - 1];
-          if (prevStop) {
-            const prevStopId = getStopStationId(prevStop);
+          if (i > 0) {
+            const prevStopId = getTripStopStationId(trip, i - 1);
             const trackPos = interpolateTrackPosition(prevStopId, curStopId, 1, trip.direction);
             heading = trackPos.heading;
             if (heading === 0) {
@@ -449,9 +454,9 @@ export function calculateActiveTrains(
         }
 
         let nextStopStationId = curStopId;
-        for (let k = i + 1; k < stops.length; k++) {
-          if (!getStopIsPassing(stops[k])) {
-            nextStopStationId = getStopStationId(stops[k]);
+        for (let k = i + 1; k < stopCount; k++) {
+          if (!getTripStopIsPassing(trip, k)) {
+            nextStopStationId = getTripStopStationId(trip, k);
             break;
           }
         }
@@ -492,16 +497,16 @@ export function calculateActiveTrains(
           progressPercent: 0,
           speedKmh: 0,
           delayMinutes: trainDelay,
-          departureTime: getStopDepTimeString(curStop),
-          arrivalTimeNext: nextStop ? getStopArrTimeString(nextStop) : getStopArrTimeString(curStop),
-          stops: expandStops(stops),
+          departureTime: getTripStopDepTimeString(trip, i),
+          arrivalTimeNext: hasNext ? getTripStopArrTimeString(trip, i + 1) : getTripStopArrTimeString(trip, i),
+          stops: expandTripStops(trip),
         });
         break;
       }
 
       // 2. 駅間走行中の判定
-      if (nextStop && nextNorm) {
-        const nextStopId = getStopStationId(nextStop);
+      if (hasNext && nextNorm) {
+        const nextStopId = getTripStopStationId(trip, i + 1);
         const nextArrSec = nextNorm.arrSec;
 
         if (checkSec > curDepSec && checkSec < nextArrSec) {
@@ -532,9 +537,9 @@ export function calculateActiveTrains(
           }
 
           let nextStopStationId = nextStopId;
-          for (let k = i + 1; k < stops.length; k++) {
-            if (!getStopIsPassing(stops[k])) {
-              nextStopStationId = getStopStationId(stops[k]);
+          for (let k = i + 1; k < stopCount; k++) {
+            if (!getTripStopIsPassing(trip, k)) {
+              nextStopStationId = getTripStopStationId(trip, k);
               break;
             }
           }
@@ -543,8 +548,8 @@ export function calculateActiveTrains(
           const dynamicSpeedKmh = calculateDynamicSpeed({
             progress,
             avgSpeedKmh,
-            isDepPassing: getStopIsPassing(curStop),
-            isArrPassing: getStopIsPassing(nextStop),
+            isDepPassing: getTripStopIsPassing(trip, i),
+            isArrPassing: getTripStopIsPassing(trip, i + 1),
             durationSec: totalDuration,
           });
 
@@ -582,9 +587,9 @@ export function calculateActiveTrains(
             progressPercent: progress,
             speedKmh: dynamicSpeedKmh,
             delayMinutes: trainDelay,
-            departureTime: getStopDepTimeString(curStop),
-            arrivalTimeNext: getStopArrTimeString(nextStop),
-            stops: expandStops(stops),
+            departureTime: getTripStopDepTimeString(trip, i),
+            arrivalTimeNext: getTripStopArrTimeString(trip, i + 1),
+            stops: expandTripStops(trip),
           });
           break;
         }
