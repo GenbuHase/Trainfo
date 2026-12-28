@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_TAITA_STATIONS } from './stations';
 import { JR_TAITA_TRAIN_TYPES } from './trainTypes';
-import { JR_TAITA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrTaitaLine: LineDefinition = {
   id: 'jr_taita',
@@ -17,11 +16,11 @@ export const jrTaitaLine: LineDefinition = {
     "outbound": "美濃太田方面",
     "inboundFull": "上り 多治見方面",
     "outboundFull": "下り 美濃太田方面",
-    "inboundShort": "多治見方面",
-    "outboundShort": "美濃太田方面"
+    "inboundShort": "上り（多治見方面）",
+    "outboundShort": "下り（美濃太田方面）"
 },
   stations: JR_TAITA_STATIONS,
-  trackSegments: JR_TAITA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_TAITA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

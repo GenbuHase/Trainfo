@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { BANETSU_EAST_STATIONS } from './stations';
-import { BANETSU_EAST_TRACK_SEGMENTS } from './trackGeometry';
 import { BANETSU_EAST_TRAIN_TYPES } from './trainTypes';
 
 export const banetsuEastLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const banetsuEastLine: LineDefinition = {
     outbound: '郡山方面',
     inboundFull: '上り 小野新町・いわき方面',
     outboundFull: '下り 三春・郡山方面',
-    inboundShort: 'いわき方面',
-    outboundShort: '郡山方面',
+    inboundShort: '上り（いわき方面）',
+    outboundShort: '下り（郡山方面）',
   },
   stations: BANETSU_EAST_STATIONS,
-  trackSegments: BANETSU_EAST_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: BANETSU_EAST_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

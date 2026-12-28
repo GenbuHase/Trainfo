@@ -1,0 +1,4670 @@
+[
+  {
+    "tripId": "WD_OUT_KTR-M-01_0617_32151",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32151",
+    "trainNumber": "615D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "06:17:00",
+        "departureTime": "06:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "06:23:00",
+        "departureTime": "06:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "06:32:00",
+        "departureTime": "06:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "06:35:00",
+        "departureTime": "06:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "06:43:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_0649_32151",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_0635_31551",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31551",
+    "trainNumber": "312D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "06:34:00",
+        "departureTime": "06:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "06:41:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "06:50:00",
+        "departureTime": "06:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "06:53:00",
+        "departureTime": "06:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "06:58:00",
+        "departureTime": "06:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "07:03:00",
+        "departureTime": "07:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "07:14:00",
+        "departureTime": "07:14:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-07_0555_31551",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_0701_32152",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32152",
+    "trainNumber": "217D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "07:01:00",
+        "departureTime": "07:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "07:07:00",
+        "departureTime": "07:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "07:17:00",
+        "departureTime": "07:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "07:21:00",
+        "departureTime": "07:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "07:28:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_0738_32152",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_0721_31552",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31552",
+    "trainNumber": "314D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "07:19:00",
+        "departureTime": "07:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "07:26:00",
+        "departureTime": "07:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "07:36:00",
+        "departureTime": "07:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "07:39:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "07:44:00",
+        "departureTime": "07:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "07:49:00",
+        "departureTime": "07:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "07:58:00",
+        "departureTime": "07:58:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-07_0639_31552",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_0745_32147",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32147",
+    "trainNumber": "319D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "網野",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "07:51:00",
+        "departureTime": "07:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "07:57:00",
+        "departureTime": "07:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "08:05:00",
+        "departureTime": "08:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "08:12:00",
+        "departureTime": "08:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "08:19:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_0820_32147",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_0746_31537",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31537",
+    "trainNumber": "216D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "07:37:00",
+        "departureTime": "07:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "07:52:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "08:08:00",
+        "departureTime": "08:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "08:13:00",
+        "departureTime": "08:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "08:18:00",
+        "departureTime": "08:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "08:25:00",
+        "departureTime": "08:25:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_0618_31537",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_0820_31538",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31538",
+    "trainNumber": "218D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "08:10:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "08:25:00",
+        "departureTime": "08:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "08:33:00",
+        "departureTime": "08:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "08:36:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "08:46:00",
+        "departureTime": "08:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "08:56:00",
+        "departureTime": "08:56:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_0642_31538",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_0842_32148",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32148",
+    "trainNumber": "321D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "網野",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "08:42:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "08:49:00",
+        "departureTime": "08:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "08:54:00",
+        "departureTime": "08:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "08:59:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "09:13:00",
+        "departureTime": "09:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "09:19:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_0920_32148",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_0853_31539",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31539",
+    "trainNumber": "220D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "08:51:00",
+        "departureTime": "08:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "08:58:00",
+        "departureTime": "08:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "09:06:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "09:09:00",
+        "departureTime": "09:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "09:14:00",
+        "departureTime": "09:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "09:19:00",
+        "departureTime": "09:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "09:29:00",
+        "departureTime": "09:29:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_0729_31539",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_0944_32153",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32153",
+    "trainNumber": "223D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "09:44:00",
+        "departureTime": "09:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "09:50:00",
+        "departureTime": "09:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "09:55:00",
+        "departureTime": "09:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "10:04:00",
+        "departureTime": "10:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "10:11:00",
+        "departureTime": "10:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "10:17:00",
+        "departureTime": "10:23:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1023_32153",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1018_31553",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31553",
+    "trainNumber": "322D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "10:17:00",
+        "departureTime": "10:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "10:24:00",
+        "departureTime": "10:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "10:31:00",
+        "departureTime": "10:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "10:41:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "10:46:00",
+        "departureTime": "10:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "10:53:00",
+        "departureTime": "10:53:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-07_0933_31553",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1037_32149",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32149",
+    "trainNumber": "325D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "網野",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "10:44:00",
+        "departureTime": "10:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "10:51:00",
+        "departureTime": "10:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "10:57:00",
+        "departureTime": "10:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "11:07:00",
+        "departureTime": "11:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "11:13:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1118_32149",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1114_31540",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31540",
+    "trainNumber": "224D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "11:12:00",
+        "departureTime": "11:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "11:28:00",
+        "departureTime": "11:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "11:31:00",
+        "departureTime": "11:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "11:36:00",
+        "departureTime": "11:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "11:41:00",
+        "departureTime": "11:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_0951_31540",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1137_32154",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32154",
+    "trainNumber": "227D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "11:37:00",
+        "departureTime": "11:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "11:43:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "11:55:00",
+        "departureTime": "11:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "11:58:00",
+        "departureTime": "11:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "12:05:00",
+        "departureTime": "12:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "12:12:00",
+        "departureTime": "12:22:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1222_32154",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1215_31554",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31554",
+    "trainNumber": "326D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "12:14:00",
+        "departureTime": "12:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "12:27:00",
+        "departureTime": "12:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "12:31:00",
+        "departureTime": "12:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "12:35:00",
+        "departureTime": "12:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "12:41:00",
+        "departureTime": "12:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "12:50:00",
+        "departureTime": "12:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-07_1134_31554",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1237_32155",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32155",
+    "trainNumber": "229D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "12:43:00",
+        "departureTime": "12:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "12:49:00",
+        "departureTime": "12:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "12:54:00",
+        "departureTime": "12:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "12:57:00",
+        "departureTime": "12:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "13:04:00",
+        "departureTime": "13:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "13:10:00",
+        "departureTime": "13:12:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1312_32155",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1324_31555",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31555",
+    "trainNumber": "328D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "13:23:00",
+        "departureTime": "13:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "13:52:00",
+        "departureTime": "13:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "13:59:00",
+        "departureTime": "13:59:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-07_1240_31555",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1337_32146",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32146",
+    "trainNumber": "331D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "峰山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "13:43:00",
+        "departureTime": "13:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "13:47:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "13:52:00",
+        "departureTime": "13:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "13:55:00",
+        "departureTime": "13:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "14:09:00",
+        "departureTime": "14:10:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1410_32146",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1425_31541",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31541",
+    "trainNumber": "230D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "14:22:00",
+        "departureTime": "14:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "14:38:00",
+        "departureTime": "14:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "14:41:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "14:46:00",
+        "departureTime": "14:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "14:53:00",
+        "departureTime": "14:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_1246_31541",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1437_32156",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32156",
+    "trainNumber": "233D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "14:37:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "14:43:00",
+        "departureTime": "14:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "14:54:00",
+        "departureTime": "14:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "14:57:00",
+        "departureTime": "14:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "15:05:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "15:11:00",
+        "departureTime": "15:12:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1512_32156",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1528_31550",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31550",
+    "trainNumber": "332D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "峰山",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "15:27:00",
+        "departureTime": "15:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "15:34:00",
+        "departureTime": "15:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-06_1456_31550",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1537_32157",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32157",
+    "trainNumber": "235D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "15:37:00",
+        "departureTime": "15:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "15:43:00",
+        "departureTime": "15:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "15:48:00",
+        "departureTime": "15:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "15:58:00",
+        "departureTime": "15:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "16:05:00",
+        "departureTime": "16:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "16:12:00",
+        "departureTime": "16:13:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1613_32157",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1627_31542",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31542",
+    "trainNumber": "234D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "16:24:00",
+        "departureTime": "16:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "16:32:00",
+        "departureTime": "16:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "16:39:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "16:47:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "16:54:00",
+        "departureTime": "16:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "17:01:00",
+        "departureTime": "17:01:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_1451_31542",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1637_32158",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32158",
+    "trainNumber": "237D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "16:37:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "16:44:00",
+        "departureTime": "16:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "16:49:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "16:54:00",
+        "departureTime": "16:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "16:57:00",
+        "departureTime": "16:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "17:04:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "17:11:00",
+        "departureTime": "17:14:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1714_32158",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1714_31543",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31543",
+    "trainNumber": "236D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "17:13:00",
+        "departureTime": "17:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "17:27:00",
+        "departureTime": "17:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "17:35:00",
+        "departureTime": "17:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "17:40:00",
+        "departureTime": "17:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "17:50:00",
+        "departureTime": "17:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_1549_31543",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1737_32159",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32159",
+    "trainNumber": "239D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "17:37:00",
+        "departureTime": "17:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "17:43:00",
+        "departureTime": "17:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "17:48:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "17:53:00",
+        "departureTime": "17:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "17:56:00",
+        "departureTime": "17:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "18:04:00",
+        "departureTime": "18:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:15:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1815_32159",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1811_31544",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31544",
+    "trainNumber": "238D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "18:05:00",
+        "departureTime": "18:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "18:16:00",
+        "departureTime": "18:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "18:24:00",
+        "departureTime": "18:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "18:27:00",
+        "departureTime": "18:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "18:32:00",
+        "departureTime": "18:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "18:37:00",
+        "departureTime": "18:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_1646_31544",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1837_32160",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32160",
+    "trainNumber": "241D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "18:37:00",
+        "departureTime": "18:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "18:43:00",
+        "departureTime": "18:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "18:48:00",
+        "departureTime": "18:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "18:54:00",
+        "departureTime": "18:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "18:57:00",
+        "departureTime": "18:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "19:05:00",
+        "departureTime": "19:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "19:14:00",
+        "departureTime": "19:23:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_1923_32160",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_1919_31545",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31545",
+    "trainNumber": "240D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "19:18:00",
+        "departureTime": "19:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "19:25:00",
+        "departureTime": "19:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "19:33:00",
+        "departureTime": "19:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "19:36:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "19:46:00",
+        "departureTime": "19:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:52:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_1756_31545",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_1937_32161",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32161",
+    "trainNumber": "243D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "19:37:00",
+        "departureTime": "19:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "19:43:00",
+        "departureTime": "19:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "19:51:00",
+        "departureTime": "19:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "19:56:00",
+        "departureTime": "19:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "19:59:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "20:08:00",
+        "departureTime": "20:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "20:14:00",
+        "departureTime": "20:19:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_2019_32161",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_2020_31546",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31546",
+    "trainNumber": "242D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "20:19:00",
+        "departureTime": "20:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "20:25:00",
+        "departureTime": "20:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "20:33:00",
+        "departureTime": "20:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "20:36:00",
+        "departureTime": "20:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "20:41:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "20:46:00",
+        "departureTime": "20:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "20:53:00",
+        "departureTime": "20:53:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_1859_31546",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_2027_32162",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32162",
+    "trainNumber": "245D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "20:27:00",
+        "departureTime": "20:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "20:33:00",
+        "departureTime": "20:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "20:39:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "20:46:00",
+        "departureTime": "20:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "20:49:00",
+        "departureTime": "20:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "20:58:00",
+        "departureTime": "20:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "21:04:00",
+        "departureTime": "21:11:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_2111_32162",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_2111_31556",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31556",
+    "trainNumber": "612D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "21:10:00",
+        "departureTime": "21:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "21:16:00",
+        "departureTime": "21:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "21:23:00",
+        "departureTime": "21:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "21:26:00",
+        "departureTime": "21:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "21:31:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "21:36:00",
+        "departureTime": "21:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "21:42:00",
+        "departureTime": "21:42:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-07_2032_31556",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_2144_31547",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31547",
+    "trainNumber": "244D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "21:43:00",
+        "departureTime": "21:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "21:50:00",
+        "departureTime": "21:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "21:58:00",
+        "departureTime": "21:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "22:02:00",
+        "departureTime": "22:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "22:07:00",
+        "departureTime": "22:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "22:15:00",
+        "departureTime": "22:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "22:22:00",
+        "departureTime": "22:22:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_INB_KTR-T-13_2016_31547",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_2159_32150",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32150",
+    "trainNumber": "347D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "網野",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "21:59:00",
+        "departureTime": "21:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "22:05:00",
+        "departureTime": "22:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "22:10:00",
+        "departureTime": "22:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "22:16:00",
+        "departureTime": "22:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "22:19:00",
+        "departureTime": "22:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "22:26:00",
+        "departureTime": "22:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "22:33:00",
+        "departureTime": "22:34:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_KTR-T-01_2234_32150",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "WD_OUT_KTR-M-01_2233_39576",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "39576",
+    "trainNumber": "349D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "22:33:00",
+        "departureTime": "22:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "22:39:00",
+        "departureTime": "22:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "22:44:00",
+        "departureTime": "22:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "22:50:00",
+        "departureTime": "22:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "22:53:00",
+        "departureTime": "22:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "23:00:00",
+        "departureTime": "23:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "23:07:00",
+        "departureTime": "23:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_KTR-M-07_2238_38194",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "38194",
+    "trainNumber": "614D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "22:38:00",
+        "departureTime": "22:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "22:43:00",
+        "departureTime": "22:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "22:51:00",
+        "departureTime": "22:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "22:56:00",
+        "departureTime": "22:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "23:00:00",
+        "departureTime": "23:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "23:05:00",
+        "departureTime": "23:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "23:12:00",
+        "departureTime": "23:12:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_0617_32151",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32151",
+    "trainNumber": "615D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "06:17:00",
+        "departureTime": "06:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "06:23:00",
+        "departureTime": "06:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "06:32:00",
+        "departureTime": "06:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "06:35:00",
+        "departureTime": "06:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "06:43:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_0649_32151",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_0635_31551",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31551",
+    "trainNumber": "312D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "06:34:00",
+        "departureTime": "06:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "06:41:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "06:50:00",
+        "departureTime": "06:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "06:53:00",
+        "departureTime": "06:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "06:58:00",
+        "departureTime": "06:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "07:03:00",
+        "departureTime": "07:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "07:14:00",
+        "departureTime": "07:14:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-07_0555_31551",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_0701_32152",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32152",
+    "trainNumber": "217D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "07:01:00",
+        "departureTime": "07:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "07:07:00",
+        "departureTime": "07:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "07:17:00",
+        "departureTime": "07:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "07:21:00",
+        "departureTime": "07:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "07:28:00",
+        "departureTime": "07:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_0738_32152",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_0721_31552",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31552",
+    "trainNumber": "314D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "07:19:00",
+        "departureTime": "07:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "07:26:00",
+        "departureTime": "07:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "07:36:00",
+        "departureTime": "07:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "07:39:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "07:44:00",
+        "departureTime": "07:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "07:49:00",
+        "departureTime": "07:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "07:58:00",
+        "departureTime": "07:58:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-07_0639_31552",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_0745_32147",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32147",
+    "trainNumber": "319D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "網野",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "07:51:00",
+        "departureTime": "07:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "07:57:00",
+        "departureTime": "07:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "08:05:00",
+        "departureTime": "08:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "08:12:00",
+        "departureTime": "08:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "08:19:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_0820_32147",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_0746_31537",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31537",
+    "trainNumber": "216D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "07:37:00",
+        "departureTime": "07:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "07:52:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "08:08:00",
+        "departureTime": "08:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "08:13:00",
+        "departureTime": "08:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "08:18:00",
+        "departureTime": "08:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "08:25:00",
+        "departureTime": "08:25:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_0618_31537",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_0820_31538",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31538",
+    "trainNumber": "218D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "08:10:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "08:25:00",
+        "departureTime": "08:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "08:33:00",
+        "departureTime": "08:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "08:36:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "08:46:00",
+        "departureTime": "08:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "08:56:00",
+        "departureTime": "08:56:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_0642_31538",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_0842_32148",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32148",
+    "trainNumber": "321D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "網野",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "08:42:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "08:49:00",
+        "departureTime": "08:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "08:54:00",
+        "departureTime": "08:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "08:59:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "09:13:00",
+        "departureTime": "09:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "09:19:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_0920_32148",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_0853_31539",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31539",
+    "trainNumber": "220D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "08:51:00",
+        "departureTime": "08:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "08:58:00",
+        "departureTime": "08:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "09:06:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "09:09:00",
+        "departureTime": "09:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "09:14:00",
+        "departureTime": "09:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "09:19:00",
+        "departureTime": "09:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "09:29:00",
+        "departureTime": "09:29:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_0729_31539",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_0944_32153",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32153",
+    "trainNumber": "223D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "09:44:00",
+        "departureTime": "09:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "09:50:00",
+        "departureTime": "09:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "09:55:00",
+        "departureTime": "09:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "10:04:00",
+        "departureTime": "10:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "10:11:00",
+        "departureTime": "10:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "10:17:00",
+        "departureTime": "10:23:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1023_32153",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1013_32144",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32144",
+    "trainNumber": "8771D",
+    "trainType": "local",
+    "trainName": "丹後あかまつ1号",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "天橋立",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "10:13:00",
+        "departureTime": "10:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "10:19:00",
+        "departureTime": "10:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "10:24:00",
+        "departureTime": "10:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "10:29:00",
+        "departureTime": "10:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "10:34:00",
+        "departureTime": "10:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "10:45:00",
+        "departureTime": "10:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "10:51:00",
+        "departureTime": "10:55:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1055_32144",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1018_31553",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31553",
+    "trainNumber": "322D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "10:17:00",
+        "departureTime": "10:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "10:24:00",
+        "departureTime": "10:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "10:31:00",
+        "departureTime": "10:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "10:41:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "10:46:00",
+        "departureTime": "10:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "10:53:00",
+        "departureTime": "10:53:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-07_0933_31553",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1037_32149",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32149",
+    "trainNumber": "325D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "網野",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "10:44:00",
+        "departureTime": "10:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "10:51:00",
+        "departureTime": "10:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "10:57:00",
+        "departureTime": "10:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "11:07:00",
+        "departureTime": "11:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "11:13:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1118_32149",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1114_31540",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31540",
+    "trainNumber": "224D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "11:12:00",
+        "departureTime": "11:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "11:28:00",
+        "departureTime": "11:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "11:31:00",
+        "departureTime": "11:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "11:36:00",
+        "departureTime": "11:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "11:41:00",
+        "departureTime": "11:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_0951_31540",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1137_32154",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32154",
+    "trainNumber": "227D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "11:37:00",
+        "departureTime": "11:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "11:43:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "11:55:00",
+        "departureTime": "11:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "11:58:00",
+        "departureTime": "11:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "12:05:00",
+        "departureTime": "12:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "12:12:00",
+        "departureTime": "12:22:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1222_32154",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1140_31548",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31548",
+    "trainNumber": "8772D",
+    "trainType": "local",
+    "trainName": "丹後あかまつ2号",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "天橋立",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "11:38:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "11:46:00",
+        "departureTime": "11:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "11:56:00",
+        "departureTime": "11:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "12:03:00",
+        "departureTime": "12:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "12:13:00",
+        "departureTime": "12:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-02_1133_31548",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1215_31554",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31554",
+    "trainNumber": "326D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "12:14:00",
+        "departureTime": "12:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "12:27:00",
+        "departureTime": "12:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "12:31:00",
+        "departureTime": "12:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "12:35:00",
+        "departureTime": "12:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "12:41:00",
+        "departureTime": "12:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "12:50:00",
+        "departureTime": "12:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-07_1134_31554",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1237_32155",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32155",
+    "trainNumber": "229D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "12:43:00",
+        "departureTime": "12:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "12:49:00",
+        "departureTime": "12:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "12:54:00",
+        "departureTime": "12:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "12:57:00",
+        "departureTime": "12:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "13:04:00",
+        "departureTime": "13:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "13:10:00",
+        "departureTime": "13:12:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1312_32155",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1314_32145",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32145",
+    "trainNumber": "8773D",
+    "trainType": "local",
+    "trainName": "丹後あかまつ3号",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "天橋立",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "13:14:00",
+        "departureTime": "13:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "13:25:00",
+        "departureTime": "13:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "13:35:00",
+        "departureTime": "13:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "13:49:00",
+        "departureTime": "13:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "13:55:00",
+        "departureTime": "13:56:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1356_32145",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1324_31555",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31555",
+    "trainNumber": "328D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "13:23:00",
+        "departureTime": "13:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "13:30:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "13:52:00",
+        "departureTime": "13:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "13:59:00",
+        "departureTime": "13:59:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-07_1240_31555",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1337_32146",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32146",
+    "trainNumber": "331D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "峰山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "13:43:00",
+        "departureTime": "13:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "13:47:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "13:52:00",
+        "departureTime": "13:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "13:55:00",
+        "departureTime": "13:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "14:09:00",
+        "departureTime": "14:10:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1410_32146",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1425_31541",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31541",
+    "trainNumber": "230D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "14:22:00",
+        "departureTime": "14:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "14:38:00",
+        "departureTime": "14:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "14:41:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "14:46:00",
+        "departureTime": "14:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "14:53:00",
+        "departureTime": "14:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_1246_31541",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1437_32156",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32156",
+    "trainNumber": "233D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "14:37:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "14:43:00",
+        "departureTime": "14:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "14:54:00",
+        "departureTime": "14:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "14:57:00",
+        "departureTime": "14:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "15:05:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "15:11:00",
+        "departureTime": "15:12:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1512_32156",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1456_31549",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31549",
+    "trainNumber": "8774D",
+    "trainType": "local",
+    "trainName": "丹後あかまつ4号",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "天橋立",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "14:54:00",
+        "departureTime": "14:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "15:02:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "15:15:00",
+        "departureTime": "15:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "15:29:00",
+        "departureTime": "15:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "15:34:00",
+        "departureTime": "15:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "15:39:00",
+        "departureTime": "15:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-02_1448_31549",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1528_31550",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31550",
+    "trainNumber": "332D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "峰山",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "15:27:00",
+        "departureTime": "15:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "15:34:00",
+        "departureTime": "15:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-06_1456_31550",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1537_32157",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32157",
+    "trainNumber": "235D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "15:37:00",
+        "departureTime": "15:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "15:43:00",
+        "departureTime": "15:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "15:48:00",
+        "departureTime": "15:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "15:58:00",
+        "departureTime": "15:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "16:05:00",
+        "departureTime": "16:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "16:12:00",
+        "departureTime": "16:13:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1613_32157",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1627_31542",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31542",
+    "trainNumber": "234D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "16:24:00",
+        "departureTime": "16:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "16:32:00",
+        "departureTime": "16:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "16:39:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "16:47:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "16:54:00",
+        "departureTime": "16:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "17:01:00",
+        "departureTime": "17:01:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_1451_31542",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1637_32158",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32158",
+    "trainNumber": "237D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "16:37:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "16:44:00",
+        "departureTime": "16:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "16:49:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "16:54:00",
+        "departureTime": "16:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "16:57:00",
+        "departureTime": "16:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "17:04:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "17:11:00",
+        "departureTime": "17:14:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1714_32158",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1714_31543",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31543",
+    "trainNumber": "236D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "17:13:00",
+        "departureTime": "17:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "17:27:00",
+        "departureTime": "17:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "17:35:00",
+        "departureTime": "17:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "17:40:00",
+        "departureTime": "17:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "17:50:00",
+        "departureTime": "17:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_1549_31543",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1737_32159",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32159",
+    "trainNumber": "239D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "17:37:00",
+        "departureTime": "17:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "17:43:00",
+        "departureTime": "17:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "17:48:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "17:53:00",
+        "departureTime": "17:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "17:56:00",
+        "departureTime": "17:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "18:04:00",
+        "departureTime": "18:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:15:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1815_32159",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1811_31544",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31544",
+    "trainNumber": "238D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "18:05:00",
+        "departureTime": "18:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "18:16:00",
+        "departureTime": "18:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "18:24:00",
+        "departureTime": "18:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "18:27:00",
+        "departureTime": "18:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "18:32:00",
+        "departureTime": "18:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "18:37:00",
+        "departureTime": "18:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_1646_31544",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1837_32160",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32160",
+    "trainNumber": "241D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "18:37:00",
+        "departureTime": "18:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "18:43:00",
+        "departureTime": "18:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "18:48:00",
+        "departureTime": "18:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "18:54:00",
+        "departureTime": "18:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "18:57:00",
+        "departureTime": "18:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "19:05:00",
+        "departureTime": "19:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "19:14:00",
+        "departureTime": "19:23:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_1923_32160",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_1919_31545",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31545",
+    "trainNumber": "240D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "19:18:00",
+        "departureTime": "19:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "19:25:00",
+        "departureTime": "19:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "19:33:00",
+        "departureTime": "19:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "19:36:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "19:46:00",
+        "departureTime": "19:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:52:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_1756_31545",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_1937_32161",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32161",
+    "trainNumber": "243D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "19:37:00",
+        "departureTime": "19:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "19:43:00",
+        "departureTime": "19:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "19:51:00",
+        "departureTime": "19:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "19:56:00",
+        "departureTime": "19:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "19:59:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "20:08:00",
+        "departureTime": "20:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "20:14:00",
+        "departureTime": "20:19:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_2019_32161",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_2020_31546",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31546",
+    "trainNumber": "242D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "20:19:00",
+        "departureTime": "20:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "20:25:00",
+        "departureTime": "20:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "20:33:00",
+        "departureTime": "20:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "20:36:00",
+        "departureTime": "20:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "20:41:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "20:46:00",
+        "departureTime": "20:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "20:53:00",
+        "departureTime": "20:53:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_1859_31546",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_2027_32162",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32162",
+    "trainNumber": "245D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "豊岡",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "20:27:00",
+        "departureTime": "20:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "20:33:00",
+        "departureTime": "20:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "20:39:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "20:46:00",
+        "departureTime": "20:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "20:49:00",
+        "departureTime": "20:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "20:58:00",
+        "departureTime": "20:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "21:04:00",
+        "departureTime": "21:11:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_2111_32162",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_2111_31556",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31556",
+    "trainNumber": "612D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "網野",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "21:10:00",
+        "departureTime": "21:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "21:16:00",
+        "departureTime": "21:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "21:23:00",
+        "departureTime": "21:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "21:26:00",
+        "departureTime": "21:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "21:31:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "21:36:00",
+        "departureTime": "21:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "21:42:00",
+        "departureTime": "21:42:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-07_2032_31556",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_2144_31547",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "31547",
+    "trainNumber": "244D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "customOrigin": "豊岡",
+    "customDestination": "西舞鶴",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "21:43:00",
+        "departureTime": "21:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "21:50:00",
+        "departureTime": "21:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "21:58:00",
+        "departureTime": "21:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "22:02:00",
+        "departureTime": "22:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "22:07:00",
+        "departureTime": "22:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "22:15:00",
+        "departureTime": "22:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "22:22:00",
+        "departureTime": "22:22:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_INB_KTR-T-13_2016_31547",
+    "prevLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_2159_32150",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "32150",
+    "trainNumber": "347D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "customOrigin": "西舞鶴",
+    "customDestination": "網野",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "21:59:00",
+        "departureTime": "21:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "22:05:00",
+        "departureTime": "22:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "22:10:00",
+        "departureTime": "22:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "22:16:00",
+        "departureTime": "22:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "22:19:00",
+        "departureTime": "22:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "22:26:00",
+        "departureTime": "22:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "22:33:00",
+        "departureTime": "22:34:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_KTR-T-01_2234_32150",
+    "throughLineId": "tantetsu_miyatoyo"
+  },
+  {
+    "tripId": "HD_OUT_KTR-M-01_2233_39576",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "39576",
+    "trainNumber": "349D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KTR-M-01",
+    "destinationStationId": "KTR-M-07",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "22:33:00",
+        "departureTime": "22:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "22:39:00",
+        "departureTime": "22:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "22:44:00",
+        "departureTime": "22:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "22:50:00",
+        "departureTime": "22:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "22:53:00",
+        "departureTime": "22:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "23:00:00",
+        "departureTime": "23:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "23:07:00",
+        "departureTime": "23:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_KTR-M-07_2238_38194",
+    "lineId": "tantetsu_miyamai",
+    "trainId": "38194",
+    "trainNumber": "614D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KTR-M-07",
+    "destinationStationId": "KTR-M-01",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KTR-M-07",
+        "arrivalTime": "22:38:00",
+        "departureTime": "22:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-06",
+        "arrivalTime": "22:43:00",
+        "departureTime": "22:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-05",
+        "arrivalTime": "22:51:00",
+        "departureTime": "22:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-04",
+        "arrivalTime": "22:56:00",
+        "departureTime": "22:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-03",
+        "arrivalTime": "23:00:00",
+        "departureTime": "23:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-02",
+        "arrivalTime": "23:05:00",
+        "departureTime": "23:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KTR-M-01",
+        "arrivalTime": "23:12:00",
+        "departureTime": "23:12:00",
+        "isPassing": false
+      }
+    ]
+  }
+]

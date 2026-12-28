@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YOKOHAMA_BLUE_STATIONS } from './stations';
-import { YOKOHAMA_BLUE_TRACK_SEGMENTS } from './trackGeometry';
 import { YOKOHAMA_BLUE_TRAIN_TYPES } from './trainTypes';
 
 export const yokohamaBlueLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const yokohamaBlueLine: LineDefinition = {
     "outbound": "横浜・新横浜・あざみ野方面",
     "inboundFull": "上り 戸塚・湘南台方面",
     "outboundFull": "下り 横浜・新横浜・あざみ野方面",
-    "inboundShort": "戸塚",
-    "outboundShort": "横浜"
+    "inboundShort": "上り（湘南台方面）",
+    "outboundShort": "下り（あざみ野方面）"
 },
   stations: YOKOHAMA_BLUE_STATIONS,
-  trackSegments: YOKOHAMA_BLUE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YOKOHAMA_BLUE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

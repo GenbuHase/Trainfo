@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JOBAN_TORIDE_IWAKI_STATIONS } from './stations';
 import { JOBAN_TORIDE_IWAKI_TRAIN_TYPES } from './trainTypes';
-import { JOBAN_TORIDE_IWAKI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jobanTorideIwakiLine: LineDefinition = {
   id: 'jr_joban_toride_iwaki',
@@ -20,11 +19,11 @@ export const jobanTorideIwakiLine: LineDefinition = {
     outbound: '水戸・いわき方面',
     inboundFull: '上り 土浦・取手・上野・品川方面',
     outboundFull: '下り 水戸・高萩・いわき方面',
-    inboundShort: '上野方面',
-    outboundShort: 'いわき方面',
+    inboundShort: '上り（上野方面）',
+    outboundShort: '下り（いわき方面）',
   },
   stations: JOBAN_TORIDE_IWAKI_STATIONS,
-  trackSegments: JOBAN_TORIDE_IWAKI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOBAN_TORIDE_IWAKI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

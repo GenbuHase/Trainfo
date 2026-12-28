@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOKYU_TAMAGAWA_STATIONS } from './stations';
-import { TOKYU_TAMAGAWA_TRACK_SEGMENTS } from './trackGeometry';
 import { TOKYU_TAMAGAWA_TRAIN_TYPES } from './trainTypes';
 
 export const tokyuTamagawaLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const tokyuTamagawaLine: LineDefinition = {
     "outbound": "蒲田方面",
     "inboundFull": "上り 多摩川方面",
     "outboundFull": "下り 蒲田方面",
-    "inboundShort": "多摩川方面",
-    "outboundShort": "蒲田方面"
+    "inboundShort": "上り（多摩川方面）",
+    "outboundShort": "下り（蒲田方面）"
 },
   stations: TOKYU_TAMAGAWA_STATIONS,
-  trackSegments: TOKYU_TAMAGAWA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKYU_TAMAGAWA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { TOGANE_STATIONS } from './stations';
 import { TOGANE_TRAIN_TYPES } from './trainTypes';
-import { TOGANE_TRACK_SEGMENTS } from './trackGeometry';
 
 export const toganeLine: LineDefinition = {
   id: 'jr_togane',
@@ -17,11 +16,11 @@ export const toganeLine: LineDefinition = {
   "outbound": "下り 東金・成東方面",
   "inboundFull": "上り 大網・千葉・東京方面",
   "outboundFull": "下り 東金・成東方面",
-  "inboundShort": "大網方面",
-  "outboundShort": "成東方面"
+  "inboundShort": "上り（大網方面）",
+  "outboundShort": "下り（成東方面）"
 },
   stations: TOGANE_STATIONS,
-  trackSegments: TOGANE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOGANE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

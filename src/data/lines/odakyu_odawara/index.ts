@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ODAKYU_ODAWARA_STATIONS } from './stations';
-import { ODAKYU_ODAWARA_TRACK_SEGMENTS } from './trackGeometry';
 import { ODAKYU_ODAWARA_TRAIN_TYPES } from './trainTypes';
 
 export const odakyuOdawaraLine: LineDefinition = {
@@ -12,7 +11,7 @@ export const odakyuOdawaraLine: LineDefinition = {
   accentColor: '#0065af',
   defaultCars: 10,
   stations: ODAKYU_ODAWARA_STATIONS,
-  trackSegments: ODAKYU_ODAWARA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ODAKYU_ODAWARA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],
@@ -25,7 +24,7 @@ export const odakyuOdawaraLine: LineDefinition = {
     outbound: '小田原・箱根湯本方面',
     inboundFull: '上り 新宿・代々木上原方面',
     outboundFull: '下り 小田原・箱根湯本方面',
-    inboundShort: '上り (新宿方面)',
-    outboundShort: '下り (小田原方面)',
+    inboundShort: '上り（新宿方面）',
+    outboundShort: '下り（小田原方面）',
   },
 };

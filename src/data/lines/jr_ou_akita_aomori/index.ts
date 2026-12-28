@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OU_AKITA_AOMORI_STATIONS } from './stations';
-import { OU_AKITA_AOMORI_TRACK_SEGMENTS } from './trackGeometry';
 import { OU_AKITA_AOMORI_TRAIN_TYPES } from './trainTypes';
 
 export const ouAkitaAomoriLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const ouAkitaAomoriLine: LineDefinition = {
   "outbound": "青森方面",
   "inboundFull": "上り 秋田方面",
   "outboundFull": "下り 青森方面",
-  "inboundShort": "秋田方面",
-  "outboundShort": "青森方面"
+  "inboundShort": "上り（秋田方面）",
+  "outboundShort": "下り（青森方面）"
 },
   stations: OU_AKITA_AOMORI_STATIONS,
-  trackSegments: OU_AKITA_AOMORI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OU_AKITA_AOMORI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { NIHONKAI_HISUI_STATIONS } from './stations';
-import { NIHONKAI_HISUI_TRACK_SEGMENTS } from './trackGeometry';
 import { NIHONKAI_HISUI_TRAIN_TYPES } from './trainTypes';
 
 export const nihonkaiHisuiLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const nihonkaiHisuiLine: LineDefinition = {
     outbound: '直江津方面',
     inboundFull: '上り 糸魚川・泊方面',
     outboundFull: '下り 谷浜・直江津方面',
-    inboundShort: '泊方面',
-    outboundShort: '直江津方面',
+    inboundShort: '上り（泊方面）',
+    outboundShort: '下り（直江津方面）',
   },
   stations: NIHONKAI_HISUI_STATIONS,
-  trackSegments: NIHONKAI_HISUI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: NIHONKAI_HISUI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

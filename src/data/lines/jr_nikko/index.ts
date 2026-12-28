@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JR_NIKKO_STATIONS } from './stations';
-import { JR_NIKKO_TRACK_SEGMENTS } from './trackGeometry';
 import { JR_NIKKO_TRAIN_TYPES } from './trainTypes';
 
 export const jrNikkoLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const jrNikkoLine: LineDefinition = {
     "outbound": "日光方面",
     "inboundFull": "上り 宇都宮方面",
     "outboundFull": "下り 日光方面",
-    "inboundShort": "宇都宮方面",
-    "outboundShort": "日光方面"
+    "inboundShort": "上り（宇都宮方面）",
+    "outboundShort": "下り（日光方面）"
 },
   stations: JR_NIKKO_STATIONS,
-  trackSegments: JR_NIKKO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_NIKKO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

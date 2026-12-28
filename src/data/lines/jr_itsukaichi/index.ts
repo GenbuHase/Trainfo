@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ITSUKAICHI_STATIONS } from './stations';
-import { ITSUKAICHI_TRACK_SEGMENTS } from './trackGeometry';
 import { ITSUKAICHI_TRAIN_TYPES } from './trainTypes';
 
 export const itsukaichiLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const itsukaichiLine: LineDefinition = {
     outbound: '武蔵五日市方面',
     inboundFull: '上り 拝島・立川・東京方面',
     outboundFull: '下り 武蔵五日市方面',
-    inboundShort: '拝島方面',
-    outboundShort: '五日市方面',
+    inboundShort: '上り（拝島方面）',
+    outboundShort: '下り（五日市方面）',
   },
   stations: ITSUKAICHI_STATIONS,
-  trackSegments: ITSUKAICHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ITSUKAICHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

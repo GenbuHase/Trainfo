@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SOTETSU_MAIN_STATIONS } from './stations';
-import { SOTETSU_MAIN_TRACK_SEGMENTS } from './trackGeometry';
 import { SOTETSU_MAIN_TRAIN_TYPES } from './trainTypes';
 
 export const sotetsuMainLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const sotetsuMainLine: LineDefinition = {
     outbound: '海老名方面',
     inboundFull: '上り 横浜・新横浜方面',
     outboundFull: '下り 二俣川・海老名方面',
-    inboundShort: '横浜方面',
-    outboundShort: '海老名方面',
+    inboundShort: '上り（横浜方面）',
+    outboundShort: '下り（海老名方面）',
   },
   stations: SOTETSU_MAIN_STATIONS,
-  trackSegments: SOTETSU_MAIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SOTETSU_MAIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

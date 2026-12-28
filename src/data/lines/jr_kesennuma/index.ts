@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KESENNUMA_STATIONS } from './stations';
-import { KESENNUMA_TRACK_SEGMENTS } from './trackGeometry';
 import { KESENNUMA_TRAIN_TYPES } from './trainTypes';
 
 export const kesennumaLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const kesennumaLine: LineDefinition = {
     "outbound": "柳津方面",
     "inboundFull": "上り 前谷地・小牛田方面",
     "outboundFull": "下り 柳津方面",
-    "inboundShort": "上り (前谷地方面)",
-    "outboundShort": "下り (柳津方面)"
+    "inboundShort": "上り（前谷地方面）",
+    "outboundShort": "下り（柳津方面）"
 },
   stations: KESENNUMA_STATIONS,
-  trackSegments: KESENNUMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KESENNUMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

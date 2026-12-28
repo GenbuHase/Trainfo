@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_KAMEIDO_STATIONS } from './stations';
-import { TOBU_KAMEIDO_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuKameidoLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const tobuKameidoLine: LineDefinition = {
       "outbound": "亀戸方面",
       "inboundFull": "上り 曳舟方面",
       "outboundFull": "下り 亀戸方面",
-      "inboundShort": "曳舟方面",
-      "outboundShort": "亀戸方面"
+      "inboundShort": "上り（曳舟方面）",
+      "outboundShort": "下り（亀戸方面）"
   },
   stations: TOBU_KAMEIDO_STATIONS,
-  trackSegments: TOBU_KAMEIDO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

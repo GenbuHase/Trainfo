@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SENSEKI_TOHOKU_STATIONS } from './stations';
-import { SENSEKI_TOHOKU_TRACK_SEGMENTS } from './trackGeometry';
 import { SENSEKI_TOHOKU_TRAIN_TYPES } from './trainTypes';
 
 export const sensekiTohokuLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const sensekiTohokuLine: LineDefinition = {
     "outbound": "高城町・石巻方面",
     "inboundFull": "上り 塩釜・仙台方面",
     "outboundFull": "下り 高城町・矢本・石巻方面",
-    "inboundShort": "仙台方面",
-    "outboundShort": "石巻方面"
+    "inboundShort": "上り（仙台方面）",
+    "outboundShort": "下り（石巻方面）"
 },
   stations: SENSEKI_TOHOKU_STATIONS,
-  trackSegments: SENSEKI_TOHOKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SENSEKI_TOHOKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

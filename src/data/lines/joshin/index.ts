@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JOSHIN_STATIONS } from './stations';
-import { JOSHIN_TRACK_SEGMENTS } from './trackGeometry';
 import { JOSHIN_TRAIN_TYPES } from './trainTypes';
 
 export const joshinLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const joshinLine: LineDefinition = {
     "outbound": "富岡・下仁田方面",
     "inboundFull": "上り 高崎方面",
     "outboundFull": "下り 富岡・下仁田方面",
-    "inboundShort": "高崎方面",
-    "outboundShort": "富岡"
+    "inboundShort": "上り（高崎方面）",
+    "outboundShort": "下り（下仁田方面）"
 },
   stations: JOSHIN_STATIONS,
-  trackSegments: JOSHIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOSHIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

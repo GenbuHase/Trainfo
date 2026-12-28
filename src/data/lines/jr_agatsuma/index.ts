@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JR_AGATSUMA_STATIONS } from './stations';
-import { JR_AGATSUMA_TRACK_SEGMENTS } from './trackGeometry';
 import { JR_AGATSUMA_TRAIN_TYPES } from './trainTypes';
 
 export const jrAgatsumaLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const jrAgatsumaLine: LineDefinition = {
     "outbound": "長野原草津口・大前方面",
     "inboundFull": "上り 高崎・渋川方面",
     "outboundFull": "下り 長野原草津口・大前方面",
-    "inboundShort": "高崎",
-    "outboundShort": "長野原草津口"
+    "inboundShort": "上り（高崎方面）",
+    "outboundShort": "下り（大前方面）"
 },
   stations: JR_AGATSUMA_STATIONS,
-  trackSegments: JR_AGATSUMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_AGATSUMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

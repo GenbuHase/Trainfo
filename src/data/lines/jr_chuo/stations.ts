@@ -28,11 +28,10 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
       "commuter_rapid",
       "special_rapid",
@@ -67,17 +66,18 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
       "commuter_rapid",
       "special_rapid",
       "chuo_special_rapid",
-      "ome_special_rapid"
+      "ome_special_rapid",
+      "commuter_special_rapid"
     ],
+    "isMajor": true,
     "platforms": {
       "inbound": "5番線",
       "outbound": "6番線"
@@ -106,12 +106,12 @@ export const CHUO_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
       "commuter_rapid",
       "special_rapid",
       "chuo_special_rapid",
-      "ome_special_rapid"
+      "ome_special_rapid",
+      "commuter_special_rapid"
     ],
     "isMajor": true,
     "platforms": {
@@ -139,19 +139,18 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
       "commuter_rapid",
       "special_rapid",
       "chuo_special_rapid",
       "ome_special_rapid",
-      "commuter_special_rapid",
-      "limited_exp"
+      "commuter_special_rapid"
     ],
+    "isMajor": true,
     "platforms": {
       "inbound": "2番線",
       "outbound": "1番線"
@@ -184,11 +183,10 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
       "commuter_rapid",
       "special_rapid",
@@ -222,11 +220,10 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
       "commuter_rapid",
       "special_rapid",
@@ -257,13 +254,13 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "4番線",
       "outbound": "3番線"
@@ -287,13 +284,13 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "4番線",
       "outbound": "3番線"
@@ -318,14 +315,14 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
       "commuter_rapid"
     ],
+    "isMajor": true,
     "platforms": {
       "inbound": "4番線",
       "outbound": "3番線"
@@ -349,13 +346,13 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "4番線",
       "outbound": "3番線"
@@ -380,14 +377,12 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
-      "commuter_rapid",
-      "commuter_special_rapid"
+      "commuter_rapid"
     ],
     "isMajor": true,
     "platforms": {
@@ -413,17 +408,15 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
       "rapid",
       "commuter_rapid",
       "special_rapid",
       "chuo_special_rapid",
-      "ome_special_rapid",
-      "limited_exp"
+      "ome_special_rapid"
     ],
     "isMajor": true,
     "platforms": {
@@ -449,14 +442,13 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "rapid",
-      "commuter_rapid"
+      "rapid"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "4番線",
       "outbound": "3番線"
@@ -478,14 +470,13 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "rapid",
-      "commuter_rapid"
+      "rapid"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "3番線",
       "outbound": "1番線"
@@ -507,14 +498,15 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
       "local",
       "rapid",
-      "commuter_rapid"
+      "regular"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "3・4番線",
       "outbound": "1・2番線"
@@ -539,7 +531,7 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
@@ -549,7 +541,8 @@ export const CHUO_STATIONS: Station[] = [
       "special_rapid",
       "chuo_special_rapid",
       "ome_special_rapid",
-      "commuter_special_rapid"
+      "commuter_special_rapid",
+      "regular"
     ],
     "isMajor": true,
     "platforms": {
@@ -575,15 +568,15 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
       "local",
       "rapid",
-      "commuter_rapid"
+      "regular"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2番線",
       "outbound": "1番線"
@@ -607,15 +600,15 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
       "local",
       "rapid",
-      "commuter_rapid",
       "regular"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "2・3番線",
       "outbound": "1番線"
@@ -641,7 +634,7 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
@@ -677,18 +670,17 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
       "local",
       "rapid",
       "commuter_rapid",
-      "special_rapid",
       "chuo_special_rapid",
-      "ome_special_rapid",
       "regular"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "2番線",
       "outbound": "1番線"
@@ -717,11 +709,10 @@ export const CHUO_STATIONS: Station[] = [
       "local",
       "rapid",
       "commuter_rapid",
-      "special_rapid",
       "chuo_special_rapid",
-      "ome_special_rapid",
       "regular"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "3・4番線",
       "outbound": "1・2番線"
@@ -747,16 +738,14 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
       "local",
       "rapid",
       "commuter_rapid",
-      "special_rapid",
       "chuo_special_rapid",
-      "ome_special_rapid",
       "commuter_special_rapid",
       "limited_exp",
       "regular"
@@ -783,19 +772,17 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
       "local",
       "rapid",
       "commuter_rapid",
-      "special_rapid",
       "chuo_special_rapid",
-      "ome_special_rapid",
-      "commuter_special_rapid",
       "regular"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "2番線",
       "outbound": "1番線"
@@ -820,18 +807,15 @@ export const CHUO_STATIONS: Station[] = [
       "elevator": true,
       "restroom": true,
       "multipurposeToilet": true,
-      "waitingRoom": true,
+      "waitingRoom": false,
       "ticketOffice": true
     },
     "stoppingTypes": [
       "local",
       "rapid",
       "commuter_rapid",
-      "special_rapid",
       "chuo_special_rapid",
-      "ome_special_rapid",
       "commuter_special_rapid",
-      "limited_exp",
       "regular"
     ],
     "isMajor": true,

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { UEDA_BESSHO_STATIONS } from './stations';
-import { UEDA_BESSHO_TRACK_SEGMENTS } from './trackGeometry';
 import { UEDA_BESSHO_TRAIN_TYPES } from './trainTypes';
 
 export const uedaBesshoLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const uedaBesshoLine: LineDefinition = {
     "outbound": "別所温泉方面",
     "inboundFull": "上り 下之郷・上田方面",
     "outboundFull": "下り 下之郷・別所温泉方面",
-    "inboundShort": "上田方面",
-    "outboundShort": "別所温泉方面"
+    "inboundShort": "上り（上田方面）",
+    "outboundShort": "下り（別所温泉方面）"
 },
   stations: UEDA_BESSHO_STATIONS,
-  trackSegments: UEDA_BESSHO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: UEDA_BESSHO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

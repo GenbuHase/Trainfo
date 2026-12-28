@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SENDAI_AIRPORT_STATIONS } from './stations';
-import { SENDAI_AIRPORT_TRACK_SEGMENTS } from './trackGeometry';
 import { SENDAI_AIRPORT_TRAIN_TYPES } from './trainTypes';
 
 export const sendaiAirportLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const sendaiAirportLine: LineDefinition = {
     "outbound": "仙台空港方面",
     "inboundFull": "上り 名取・仙台方面",
     "outboundFull": "下り 仙台空港方面",
-    "inboundShort": "上り (名取方面)",
-    "outboundShort": "下り (仙台空港方面)"
+    "inboundShort": "上り（名取方面）",
+    "outboundShort": "下り（仙台空港方面）"
 },
   stations: SENDAI_AIRPORT_STATIONS,
-  trackSegments: SENDAI_AIRPORT_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SENDAI_AIRPORT_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

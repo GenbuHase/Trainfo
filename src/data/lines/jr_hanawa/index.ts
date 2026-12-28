@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HANAWA_STATIONS } from './stations';
-import { HANAWA_TRACK_SEGMENTS } from './trackGeometry';
 import { HANAWA_TRAIN_TYPES } from './trainTypes';
 
 export const hanawaLine: LineDefinition = {
@@ -18,11 +17,11 @@ export const hanawaLine: LineDefinition = {
     "outbound": "鹿角花輪・十和田南・大館方面",
     "inboundFull": "上り 好摩・盛岡方面",
     "outboundFull": "下り 鹿角花輪・大館方面",
-    "inboundShort": "盛岡方面",
-    "outboundShort": "大館方面"
+    "inboundShort": "上り（盛岡方面）",
+    "outboundShort": "下り（大館方面）"
 },
   stations: HANAWA_STATIONS,
-  trackSegments: HANAWA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HANAWA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

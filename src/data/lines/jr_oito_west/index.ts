@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OITO_WEST_STATIONS } from './stations';
-import { OITO_WEST_TRACK_SEGMENTS } from './trackGeometry';
 import { OITO_WEST_TRAIN_TYPES } from './trainTypes';
 
 export const oitoWestLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const oitoWestLine: LineDefinition = {
     outbound: '糸魚川方面',
     inboundFull: '上り 平岩・南小谷方面',
     outboundFull: '下り 糸魚川方面',
-    inboundShort: '南小谷方面',
-    outboundShort: '糸魚川方面',
+    inboundShort: '上り（南小谷方面）',
+    outboundShort: '下り（糸魚川方面）',
   },
   stations: OITO_WEST_STATIONS,
-  trackSegments: OITO_WEST_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OITO_WEST_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { RYUTETSU_STATIONS } from './stations';
-import { RYUTETSU_TRACK_SEGMENTS } from './trackGeometry';
 import { RYUTETSU_TRAIN_TYPES } from './trainTypes';
 
 export const ryutetsuLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const ryutetsuLine: LineDefinition = {
     "outbound": "流山方面",
     "inboundFull": "上り 馬橋方面",
     "outboundFull": "下り 流山方面",
-    "inboundShort": "馬橋方面",
-    "outboundShort": "流山方面"
+    "inboundShort": "上り（馬橋方面）",
+    "outboundShort": "下り（流山方面）"
 },
   stations: RYUTETSU_STATIONS,
-  trackSegments: RYUTETSU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: RYUTETSU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

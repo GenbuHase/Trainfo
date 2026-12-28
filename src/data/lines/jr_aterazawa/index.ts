@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ATERAZAWA_STATIONS } from './stations';
-import { ATERAZAWA_TRACK_SEGMENTS } from './trackGeometry';
 import { ATERAZAWA_TRAIN_TYPES } from './trainTypes';
 
 export const aterazawaLine: LineDefinition = {
@@ -18,11 +17,11 @@ export const aterazawaLine: LineDefinition = {
     "outbound": "寒河江・左沢方面",
     "inboundFull": "上り 寒河江・山形方面",
     "outboundFull": "下り 寒河江・左沢方面",
-    "inboundShort": "山形方面",
-    "outboundShort": "左沢方面"
+    "inboundShort": "上り（山形方面）",
+    "outboundShort": "下り（左沢方面）"
 },
   stations: ATERAZAWA_STATIONS,
-  trackSegments: ATERAZAWA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ATERAZAWA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

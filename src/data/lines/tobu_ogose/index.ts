@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { STATIONS } from './stations';
-import { STATION_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const ogoseLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const ogoseLine: LineDefinition = {
     outbound: '越生方面',
     inboundFull: '上り 坂戸方面',
     outboundFull: '下り 越生方面',
-    inboundShort: '上り (坂戸方面)',
-    outboundShort: '下り (越生方面)',
+    inboundShort: '上り（坂戸方面）',
+    outboundShort: '下り（越生方面）',
   },
   stations: STATIONS,
-  trackSegments: STATION_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { RIKUU_EAST_STATIONS } from './stations';
-import { RIKUU_EAST_TRACK_SEGMENTS } from './trackGeometry';
 import { RIKUU_EAST_TRAIN_TYPES } from './trainTypes';
 
 export const rikuuEastLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const rikuuEastLine: LineDefinition = {
     "outbound": "鳴子温泉・新庄方面",
     "inboundFull": "上り 鳴子温泉・古川・小牛田方面",
     "outboundFull": "下り 古川・鳴子温泉・新庄方面",
-    "inboundShort": "小牛田方面",
-    "outboundShort": "新庄方面"
+    "inboundShort": "上り（小牛田方面）",
+    "outboundShort": "下り（新庄方面）"
 },
   stations: RIKUU_EAST_STATIONS,
-  trackSegments: RIKUU_EAST_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: RIKUU_EAST_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

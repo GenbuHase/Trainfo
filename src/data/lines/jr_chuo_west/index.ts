@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_CHUO_WEST_STATIONS } from './stations';
 import { JR_CHUO_WEST_TRAIN_TYPES } from './trainTypes';
-import { JR_CHUO_WEST_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrChuoWestLine: LineDefinition = {
   id: 'jr_chuo_west',
@@ -17,11 +16,11 @@ export const jrChuoWestLine: LineDefinition = {
     "outbound": "中津川・塩尻方面",
     "inboundFull": "上り 多治見・名古屋方面",
     "outboundFull": "下り 中津川・木曽福島・塩尻方面",
-    "inboundShort": "名古屋方面",
-    "outboundShort": "塩尻方面"
+    "inboundShort": "上り（名古屋方面）",
+    "outboundShort": "下り（塩尻方面）"
 },
   stations: JR_CHUO_WEST_STATIONS,
-  trackSegments: JR_CHUO_WEST_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_CHUO_WEST_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

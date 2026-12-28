@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_URBAN_PARK_STATIONS } from './stations';
-import { TOBU_URBAN_PARK_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuUrbanParkLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const tobuUrbanParkLine: LineDefinition = {
       "outbound": "柏・船橋方面",
       "inboundFull": "大宮方面",
       "outboundFull": "柏・船橋方面",
-      "inboundShort": "大宮方面",
-      "outboundShort": "船橋方面"
+      "inboundShort": "上り（大宮方面）",
+      "outboundShort": "下り（船橋方面）"
   },
   stations: TOBU_URBAN_PARK_STATIONS,
-  trackSegments: TOBU_URBAN_PARK_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

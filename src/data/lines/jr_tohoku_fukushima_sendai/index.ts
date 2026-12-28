@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOHOKU_FUKUSHIMA_SENDAI_STATIONS } from './stations';
-import { TOHOKU_FUKUSHIMA_SENDAI_TRACK_SEGMENTS } from './trackGeometry';
 import { TOHOKU_FUKUSHIMA_SENDAI_TRAIN_TYPES } from './trainTypes';
 
 export const tohokuFukushimaSendaiLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const tohokuFukushimaSendaiLine: LineDefinition = {
     "outbound": "岩沼・仙台方面",
     "inboundFull": "上り 白石・福島方面",
     "outboundFull": "下り 岩沼・仙台方面",
-    "inboundShort": "福島方面",
-    "outboundShort": "仙台方面"
+    "inboundShort": "上り（福島方面）",
+    "outboundShort": "下り（仙台方面）"
 },
   stations: TOHOKU_FUKUSHIMA_SENDAI_STATIONS,
-  trackSegments: TOHOKU_FUKUSHIMA_SENDAI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOHOKU_FUKUSHIMA_SENDAI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

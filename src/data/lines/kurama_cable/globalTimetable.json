@@ -1,0 +1,3138 @@
+[
+  {
+    "tripId": "WD_OUT_kurama_cable_0800_1",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_0800_2",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_0820_3",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:22:00",
+        "departureTime": "08:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_0820_4",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:22:00",
+        "departureTime": "08:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_0840_5",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:42:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_0840_6",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:42:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_0900_7",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_0900_8",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_0920_9",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:22:00",
+        "departureTime": "09:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_0920_10",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:22:00",
+        "departureTime": "09:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_0940_11",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:42:00",
+        "departureTime": "09:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_0940_12",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:42:00",
+        "departureTime": "09:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1000_13",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:02:00",
+        "departureTime": "10:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1000_14",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:02:00",
+        "departureTime": "10:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1020_15",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:22:00",
+        "departureTime": "10:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1020_16",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:22:00",
+        "departureTime": "10:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1040_17",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:42:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1040_18",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:42:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1100_19",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:02:00",
+        "departureTime": "11:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1100_20",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:02:00",
+        "departureTime": "11:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1120_21",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:22:00",
+        "departureTime": "11:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1120_22",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:22:00",
+        "departureTime": "11:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1140_23",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:42:00",
+        "departureTime": "11:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1140_24",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:42:00",
+        "departureTime": "11:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1200_25",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:02:00",
+        "departureTime": "12:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1200_26",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:02:00",
+        "departureTime": "12:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1220_27",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:22:00",
+        "departureTime": "12:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1220_28",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:22:00",
+        "departureTime": "12:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1240_29",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:42:00",
+        "departureTime": "12:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1240_30",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:42:00",
+        "departureTime": "12:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1300_31",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:02:00",
+        "departureTime": "13:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1300_32",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:02:00",
+        "departureTime": "13:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1320_33",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:22:00",
+        "departureTime": "13:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1320_34",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:22:00",
+        "departureTime": "13:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1340_35",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:42:00",
+        "departureTime": "13:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1340_36",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:42:00",
+        "departureTime": "13:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1400_37",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1400_38",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1420_39",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:22:00",
+        "departureTime": "14:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1420_40",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:22:00",
+        "departureTime": "14:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1440_41",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:42:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1440_42",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:42:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1500_43",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:02:00",
+        "departureTime": "15:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1500_44",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:02:00",
+        "departureTime": "15:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1520_45",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_45",
+    "trainNumber": "45レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:22:00",
+        "departureTime": "15:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1520_46",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_46",
+    "trainNumber": "46レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:22:00",
+        "departureTime": "15:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1540_47",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_47",
+    "trainNumber": "47レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1540_48",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_48",
+    "trainNumber": "48レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1600_49",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_49",
+    "trainNumber": "49レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1600_50",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_50",
+    "trainNumber": "50レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1620_51",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_51",
+    "trainNumber": "51レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:22:00",
+        "departureTime": "16:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1620_52",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_52",
+    "trainNumber": "52レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:22:00",
+        "departureTime": "16:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1640_53",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_53",
+    "trainNumber": "53レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:42:00",
+        "departureTime": "16:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1640_54",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_54",
+    "trainNumber": "54レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:42:00",
+        "departureTime": "16:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_kurama_cable_1700_55",
+    "lineId": "kurama_cable",
+    "trainId": "WD_O_55",
+    "trainNumber": "55レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_kurama_cable_1700_56",
+    "lineId": "kurama_cable",
+    "trainId": "WD_I_56",
+    "trainNumber": "56レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_0800_1",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_0800_2",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_0820_3",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:22:00",
+        "departureTime": "08:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_0820_4",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:22:00",
+        "departureTime": "08:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_0840_5",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:42:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_0840_6",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "08:42:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_0900_7",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_0900_8",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_0920_9",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:22:00",
+        "departureTime": "09:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_0920_10",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:22:00",
+        "departureTime": "09:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_0940_11",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:42:00",
+        "departureTime": "09:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_0940_12",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "09:42:00",
+        "departureTime": "09:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1000_13",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:02:00",
+        "departureTime": "10:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1000_14",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:02:00",
+        "departureTime": "10:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1020_15",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:22:00",
+        "departureTime": "10:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1020_16",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:22:00",
+        "departureTime": "10:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1040_17",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:42:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1040_18",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "10:42:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1100_19",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:02:00",
+        "departureTime": "11:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1100_20",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:02:00",
+        "departureTime": "11:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1120_21",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:22:00",
+        "departureTime": "11:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1120_22",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:22:00",
+        "departureTime": "11:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1140_23",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:42:00",
+        "departureTime": "11:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1140_24",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "11:42:00",
+        "departureTime": "11:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1200_25",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:02:00",
+        "departureTime": "12:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1200_26",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:02:00",
+        "departureTime": "12:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1220_27",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:22:00",
+        "departureTime": "12:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1220_28",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:22:00",
+        "departureTime": "12:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1240_29",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:42:00",
+        "departureTime": "12:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1240_30",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "12:42:00",
+        "departureTime": "12:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1300_31",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:02:00",
+        "departureTime": "13:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1300_32",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:02:00",
+        "departureTime": "13:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1320_33",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:22:00",
+        "departureTime": "13:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1320_34",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:22:00",
+        "departureTime": "13:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1340_35",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:42:00",
+        "departureTime": "13:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1340_36",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "13:42:00",
+        "departureTime": "13:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1400_37",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1400_38",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1420_39",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:22:00",
+        "departureTime": "14:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1420_40",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:22:00",
+        "departureTime": "14:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1440_41",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:42:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1440_42",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "14:42:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1500_43",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:02:00",
+        "departureTime": "15:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1500_44",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:02:00",
+        "departureTime": "15:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1520_45",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_45",
+    "trainNumber": "45レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:22:00",
+        "departureTime": "15:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1520_46",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_46",
+    "trainNumber": "46レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:22:00",
+        "departureTime": "15:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1540_47",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_47",
+    "trainNumber": "47レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1540_48",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_48",
+    "trainNumber": "48レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1600_49",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_49",
+    "trainNumber": "49レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1600_50",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_50",
+    "trainNumber": "50レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1620_51",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_51",
+    "trainNumber": "51レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:22:00",
+        "departureTime": "16:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1620_52",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_52",
+    "trainNumber": "52レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:22:00",
+        "departureTime": "16:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1640_53",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_53",
+    "trainNumber": "53レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:42:00",
+        "departureTime": "16:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1640_54",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_54",
+    "trainNumber": "54レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "16:42:00",
+        "departureTime": "16:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_kurama_cable_1700_55",
+    "lineId": "kurama_cable",
+    "trainId": "HD_O_55",
+    "trainNumber": "55レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "KRC-01",
+    "destinationStationId": "KRC-02",
+    "customOrigin": "山門",
+    "customDestination": "多宝塔",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_kurama_cable_1700_56",
+    "lineId": "kurama_cable",
+    "trainId": "HD_I_56",
+    "trainNumber": "56レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "KRC-02",
+    "destinationStationId": "KRC-01",
+    "customOrigin": "多宝塔",
+    "customDestination": "山門",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "KRC-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "KRC-01",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      }
+    ]
+  }
+]

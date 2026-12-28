@@ -28,8 +28,6 @@ export const SOTETSU_SHIN_YOKOHAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "express",
-      "commuter_exp",
       "limited_exp",
       "commuter_limited_exp"
     ],
@@ -62,8 +60,6 @@ export const SOTETSU_SHIN_YOKOHAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "express",
-      "commuter_exp",
       "limited_exp",
       "commuter_limited_exp"
     ],
@@ -71,7 +67,7 @@ export const SOTETSU_SHIN_YOKOHAMA_STATIONS: Station[] = [
       "inbound": "1番線",
       "outbound": "2番線"
     },
-    "isMajor": true
+    "isMajor": false
   },
   {
     "id": "SO-08",
@@ -96,8 +92,6 @@ export const SOTETSU_SHIN_YOKOHAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "express",
-      "commuter_exp",
       "limited_exp",
       "commuter_limited_exp"
     ],

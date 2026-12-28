@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { NAMBOKU_STATIONS } from './stations';
-import { NAMBOKU_TRACK_SEGMENTS } from './trackGeometry';
 import { NAMBOKU_TRAIN_TYPES } from './trainTypes';
 
 export const nambokuLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const nambokuLine: LineDefinition = {
     outbound: '赤羽岩淵・埼玉高速線方面',
     inboundFull: '上り 永田町・白金高輪・目黒・東急線方面',
     outboundFull: '下り 飯田橋・駒込・赤羽岩淵・埼玉高速鉄道線方面',
-    inboundShort: '目黒方面',
-    outboundShort: '赤羽岩淵方面',
+    inboundShort: '上り（目黒方面）',
+    outboundShort: '下り（赤羽岩淵方面）',
   },
   stations: NAMBOKU_STATIONS,
-  trackSegments: NAMBOKU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: NAMBOKU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

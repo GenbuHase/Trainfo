@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HIBIYA_STATIONS } from './stations';
-import { HIBIYA_TRACK_SEGMENTS } from './trackGeometry';
 import { HIBIYA_TRAIN_TYPES } from './trainTypes';
 
 export const hibiyaLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const hibiyaLine: LineDefinition = {
     outbound: '北千住・東武線方面',
     inboundFull: '上り 銀座・霞ケ関・中目黒方面',
     outboundFull: '下り 上野・北千住・東武スカイツリーライン方面',
-    inboundShort: '中目黒方面',
-    outboundShort: '北千住方面',
+    inboundShort: '上り（中目黒方面）',
+    outboundShort: '下り（北千住方面）',
   },
   stations: HIBIYA_STATIONS,
-  trackSegments: HIBIYA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HIBIYA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

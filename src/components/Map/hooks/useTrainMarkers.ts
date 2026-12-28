@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
 import type { ActiveTrain, Direction } from '../../../types';
 import { STATION_MAP } from '../../../data/stations';
@@ -194,10 +194,24 @@ export function useTrainMarkers({
   const latestTrainsMapRef = useRef<Map<string, ActiveTrain>>(new Map());
   const onSelectTrainRef = useRef(onSelectTrain);
   const prevTrainLayerRef = useRef<L.LayerGroup | null>(null);
+  const [viewportVersion, setViewportVersion] = useState(0);
 
   useEffect(() => {
     onSelectTrainRef.current = onSelectTrain;
   }, [onSelectTrain]);
+
+  // 地図のパン・ズーム完了時に画面内カリングを再評価
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    const handleMoveEnd = () => {
+      setViewportVersion((v) => v + 1);
+    };
+    map.on('moveend zoomend', handleMoveEnd);
+    return () => {
+      map.off('moveend zoomend', handleMoveEnd);
+    };
+  }, [mapRef]);
 
   // コンポーネント破棄時またはレイヤー切り替え時のクリーンアップ
   useEffect(() => {
@@ -232,21 +246,29 @@ export function useTrainMarkers({
       hideOtherTrainsOnTracking && isTrackingTrain && selectedTrain
     );
 
+    // パン操作時のチラつきを抑えるため、表示範囲に25%の余白を持たせて画面外マーカーをカリング
+    const map = mapRef.current;
+    const paddedBounds = map.getBounds().pad(0.25);
+
     const filteredTrains = activeTrains.filter((train) => {
-      if (isIsolatingTrackedTrain) {
-        const isTargetTrain =
-          train.tripId === selectedTrain!.tripId ||
-          Boolean(
-            selectedTrain!.isCoupledActive &&
-              (train.coupling?.coupledTripId === selectedTrain!.tripId ||
-                selectedTrain!.coupling?.coupledTripId === train.tripId)
-          );
-        if (!isTargetTrain) return false;
+      const isSelectedTrain =
+        selectedTrain?.tripId === train.tripId ||
+        Boolean(
+          selectedTrain?.isCoupledActive &&
+            (train.coupling?.coupledTripId === selectedTrain?.tripId ||
+              selectedTrain?.coupling?.coupledTripId === train.tripId)
+        );
+      if (isIsolatingTrackedTrain && !isSelectedTrain) {
+        return false;
       }
       if (filterDirection !== 'all' && train.direction !== filterDirection) return false;
       const isLocal = isLocalTrainType(train.trainType);
       if (filterType === 'rapid' && isLocal) return false;
       if (filterType === 'local' && !isLocal) return false;
+      // 選択・追尾中（および併結相手）は画面外でも常に維持
+      if (!isSelectedTrain && !paddedBounds.contains([train.currentLat, train.currentLng])) {
+        return false;
+      }
       return true;
     });
 
@@ -319,7 +341,7 @@ export function useTrainMarkers({
         markersRef.current.delete(tripId);
       }
     }
-  }, [mapRef, trainLayerRef, activeTrains, selectedTrain, filterDirection, filterType, isTrackingTrain, hideOtherTrainsOnTracking]);
+  }, [mapRef, trainLayerRef, activeTrains, selectedTrain, filterDirection, filterType, isTrackingTrain, hideOtherTrainsOnTracking, viewportVersion]);
 
   return { markersRef };
 }

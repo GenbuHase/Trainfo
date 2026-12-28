@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEIBU_KOKUBUNJI_STATIONS } from './stations';
-import { SEIBU_KOKUBUNJI_TRACK_SEGMENTS } from './trackGeometry';
 import { SEIBU_KOKUBUNJI_TRAIN_TYPES } from './trainTypes';
 
 export const seibuKokubunjiLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const seibuKokubunjiLine: LineDefinition = {
     "outbound": "東村山方面",
     "inboundFull": "上り 国分寺方面",
     "outboundFull": "下り 東村山方面",
-    "inboundShort": "国分寺方面",
-    "outboundShort": "東村山方面"
+    "inboundShort": "上り（国分寺方面）",
+    "outboundShort": "下り（東村山方面）"
 },
   stations: SEIBU_KOKUBUNJI_STATIONS,
-  trackSegments: SEIBU_KOKUBUNJI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEIBU_KOKUBUNJI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

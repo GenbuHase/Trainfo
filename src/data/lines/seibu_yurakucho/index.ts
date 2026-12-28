@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEIBU_YURAKUCHO_STATIONS } from './stations';
-import { SEIBU_YURAKUCHO_TRACK_SEGMENTS } from './trackGeometry';
 import { SEIBU_YURAKUCHO_TRAIN_TYPES } from './trainTypes';
 
 export const seibuYurakuchoLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const seibuYurakuchoLine: LineDefinition = {
     outbound: '練馬方面',
     inboundFull: '上り 小竹向原・新木場・元町・中華街方面',
     outboundFull: '下り 練馬・所沢・飯能方面',
-    inboundShort: '小竹向原方面',
-    outboundShort: '練馬方面',
+    inboundShort: '上り（小竹向原方面）',
+    outboundShort: '下り（練馬方面）',
   },
   stations: SEIBU_YURAKUCHO_STATIONS,
-  trackSegments: SEIBU_YURAKUCHO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEIBU_YURAKUCHO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

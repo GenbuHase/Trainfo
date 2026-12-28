@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { OU_SHINJO_OMAGARI_STATIONS } from './stations';
-import { OU_SHINJO_OMAGARI_TRACK_SEGMENTS } from './trackGeometry';
 import { OU_SHINJO_OMAGARI_TRAIN_TYPES } from './trainTypes';
 
 export const ouShinjoOmagariLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const ouShinjoOmagariLine: LineDefinition = {
   "outbound": "大曲方面",
   "inboundFull": "上り 新庄方面",
   "outboundFull": "下り 大曲方面",
-  "inboundShort": "新庄方面",
-  "outboundShort": "大曲方面"
+  "inboundShort": "上り（新庄方面）",
+  "outboundShort": "下り（大曲方面）"
 },
   stations: OU_SHINJO_OMAGARI_STATIONS,
-  trackSegments: OU_SHINJO_OMAGARI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: OU_SHINJO_OMAGARI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

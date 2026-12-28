@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_KANSAI_AIRPORT_STATIONS } from './stations';
 import { JR_KANSAI_AIRPORT_TRAIN_TYPES } from './trainTypes';
-import { JR_KANSAI_AIRPORT_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrKansaiAirportLine: LineDefinition = {
   id: 'jr_kansai_airport',
@@ -17,11 +16,11 @@ export const jrKansaiAirportLine: LineDefinition = {
     "outbound": "関西空港方面",
     "inboundFull": "上り 日根野・天王寺・大阪方面",
     "outboundFull": "下り りんくうタウン・関西空港方面",
-    "inboundShort": "日根野方面",
-    "outboundShort": "関西空港方面"
+    "inboundShort": "上り（日根野方面）",
+    "outboundShort": "下り（関西空港方面）"
 },
   stations: JR_KANSAI_AIRPORT_STATIONS,
-  trackSegments: JR_KANSAI_AIRPORT_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_KANSAI_AIRPORT_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

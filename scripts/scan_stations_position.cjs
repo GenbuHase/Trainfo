@@ -74,7 +74,6 @@ function main() {
 
   for (const lineId of lineDirs) {
     const stationsPath = path.join(LINES_DIR, lineId, 'stations.ts');
-    const trackPath = path.join(LINES_DIR, lineId, 'trackGeometry.ts');
 
     const stExports = loadTsFile(stationsPath);
     if (!stExports) continue;
@@ -97,19 +96,32 @@ function main() {
       allStations.push({ ...st, lineId });
     }
 
-    // trackSegments 配列を探す
-    const trExports = loadTsFile(trackPath);
-    if (trExports) {
-      let segments = null;
-      for (const key of Object.keys(trExports)) {
-        if (Array.isArray(trExports[key]) && trExports[key].length > 0 && trExports[key][0].id && trExports[key][0].coordinates) {
-          segments = trExports[key];
-          break;
+    // trackSegments 配列を探す（trackGeometry.json 優先、なければ .ts フォールバック）
+    const trackJsonPath = path.join(LINES_DIR, lineId, 'trackGeometry.json');
+    const trackTsPath = path.join(LINES_DIR, lineId, 'trackGeometry.ts');
+    let segments = null;
+    if (fs.existsSync(trackJsonPath)) {
+      try {
+        const parsed = JSON.parse(fs.readFileSync(trackJsonPath, 'utf8'));
+        if (Array.isArray(parsed) && parsed.length > 0 && parsed[0].coordinates) {
+          segments = parsed;
+        }
+      } catch (err) {
+        console.error(`Error reading ${trackJsonPath}:`, err.message);
+      }
+    } else {
+      const trExports = loadTsFile(trackTsPath);
+      if (trExports) {
+        for (const key of Object.keys(trExports)) {
+          if (Array.isArray(trExports[key]) && trExports[key].length > 0 && trExports[key][0].id && trExports[key][0].coordinates) {
+            segments = trExports[key];
+            break;
+          }
         }
       }
-      if (segments) {
-        lineSegmentsMap.set(lineId, segments);
-      }
+    }
+    if (segments) {
+      lineSegmentsMap.set(lineId, segments);
     }
   }
 

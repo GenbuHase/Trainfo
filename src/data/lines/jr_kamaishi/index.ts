@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KAMAISHI_STATIONS } from './stations';
-import { KAMAISHI_TRACK_SEGMENTS } from './trackGeometry';
 import { KAMAISHI_TRAIN_TYPES } from './trainTypes';
 
 export const kamaishiLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const kamaishiLine: LineDefinition = {
     "outbound": "遠野・釜石方面",
     "inboundFull": "上り 花巻・盛岡方面",
     "outboundFull": "下り 遠野・釜石方面",
-    "inboundShort": "上り (花巻方面)",
-    "outboundShort": "下り (釜石方面)"
+    "inboundShort": "上り（花巻方面）",
+    "outboundShort": "下り（釜石方面）"
 },
   stations: KAMAISHI_STATIONS,
-  trackSegments: KAMAISHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KAMAISHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

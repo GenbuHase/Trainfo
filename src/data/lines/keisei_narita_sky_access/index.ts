@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEISEI_NARITA_SKY_ACCESS_STATIONS } from './stations';
-import { KEISEI_NARITA_SKY_ACCESS_TRACK_SEGMENTS } from './trackGeometry';
 import { KEISEI_NARITA_SKY_ACCESS_TRAIN_TYPES } from './trainTypes';
 
 export const keiseiNaritaSkyAccessLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const keiseiNaritaSkyAccessLine: LineDefinition = {
     "outbound": "成田湯川・成田空港方面",
     "inboundFull": "上り 京成高砂・京成上野・押上方面",
     "outboundFull": "下り 成田湯川・成田空港方面",
-    "inboundShort": "京成高砂",
-    "outboundShort": "成田湯川"
+    "inboundShort": "上り（京成高砂方面）",
+    "outboundShort": "下り（成田空港方面）"
 },
   stations: KEISEI_NARITA_SKY_ACCESS_STATIONS,
-  trackSegments: KEISEI_NARITA_SKY_ACCESS_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEISEI_NARITA_SKY_ACCESS_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

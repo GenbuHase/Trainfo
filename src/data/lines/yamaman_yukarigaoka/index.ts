@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YAMAMAN_YUKARIGAOKA_STATIONS } from './stations';
-import { YAMAMAN_YUKARIGAOKA_TRACK_SEGMENTS } from './trackGeometry';
 import { YAMAMAN_YUKARIGAOKA_TRAIN_TYPES } from './trainTypes';
 
 export const yamamanYukarigaokaLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const yamamanYukarigaokaLine: LineDefinition = {
     "outbound": "女子大・井野・ユーカリが丘循環",
     "inboundFull": "上り ユーカリが丘方面",
     "outboundFull": "下り 女子大・井野・ユーカリが丘循環",
-    "inboundShort": "ユーカリが丘方面",
-    "outboundShort": "女子大"
+    "inboundShort": "上り（ユーカリが丘方面）",
+    "outboundShort": "下り（女子大・井野方面）"
 },
   stations: YAMAMAN_YUKARIGAOKA_STATIONS,
-  trackSegments: YAMAMAN_YUKARIGAOKA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YAMAMAN_YUKARIGAOKA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

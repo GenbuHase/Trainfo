@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JOETSU_SHINKANSEN_STATIONS } from './stations';
-import { JOETSU_SHINKANSEN_TRACK_SEGMENTS } from './trackGeometry';
 import { JOETSU_SHINKANSEN_TRAIN_TYPES } from './trainTypes';
 
 export const joetsuShinkansenLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const joetsuShinkansenLine: LineDefinition = {
     outbound: '新潟方面',
     inboundFull: '上り 東京方面',
     outboundFull: '下り 高崎・越後湯沢・新潟方面',
-    inboundShort: '東京方面',
-    outboundShort: '新潟方面',
+    inboundShort: '上り（東京方面）',
+    outboundShort: '下り（新潟方面）',
   },
   stations: JOETSU_SHINKANSEN_STATIONS,
-  trackSegments: JOETSU_SHINKANSEN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOETSU_SHINKANSEN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

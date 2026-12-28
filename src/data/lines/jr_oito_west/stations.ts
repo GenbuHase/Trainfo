@@ -21,7 +21,8 @@ export const OITO_WEST_STATIONS: Station[] = [
       "outbound": "2・3番線"
     },
     "stoppingTypes": [
-      "regular"
+      "regular",
+      "local"
     ],
     "facilities": {
       "elevator": true,
@@ -75,7 +76,8 @@ export const OITO_WEST_STATIONS: Station[] = [
       "outbound": "1番線"
     },
     "stoppingTypes": [
-      "regular"
+      "regular",
+      "local"
     ],
     "facilities": {
       "elevator": false,
@@ -96,7 +98,7 @@ export const OITO_WEST_STATIONS: Station[] = [
     "lng": 137.8654071,
     "transfers": [],
     "address": "新潟県糸魚川市大字大所",
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "1番線",
       "outbound": "2番線"
@@ -156,7 +158,8 @@ export const OITO_WEST_STATIONS: Station[] = [
       "outbound": "2番線"
     },
     "stoppingTypes": [
-      "regular"
+      "regular",
+      "local"
     ],
     "facilities": {
       "elevator": false,
@@ -240,7 +243,8 @@ export const OITO_WEST_STATIONS: Station[] = [
       "outbound": "4番線"
     },
     "stoppingTypes": [
-      "regular"
+      "regular",
+      "local"
     ],
     "facilities": {
       "elevator": true,

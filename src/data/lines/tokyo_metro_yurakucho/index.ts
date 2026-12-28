@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YURAKUCHO_STATIONS } from './stations';
-import { YURAKUCHO_TRACK_SEGMENTS } from './trackGeometry';
 import { YURAKUCHO_TRAIN_TYPES } from './trainTypes';
 
 export const yurakuchoLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const yurakuchoLine: LineDefinition = {
     outbound: '新木場方面',
     inboundFull: '上り 和光市・東武東上線方面',
     outboundFull: '下り 有楽町・新木場方面',
-    inboundShort: '和光市方面',
-    outboundShort: '新木場方面',
+    inboundShort: '上り（和光市方面）',
+    outboundShort: '下り（新木場方面）',
   },
   stations: YURAKUCHO_STATIONS,
-  trackSegments: YURAKUCHO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YURAKUCHO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SOTETSU_IZUMINO_STATIONS } from './stations';
-import { SOTETSU_IZUMINO_TRACK_SEGMENTS } from './trackGeometry';
 import { SOTETSU_IZUMINO_TRAIN_TYPES } from './trainTypes';
 
 export const sotetsuIzuminoLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const sotetsuIzuminoLine: LineDefinition = {
     outbound: '湘南台方面',
     inboundFull: '上り 二俣川・横浜・新横浜方面',
     outboundFull: '下り いずみ野・湘南台方面',
-    inboundShort: '二俣川方面',
-    outboundShort: '湘南台方面',
+    inboundShort: '上り（二俣川方面）',
+    outboundShort: '下り（湘南台方面）',
   },
   stations: SOTETSU_IZUMINO_STATIONS,
-  trackSegments: SOTETSU_IZUMINO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SOTETSU_IZUMINO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

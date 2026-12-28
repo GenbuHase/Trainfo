@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { MUSASHINO_STATIONS } from './stations';
-import { MUSASHINO_TRACK_SEGMENTS } from './trackGeometry';
 import { MUSASHINO_TRAIN_TYPES } from './trainTypes';
 
 export const musashinoLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const musashinoLine: LineDefinition = {
     outbound: '西船橋・東京・海浜幕張方面',
     inboundFull: '西行 府中本町・八王子・大宮方面',
     outboundFull: '東行 西船橋・東京・海浜幕張方面',
-    inboundShort: '府中本町方面',
-    outboundShort: '西船橋方面',
+    inboundShort: '上り（府中本町方面）',
+    outboundShort: '下り（西船橋方面）',
   },
   stations: MUSASHINO_STATIONS,
-  trackSegments: MUSASHINO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: MUSASHINO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YOKOHAMA_GREEN_STATIONS } from './stations';
-import { YOKOHAMA_GREEN_TRACK_SEGMENTS } from './trackGeometry';
 import { YOKOHAMA_GREEN_TRAIN_TYPES } from './trainTypes';
 
 export const yokohamaGreenLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const yokohamaGreenLine: LineDefinition = {
     "outbound": "センター南・日吉方面",
     "inboundFull": "上り 中山方面",
     "outboundFull": "下り センター南・日吉方面",
-    "inboundShort": "中山方面",
-    "outboundShort": "センター南"
+    "inboundShort": "上り（中山方面）",
+    "outboundShort": "下り（日吉方面）"
 },
   stations: YOKOHAMA_GREEN_STATIONS,
-  trackSegments: YOKOHAMA_GREEN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YOKOHAMA_GREEN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

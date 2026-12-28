@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SHINETSU_STATIONS } from './stations';
-import { SHINETSU_TRACK_SEGMENTS } from './trackGeometry';
 import { SHINETSU_TRAIN_TYPES } from './trainTypes';
 
 export const shinetsuNaoetsuNiigataLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const shinetsuNaoetsuNiigataLine: LineDefinition = {
     outbound: '新潟方面',
     inboundFull: '上り 長岡・直江津方面',
     outboundFull: '下り 新津・新潟方面',
-    inboundShort: '直江津方面',
-    outboundShort: '新潟方面',
+    inboundShort: '上り（直江津方面）',
+    outboundShort: '下り（新潟方面）',
   },
   stations: SHINETSU_STATIONS,
-  trackSegments: SHINETSU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SHINETSU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

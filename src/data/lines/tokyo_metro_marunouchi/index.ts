@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { MARUNOUCHI_STATIONS } from './stations';
-import { MARUNOUCHI_TRACK_SEGMENTS } from './trackGeometry';
 import { MARUNOUCHI_TRAIN_TYPES } from './trainTypes';
 
 export const marunouchiLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const marunouchiLine: LineDefinition = {
     outbound: '池袋方面',
     inboundFull: '上り 新宿・荻窪・方南町方面',
     outboundFull: '下り 銀座・東京・後楽園・池袋方面',
-    inboundShort: '荻窪方面',
-    outboundShort: '池袋方面',
+    inboundShort: '上り（荻窪方面）',
+    outboundShort: '下り（池袋方面）',
   },
   stations: MARUNOUCHI_STATIONS,
-  trackSegments: MARUNOUCHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: MARUNOUCHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

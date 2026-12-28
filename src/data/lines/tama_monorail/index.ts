@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TAMA_MONORAIL_STATIONS } from './stations';
-import { TAMA_MONORAIL_TRACK_SEGMENTS } from './trackGeometry';
 import { TAMA_MONORAIL_TRAIN_TYPES } from './trainTypes';
 
 export const tamaMonorailLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const tamaMonorailLine: LineDefinition = {
     "outbound": "高幡不動・多摩センター方面",
     "inboundFull": "上り 立川・上北台方面",
     "outboundFull": "下り 高幡不動・多摩センター方面",
-    "inboundShort": "立川",
-    "outboundShort": "高幡不動"
+    "inboundShort": "上り（上北台方面）",
+    "outboundShort": "下り（多摩センター方面）"
 },
   stations: TAMA_MONORAIL_STATIONS,
-  trackSegments: TAMA_MONORAIL_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TAMA_MONORAIL_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

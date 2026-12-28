@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { TOKAIDO_ATAMI_TOYOHASHI_STATIONS } from './stations';
 import { TOKAIDO_ATAMI_TOYOHASHI_TRAIN_TYPES } from './trainTypes';
-import { TOKAIDO_ATAMI_TOYOHASHI_TRACK_SEGMENTS } from './trackGeometry';
 
 export const tokaidoAtamiToyohashiLine: LineDefinition = {
   id: 'jr_tokaido_atami_toyohashi',
@@ -17,11 +16,11 @@ export const tokaidoAtamiToyohashiLine: LineDefinition = {
       "outbound": "静岡・浜松・豊橋方面",
       "inboundFull": "上り 沼津・熱海・東京方面",
       "outboundFull": "下り 静岡・浜松・豊橋方面",
-      "inboundShort": "熱海方面",
-      "outboundShort": "豊橋方面"
+      "inboundShort": "上り（熱海方面）",
+      "outboundShort": "下り（豊橋方面）"
   },
   stations: TOKAIDO_ATAMI_TOYOHASHI_STATIONS,
-  trackSegments: TOKAIDO_ATAMI_TOYOHASHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOKAIDO_ATAMI_TOYOHASHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

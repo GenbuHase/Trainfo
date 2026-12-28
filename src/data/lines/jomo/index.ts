@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { JOMO_STATIONS } from './stations';
-import { JOMO_TRACK_SEGMENTS } from './trackGeometry';
 import { JOMO_TRAIN_TYPES } from './trainTypes';
 
 export const jomoLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const jomoLine: LineDefinition = {
     "outbound": "赤城・西桐生方面",
     "inboundFull": "上り 中央前橋方面",
     "outboundFull": "下り 赤城・西桐生方面",
-    "inboundShort": "中央前橋方面",
-    "outboundShort": "赤城"
+    "inboundShort": "上り（中央前橋方面）",
+    "outboundShort": "下り（西桐生方面）"
 },
   stations: JOMO_STATIONS,
-  trackSegments: JOMO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOMO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

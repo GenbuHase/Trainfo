@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_NARA_STATIONS } from './stations';
 import { JR_NARA_TRAIN_TYPES } from './trainTypes';
-import { JR_NARA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrNaraLine: LineDefinition = {
   id: 'jr_nara',
@@ -17,11 +16,11 @@ export const jrNaraLine: LineDefinition = {
   "outbound": "木津・奈良方面",
   "inboundFull": "上り 宇治・京都方面",
   "outboundFull": "下り 木津・奈良方面",
-  "inboundShort": "京都方面",
-  "outboundShort": "奈良方面"
+  "inboundShort": "上り（京都方面）",
+  "outboundShort": "下り（奈良方面）"
 },
   stations: JR_NARA_STATIONS,
-  trackSegments: JR_NARA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_NARA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

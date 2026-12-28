@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_TAKETOYO_STATIONS } from './stations';
 import { JR_TAKETOYO_TRAIN_TYPES } from './trainTypes';
-import { JR_TAKETOYO_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrTaketoyoLine: LineDefinition = {
   id: 'jr_taketoyo',
@@ -17,11 +16,11 @@ export const jrTaketoyoLine: LineDefinition = {
     "outbound": "半田・武豊方面",
     "inboundFull": "上り 大府・名古屋方面",
     "outboundFull": "下り 半田・武豊方面",
-    "inboundShort": "大府方面",
-    "outboundShort": "武豊方面"
+    "inboundShort": "上り（大府方面）",
+    "outboundShort": "下り（武豊方面）"
 },
   stations: JR_TAKETOYO_STATIONS,
-  trackSegments: JR_TAKETOYO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_TAKETOYO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

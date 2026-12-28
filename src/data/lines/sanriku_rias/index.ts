@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SANRIKU_RIAS_STATIONS } from './stations';
-import { SANRIKU_RIAS_TRACK_SEGMENTS } from './trackGeometry';
 import { SANRIKU_RIAS_TRAIN_TYPES } from './trainTypes';
 
 export const sanrikuRiasLine: LineDefinition = {
@@ -18,11 +17,11 @@ export const sanrikuRiasLine: LineDefinition = {
     "outbound": "釜石・宮古・久慈方面",
     "inboundFull": "上り 宮古・釜石・盛方面",
     "outboundFull": "下り 釜石・宮古・久慈方面",
-    "inboundShort": "盛方面",
-    "outboundShort": "久慈方面"
+    "inboundShort": "上り（盛方面）",
+    "outboundShort": "下り（久慈方面）"
 },
   stations: SANRIKU_RIAS_STATIONS,
-  trackSegments: SANRIKU_RIAS_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SANRIKU_RIAS_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { ODAKYU_ENOSHIMA_STATIONS } from './stations';
-import { ODAKYU_ENOSHIMA_TRACK_SEGMENTS } from './trackGeometry';
 import { ODAKYU_ENOSHIMA_TRAIN_TYPES } from './trainTypes';
 
 export const odakyuEnoshimaLine: LineDefinition = {
@@ -12,7 +11,7 @@ export const odakyuEnoshimaLine: LineDefinition = {
   accentColor: '#0065af',
   defaultCars: 6,
   stations: ODAKYU_ENOSHIMA_STATIONS,
-  trackSegments: ODAKYU_ENOSHIMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: ODAKYU_ENOSHIMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],
@@ -25,7 +24,7 @@ export const odakyuEnoshimaLine: LineDefinition = {
     outbound: '藤沢・片瀬江ノ島方面',
     inboundFull: '上り 相模大野・町田・新宿方面',
     outboundFull: '下り 藤沢・片瀬江ノ島方面',
-    inboundShort: '上り (相模大野方面)',
-    outboundShort: '下り (片瀬江ノ島方面)',
+    inboundShort: '上り（相模大野方面）',
+    outboundShort: '下り（片瀬江ノ島方面）',
   },
 };

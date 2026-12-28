@@ -1,0 +1,4290 @@
+[
+  {
+    "tripId": "WD_OUT_OHT-01_0554_149766",
+    "lineId": "ohmi_taga",
+    "trainId": "149766",
+    "trainNumber": "149766",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "05:54:00",
+        "departureTime": "05:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "05:56:00",
+        "departureTime": "05:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "06:00:00",
+        "departureTime": "06:00:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0606_149902",
+    "lineId": "ohmi_taga",
+    "trainId": "149902",
+    "trainNumber": "149902",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "06:06:00",
+        "departureTime": "06:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "06:10:00",
+        "departureTime": "06:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "06:11:00",
+        "departureTime": "06:12:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0638_149840",
+    "lineId": "ohmi_taga",
+    "trainId": "149840",
+    "trainNumber": "149840",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "06:37:00",
+        "departureTime": "06:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "06:40:00",
+        "departureTime": "06:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "06:44:00",
+        "departureTime": "06:44:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0649_149992",
+    "lineId": "ohmi_taga",
+    "trainId": "149992",
+    "trainNumber": "149992",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "06:49:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "06:52:00",
+        "departureTime": "06:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "06:54:00",
+        "departureTime": "06:54:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0705_149767",
+    "lineId": "ohmi_taga",
+    "trainId": "149767",
+    "trainNumber": "149767",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:05:00",
+        "departureTime": "07:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:08:00",
+        "departureTime": "07:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "07:11:00",
+        "departureTime": "07:11:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0716_149994",
+    "lineId": "ohmi_taga",
+    "trainId": "149994",
+    "trainNumber": "149994",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "07:16:00",
+        "departureTime": "07:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:21:00",
+        "departureTime": "07:21:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0728_149769",
+    "lineId": "ohmi_taga",
+    "trainId": "149769",
+    "trainNumber": "149769",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:28:00",
+        "departureTime": "07:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:31:00",
+        "departureTime": "07:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "07:34:00",
+        "departureTime": "07:34:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0739_149996",
+    "lineId": "ohmi_taga",
+    "trainId": "149996",
+    "trainNumber": "149996",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "07:39:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:43:00",
+        "departureTime": "07:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0756_149771",
+    "lineId": "ohmi_taga",
+    "trainId": "149771",
+    "trainNumber": "149771",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:56:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:59:00",
+        "departureTime": "07:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0813_149825",
+    "lineId": "ohmi_taga",
+    "trainId": "149825",
+    "trainNumber": "149825",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:13:00",
+        "departureTime": "08:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:16:00",
+        "departureTime": "08:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0820_149917",
+    "lineId": "ohmi_taga",
+    "trainId": "149917",
+    "trainNumber": "149917",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:20:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:23:00",
+        "departureTime": "08:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:25:00",
+        "departureTime": "08:26:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0827_149998",
+    "lineId": "ohmi_taga",
+    "trainId": "149998",
+    "trainNumber": "149998",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:27:00",
+        "departureTime": "08:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:31:00",
+        "departureTime": "08:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:33:00",
+        "departureTime": "08:33:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0838_149773",
+    "lineId": "ohmi_taga",
+    "trainId": "149773",
+    "trainNumber": "149773",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:38:00",
+        "departureTime": "08:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:44:00",
+        "departureTime": "08:44:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0847_149827",
+    "lineId": "ohmi_taga",
+    "trainId": "149827",
+    "trainNumber": "149827",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:46:00",
+        "departureTime": "08:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:53:00",
+        "departureTime": "08:53:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0854_149999",
+    "lineId": "ohmi_taga",
+    "trainId": "149999",
+    "trainNumber": "149999",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:54:00",
+        "departureTime": "08:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:57:00",
+        "departureTime": "08:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:59:00",
+        "departureTime": "08:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0908_149774",
+    "lineId": "ohmi_taga",
+    "trainId": "149774",
+    "trainNumber": "149774",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:08:00",
+        "departureTime": "09:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:11:00",
+        "departureTime": "09:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:14:00",
+        "departureTime": "09:14:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0914_149905",
+    "lineId": "ohmi_taga",
+    "trainId": "149905",
+    "trainNumber": "149905",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:14:00",
+        "departureTime": "09:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:18:00",
+        "departureTime": "09:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0928_149828",
+    "lineId": "ohmi_taga",
+    "trainId": "149828",
+    "trainNumber": "149828",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:27:00",
+        "departureTime": "09:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:31:00",
+        "departureTime": "09:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:34:00",
+        "departureTime": "09:34:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0934_149906",
+    "lineId": "ohmi_taga",
+    "trainId": "149906",
+    "trainNumber": "149906",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:34:00",
+        "departureTime": "09:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:38:00",
+        "departureTime": "09:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:40:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0941_149776",
+    "lineId": "ohmi_taga",
+    "trainId": "149776",
+    "trainNumber": "149776",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:41:00",
+        "departureTime": "09:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:44:00",
+        "departureTime": "09:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:47:00",
+        "departureTime": "09:47:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_0948_149842",
+    "lineId": "ohmi_taga",
+    "trainId": "149842",
+    "trainNumber": "149842",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:47:00",
+        "departureTime": "09:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:51:00",
+        "departureTime": "09:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:54:00",
+        "departureTime": "09:54:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0954_150002",
+    "lineId": "ohmi_taga",
+    "trainId": "150002",
+    "trainNumber": "150002",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:54:00",
+        "departureTime": "09:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:58:00",
+        "departureTime": "09:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:59:00",
+        "departureTime": "09:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_0959_149907",
+    "lineId": "ohmi_taga",
+    "trainId": "149907",
+    "trainNumber": "149907",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:59:00",
+        "departureTime": "09:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "10:03:00",
+        "departureTime": "10:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:04:00",
+        "departureTime": "10:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1013_149843",
+    "lineId": "ohmi_taga",
+    "trainId": "149843",
+    "trainNumber": "149843",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:12:00",
+        "departureTime": "10:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "10:16:00",
+        "departureTime": "10:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1025_149918",
+    "lineId": "ohmi_taga",
+    "trainId": "149918",
+    "trainNumber": "149918",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "10:25:00",
+        "departureTime": "10:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "10:28:00",
+        "departureTime": "10:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:30:00",
+        "departureTime": "10:31:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1038_150004",
+    "lineId": "ohmi_taga",
+    "trainId": "150004",
+    "trainNumber": "150004",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "10:38:00",
+        "departureTime": "10:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "10:42:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:43:00",
+        "departureTime": "10:43:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1054_149779",
+    "lineId": "ohmi_taga",
+    "trainId": "149779",
+    "trainNumber": "149779",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:54:00",
+        "departureTime": "10:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "10:56:00",
+        "departureTime": "10:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1059_149829",
+    "lineId": "ohmi_taga",
+    "trainId": "149829",
+    "trainNumber": "149829",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:58:00",
+        "departureTime": "10:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:01:00",
+        "departureTime": "11:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:05:00",
+        "departureTime": "11:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1113_150005",
+    "lineId": "ohmi_taga",
+    "trainId": "150005",
+    "trainNumber": "150005",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:13:00",
+        "departureTime": "11:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:16:00",
+        "departureTime": "11:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "11:18:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1133_149780",
+    "lineId": "ohmi_taga",
+    "trainId": "149780",
+    "trainNumber": "149780",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "11:33:00",
+        "departureTime": "11:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:36:00",
+        "departureTime": "11:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:39:00",
+        "departureTime": "11:39:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1142_149919",
+    "lineId": "ohmi_taga",
+    "trainId": "149919",
+    "trainNumber": "149919",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:42:00",
+        "departureTime": "11:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:45:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "11:47:00",
+        "departureTime": "11:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1155_149830",
+    "lineId": "ohmi_taga",
+    "trainId": "149830",
+    "trainNumber": "149830",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "11:55:00",
+        "departureTime": "11:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:58:00",
+        "departureTime": "11:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "12:01:00",
+        "departureTime": "12:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1213_150006",
+    "lineId": "ohmi_taga",
+    "trainId": "150006",
+    "trainNumber": "150006",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "12:13:00",
+        "departureTime": "12:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "12:16:00",
+        "departureTime": "12:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "12:18:00",
+        "departureTime": "12:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1231_149781",
+    "lineId": "ohmi_taga",
+    "trainId": "149781",
+    "trainNumber": "149781",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "12:31:00",
+        "departureTime": "12:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "12:34:00",
+        "departureTime": "12:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1242_149920",
+    "lineId": "ohmi_taga",
+    "trainId": "149920",
+    "trainNumber": "149920",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "12:42:00",
+        "departureTime": "12:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "12:45:00",
+        "departureTime": "12:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "12:47:00",
+        "departureTime": "12:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1255_149831",
+    "lineId": "ohmi_taga",
+    "trainId": "149831",
+    "trainNumber": "149831",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "12:55:00",
+        "departureTime": "12:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "12:58:00",
+        "departureTime": "12:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "13:01:00",
+        "departureTime": "13:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1313_150007",
+    "lineId": "ohmi_taga",
+    "trainId": "150007",
+    "trainNumber": "150007",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "13:13:00",
+        "departureTime": "13:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "13:16:00",
+        "departureTime": "13:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "13:18:00",
+        "departureTime": "13:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1331_149782",
+    "lineId": "ohmi_taga",
+    "trainId": "149782",
+    "trainNumber": "149782",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "13:31:00",
+        "departureTime": "13:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "13:34:00",
+        "departureTime": "13:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1342_149921",
+    "lineId": "ohmi_taga",
+    "trainId": "149921",
+    "trainNumber": "149921",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "13:42:00",
+        "departureTime": "13:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "13:47:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1355_149832",
+    "lineId": "ohmi_taga",
+    "trainId": "149832",
+    "trainNumber": "149832",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "13:55:00",
+        "departureTime": "13:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "13:58:00",
+        "departureTime": "13:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "14:01:00",
+        "departureTime": "14:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1413_150008",
+    "lineId": "ohmi_taga",
+    "trainId": "150008",
+    "trainNumber": "150008",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "14:13:00",
+        "departureTime": "14:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "14:16:00",
+        "departureTime": "14:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "14:18:00",
+        "departureTime": "14:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1431_149783",
+    "lineId": "ohmi_taga",
+    "trainId": "149783",
+    "trainNumber": "149783",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "14:31:00",
+        "departureTime": "14:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "14:34:00",
+        "departureTime": "14:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "14:37:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1442_149922",
+    "lineId": "ohmi_taga",
+    "trainId": "149922",
+    "trainNumber": "149922",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "14:42:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "14:45:00",
+        "departureTime": "14:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "14:47:00",
+        "departureTime": "14:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1455_149833",
+    "lineId": "ohmi_taga",
+    "trainId": "149833",
+    "trainNumber": "149833",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "14:55:00",
+        "departureTime": "14:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "14:58:00",
+        "departureTime": "14:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "15:01:00",
+        "departureTime": "15:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1525_150010",
+    "lineId": "ohmi_taga",
+    "trainId": "150010",
+    "trainNumber": "150010",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "15:25:00",
+        "departureTime": "15:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "15:28:00",
+        "departureTime": "15:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "15:30:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1540_149785",
+    "lineId": "ohmi_taga",
+    "trainId": "149785",
+    "trainNumber": "149785",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "15:46:00",
+        "departureTime": "15:46:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1542_149923",
+    "lineId": "ohmi_taga",
+    "trainId": "149923",
+    "trainNumber": "149923",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "15:47:00",
+        "departureTime": "15:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1555_149834",
+    "lineId": "ohmi_taga",
+    "trainId": "149834",
+    "trainNumber": "149834",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "15:58:00",
+        "departureTime": "15:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:01:00",
+        "departureTime": "16:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1625_150012",
+    "lineId": "ohmi_taga",
+    "trainId": "150012",
+    "trainNumber": "150012",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1640_149787",
+    "lineId": "ohmi_taga",
+    "trainId": "149787",
+    "trainNumber": "149787",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "16:42:00",
+        "departureTime": "16:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:46:00",
+        "departureTime": "16:46:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1658_149924",
+    "lineId": "ohmi_taga",
+    "trainId": "149924",
+    "trainNumber": "149924",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:58:00",
+        "departureTime": "16:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:03:00",
+        "departureTime": "17:04:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1659_149908",
+    "lineId": "ohmi_taga",
+    "trainId": "149908",
+    "trainNumber": "149908",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:59:00",
+        "departureTime": "16:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:04:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1712_149844",
+    "lineId": "ohmi_taga",
+    "trainId": "149844",
+    "trainNumber": "149844",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:11:00",
+        "departureTime": "17:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:15:00",
+        "departureTime": "17:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "17:19:00",
+        "departureTime": "17:19:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1725_149925",
+    "lineId": "ohmi_taga",
+    "trainId": "149925",
+    "trainNumber": "149925",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "17:25:00",
+        "departureTime": "17:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:28:00",
+        "departureTime": "17:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:31:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1740_149835",
+    "lineId": "ohmi_taga",
+    "trainId": "149835",
+    "trainNumber": "149835",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:38:00",
+        "departureTime": "17:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:42:00",
+        "departureTime": "17:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "17:46:00",
+        "departureTime": "17:46:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1753_149909",
+    "lineId": "ohmi_taga",
+    "trainId": "149909",
+    "trainNumber": "149909",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "17:53:00",
+        "departureTime": "17:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:57:00",
+        "departureTime": "17:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:58:00",
+        "departureTime": "17:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1809_149836",
+    "lineId": "ohmi_taga",
+    "trainId": "149836",
+    "trainNumber": "149836",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "18:08:00",
+        "departureTime": "18:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "18:12:00",
+        "departureTime": "18:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "18:15:00",
+        "departureTime": "18:15:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1825_149926",
+    "lineId": "ohmi_taga",
+    "trainId": "149926",
+    "trainNumber": "149926",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "18:25:00",
+        "departureTime": "18:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "18:28:00",
+        "departureTime": "18:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "18:30:00",
+        "departureTime": "18:31:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1841_149845",
+    "lineId": "ohmi_taga",
+    "trainId": "149845",
+    "trainNumber": "149845",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "18:39:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "18:43:00",
+        "departureTime": "18:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "18:47:00",
+        "departureTime": "18:47:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1857_149910",
+    "lineId": "ohmi_taga",
+    "trainId": "149910",
+    "trainNumber": "149910",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "18:57:00",
+        "departureTime": "18:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "19:01:00",
+        "departureTime": "19:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "19:02:00",
+        "departureTime": "19:04:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1912_149837",
+    "lineId": "ohmi_taga",
+    "trainId": "149837",
+    "trainNumber": "149837",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "19:11:00",
+        "departureTime": "19:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "19:15:00",
+        "departureTime": "19:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "19:18:00",
+        "departureTime": "19:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_1927_149927",
+    "lineId": "ohmi_taga",
+    "trainId": "149927",
+    "trainNumber": "149927",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "19:27:00",
+        "departureTime": "19:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "19:31:00",
+        "departureTime": "19:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "19:32:00",
+        "departureTime": "19:33:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_1941_149846",
+    "lineId": "ohmi_taga",
+    "trainId": "149846",
+    "trainNumber": "149846",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "19:44:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "19:48:00",
+        "departureTime": "19:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_2002_149911",
+    "lineId": "ohmi_taga",
+    "trainId": "149911",
+    "trainNumber": "149911",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "20:02:00",
+        "departureTime": "20:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "20:05:00",
+        "departureTime": "20:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "20:07:00",
+        "departureTime": "20:08:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_2016_149838",
+    "lineId": "ohmi_taga",
+    "trainId": "149838",
+    "trainNumber": "149838",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "20:15:00",
+        "departureTime": "20:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "20:19:00",
+        "departureTime": "20:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "20:22:00",
+        "departureTime": "20:22:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_2028_149912",
+    "lineId": "ohmi_taga",
+    "trainId": "149912",
+    "trainNumber": "149912",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "20:28:00",
+        "departureTime": "20:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "20:32:00",
+        "departureTime": "20:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "20:33:00",
+        "departureTime": "20:34:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_2042_149847",
+    "lineId": "ohmi_taga",
+    "trainId": "149847",
+    "trainNumber": "149847",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "20:42:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "20:45:00",
+        "departureTime": "20:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "20:49:00",
+        "departureTime": "20:49:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_2058_149913",
+    "lineId": "ohmi_taga",
+    "trainId": "149913",
+    "trainNumber": "149913",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "20:58:00",
+        "departureTime": "20:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "21:02:00",
+        "departureTime": "21:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "21:03:00",
+        "departureTime": "21:04:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_2112_149848",
+    "lineId": "ohmi_taga",
+    "trainId": "149848",
+    "trainNumber": "149848",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "21:11:00",
+        "departureTime": "21:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "21:15:00",
+        "departureTime": "21:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "21:18:00",
+        "departureTime": "21:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_2126_149914",
+    "lineId": "ohmi_taga",
+    "trainId": "149914",
+    "trainNumber": "149914",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "21:26:00",
+        "departureTime": "21:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "21:30:00",
+        "departureTime": "21:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "21:31:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_2211_149849",
+    "lineId": "ohmi_taga",
+    "trainId": "149849",
+    "trainNumber": "149849",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "22:10:00",
+        "departureTime": "22:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "22:13:00",
+        "departureTime": "22:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "22:17:00",
+        "departureTime": "22:17:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_OHT-03_2223_149916",
+    "lineId": "ohmi_taga",
+    "trainId": "149916",
+    "trainNumber": "149916",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "22:23:00",
+        "departureTime": "22:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "22:26:00",
+        "departureTime": "22:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "22:28:00",
+        "departureTime": "22:29:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_OHT-01_2308_149839",
+    "lineId": "ohmi_taga",
+    "trainId": "149839",
+    "trainNumber": "149839",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "23:07:00",
+        "departureTime": "23:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "23:10:00",
+        "departureTime": "23:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "23:14:00",
+        "departureTime": "23:14:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_0554_149766",
+    "lineId": "ohmi_taga",
+    "trainId": "149766",
+    "trainNumber": "149766",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "05:54:00",
+        "departureTime": "05:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "05:56:00",
+        "departureTime": "05:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "06:00:00",
+        "departureTime": "06:00:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_0607_149903",
+    "lineId": "ohmi_taga",
+    "trainId": "149903",
+    "trainNumber": "149903",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "06:07:00",
+        "departureTime": "06:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "06:11:00",
+        "departureTime": "06:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "06:12:00",
+        "departureTime": "06:13:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_0640_149841",
+    "lineId": "ohmi_taga",
+    "trainId": "149841",
+    "trainNumber": "149841",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "彦根",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "06:43:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "06:46:00",
+        "departureTime": "06:46:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_0653_149993",
+    "lineId": "ohmi_taga",
+    "trainId": "149993",
+    "trainNumber": "149993",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "06:53:00",
+        "departureTime": "06:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "06:57:00",
+        "departureTime": "06:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "06:59:00",
+        "departureTime": "06:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_0706_149768",
+    "lineId": "ohmi_taga",
+    "trainId": "149768",
+    "trainNumber": "149768",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:06:00",
+        "departureTime": "07:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:09:00",
+        "departureTime": "07:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "07:13:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_0721_149995",
+    "lineId": "ohmi_taga",
+    "trainId": "149995",
+    "trainNumber": "149995",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "07:21:00",
+        "departureTime": "07:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:27:00",
+        "departureTime": "07:27:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_0735_149770",
+    "lineId": "ohmi_taga",
+    "trainId": "149770",
+    "trainNumber": "149770",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:37:00",
+        "departureTime": "07:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "07:41:00",
+        "departureTime": "07:41:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_0746_149997",
+    "lineId": "ohmi_taga",
+    "trainId": "149997",
+    "trainNumber": "149997",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "07:46:00",
+        "departureTime": "07:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "07:50:00",
+        "departureTime": "07:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "07:51:00",
+        "departureTime": "07:51:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_0804_149772",
+    "lineId": "ohmi_taga",
+    "trainId": "149772",
+    "trainNumber": "149772",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:04:00",
+        "departureTime": "08:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:11:00",
+        "departureTime": "08:11:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_0826_149904",
+    "lineId": "ohmi_taga",
+    "trainId": "149904",
+    "trainNumber": "149904",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:26:00",
+        "departureTime": "08:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:32:00",
+        "departureTime": "08:34:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_0842_149826",
+    "lineId": "ohmi_taga",
+    "trainId": "149826",
+    "trainNumber": "149826",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "08:45:00",
+        "departureTime": "08:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:48:00",
+        "departureTime": "08:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_0856_150000",
+    "lineId": "ohmi_taga",
+    "trainId": "150000",
+    "trainNumber": "150000",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "08:56:00",
+        "departureTime": "08:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_0913_149775",
+    "lineId": "ohmi_taga",
+    "trainId": "149775",
+    "trainNumber": "149775",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:13:00",
+        "departureTime": "09:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:15:00",
+        "departureTime": "09:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:19:00",
+        "departureTime": "09:19:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_0928_150001",
+    "lineId": "ohmi_taga",
+    "trainId": "150001",
+    "trainNumber": "150001",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:28:00",
+        "departureTime": "09:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:32:00",
+        "departureTime": "09:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:33:00",
+        "departureTime": "09:33:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_0941_149776",
+    "lineId": "ohmi_taga",
+    "trainId": "149776",
+    "trainNumber": "149776",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:41:00",
+        "departureTime": "09:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:44:00",
+        "departureTime": "09:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:47:00",
+        "departureTime": "09:47:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_0954_150002",
+    "lineId": "ohmi_taga",
+    "trainId": "150002",
+    "trainNumber": "150002",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "09:54:00",
+        "departureTime": "09:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "09:58:00",
+        "departureTime": "09:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "09:59:00",
+        "departureTime": "09:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1006_149777",
+    "lineId": "ohmi_taga",
+    "trainId": "149777",
+    "trainNumber": "149777",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:06:00",
+        "departureTime": "10:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "10:08:00",
+        "departureTime": "10:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "10:12:00",
+        "departureTime": "10:12:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1028_150003",
+    "lineId": "ohmi_taga",
+    "trainId": "150003",
+    "trainNumber": "150003",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "10:28:00",
+        "departureTime": "10:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "10:32:00",
+        "departureTime": "10:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:34:00",
+        "departureTime": "10:34:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1043_149778",
+    "lineId": "ohmi_taga",
+    "trainId": "149778",
+    "trainNumber": "149778",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:43:00",
+        "departureTime": "10:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "10:45:00",
+        "departureTime": "10:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "10:49:00",
+        "departureTime": "10:49:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1059_149829",
+    "lineId": "ohmi_taga",
+    "trainId": "149829",
+    "trainNumber": "149829",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "10:58:00",
+        "departureTime": "10:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:01:00",
+        "departureTime": "11:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:05:00",
+        "departureTime": "11:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1113_150005",
+    "lineId": "ohmi_taga",
+    "trainId": "150005",
+    "trainNumber": "150005",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:13:00",
+        "departureTime": "11:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:16:00",
+        "departureTime": "11:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "11:18:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1133_149780",
+    "lineId": "ohmi_taga",
+    "trainId": "149780",
+    "trainNumber": "149780",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "11:33:00",
+        "departureTime": "11:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:36:00",
+        "departureTime": "11:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:39:00",
+        "departureTime": "11:39:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1142_149919",
+    "lineId": "ohmi_taga",
+    "trainId": "149919",
+    "trainNumber": "149919",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "11:42:00",
+        "departureTime": "11:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:45:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "11:47:00",
+        "departureTime": "11:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1155_149830",
+    "lineId": "ohmi_taga",
+    "trainId": "149830",
+    "trainNumber": "149830",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "11:55:00",
+        "departureTime": "11:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "11:58:00",
+        "departureTime": "11:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "12:01:00",
+        "departureTime": "12:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1213_150006",
+    "lineId": "ohmi_taga",
+    "trainId": "150006",
+    "trainNumber": "150006",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "12:13:00",
+        "departureTime": "12:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "12:16:00",
+        "departureTime": "12:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "12:18:00",
+        "departureTime": "12:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1231_149781",
+    "lineId": "ohmi_taga",
+    "trainId": "149781",
+    "trainNumber": "149781",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "12:31:00",
+        "departureTime": "12:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "12:34:00",
+        "departureTime": "12:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1242_149920",
+    "lineId": "ohmi_taga",
+    "trainId": "149920",
+    "trainNumber": "149920",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "12:42:00",
+        "departureTime": "12:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "12:45:00",
+        "departureTime": "12:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "12:47:00",
+        "departureTime": "12:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1255_149831",
+    "lineId": "ohmi_taga",
+    "trainId": "149831",
+    "trainNumber": "149831",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "12:55:00",
+        "departureTime": "12:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "12:58:00",
+        "departureTime": "12:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "13:01:00",
+        "departureTime": "13:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1313_150007",
+    "lineId": "ohmi_taga",
+    "trainId": "150007",
+    "trainNumber": "150007",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "13:13:00",
+        "departureTime": "13:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "13:16:00",
+        "departureTime": "13:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "13:18:00",
+        "departureTime": "13:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1331_149782",
+    "lineId": "ohmi_taga",
+    "trainId": "149782",
+    "trainNumber": "149782",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "13:31:00",
+        "departureTime": "13:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "13:34:00",
+        "departureTime": "13:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "13:37:00",
+        "departureTime": "13:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1342_149921",
+    "lineId": "ohmi_taga",
+    "trainId": "149921",
+    "trainNumber": "149921",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "13:42:00",
+        "departureTime": "13:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "13:47:00",
+        "departureTime": "13:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1355_149832",
+    "lineId": "ohmi_taga",
+    "trainId": "149832",
+    "trainNumber": "149832",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "13:55:00",
+        "departureTime": "13:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "13:58:00",
+        "departureTime": "13:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "14:01:00",
+        "departureTime": "14:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1413_150008",
+    "lineId": "ohmi_taga",
+    "trainId": "150008",
+    "trainNumber": "150008",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "14:13:00",
+        "departureTime": "14:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "14:16:00",
+        "departureTime": "14:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "14:18:00",
+        "departureTime": "14:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1431_149783",
+    "lineId": "ohmi_taga",
+    "trainId": "149783",
+    "trainNumber": "149783",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "14:31:00",
+        "departureTime": "14:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "14:34:00",
+        "departureTime": "14:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "14:37:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1442_149922",
+    "lineId": "ohmi_taga",
+    "trainId": "149922",
+    "trainNumber": "149922",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "14:42:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "14:45:00",
+        "departureTime": "14:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "14:47:00",
+        "departureTime": "14:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1455_149833",
+    "lineId": "ohmi_taga",
+    "trainId": "149833",
+    "trainNumber": "149833",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "14:55:00",
+        "departureTime": "14:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "14:58:00",
+        "departureTime": "14:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "15:01:00",
+        "departureTime": "15:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1513_150009",
+    "lineId": "ohmi_taga",
+    "trainId": "150009",
+    "trainNumber": "150009",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "15:13:00",
+        "departureTime": "15:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "15:16:00",
+        "departureTime": "15:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "15:18:00",
+        "departureTime": "15:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1531_149784",
+    "lineId": "ohmi_taga",
+    "trainId": "149784",
+    "trainNumber": "149784",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "15:31:00",
+        "departureTime": "15:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "15:34:00",
+        "departureTime": "15:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "15:37:00",
+        "departureTime": "15:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1542_149923",
+    "lineId": "ohmi_taga",
+    "trainId": "149923",
+    "trainNumber": "149923",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "15:42:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "15:47:00",
+        "departureTime": "15:48:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1555_149834",
+    "lineId": "ohmi_taga",
+    "trainId": "149834",
+    "trainNumber": "149834",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "15:58:00",
+        "departureTime": "15:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:01:00",
+        "departureTime": "16:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1613_150011",
+    "lineId": "ohmi_taga",
+    "trainId": "150011",
+    "trainNumber": "150011",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:13:00",
+        "departureTime": "16:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "16:16:00",
+        "departureTime": "16:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "16:18:00",
+        "departureTime": "16:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1631_149786",
+    "lineId": "ohmi_taga",
+    "trainId": "149786",
+    "trainNumber": "149786",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "16:31:00",
+        "departureTime": "16:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "16:34:00",
+        "departureTime": "16:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:37:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1659_149908",
+    "lineId": "ohmi_taga",
+    "trainId": "149908",
+    "trainNumber": "149908",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "16:59:00",
+        "departureTime": "16:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:04:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1720_150013",
+    "lineId": "ohmi_taga",
+    "trainId": "150013",
+    "trainNumber": "150013",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:24:00",
+        "departureTime": "17:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:25:00",
+        "departureTime": "17:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1740_149788",
+    "lineId": "ohmi_taga",
+    "trainId": "149788",
+    "trainNumber": "149788",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "17:40:00",
+        "departureTime": "17:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "17:42:00",
+        "departureTime": "17:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "17:46:00",
+        "departureTime": "17:46:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1758_150014",
+    "lineId": "ohmi_taga",
+    "trainId": "150014",
+    "trainNumber": "150014",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "17:58:00",
+        "departureTime": "17:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "18:01:00",
+        "departureTime": "18:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "18:03:00",
+        "departureTime": "18:03:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1810_149789",
+    "lineId": "ohmi_taga",
+    "trainId": "149789",
+    "trainNumber": "149789",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "18:13:00",
+        "departureTime": "18:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "18:16:00",
+        "departureTime": "18:16:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1855_150015",
+    "lineId": "ohmi_taga",
+    "trainId": "150015",
+    "trainNumber": "150015",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "18:55:00",
+        "departureTime": "18:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "18:59:00",
+        "departureTime": "18:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "19:00:00",
+        "departureTime": "19:00:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1912_149790",
+    "lineId": "ohmi_taga",
+    "trainId": "149790",
+    "trainNumber": "149790",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "19:12:00",
+        "departureTime": "19:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "19:15:00",
+        "departureTime": "19:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "19:18:00",
+        "departureTime": "19:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1923_150016",
+    "lineId": "ohmi_taga",
+    "trainId": "150016",
+    "trainNumber": "150016",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "19:23:00",
+        "departureTime": "19:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "19:27:00",
+        "departureTime": "19:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "19:28:00",
+        "departureTime": "19:28:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_1944_149791",
+    "lineId": "ohmi_taga",
+    "trainId": "149791",
+    "trainNumber": "149791",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "19:44:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "19:47:00",
+        "departureTime": "19:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "19:50:00",
+        "departureTime": "19:50:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_1959_150017",
+    "lineId": "ohmi_taga",
+    "trainId": "150017",
+    "trainNumber": "150017",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "19:59:00",
+        "departureTime": "19:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "20:02:00",
+        "departureTime": "20:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "20:04:00",
+        "departureTime": "20:04:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_2017_149792",
+    "lineId": "ohmi_taga",
+    "trainId": "149792",
+    "trainNumber": "149792",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "20:17:00",
+        "departureTime": "20:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "20:19:00",
+        "departureTime": "20:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "20:23:00",
+        "departureTime": "20:23:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_2059_150018",
+    "lineId": "ohmi_taga",
+    "trainId": "150018",
+    "trainNumber": "150018",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "20:59:00",
+        "departureTime": "20:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "21:02:00",
+        "departureTime": "21:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "21:04:00",
+        "departureTime": "21:04:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_2117_149793",
+    "lineId": "ohmi_taga",
+    "trainId": "149793",
+    "trainNumber": "149793",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "21:17:00",
+        "departureTime": "21:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "21:19:00",
+        "departureTime": "21:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "21:23:00",
+        "departureTime": "21:23:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_2151_150019",
+    "lineId": "ohmi_taga",
+    "trainId": "150019",
+    "trainNumber": "150019",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "21:51:00",
+        "departureTime": "21:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "21:55:00",
+        "departureTime": "21:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "21:57:00",
+        "departureTime": "21:57:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_2208_149794",
+    "lineId": "ohmi_taga",
+    "trainId": "149794",
+    "trainNumber": "149794",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "22:08:00",
+        "departureTime": "22:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "22:10:00",
+        "departureTime": "22:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "22:14:00",
+        "departureTime": "22:14:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_OHT-03_2221_149915",
+    "lineId": "ohmi_taga",
+    "trainId": "149915",
+    "trainNumber": "149915",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "OHT-03",
+    "destinationStationId": "OHT-01",
+    "customDestination": "彦根",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "22:21:00",
+        "departureTime": "22:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "22:25:00",
+        "departureTime": "22:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "22:27:00",
+        "departureTime": "22:27:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_OHT-01_2308_149839",
+    "lineId": "ohmi_taga",
+    "trainId": "149839",
+    "trainNumber": "149839",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "OHT-01",
+    "destinationStationId": "OHT-03",
+    "customOrigin": "米原",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "OHT-01",
+        "arrivalTime": "23:07:00",
+        "departureTime": "23:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-02",
+        "arrivalTime": "23:10:00",
+        "departureTime": "23:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "OHT-03",
+        "arrivalTime": "23:14:00",
+        "departureTime": "23:14:00",
+        "isPassing": false
+      }
+    ]
+  }
+]

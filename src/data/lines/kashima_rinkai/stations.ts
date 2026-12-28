@@ -14,7 +14,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
       "ＪＲ常磐線",
       "ＪＲ水郡線"
     ],
-    "address": "茨城県水戸駅",
+    "address": "茨城県水戸市宮町一丁目1-1",
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -41,7 +41,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.3621682,
     "lng": 140.5152287,
     "transfers": [],
-    "address": "茨城県東水戸駅",
+    "address": "茨城県水戸市吉沼町",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -52,6 +52,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -67,7 +68,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.341245,
     "lng": 140.55803,
     "transfers": [],
-    "address": "茨城県常澄駅",
+    "address": "茨城県水戸市塩崎町",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -78,6 +79,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -93,7 +95,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.3147535,
     "lng": 140.5625064,
     "transfers": [],
-    "address": "茨城県大洗駅",
+    "address": "茨城県大洗町桜道",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -104,6 +106,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -119,7 +122,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.2662668,
     "lng": 140.5274801,
     "transfers": [],
-    "address": "茨城県涸沼駅",
+    "address": "茨城県大洗町成田町",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -130,6 +133,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -145,7 +149,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.2241441,
     "lng": 140.5126905,
     "transfers": [],
-    "address": "茨城県鹿島旭駅",
+    "address": "茨城県鉾田市造谷",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -156,6 +160,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -171,7 +176,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.1896001,
     "lng": 140.5144445,
     "transfers": [],
-    "address": "茨城県徳宿駅",
+    "address": "茨城県鉾田市徳宿",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -182,6 +187,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -197,7 +203,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.1530092,
     "lng": 140.5203404,
     "transfers": [],
-    "address": "茨城県新鉾田駅",
+    "address": "茨城県鉾田市新鉾田一丁目",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -208,6 +214,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -223,7 +230,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.1207309,
     "lng": 140.5363597,
     "transfers": [],
-    "address": "茨城県北浦湖畔駅",
+    "address": "茨城県鉾田市梶山",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -234,6 +241,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -249,7 +257,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.1086939,
     "lng": 140.576069,
     "transfers": [],
-    "address": "茨城県大洋駅",
+    "address": "茨城県鉾田市汲上",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -260,6 +268,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -275,7 +284,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.0760204,
     "lng": 140.5966101,
     "transfers": [],
-    "address": "茨城県鹿島灘駅",
+    "address": "茨城県鹿嶋市大字大小志崎",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -286,6 +295,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -301,7 +311,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.051038,
     "lng": 140.6096742,
     "transfers": [],
-    "address": "茨城県鹿島大野駅",
+    "address": "茨城県鹿嶋市大字荒井",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -312,6 +322,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -327,7 +338,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.0315924,
     "lng": 140.6185719,
     "transfers": [],
-    "address": "茨城県長者ケ浜潮騒はまなす公園前駅",
+    "address": "茨城県鹿嶋市大字角折",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -338,6 +349,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -353,7 +365,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "lat": 36.0172276,
     "lng": 140.6250708,
     "transfers": [],
-    "address": "茨城県荒野台駅",
+    "address": "茨城県鹿嶋市大字荒野",
     "facilities": {
       "elevator": false,
       "restroom": true,
@@ -364,6 +376,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "stoppingTypes": [
       "local"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "上りホーム",
       "outbound": "下りホーム"
@@ -381,7 +394,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "transfers": [
       "ＪＲ鹿島線"
     ],
-    "address": "茨城県鹿島サッカースタジアム駅",
+    "address": "茨城県鹿嶋市大字宮中",
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -410,7 +423,7 @@ export const KASHIMA_RINKAI_STATIONS: Station[] = [
     "transfers": [
       "ＪＲ鹿島線"
     ],
-    "address": "茨城県鹿島神宮駅",
+    "address": "茨城県鹿嶋市宮下四丁目",
     "facilities": {
       "elevator": true,
       "restroom": true,

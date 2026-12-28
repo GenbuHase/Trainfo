@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { YAMADA_STATIONS } from './stations';
-import { YAMADA_TRACK_SEGMENTS } from './trackGeometry';
 import { YAMADA_TRAIN_TYPES } from './trainTypes';
 
 export const yamadaLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const yamadaLine: LineDefinition = {
     "outbound": "上米内・茂市・宮古方面",
     "inboundFull": "上り 盛岡方面",
     "outboundFull": "下り 上米内・宮古方面",
-    "inboundShort": "上り (盛岡方面)",
-    "outboundShort": "下り (宮古方面)"
+    "inboundShort": "上り（盛岡方面）",
+    "outboundShort": "下り（宮古方面）"
 },
   stations: YAMADA_STATIONS,
-  trackSegments: YAMADA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: YAMADA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

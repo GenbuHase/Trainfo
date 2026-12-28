@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JR_TAKAYAMA_STATIONS } from './stations';
 import { JR_TAKAYAMA_TRAIN_TYPES } from './trainTypes';
-import { JR_TAKAYAMA_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jrTakayamaLine: LineDefinition = {
   id: 'jr_takayama',
@@ -17,11 +16,11 @@ export const jrTakayamaLine: LineDefinition = {
     "outbound": "美濃太田・高山・富山方面",
     "inboundFull": "上り 美濃太田・岐阜方面",
     "outboundFull": "下り 高山・富山方面",
-    "inboundShort": "岐阜方面",
-    "outboundShort": "富山方面"
+    "inboundShort": "上り（岐阜方面）",
+    "outboundShort": "下り（富山方面）"
 },
   stations: JR_TAKAYAMA_STATIONS,
-  trackSegments: JR_TAKAYAMA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JR_TAKAYAMA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

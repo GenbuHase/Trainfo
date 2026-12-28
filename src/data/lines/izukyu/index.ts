@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { IZUKYU_STATIONS } from './stations';
 import { IZUKYU_TRAIN_TYPES } from './trainTypes';
-import { IZUKYU_TRACK_SEGMENTS } from './trackGeometry';
 
 export const izukyuLine: LineDefinition = {
   id: 'izukyu',
@@ -17,11 +16,11 @@ export const izukyuLine: LineDefinition = {
   "outbound": "伊豆急下田方面",
   "inboundFull": "上り 伊東・熱海・東京方面",
   "outboundFull": "下り 伊豆急下田方面",
-  "inboundShort": "熱海方面",
-  "outboundShort": "下田方面"
+  "inboundShort": "上り（熱海方面）",
+  "outboundShort": "下り（下田方面）"
 },
   stations: IZUKYU_STATIONS,
-  trackSegments: IZUKYU_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: IZUKYU_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

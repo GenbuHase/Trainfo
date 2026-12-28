@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { CHUO_SOBU_LOCAL_STATIONS } from './stations';
 import { CHUO_SOBU_LOCAL_TRAIN_TYPES } from './trainTypes';
-import { CHUO_SOBU_LOCAL_TRACK_SEGMENTS } from './trackGeometry';
 
 export const chuoSobuLocalLine: LineDefinition = {
   id: 'jr_chuo_sobu_local',
@@ -17,11 +16,11 @@ export const chuoSobuLocalLine: LineDefinition = {
   "outbound": "東行 御茶ノ水・錦糸町・千葉方面",
   "inboundFull": "西行 新宿・中野・三鷹方面",
   "outboundFull": "東行 御茶ノ水・錦糸町・船橋・千葉方面",
-  "inboundShort": "三鷹方面",
-  "outboundShort": "千葉方面"
+  "inboundShort": "上り（三鷹方面）",
+  "outboundShort": "下り（千葉方面）"
 },
   stations: CHUO_SOBU_LOCAL_STATIONS,
-  trackSegments: CHUO_SOBU_LOCAL_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHUO_SOBU_LOCAL_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

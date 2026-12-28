@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { CHIYODA_STATIONS } from './stations';
-import { CHIYODA_TRACK_SEGMENTS } from './trackGeometry';
 import { CHIYODA_TRAIN_TYPES } from './trainTypes';
 
 export const chiyodaLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const chiyodaLine: LineDefinition = {
     outbound: '北綾瀬・我孫子方面',
     inboundFull: '上り 表参道・代々木上原・小田急線方面',
     outboundFull: '下り 大手町・北千住・綾瀬・常磐線方面',
-    inboundShort: '代々木上原方面',
-    outboundShort: '北綾瀬・我孫子方面',
+    inboundShort: '上り（代々木上原方面）',
+    outboundShort: '下り（北綾瀬・我孫子方面）',
   },
   stations: CHIYODA_STATIONS,
-  trackSegments: CHIYODA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHIYODA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

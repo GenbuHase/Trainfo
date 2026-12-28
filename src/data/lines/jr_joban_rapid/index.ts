@@ -1,7 +1,6 @@
 import type { LineDefinition } from '../../../types';
 import { JOBAN_RAPID_STATIONS } from './stations';
 import { JOBAN_RAPID_TRAIN_TYPES } from './trainTypes';
-import { JOBAN_RAPID_TRACK_SEGMENTS } from './trackGeometry';
 
 export const jobanRapidLine: LineDefinition = {
   id: 'jr_joban_rapid',
@@ -20,11 +19,11 @@ export const jobanRapidLine: LineDefinition = {
     outbound: '柏・取手方面',
     inboundFull: '上り 上野方面',
     outboundFull: '下り 松戸・柏・取手方面',
-    inboundShort: '上野方面',
-    outboundShort: '取手方面',
+    inboundShort: '上り（上野方面）',
+    outboundShort: '下り（取手方面）',
   },
   stations: JOBAN_RAPID_STATIONS,
-  trackSegments: JOBAN_RAPID_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: JOBAN_RAPID_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

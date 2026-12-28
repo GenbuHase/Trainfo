@@ -24,9 +24,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": true,
     "platforms": {
@@ -53,9 +51,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -85,10 +81,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
-    "isMajor": false,
+    "isMajor": true,
     "platforms": {
       "inbound": "2・3番線",
       "outbound": "1番線"
@@ -114,7 +109,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": false,
@@ -143,7 +137,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": false,
@@ -172,7 +165,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": false,
@@ -201,7 +193,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": true,
@@ -229,9 +220,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -258,9 +247,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -278,7 +265,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     "lat": 36.1910664,
     "lng": 140.2800099,
     "transfers": [],
-    "address": "茨城県石岡市国府一丁目1-17",
+    "address": "茨城県石岡市国府一丁目",
     "facilities": {
       "elevator": true,
       "restroom": true,
@@ -288,7 +275,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": true,
@@ -316,9 +302,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -345,9 +329,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -377,7 +359,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": true,
@@ -405,9 +386,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -435,7 +414,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": false,
@@ -464,7 +442,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": false,
@@ -496,7 +473,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": true,
@@ -527,7 +503,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": true,
@@ -555,9 +530,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -585,10 +558,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2・3番線",
       "outbound": "1番線"
@@ -614,10 +586,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2番線",
       "outbound": "1番線"
@@ -643,10 +614,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2・3番線",
       "outbound": "1番線"
@@ -672,7 +642,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": true,
@@ -700,9 +669,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -729,9 +696,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -759,7 +724,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": true,
@@ -787,9 +751,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -817,10 +779,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2番線",
       "outbound": "1番線"
@@ -845,9 +806,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -875,10 +834,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2・3番線",
       "outbound": "1番線"
@@ -903,11 +861,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2・3番線",
       "outbound": "1番線"
@@ -935,10 +891,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2・3番線",
       "outbound": "1番線"
@@ -964,10 +919,9 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
-    "isMajor": true,
+    "isMajor": false,
     "platforms": {
       "inbound": "2番線",
       "outbound": "1番線"
@@ -992,9 +946,7 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
       "ticketOffice": true
     },
     "stoppingTypes": [
-      "local",
-      "special_rapid",
-      "limited_express"
+      "local"
     ],
     "isMajor": false,
     "platforms": {
@@ -1025,7 +977,6 @@ export const JOBAN_TORIDE_IWAKI_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "special_rapid",
       "limited_express"
     ],
     "isMajor": true,

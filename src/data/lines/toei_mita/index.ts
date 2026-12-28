@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOEI_MITA_STATIONS } from './stations';
-import { TOEI_MITA_TRACK_SEGMENTS } from './trackGeometry';
 import { TOEI_MITA_TRAIN_TYPES } from './trainTypes';
 
 export const toeiMitaLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const toeiMitaLine: LineDefinition = {
     "outbound": "巣鴨・西高島平方面",
     "inboundFull": "上り 目黒・東急目黒線方面",
     "outboundFull": "下り 巣鴨・西高島平方面",
-    "inboundShort": "目黒",
-    "outboundShort": "巣鴨"
+    "inboundShort": "上り（目黒方面）",
+    "outboundShort": "下り（西高島平方面）"
 },
   stations: TOEI_MITA_STATIONS,
-  trackSegments: TOEI_MITA_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOEI_MITA_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

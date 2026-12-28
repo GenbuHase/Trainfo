@@ -25,14 +25,15 @@ flowchart TD
 | :--- | :--- | :---: |
 | `src/data/lines/<lineId>/stations.ts` | 路線内の駅一覧・座標・停車種別（`stoppingTypes`）の定義 | 中（新設・停車種別変更時） |
 | `src/data/lines/<lineId>/trainTypes.ts` | 列車種別（各駅停車、快速、特急等）の名称・カラー定義 | 低 |
-| `src/data/lines/<lineId>/trackGeometry.ts` | 駅間の線路形状（座標配列）データ | 低 |
+| `src/data/lines/<lineId>/trackGeometry.json` | 駅間の線路形状（座標配列）JSONデータ（初期バンドル分離・遅延ロード対象） | 低 |
 | `src/data/lines/<lineId>/globalTimetable.json` | 全列車の運行ダイヤ・列車番号・直通先データ | 中（個別便の手動補正時） |
 | `src/data/lines/<lineId>/stationTimetables.json` | 各駅の時刻表モーダル表示用データ（`globalTimetable.json` から自動生成） | 編集不要（自動生成） |
 | `scripts/lines/<lineId>/config.cjs` | Yahoo! スクレイパー用の駅ID・方面グループID・所要時間設定 | 中（路線追加・ダイヤ更新時） |
-| `scripts/common/throughLinker/connectionsConfig.cjs` | 路線間の直通運転ペア定義ファイル（全391接続ペア） | 中（直通路線追加時） |
+| `scripts/common/throughLinker/connectionsConfig.cjs` | 路線間の直通運転ペア定義ファイル（全609接続ペア） | 中（直通路線追加時） |
 | `scripts/common/throughLinker/coupleAllExpress.cjs` | 複数編成の併結・分割運転（新幹線・中央線・踊り子・東武・小田急等）リンカー | 低（併結系統追加時） |
-| `src/data/linesRegistry.ts` | 全276路線の登録リスト・事業者順（`OPERATOR_DISPLAY_ORDER`）・5大エリア分類（`LINE_AREA_MAP`）・乗換駅検索 | 中（路線追加時） |
-| `src/data/timetableLoader.ts` | `import.meta.glob` によるダイヤJSONの動的遅延読み込みローダー | 編集不要（自動検出） |
+| `src/data/linesRegistry.ts` | 全514路線の登録リスト・事業者順（`OPERATOR_DISPLAY_ORDER`）・7エリア分類（`LINE_AREA_MAP`）・乗換駅検索 | 中（路線追加時） |
+| `src/data/timetableLoader.ts` | `import.meta.glob(..., { query: '?url', import: 'default' })` による時刻表JSON・軌道ジオメトリJSONの動的遅延読み込みローダー | 編集不要（自動検出） |
+| `scripts/honshu/` | 本州全域展開で構築した自動化パイプライン群（OSM取得・軌道生成・Yahoo設定生成・後処理・レジストリ登録・Wave別ランナー） | 低（大量追加・再構築時） |
 | `src/utils/timeUtils.ts` | 鉄道運行日基準（04:00起点）の時刻変換・現在時刻解決共通ユーティリティ | 低 |
 
 ---
@@ -255,7 +256,7 @@ Yahoo! 路線情報の列車詳細には停車駅しか載っておらず、通�
 
 途中駅始発・終着の区間列車が漏れていた場合や、路線を延伸してダイヤを増やす場合の手順です。
 
-1. 区間延伸時は `src/data/lines/<lineId>/stations.ts` と `trackGeometry.ts` に駅・軌道を追記します。
+1. 区間延伸時は `src/data/lines/<lineId>/stations.ts` と `trackGeometry.json` に駅・軌道を追記します。
 2. `scripts/lines/<lineId>/config.cjs` の `stations` 配列に駅を追加します。途中駅始発の列車を漏れなく拾うには、その始発駅の `yahooStationId` と `outGroupId` / `inGroupId` が `config.cjs` に登録されている必要があります。
 3. インポーターと直通リンカーを実行します。
    ```bash
@@ -281,7 +282,7 @@ Yahoo! 路線情報の列車詳細には停車駅しか載っておらず、通�
 
 1. `stations.ts` に駅一覧（`id`, `name`, `lat`, `lng`, `number`, `stoppingTypes`）を定義します。
 2. `trainTypes.ts` に種別一覧（`key`, `name`, `shortName`, `color`, `bgColor`, `borderColor`, `textColor`）を定義します。
-3. `trackGeometry.ts` に駅間の軌道座標配列を定義し、作成後 `npm run audit:stations` を実行して駅の座標と軌道端点のズレが `0.0m` であることを確認します。
+3. `trackGeometry.json` に駅間の軌道座標配列を定義し（`index.ts` では `trackSegments: []` で初期化し `timetableLoader.ts` がオンデマンドで読み込みます）、作成後 `npm run audit:stations` を実行して駅の座標と軌道端点のズレが `0.0m` であることを確認します。
 4. `index.ts` に `LineDefinition` オブジェクトをエクスポートします。
 
 ### Step 3: スクレイパー設定の作成
@@ -301,9 +302,9 @@ node scripts/runYahooImporter.cjs --line <lineId>
 ### Step 5: フロントエンドへの登録
 
 1. `src/types/index.ts` の `LineId` ユニオン型に `| '<lineId>'` を追加します。
-2. `src/data/linesRegistry.ts` に作成した `index.ts` から路線定義をインポートし、`LINES_REGISTRY` の該当地域・系統グループの適切な位置へ挿入します。あわせて `LINE_AREA_MAP`（エリア別タブ分類: `'kanto' | 'koshinetsu' | 'tohoku' | 'tokai' | 'kansai'`）に追加し、新規事業者の場合は `OPERATOR_DISPLAY_ORDER` と `AREA_OPERATOR_ORDER[area]` の双方において、末尾への機械的追記ではなく地理的・系統的に適切な位置（会社別とエリア別の順序が一致する位置）へ挿入します（詳細は [docs/ROUTE_EXPANSION_PLAYBOOK.md](ROUTE_EXPANSION_PLAYBOOK.md) 第37条を参照）。
+2. `src/data/linesRegistry.ts` に作成した `index.ts` から路線定義をインポートし、`LINES_REGISTRY` の該当地域・系統グループの適切な位置へ挿入します。あわせて `LINE_AREA_MAP`（エリア別タブ分類: `'kanto' | 'koshinetsu' | 'tohoku' | 'hokuriku' | 'tokai' | 'kansai' | 'chugoku'`）に追加し、新規事業者の場合は `OPERATOR_DISPLAY_ORDER` と `AREA_OPERATOR_ORDER[area]` の双方において、末尾への機械的追記ではなく地理的・系統的に適切な位置（会社別とエリア別の順序が一致する位置）へ挿入します（詳細は [docs/ROUTE_EXPANSION_PLAYBOOK.md](ROUTE_EXPANSION_PLAYBOOK.md) 第37条を参照）。
    > [!NOTE]
-   > `src/data/timetableLoader.ts` は Vite の `import.meta.glob('./lines/*/globalTimetable.json')`（および Node.js `tsx` 用の動的 `import()` フォールバック）によって `src/data/lines/<lineId>/` 配下の JSON を自動検出するため、手動でのローダー追記は不要です。
+   > `src/data/timetableLoader.ts` は Vite の `import.meta.glob('./lines/*/{globalTimetable,stationTimetables,trackGeometry}.json', { query: '?url', import: 'default' })`（※実際は各ファイル別の3辞書で定義。Node.js `tsx` 環境では `fs/promises` フォールバック）によって `src/data/lines/<lineId>/` 配下の JSON を自動検出するため、手動でのローダー追記は不要です。
 
 ### Step 6: 直通設定・監査・ビルド確認
 
@@ -315,6 +316,26 @@ node scripts/runYahooImporter.cjs --line <lineId>
    npm run audit:paths
    npm run build
    ```
+
+---
+
+### 4.1 `scripts/honshu/` 自動化パイプライン群と運用ルール
+
+本州全域（全514路線）の構築で整備した自動化スクリプト群は `scripts/honshu/` に集約されています。
+
+| スクリプト | 役割 |
+| :--- | :--- |
+| `osmFetcher.cjs` / `geometryBuilder.cjs` | OSM Overpass API からの線路取得・`strictLineGraph` / `wayFilter` 厳格化・単線化・`trackGeometry.json` 生成 |
+| `waveRunner.cjs` / `yahooAutoConfig.cjs` | 路線スペック定義（`specs_wave*.cjs`）から Yahoo! 設定・軌道・時刻表・メタデータを一括構築 |
+| `run_wave0.cjs` 〜 `run_wave7_cables.cjs` | Wave別（北陸・東海・名鉄・近畿・大手私鉄5社・中国・ケーブルカー）の一括実行ランナー（`--only=line1,line2` 対応） |
+| `fixAllSpikes.cjs` | 軌道ポリラインの鋭角往復トゲ検出・除去（`KNOWN_SWITCHBACKS` を保護） |
+| `cleanBranchTimetable.cjs` / `buildCircularTimetable.cjs` | 分岐路線の誤通過駅除去、環状線1周トリップ正規化 |
+| `syncStoppingTypesFromTimetable.cjs` | 時刻表実データに基づく `stoppingTypes` 同期 |
+| `enrichStationMetadata.cjs` / `enrichOfficialStationNumbers.cjs` | 駅読み・英語名・住所補完、公式駅ナンバリングの一括反映 |
+| `registerAllHonshuLines.cjs` / `honshuConnections.cjs` | `linesRegistry.ts`・`types/index.ts` への第37条整列登録、直通接続ペア追加 |
+
+> [!WARNING]
+> `syncStoppingTypesFromTimetable.cjs` や `fixAllSpikes.cjs` などの後処理スクリプトを実行する際は、意図しない既存路線の書き換えを防ぐため、**必ず対象 `lineId` を引数で明示指定**してください（引数なしの一括実行は既存路線の `stations.ts` / `trackGeometry.json` へ波及する場合があります）。
 
 ---
 

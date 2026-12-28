@@ -1,0 +1,3696 @@
+[
+  {
+    "tripId": "WD_OUT_HKS-01_0633_35075",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35075",
+    "trainNumber": "91B",
+    "trainType": "hayate",
+    "trainName": "はやて91号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "06:33:00",
+        "departureTime": "06:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "07:22:00",
+        "departureTime": "07:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_HKS-04_0639_7010",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7010",
+    "trainNumber": "3010B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ10号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "06:51:00",
+        "departureTime": "06:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "07:41:00",
+        "departureTime": "07:43:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_0743_6032",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_0639_35076",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35076",
+    "trainNumber": "91B",
+    "trainType": "hayate",
+    "trainName": "はやて91号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "06:54:00",
+        "departureTime": "06:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "07:22:00",
+        "departureTime": "07:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_HKS-04_0645_7011",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7011",
+    "trainNumber": "3010B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ10号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "06:57:00",
+        "departureTime": "06:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "07:41:00",
+        "departureTime": "07:43:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_HKS-04_0738_7022",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7022",
+    "trainNumber": "3012B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ12号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "07:38:00",
+        "departureTime": "07:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "07:51:50",
+        "departureTime": "07:51:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "08:17:57",
+        "departureTime": "08:17:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "08:35:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_0837_6042",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_0744_7024",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7024",
+    "trainNumber": "3012B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ12号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "07:44:00",
+        "departureTime": "07:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "07:56:23",
+        "departureTime": "07:56:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "08:19:45",
+        "departureTime": "08:19:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "08:35:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_0756_35073",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35073",
+    "trainNumber": "93B",
+    "trainType": "hayate",
+    "trainName": "はやて93号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "盛岡",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "07:54:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "08:11:00",
+        "departureTime": "08:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "08:39:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "08:52:00",
+        "departureTime": "08:52:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-18_0654_35525",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_0756_35074",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35074",
+    "trainNumber": "93B",
+    "trainType": "hayate",
+    "trainName": "はやて93号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "盛岡",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "07:54:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "08:11:00",
+        "departureTime": "08:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "08:45:00",
+        "departureTime": "08:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "08:58:00",
+        "departureTime": "08:58:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_0904_35071",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35071",
+    "trainNumber": "3095B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ95号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "仙台",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "09:19:15",
+        "departureTime": "09:19:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "09:42:37",
+        "departureTime": "09:42:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "09:55:00",
+        "departureTime": "09:55:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-11_0640_35524",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_0904_35072",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35072",
+    "trainNumber": "3095B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ95号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "仙台",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "09:21:03",
+        "departureTime": "09:21:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "09:47:10",
+        "departureTime": "09:47:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:01:00",
+        "departureTime": "10:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_HKS-04_0935_7013",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7013",
+    "trainNumber": "3016B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ16号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "09:35:00",
+        "departureTime": "09:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "09:47:00",
+        "departureTime": "09:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:21:00",
+        "departureTime": "10:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1039_6035",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_0941_7015",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7015",
+    "trainNumber": "3016B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ16号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "09:41:00",
+        "departureTime": "09:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "09:53:00",
+        "departureTime": "09:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:21:00",
+        "departureTime": "10:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:39:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_0951_35059",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35059",
+    "trainNumber": "3001B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ1号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "09:49:00",
+        "departureTime": "09:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:07:00",
+        "departureTime": "10:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "10:34:00",
+        "departureTime": "10:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:47:00",
+        "departureTime": "10:47:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_0632_35516",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_0951_35060",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35060",
+    "trainNumber": "3001B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ1号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "09:49:00",
+        "departureTime": "09:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:07:00",
+        "departureTime": "10:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:53:00",
+        "departureTime": "10:53:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1017_35066",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35066",
+    "trainNumber": "8053B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ53号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "10:15:00",
+        "departureTime": "10:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:35:10",
+        "departureTime": "10:35:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "11:03:00",
+        "departureTime": "11:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "11:16:00",
+        "departureTime": "11:16:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_0708_35521",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1053_7017",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7017",
+    "trainNumber": "3018B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ18号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:53:00",
+        "departureTime": "10:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "11:06:50",
+        "departureTime": "11:06:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "11:32:57",
+        "departureTime": "11:32:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:52:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1152_6039",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1059_7019",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7019",
+    "trainNumber": "3018B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ18号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:59:00",
+        "departureTime": "10:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "11:11:23",
+        "departureTime": "11:11:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "11:34:45",
+        "departureTime": "11:34:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:50:00",
+        "departureTime": "12:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1209_6225",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1118_35067",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35067",
+    "trainNumber": "5B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ5号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:16:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "11:33:15",
+        "departureTime": "11:33:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "11:56:37",
+        "departureTime": "11:56:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:09:00",
+        "departureTime": "12:09:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_0818_35522",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1118_35068",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35068",
+    "trainNumber": "5B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ5号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:16:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "11:35:03",
+        "departureTime": "11:35:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "12:01:10",
+        "departureTime": "12:01:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:15:00",
+        "departureTime": "12:15:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1153_35061",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35061",
+    "trainNumber": "8007B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ7号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:51:00",
+        "departureTime": "11:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "12:11:10",
+        "departureTime": "12:11:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "12:39:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:52:00",
+        "departureTime": "12:52:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1236_35069",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35069",
+    "trainNumber": "11B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ11号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "12:34:00",
+        "departureTime": "12:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "12:51:15",
+        "departureTime": "12:51:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:14:37",
+        "departureTime": "13:14:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "13:27:00",
+        "departureTime": "13:27:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_0936_35523",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1236_35070",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35070",
+    "trainNumber": "11B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ11号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "12:34:00",
+        "departureTime": "12:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "12:53:03",
+        "departureTime": "12:53:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:19:10",
+        "departureTime": "13:19:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "13:33:00",
+        "departureTime": "13:33:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1248_7005",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7005",
+    "trainNumber": "3024B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ24号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:48:00",
+        "departureTime": "12:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "13:34:00",
+        "departureTime": "13:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "13:50:00",
+        "departureTime": "13:52:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1352_6029",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1254_7006",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7006",
+    "trainNumber": "3024B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ24号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:54:00",
+        "departureTime": "12:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:06:00",
+        "departureTime": "13:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "13:34:00",
+        "departureTime": "13:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "13:50:00",
+        "departureTime": "14:17:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1417_6200",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1339_7025",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7025",
+    "trainNumber": "3028B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ28号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "13:39:00",
+        "departureTime": "13:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:52:50",
+        "departureTime": "13:52:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:18:57",
+        "departureTime": "14:18:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "14:36:00",
+        "departureTime": "14:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1438_6043",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1345_7028",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7028",
+    "trainNumber": "3028B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ28号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:57:23",
+        "departureTime": "13:57:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:20:45",
+        "departureTime": "14:20:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "14:36:00",
+        "departureTime": "14:38:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1359_35054",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35054",
+    "trainNumber": "17B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ17号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "13:57:00",
+        "departureTime": "13:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:15:00",
+        "departureTime": "14:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "14:42:00",
+        "departureTime": "14:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "14:55:00",
+        "departureTime": "14:55:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_1045_35512",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1359_35055",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35055",
+    "trainNumber": "17B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ17号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "13:57:00",
+        "departureTime": "13:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:15:00",
+        "departureTime": "14:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "15:01:00",
+        "departureTime": "15:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1424_7021",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7021",
+    "trainNumber": "6060B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ60号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "14:24:00",
+        "departureTime": "14:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "14:36:23",
+        "departureTime": "14:36:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:59:45",
+        "departureTime": "14:59:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "15:15:00",
+        "departureTime": "15:17:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1517_6203",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1448_7007",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7007",
+    "trainNumber": "3032B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ32号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "15:34:00",
+        "departureTime": "15:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:52:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1552_6030",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1454_7008",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7008",
+    "trainNumber": "3032B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ32号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "14:54:00",
+        "departureTime": "14:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "15:06:00",
+        "departureTime": "15:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "15:34:00",
+        "departureTime": "15:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "15:50:00",
+        "departureTime": "16:17:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1617_6205",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1531_35062",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35062",
+    "trainNumber": "3023B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ23号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "15:29:00",
+        "departureTime": "15:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "15:49:10",
+        "departureTime": "15:49:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "16:17:00",
+        "departureTime": "16:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_1220_35518",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1539_7029",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7029",
+    "trainNumber": "9034B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ34号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "15:39:00",
+        "departureTime": "15:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "15:52:50",
+        "departureTime": "15:52:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "16:18:57",
+        "departureTime": "16:18:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "16:36:00",
+        "departureTime": "16:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1638_6231",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1620_7004",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7004",
+    "trainNumber": "3036B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ36号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "16:32:00",
+        "departureTime": "16:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "17:01:26",
+        "departureTime": "17:01:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:22:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1722_6028",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1645_35056",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35056",
+    "trainNumber": "3025B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ25号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "17:34:00",
+        "departureTime": "17:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "17:47:00",
+        "departureTime": "17:47:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_1320_35513",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1726_7016",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7016",
+    "trainNumber": "40B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ40号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "17:26:00",
+        "departureTime": "17:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "17:39:50",
+        "departureTime": "17:39:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "18:05:57",
+        "departureTime": "18:05:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "18:23:00",
+        "departureTime": "18:25:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1825_6038",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1732_35063",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35063",
+    "trainNumber": "3027B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ27号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "17:49:03",
+        "departureTime": "17:49:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "18:15:10",
+        "departureTime": "18:15:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "18:29:00",
+        "departureTime": "18:29:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_1420_35519",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1840_7012",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7012",
+    "trainNumber": "3044B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ44号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "18:52:00",
+        "departureTime": "18:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "19:26:00",
+        "departureTime": "19:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "19:42:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_1944_6033",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_1841_35057",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35057",
+    "trainNumber": "3031B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ31号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "18:39:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "18:57:00",
+        "departureTime": "18:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "19:31:00",
+        "departureTime": "19:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "19:44:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_1520_35514",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_1941_7030",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7030",
+    "trainNumber": "3096B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ96号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "仙台",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "19:54:50",
+        "departureTime": "19:54:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "20:20:57",
+        "departureTime": "20:20:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "20:38:00",
+        "departureTime": "20:40:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_2040_6045",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_2042_35058",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35058",
+    "trainNumber": "3035B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ35号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "20:40:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "20:58:00",
+        "departureTime": "20:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "21:31:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "21:44:00",
+        "departureTime": "21:44:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_1720_35515",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_2043_7009",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7009",
+    "trainNumber": "98B",
+    "trainType": "hayate",
+    "trainName": "はやて98号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "盛岡",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "20:43:00",
+        "departureTime": "20:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "20:55:00",
+        "departureTime": "20:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "21:29:00",
+        "departureTime": "21:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "21:45:00",
+        "departureTime": "21:47:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TS-23_2147_6031",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "WD_INB_HKS-04_2157_35077",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35077",
+    "trainNumber": "100B",
+    "trainType": "hayate",
+    "trainName": "はやて100号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "21:57:00",
+        "departureTime": "21:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "22:09:00",
+        "departureTime": "22:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "22:43:00",
+        "departureTime": "22:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "22:59:00",
+        "departureTime": "22:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_HKS-01_2232_35064",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35064",
+    "trainNumber": "3039B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ39号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "22:30:00",
+        "departureTime": "22:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "22:49:03",
+        "departureTime": "22:49:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "23:15:10",
+        "departureTime": "23:15:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "23:29:00",
+        "departureTime": "23:29:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TS-01_1920_35520",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_0633_35075",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35075",
+    "trainNumber": "91B",
+    "trainType": "hayate",
+    "trainName": "はやて91号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "06:33:00",
+        "departureTime": "06:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "07:22:00",
+        "departureTime": "07:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_HKS-04_0639_7010",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7010",
+    "trainNumber": "3010B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ10号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "06:51:00",
+        "departureTime": "06:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "07:41:00",
+        "departureTime": "07:43:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_0743_6032",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_0639_35076",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35076",
+    "trainNumber": "91B",
+    "trainType": "hayate",
+    "trainName": "はやて91号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "06:54:00",
+        "departureTime": "06:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "07:22:00",
+        "departureTime": "07:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_HKS-04_0645_7011",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7011",
+    "trainNumber": "3010B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ10号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "06:57:00",
+        "departureTime": "06:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "07:41:00",
+        "departureTime": "07:43:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_HKS-04_0738_7022",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7022",
+    "trainNumber": "3012B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ12号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "07:38:00",
+        "departureTime": "07:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "07:51:50",
+        "departureTime": "07:51:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "08:17:57",
+        "departureTime": "08:17:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "08:35:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_0837_6042",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_0744_7024",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7024",
+    "trainNumber": "3012B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ12号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "07:44:00",
+        "departureTime": "07:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "07:56:23",
+        "departureTime": "07:56:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "08:19:45",
+        "departureTime": "08:19:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "08:35:00",
+        "departureTime": "08:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_0756_35073",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35073",
+    "trainNumber": "93B",
+    "trainType": "hayate",
+    "trainName": "はやて93号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "盛岡",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "07:54:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "08:11:00",
+        "departureTime": "08:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "08:39:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "08:52:00",
+        "departureTime": "08:52:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-18_0654_35525",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_0756_35074",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35074",
+    "trainNumber": "93B",
+    "trainType": "hayate",
+    "trainName": "はやて93号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "盛岡",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "07:54:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "08:11:00",
+        "departureTime": "08:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "08:45:00",
+        "departureTime": "08:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "08:58:00",
+        "departureTime": "08:58:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_0904_35071",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35071",
+    "trainNumber": "3095B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ95号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "仙台",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "09:19:15",
+        "departureTime": "09:19:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "09:42:37",
+        "departureTime": "09:42:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "09:55:00",
+        "departureTime": "09:55:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-11_0640_35524",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_0904_35072",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35072",
+    "trainNumber": "3095B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ95号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "仙台",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "09:02:00",
+        "departureTime": "09:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "09:21:03",
+        "departureTime": "09:21:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "09:47:10",
+        "departureTime": "09:47:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:01:00",
+        "departureTime": "10:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_HKS-04_0935_7013",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7013",
+    "trainNumber": "3016B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ16号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "09:35:00",
+        "departureTime": "09:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "09:47:00",
+        "departureTime": "09:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:21:00",
+        "departureTime": "10:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1039_6035",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_0941_7015",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7015",
+    "trainNumber": "3016B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ16号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "09:41:00",
+        "departureTime": "09:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "09:53:00",
+        "departureTime": "09:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:21:00",
+        "departureTime": "10:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "10:37:00",
+        "departureTime": "10:39:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_0951_35059",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35059",
+    "trainNumber": "3001B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ1号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "09:49:00",
+        "departureTime": "09:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:07:00",
+        "departureTime": "10:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "10:34:00",
+        "departureTime": "10:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:47:00",
+        "departureTime": "10:47:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_0632_35516",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_0951_35060",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35060",
+    "trainNumber": "3001B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ1号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "09:49:00",
+        "departureTime": "09:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:07:00",
+        "departureTime": "10:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:53:00",
+        "departureTime": "10:53:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1017_35066",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35066",
+    "trainNumber": "8053B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ53号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "10:15:00",
+        "departureTime": "10:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "10:35:10",
+        "departureTime": "10:35:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "11:03:00",
+        "departureTime": "11:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "11:16:00",
+        "departureTime": "11:16:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_0708_35521",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1053_7017",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7017",
+    "trainNumber": "3018B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ18号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:53:00",
+        "departureTime": "10:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "11:06:50",
+        "departureTime": "11:06:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "11:32:57",
+        "departureTime": "11:32:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:50:00",
+        "departureTime": "11:52:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1152_6039",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1059_7019",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7019",
+    "trainNumber": "3018B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ18号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "10:59:00",
+        "departureTime": "10:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "11:11:23",
+        "departureTime": "11:11:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "11:34:45",
+        "departureTime": "11:34:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:50:00",
+        "departureTime": "12:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1209_6225",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1118_35067",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35067",
+    "trainNumber": "5B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ5号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:16:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "11:33:15",
+        "departureTime": "11:33:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "11:56:37",
+        "departureTime": "11:56:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:09:00",
+        "departureTime": "12:09:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_0818_35522",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1118_35068",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35068",
+    "trainNumber": "5B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ5号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:16:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "11:35:03",
+        "departureTime": "11:35:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "12:01:10",
+        "departureTime": "12:01:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:15:00",
+        "departureTime": "12:15:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1153_35061",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35061",
+    "trainNumber": "8007B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ7号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "11:51:00",
+        "departureTime": "11:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "12:11:10",
+        "departureTime": "12:11:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "12:39:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:52:00",
+        "departureTime": "12:52:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1236_35069",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35069",
+    "trainNumber": "11B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ11号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "12:34:00",
+        "departureTime": "12:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "12:51:15",
+        "departureTime": "12:51:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:14:37",
+        "departureTime": "13:14:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "13:27:00",
+        "departureTime": "13:27:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_0936_35523",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1236_35070",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35070",
+    "trainNumber": "11B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ11号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "12:34:00",
+        "departureTime": "12:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "12:53:03",
+        "departureTime": "12:53:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:19:10",
+        "departureTime": "13:19:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "13:33:00",
+        "departureTime": "13:33:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1248_7005",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7005",
+    "trainNumber": "3024B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ24号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:48:00",
+        "departureTime": "12:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "13:34:00",
+        "departureTime": "13:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "13:50:00",
+        "departureTime": "13:52:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1352_6029",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1254_7006",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7006",
+    "trainNumber": "3024B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ24号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "12:54:00",
+        "departureTime": "12:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:06:00",
+        "departureTime": "13:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "13:34:00",
+        "departureTime": "13:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "13:50:00",
+        "departureTime": "14:17:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1417_6200",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1339_7025",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7025",
+    "trainNumber": "3028B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ28号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "13:39:00",
+        "departureTime": "13:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:52:50",
+        "departureTime": "13:52:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:18:57",
+        "departureTime": "14:18:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "14:36:00",
+        "departureTime": "14:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1438_6043",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1345_7028",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7028",
+    "trainNumber": "3028B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ28号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "13:57:23",
+        "departureTime": "13:57:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:20:45",
+        "departureTime": "14:20:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "14:36:00",
+        "departureTime": "14:38:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1359_35054",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35054",
+    "trainNumber": "17B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ17号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "13:57:00",
+        "departureTime": "13:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:15:00",
+        "departureTime": "14:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "14:42:00",
+        "departureTime": "14:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "14:55:00",
+        "departureTime": "14:55:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_1045_35512",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1359_35055",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35055",
+    "trainNumber": "17B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ17号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "13:57:00",
+        "departureTime": "13:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:15:00",
+        "departureTime": "14:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "15:01:00",
+        "departureTime": "15:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1424_7021",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7021",
+    "trainNumber": "6060B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ60号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "14:24:00",
+        "departureTime": "14:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "14:36:23",
+        "departureTime": "14:36:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "14:59:45",
+        "departureTime": "14:59:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "15:15:00",
+        "departureTime": "15:17:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1517_6203",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1448_7007",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7007",
+    "trainNumber": "3032B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ32号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "14:48:00",
+        "departureTime": "14:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "15:34:00",
+        "departureTime": "15:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "15:50:00",
+        "departureTime": "15:52:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1552_6030",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1454_7008",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7008",
+    "trainNumber": "3032B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ32号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "14:54:00",
+        "departureTime": "14:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "15:06:00",
+        "departureTime": "15:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "15:34:00",
+        "departureTime": "15:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "15:50:00",
+        "departureTime": "16:17:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1617_6205",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1531_35062",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35062",
+    "trainNumber": "3023B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ23号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "15:29:00",
+        "departureTime": "15:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "15:49:10",
+        "departureTime": "15:49:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "16:17:00",
+        "departureTime": "16:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "16:30:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_1220_35518",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1539_7029",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7029",
+    "trainNumber": "9034B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ34号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "15:39:00",
+        "departureTime": "15:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "15:52:50",
+        "departureTime": "15:52:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "16:18:57",
+        "departureTime": "16:18:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "16:36:00",
+        "departureTime": "16:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1638_6231",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1620_7004",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7004",
+    "trainNumber": "3036B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ36号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "16:32:00",
+        "departureTime": "16:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "17:01:26",
+        "departureTime": "17:01:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:22:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1722_6028",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1645_35056",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35056",
+    "trainNumber": "3025B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ25号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "17:34:00",
+        "departureTime": "17:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "17:47:00",
+        "departureTime": "17:47:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_1320_35513",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1726_7016",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7016",
+    "trainNumber": "40B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ40号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "17:26:00",
+        "departureTime": "17:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "17:39:50",
+        "departureTime": "17:39:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "18:05:57",
+        "departureTime": "18:05:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "18:23:00",
+        "departureTime": "18:25:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1825_6038",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1732_35063",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35063",
+    "trainNumber": "3027B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ27号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "17:49:03",
+        "departureTime": "17:49:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "18:15:10",
+        "departureTime": "18:15:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "18:29:00",
+        "departureTime": "18:29:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_1420_35519",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1840_7012",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7012",
+    "trainNumber": "3044B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ44号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "18:52:00",
+        "departureTime": "18:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "19:26:00",
+        "departureTime": "19:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "19:42:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_1944_6033",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_1841_35057",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35057",
+    "trainNumber": "3031B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ31号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "18:39:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "18:57:00",
+        "departureTime": "18:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "19:31:00",
+        "departureTime": "19:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "19:44:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_1520_35514",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_1941_7030",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7030",
+    "trainNumber": "3096B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ96号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "仙台",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "19:54:50",
+        "departureTime": "19:54:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "20:20:57",
+        "departureTime": "20:20:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "20:38:00",
+        "departureTime": "20:40:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_2040_6045",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_2042_35058",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35058",
+    "trainNumber": "3035B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ35号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "20:40:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "20:58:00",
+        "departureTime": "20:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "21:31:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "21:44:00",
+        "departureTime": "21:44:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_1720_35515",
+    "prevLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_2043_7009",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "7009",
+    "trainNumber": "98B",
+    "trainType": "hayate",
+    "trainName": "はやて98号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "盛岡",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "20:43:00",
+        "departureTime": "20:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "20:55:00",
+        "departureTime": "20:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "21:29:00",
+        "departureTime": "21:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "21:45:00",
+        "departureTime": "21:47:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TS-23_2147_6031",
+    "throughLineId": "jr_tohoku_shinkansen"
+  },
+  {
+    "tripId": "HD_INB_HKS-04_2157_35077",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35077",
+    "trainNumber": "100B",
+    "trainType": "hayate",
+    "trainName": "はやて100号",
+    "direction": "inbound",
+    "originStationId": "HKS-04",
+    "destinationStationId": "HKS-01",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "21:57:00",
+        "departureTime": "21:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "22:09:00",
+        "departureTime": "22:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "22:43:00",
+        "departureTime": "22:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "22:59:00",
+        "departureTime": "22:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_HKS-01_2232_35064",
+    "lineId": "jr_hokkaido_shinkansen",
+    "trainId": "35064",
+    "trainNumber": "3039B",
+    "trainType": "hayabusa",
+    "trainName": "はやぶさ39号",
+    "direction": "outbound",
+    "originStationId": "HKS-01",
+    "destinationStationId": "HKS-04",
+    "customOrigin": "東京",
+    "customDestination": "新函館北斗",
+    "cars": 10,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "HKS-01",
+        "arrivalTime": "22:30:00",
+        "departureTime": "22:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "HKS-02",
+        "arrivalTime": "22:49:03",
+        "departureTime": "22:49:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-03",
+        "arrivalTime": "23:15:10",
+        "departureTime": "23:15:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "HKS-04",
+        "arrivalTime": "23:29:00",
+        "departureTime": "23:29:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TS-01_1920_35520",
+    "prevLineId": "jr_tohoku_shinkansen"
+  }
+]

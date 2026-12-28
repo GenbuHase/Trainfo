@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { MINATOMIRAI_STATIONS } from './stations';
-import { MINATOMIRAI_TRACK_SEGMENTS } from './trackGeometry';
 import { MINATOMIRAI_TRAIN_TYPES } from './trainTypes';
 
 export const minatomiraiLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const minatomiraiLine: LineDefinition = {
     outbound: '元町・中華街方面',
     inboundFull: '上り 横浜・東急東横線方面',
     outboundFull: '下り みなとみらい・元町・中華街方面',
-    inboundShort: '横浜方面',
-    outboundShort: '元町・中華街方面',
+    inboundShort: '上り（横浜方面）',
+    outboundShort: '下り（元町・中華街方面）',
   },
   stations: MINATOMIRAI_STATIONS,
-  trackSegments: MINATOMIRAI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: MINATOMIRAI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

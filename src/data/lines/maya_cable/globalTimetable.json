@@ -1,0 +1,2466 @@
+[
+  {
+    "tripId": "WD_OUT_maya_cable_1000_1",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:05:00",
+        "departureTime": "10:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1000_2",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:05:00",
+        "departureTime": "10:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1020_3",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:25:00",
+        "departureTime": "10:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1020_4",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:25:00",
+        "departureTime": "10:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1040_5",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:45:00",
+        "departureTime": "10:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1040_6",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:45:00",
+        "departureTime": "10:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1100_7",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:05:00",
+        "departureTime": "11:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1100_8",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:05:00",
+        "departureTime": "11:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1120_9",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:25:00",
+        "departureTime": "11:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1120_10",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:25:00",
+        "departureTime": "11:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1140_11",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:45:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1140_12",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:45:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1200_13",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:05:00",
+        "departureTime": "12:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1200_14",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:05:00",
+        "departureTime": "12:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1220_15",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:25:00",
+        "departureTime": "12:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1220_16",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:25:00",
+        "departureTime": "12:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1240_17",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:45:00",
+        "departureTime": "12:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1240_18",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:45:00",
+        "departureTime": "12:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1300_19",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:05:00",
+        "departureTime": "13:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1300_20",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:05:00",
+        "departureTime": "13:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1320_21",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:25:00",
+        "departureTime": "13:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1320_22",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:25:00",
+        "departureTime": "13:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1340_23",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1340_24",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1400_25",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:05:00",
+        "departureTime": "14:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1400_26",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:05:00",
+        "departureTime": "14:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1420_27",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:25:00",
+        "departureTime": "14:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1420_28",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:25:00",
+        "departureTime": "14:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1440_29",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:45:00",
+        "departureTime": "14:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1440_30",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:45:00",
+        "departureTime": "14:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1500_31",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:05:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1500_32",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:05:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1520_33",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:25:00",
+        "departureTime": "15:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1520_34",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:25:00",
+        "departureTime": "15:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1540_35",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1540_36",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1600_37",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:05:00",
+        "departureTime": "16:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1600_38",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:05:00",
+        "departureTime": "16:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1620_39",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1620_40",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1640_41",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:45:00",
+        "departureTime": "16:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1640_42",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:45:00",
+        "departureTime": "16:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_maya_cable_1700_43",
+    "lineId": "maya_cable",
+    "trainId": "WD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "17:05:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_maya_cable_1700_44",
+    "lineId": "maya_cable",
+    "trainId": "WD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "17:05:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1000_1",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_1",
+    "trainNumber": "1レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:05:00",
+        "departureTime": "10:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1000_2",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_2",
+    "trainNumber": "2レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:00:00",
+        "departureTime": "10:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:05:00",
+        "departureTime": "10:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1020_3",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_3",
+    "trainNumber": "3レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:25:00",
+        "departureTime": "10:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1020_4",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_4",
+    "trainNumber": "4レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:20:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:25:00",
+        "departureTime": "10:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1040_5",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_5",
+    "trainNumber": "5レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:45:00",
+        "departureTime": "10:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1040_6",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_6",
+    "trainNumber": "6レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "10:40:00",
+        "departureTime": "10:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "10:45:00",
+        "departureTime": "10:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1100_7",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_7",
+    "trainNumber": "7レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:05:00",
+        "departureTime": "11:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1100_8",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_8",
+    "trainNumber": "8レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:00:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:05:00",
+        "departureTime": "11:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1120_9",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_9",
+    "trainNumber": "9レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:25:00",
+        "departureTime": "11:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1120_10",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_10",
+    "trainNumber": "10レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:20:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:25:00",
+        "departureTime": "11:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1140_11",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_11",
+    "trainNumber": "11レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:45:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1140_12",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_12",
+    "trainNumber": "12レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "11:45:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1200_13",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_13",
+    "trainNumber": "13レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:05:00",
+        "departureTime": "12:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1200_14",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_14",
+    "trainNumber": "14レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:00:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:05:00",
+        "departureTime": "12:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1220_15",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_15",
+    "trainNumber": "15レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:25:00",
+        "departureTime": "12:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1220_16",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_16",
+    "trainNumber": "16レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:25:00",
+        "departureTime": "12:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1240_17",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_17",
+    "trainNumber": "17レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:45:00",
+        "departureTime": "12:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1240_18",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_18",
+    "trainNumber": "18レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "12:45:00",
+        "departureTime": "12:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1300_19",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_19",
+    "trainNumber": "19レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:05:00",
+        "departureTime": "13:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1300_20",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_20",
+    "trainNumber": "20レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:00:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:05:00",
+        "departureTime": "13:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1320_21",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_21",
+    "trainNumber": "21レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:25:00",
+        "departureTime": "13:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1320_22",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_22",
+    "trainNumber": "22レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:20:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:25:00",
+        "departureTime": "13:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1340_23",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_23",
+    "trainNumber": "23レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1340_24",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_24",
+    "trainNumber": "24レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "13:40:00",
+        "departureTime": "13:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "13:45:00",
+        "departureTime": "13:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1400_25",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_25",
+    "trainNumber": "25レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:05:00",
+        "departureTime": "14:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1400_26",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_26",
+    "trainNumber": "26レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:00:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:05:00",
+        "departureTime": "14:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1420_27",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_27",
+    "trainNumber": "27レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:25:00",
+        "departureTime": "14:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1420_28",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_28",
+    "trainNumber": "28レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:20:00",
+        "departureTime": "14:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:25:00",
+        "departureTime": "14:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1440_29",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_29",
+    "trainNumber": "29レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:45:00",
+        "departureTime": "14:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1440_30",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_30",
+    "trainNumber": "30レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "14:40:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "14:45:00",
+        "departureTime": "14:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1500_31",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_31",
+    "trainNumber": "31レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:05:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1500_32",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_32",
+    "trainNumber": "32レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:00:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:05:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1520_33",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_33",
+    "trainNumber": "33レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:25:00",
+        "departureTime": "15:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1520_34",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_34",
+    "trainNumber": "34レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:20:00",
+        "departureTime": "15:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:25:00",
+        "departureTime": "15:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1540_35",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_35",
+    "trainNumber": "35レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1540_36",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_36",
+    "trainNumber": "36レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "15:40:00",
+        "departureTime": "15:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "15:45:00",
+        "departureTime": "15:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1600_37",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_37",
+    "trainNumber": "37レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:05:00",
+        "departureTime": "16:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1600_38",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_38",
+    "trainNumber": "38レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:05:00",
+        "departureTime": "16:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1620_39",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_39",
+    "trainNumber": "39レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1620_40",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_40",
+    "trainNumber": "40レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:25:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1640_41",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_41",
+    "trainNumber": "41レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:45:00",
+        "departureTime": "16:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1640_42",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_42",
+    "trainNumber": "42レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "16:40:00",
+        "departureTime": "16:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "16:45:00",
+        "departureTime": "16:45:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_maya_cable_1700_43",
+    "lineId": "maya_cable",
+    "trainId": "HD_O_43",
+    "trainNumber": "43レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "MYC-01",
+    "destinationStationId": "MYC-02",
+    "customOrigin": "摩耶ケーブル",
+    "customDestination": "虹の駅",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "17:05:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_maya_cable_1700_44",
+    "lineId": "maya_cable",
+    "trainId": "HD_I_44",
+    "trainNumber": "44レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "MYC-02",
+    "destinationStationId": "MYC-01",
+    "customOrigin": "虹の駅",
+    "customDestination": "摩耶ケーブル",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "MYC-02",
+        "arrivalTime": "17:00:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "MYC-01",
+        "arrivalTime": "17:05:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      }
+    ]
+  }
+]

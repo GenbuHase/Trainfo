@@ -25,8 +25,6 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "semi_exp",
-      "commuter_semi_exp",
       "express",
       "commuter_exp",
       "rapid_exp"
@@ -58,9 +56,9 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "semi_exp",
-      "commuter_semi_exp"
+      "express"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "1番線",
       "outbound": "2番線"
@@ -87,8 +85,6 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "semi_exp",
-      "commuter_semi_exp",
       "express",
       "commuter_exp",
       "rapid_exp"
@@ -97,7 +93,7 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
       "inbound": "1番線",
       "outbound": "2番線"
     },
-    "isMajor": true
+    "isMajor": false
   },
   {
     "id": "OT-03",
@@ -120,9 +116,9 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "semi_exp",
-      "commuter_semi_exp"
+      "express"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "1番線",
       "outbound": "2番線"
@@ -149,9 +145,9 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "semi_exp",
-      "commuter_semi_exp"
+      "express"
     ],
+    "isMajor": false,
     "platforms": {
       "inbound": "1番線",
       "outbound": "2番線"
@@ -180,8 +176,6 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "semi_exp",
-      "commuter_semi_exp",
       "express",
       "commuter_exp",
       "rapid_exp"
@@ -216,8 +210,6 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "semi_exp",
-      "commuter_semi_exp",
       "express",
       "commuter_exp",
       "rapid_exp"
@@ -249,8 +241,6 @@ export const ODAKYU_TAMA_STATIONS: Station[] = [
     },
     "stoppingTypes": [
       "local",
-      "semi_exp",
-      "commuter_semi_exp",
       "express",
       "commuter_exp",
       "rapid_exp"

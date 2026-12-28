@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { UTSUNOMIYA_LIGHT_RAIL_STATIONS } from './stations';
-import { UTSUNOMIYA_LIGHT_RAIL_TRACK_SEGMENTS } from './trackGeometry';
 import { UTSUNOMIYA_LIGHT_RAIL_TRAIN_TYPES } from './trainTypes';
 
 export const utsunomiyaLightRailLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const utsunomiyaLightRailLine: LineDefinition = {
     "outbound": "芳賀・高根沢工業団地方面",
     "inboundFull": "上り 宇都宮駅東口方面",
     "outboundFull": "下り 芳賀・高根沢工業団地方面",
-    "inboundShort": "宇都宮駅東口方面",
-    "outboundShort": "芳賀"
+    "inboundShort": "上り（宇都宮駅東口方面）",
+    "outboundShort": "下り（芳賀・高根沢工業団地方面）"
 },
   stations: UTSUNOMIYA_LIGHT_RAIL_STATIONS,
-  trackSegments: UTSUNOMIYA_LIGHT_RAIL_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: UTSUNOMIYA_LIGHT_RAIL_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

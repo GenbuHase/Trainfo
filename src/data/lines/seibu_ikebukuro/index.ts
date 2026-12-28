@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEIBU_IKEBUKURO_STATIONS } from './stations';
-import { SEIBU_IKEBUKURO_TRACK_SEGMENTS } from './trackGeometry';
 import { SEIBU_IKEBUKURO_TRAIN_TYPES } from './trainTypes';
 
 export const seibuIkebukuroLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const seibuIkebukuroLine: LineDefinition = {
     outbound: '所沢・飯能・西武秩父方面',
     inboundFull: '上り 池袋・豊洲・元町・中華街方面',
     outboundFull: '下り 所沢・飯能・西武秩父方面',
-    inboundShort: '池袋方面',
-    outboundShort: '西武秩父方面',
+    inboundShort: '上り（池袋方面）',
+    outboundShort: '下り（西武秩父方面）',
   },
   stations: SEIBU_IKEBUKURO_STATIONS,
-  trackSegments: SEIBU_IKEBUKURO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEIBU_IKEBUKURO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

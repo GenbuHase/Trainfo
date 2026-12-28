@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { CHUO_MAIN_STATIONS } from './stations';
-import { CHUO_MAIN_TRACK_SEGMENTS } from './trackGeometry';
 import { CHUO_MAIN_TRAIN_TYPES } from './trainTypes';
 
 export const chuoMainLine: LineDefinition = {
@@ -20,11 +19,11 @@ export const chuoMainLine: LineDefinition = {
     outbound: '甲府・塩尻・松本方面',
     inboundFull: '上り 大月・高尾・東京方面',
     outboundFull: '下り 甲府・塩尻・松本方面',
-    inboundShort: '高尾方面',
-    outboundShort: '塩尻方面',
+    inboundShort: '上り（高尾方面）',
+    outboundShort: '下り（塩尻方面）',
   },
   stations: CHUO_MAIN_STATIONS,
-  trackSegments: CHUO_MAIN_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: CHUO_MAIN_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1059,6 +1059,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -1202,6 +1203,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_HKS-01_0951_35059",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_OUT_TS-01_0632_35549",
@@ -1384,6 +1387,7 @@
     "direction": "outbound",
     "originStationId": "TS-11",
     "destinationStationId": "TS-23",
+    "customOrigin": "仙台",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -1466,7 +1470,9 @@
         "departureTime": "09:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_HKS-01_0904_35071",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_INB_TS-11_0641_6061",
@@ -1853,6 +1859,7 @@
     "direction": "outbound",
     "originStationId": "TS-18",
     "destinationStationId": "TS-23",
+    "customOrigin": "盛岡",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -1893,7 +1900,9 @@
         "departureTime": "07:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_HKS-01_0756_35073",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_INB_TS-06_0655_6125",
@@ -2589,6 +2598,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -2731,7 +2741,9 @@
         "departureTime": "10:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_HKS-01_1017_35066",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_INB_TS-09_0710_21555",
@@ -4067,6 +4079,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -4209,6 +4222,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_0639_7010",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_0850_8723",
@@ -4964,6 +4979,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -5106,7 +5122,9 @@
         "departureTime": "11:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_HKS-01_1118_35067",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_INB_TS-06_0818_6130",
@@ -5792,6 +5810,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -5934,6 +5953,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_0738_7022",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_0950_8661",
@@ -7752,6 +7773,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -7894,7 +7916,9 @@
         "departureTime": "12:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_OUT_HKS-01_1236_35069",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_OUT_TS-01_0940_3127",
@@ -10545,6 +10569,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -10687,6 +10712,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_0935_7013",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_1150_8668",
@@ -10797,6 +10824,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -10940,6 +10968,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_HKS-01_1359_35054",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_OUT_TS-01_1045_35547",
@@ -12723,6 +12753,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -12865,6 +12896,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_1053_7017",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_1250_8672",
@@ -13341,12 +13374,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "12:09:00",
+        "arrivalTime": "11:50:00",
         "departureTime": "12:09:00",
         "isPassing": false
       },
@@ -13482,7 +13517,9 @@
         "departureTime": "15:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_HKS-04_1059_7019",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_OUT_TS-01_1212_3090",
@@ -13657,6 +13694,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -13800,6 +13838,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_HKS-01_1531_35062",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_OUT_TS-01_1220_35561",
@@ -15404,6 +15444,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -15547,6 +15588,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_HKS-01_1645_35056",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_OUT_TS-01_1320_35567",
@@ -16439,6 +16482,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -16581,6 +16625,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_1248_7005",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_1450_8725",
@@ -17058,12 +17104,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "14:17:00",
+        "arrivalTime": "13:50:00",
         "departureTime": "14:17:00",
         "isPassing": false
       },
@@ -17200,6 +17248,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_1254_7006",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_1517_8678",
@@ -17220,6 +17270,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -17363,6 +17414,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_HKS-01_1732_35063",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_OUT_TS-01_1420_35571",
@@ -17660,6 +17713,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -17802,6 +17856,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_1339_7025",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_1550_8679",
@@ -18930,12 +18986,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "15:17:00",
+        "arrivalTime": "15:15:00",
         "departureTime": "15:17:00",
         "isPassing": false
       },
@@ -19071,7 +19129,9 @@
         "departureTime": "18:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_HKS-04_1424_7021",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_OUT_TS-01_1520_35514",
@@ -19083,6 +19143,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -19226,6 +19287,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_HKS-01_1841_35057",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_OUT_TS-01_1520_35612",
@@ -20298,6 +20361,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -20440,6 +20504,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_1448_7007",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_1650_8682",
@@ -20999,12 +21065,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "16:17:00",
+        "arrivalTime": "15:50:00",
         "departureTime": "16:17:00",
         "isPassing": false
       },
@@ -21140,7 +21208,9 @@
         "departureTime": "19:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_HKS-04_1454_7008",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_OUT_TS-01_1620_3043",
@@ -21485,12 +21555,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "16:38:00",
+        "arrivalTime": "16:36:00",
         "departureTime": "16:38:00",
         "isPassing": false
       },
@@ -21627,6 +21699,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_1539_7029",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_1750_8727",
@@ -23049,6 +23123,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -23192,6 +23267,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_HKS-01_2042_35058",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_OUT_TS-01_1720_35589",
@@ -23213,6 +23290,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -23355,6 +23433,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_1620_7004",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_1816_8689",
@@ -25330,6 +25410,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -25471,7 +25552,9 @@
         "departureTime": "21:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_HKS-04_1726_7016",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_OUT_TS-01_1828_3122",
@@ -27290,6 +27373,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": false,
@@ -27433,6 +27517,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_OUT_HKS-01_2232_35064",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_OUT_TS-01_1920_35601",
@@ -27862,6 +27948,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -28004,6 +28091,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_HKS-04_1840_7012",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "WD_INB_TS-18_2050_8709",
@@ -28923,6 +29012,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-11",
     "customOrigin": "新函館北斗",
+    "customDestination": "仙台",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -29004,7 +29094,9 @@
         "departureTime": "23:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_HKS-04_1941_7030",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_INB_TS-23_2040_6047",
@@ -29870,6 +29962,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-18",
     "customOrigin": "新函館北斗",
+    "customDestination": "盛岡",
     "cars": 10,
     "isHoliday": false,
     "stops": [
@@ -29909,7 +30002,9 @@
         "departureTime": "22:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_INB_HKS-04_2043_7009",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "WD_OUT_TS-01_2148_3075",
@@ -31319,6 +31414,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -31462,6 +31558,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_HKS-01_0951_35059",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_OUT_TS-01_0632_35549",
@@ -31644,6 +31742,7 @@
     "direction": "outbound",
     "originStationId": "TS-11",
     "destinationStationId": "TS-23",
+    "customOrigin": "仙台",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -31726,7 +31825,9 @@
         "departureTime": "09:04:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_HKS-01_0904_35071",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_INB_TS-11_0641_6061",
@@ -32113,6 +32214,7 @@
     "direction": "outbound",
     "originStationId": "TS-18",
     "destinationStationId": "TS-23",
+    "customOrigin": "盛岡",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -32153,7 +32255,9 @@
         "departureTime": "07:56:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_HKS-01_0756_35073",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_INB_TS-06_0655_6125",
@@ -32798,6 +32902,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -32940,7 +33045,9 @@
         "departureTime": "10:17:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_HKS-01_1017_35066",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_INB_TS-09_0710_21555",
@@ -34186,6 +34293,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -34328,6 +34436,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_0639_7010",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_0850_8723",
@@ -35083,6 +35193,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -35225,7 +35336,9 @@
         "departureTime": "11:18:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_HKS-01_1118_35067",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_INB_TS-06_0818_6129",
@@ -35911,6 +36024,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -36053,6 +36167,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_0738_7022",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_0950_8661",
@@ -37871,6 +37987,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -38013,7 +38130,9 @@
         "departureTime": "12:36:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_OUT_HKS-01_1236_35069",
+    "throughLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_OUT_TS-01_0940_3127",
@@ -40664,6 +40783,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -40806,6 +40926,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_0935_7013",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_1150_8668",
@@ -40916,6 +41038,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -41059,6 +41182,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_HKS-01_1359_35054",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_OUT_TS-01_1045_35547",
@@ -42842,6 +42967,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -42984,6 +43110,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_1053_7017",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_1250_8672",
@@ -43460,12 +43588,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "12:09:00",
+        "arrivalTime": "11:50:00",
         "departureTime": "12:09:00",
         "isPassing": false
       },
@@ -43601,7 +43731,9 @@
         "departureTime": "15:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_HKS-04_1059_7019",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_OUT_TS-01_1212_3090",
@@ -43776,6 +43908,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -43919,6 +44052,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_HKS-01_1531_35062",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_OUT_TS-01_1220_35561",
@@ -45523,6 +45658,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -45666,6 +45802,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_HKS-01_1645_35056",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_OUT_TS-01_1320_35567",
@@ -46558,6 +46696,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -46700,6 +46839,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_1248_7005",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_1450_8725",
@@ -47177,12 +47318,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "14:17:00",
+        "arrivalTime": "13:50:00",
         "departureTime": "14:17:00",
         "isPassing": false
       },
@@ -47319,6 +47462,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_1254_7006",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_1517_8678",
@@ -47339,6 +47484,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -47482,6 +47628,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_HKS-01_1732_35063",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_OUT_TS-01_1420_35571",
@@ -47779,6 +47927,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -47921,6 +48070,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_1339_7025",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_1550_8679",
@@ -49049,12 +49200,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "15:17:00",
+        "arrivalTime": "15:15:00",
         "departureTime": "15:17:00",
         "isPassing": false
       },
@@ -49190,7 +49343,9 @@
         "departureTime": "18:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_HKS-04_1424_7021",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_OUT_TS-01_1520_35514",
@@ -49202,6 +49357,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -49345,6 +49501,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_HKS-01_1841_35057",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_OUT_TS-01_1520_35612",
@@ -50417,6 +50575,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -50559,6 +50718,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_1448_7007",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_1650_8682",
@@ -51118,12 +51279,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "16:17:00",
+        "arrivalTime": "15:50:00",
         "departureTime": "16:17:00",
         "isPassing": false
       },
@@ -51259,7 +51422,9 @@
         "departureTime": "19:32:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_HKS-04_1454_7008",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_OUT_TS-01_1620_3043",
@@ -51604,12 +51769,14 @@
     "direction": "inbound",
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
+    "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
       {
         "stationId": "TS-23",
-        "arrivalTime": "16:38:00",
+        "arrivalTime": "16:36:00",
         "departureTime": "16:38:00",
         "isPassing": false
       },
@@ -51746,6 +51913,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_1539_7029",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_1750_8727",
@@ -53168,6 +53337,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -53311,6 +53481,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_HKS-01_2042_35058",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_OUT_TS-01_1720_35589",
@@ -53332,6 +53504,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -53474,6 +53647,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_1620_7004",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_1816_8689",
@@ -55377,6 +55552,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -55518,7 +55694,9 @@
         "departureTime": "21:23:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_HKS-04_1726_7016",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_OUT_TS-01_1828_3122",
@@ -57337,6 +57515,7 @@
     "direction": "outbound",
     "originStationId": "TS-01",
     "destinationStationId": "TS-23",
+    "customOrigin": "東京",
     "customDestination": "新函館北斗",
     "cars": 10,
     "isHoliday": true,
@@ -57480,6 +57659,8 @@
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_OUT_HKS-01_2232_35064",
+    "throughLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_OUT_TS-01_1920_35601",
@@ -57909,6 +58090,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-01",
     "customOrigin": "新函館北斗",
+    "customDestination": "東京",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -58051,6 +58233,8 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_HKS-04_1840_7012",
+    "prevLineId": "jr_hokkaido_shinkansen",
     "coupling": {
       "role": "PRIMARY",
       "coupledTripId": "HD_INB_TS-18_2050_8709",
@@ -58970,6 +59154,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-11",
     "customOrigin": "新函館北斗",
+    "customDestination": "仙台",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -59051,7 +59236,9 @@
         "departureTime": "23:01:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_HKS-04_1941_7030",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_INB_TS-23_2040_6047",
@@ -59917,6 +60104,7 @@
     "originStationId": "TS-23",
     "destinationStationId": "TS-18",
     "customOrigin": "新函館北斗",
+    "customDestination": "盛岡",
     "cars": 10,
     "isHoliday": true,
     "stops": [
@@ -59956,7 +60144,9 @@
         "departureTime": "22:48:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_INB_HKS-04_2043_7009",
+    "prevLineId": "jr_hokkaido_shinkansen"
   },
   {
     "tripId": "HD_OUT_TS-01_2148_3075",

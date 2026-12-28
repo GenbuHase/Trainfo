@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOBU_KOIZUMI_STATIONS } from './stations';
-import { TOBU_KOIZUMI_TRACK_SEGMENTS } from './trackGeometry';
 import { TRAIN_TYPES } from './trainTypes';
 
 export const tobuKoizumiLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const tobuKoizumiLine: LineDefinition = {
       "outbound": "西小泉・太田方面",
       "inboundFull": "上り 館林方面",
       "outboundFull": "下り 西小泉・太田方面",
-      "inboundShort": "館林方面",
-      "outboundShort": "西小泉方面"
+      "inboundShort": "上り（館林方面）",
+      "outboundShort": "下り（西小泉方面）"
   },
   stations: TOBU_KOIZUMI_STATIONS,
-  trackSegments: TOBU_KOIZUMI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { KEIKYU_DAISHI_STATIONS } from './stations';
-import { KEIKYU_DAISHI_TRACK_SEGMENTS } from './trackGeometry';
 import { KEIKYU_DAISHI_TRAIN_TYPES } from './trainTypes';
 
 export const keikyuDaishiLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const keikyuDaishiLine: LineDefinition = {
     "outbound": "川崎大師・小島新田方面",
     "inboundFull": "上り 京急川崎方面",
     "outboundFull": "下り 川崎大師・小島新田方面",
-    "inboundShort": "京急川崎方面",
-    "outboundShort": "川崎大師"
+    "inboundShort": "上り（京急川崎方面）",
+    "outboundShort": "下り（小島新田方面）"
 },
   stations: KEIKYU_DAISHI_STATIONS,
-  trackSegments: KEIKYU_DAISHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: KEIKYU_DAISHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

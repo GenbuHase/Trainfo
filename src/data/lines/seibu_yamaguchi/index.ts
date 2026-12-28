@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEIBU_YAMAGUCHI_STATIONS } from './stations';
-import { SEIBU_YAMAGUCHI_TRACK_SEGMENTS } from './trackGeometry';
 import { SEIBU_YAMAGUCHI_TRAIN_TYPES } from './trainTypes';
 
 export const seibuYamaguchiLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const seibuYamaguchiLine: LineDefinition = {
     "outbound": "西武球場前方面",
     "inboundFull": "上り 多摩湖方面",
     "outboundFull": "下り 西武球場前方面",
-    "inboundShort": "多摩湖方面",
-    "outboundShort": "西武球場前方面"
+    "inboundShort": "上り（多摩湖方面）",
+    "outboundShort": "下り（西武球場前方面）"
 },
   stations: SEIBU_YAMAGUCHI_STATIONS,
-  trackSegments: SEIBU_YAMAGUCHI_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEIBU_YAMAGUCHI_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

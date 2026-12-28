@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SEIBU_TAMAKO_STATIONS } from './stations';
-import { SEIBU_TAMAKO_TRACK_SEGMENTS } from './trackGeometry';
 import { SEIBU_TAMAKO_TRAIN_TYPES } from './trainTypes';
 
 export const seibuTamakoLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const seibuTamakoLine: LineDefinition = {
     "outbound": "多摩湖方面",
     "inboundFull": "上り 萩山・国分寺方面",
     "outboundFull": "下り 多摩湖方面",
-    "inboundShort": "萩山",
-    "outboundShort": "多摩湖方面"
+    "inboundShort": "上り（国分寺方面）",
+    "outboundShort": "下り（多摩湖方面）"
 },
   stations: SEIBU_TAMAKO_STATIONS,
-  trackSegments: SEIBU_TAMAKO_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SEIBU_TAMAKO_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

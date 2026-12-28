@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { HACHINOHE_STATIONS } from './stations';
-import { HACHINOHE_TRACK_SEGMENTS } from './trackGeometry';
 import { HACHINOHE_TRAIN_TYPES } from './trainTypes';
 
 export const hachinoheLine: LineDefinition = {
@@ -17,11 +16,11 @@ export const hachinoheLine: LineDefinition = {
     "outbound": "本八戸・鮫・久慈方面",
     "inboundFull": "上り 八戸方面",
     "outboundFull": "下り 本八戸・鮫・久慈方面",
-    "inboundShort": "上り (八戸方面)",
-    "outboundShort": "下り (久慈方面)"
+    "inboundShort": "上り（八戸方面）",
+    "outboundShort": "下り（久慈方面）"
 },
   stations: HACHINOHE_STATIONS,
-  trackSegments: HACHINOHE_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: HACHINOHE_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

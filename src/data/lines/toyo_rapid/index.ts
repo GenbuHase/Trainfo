@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { TOYO_RAPID_STATIONS } from './stations';
-import { TOYO_RAPID_TRACK_SEGMENTS } from './trackGeometry';
 import { TOYO_RAPID_TRAIN_TYPES } from './trainTypes';
 
 export const toyoRapidLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const toyoRapidLine: LineDefinition = {
     "outbound": "北習志野・東葉勝田台方面",
     "inboundFull": "上り 西船橋・東京メトロ東西線方面",
     "outboundFull": "下り 北習志野・東葉勝田台方面",
-    "inboundShort": "西船橋",
-    "outboundShort": "北習志野"
+    "inboundShort": "上り（西船橋方面）",
+    "outboundShort": "下り（東葉勝田台方面）"
 },
   stations: TOYO_RAPID_STATIONS,
-  trackSegments: TOYO_RAPID_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: TOYO_RAPID_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],

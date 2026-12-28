@@ -1,6 +1,5 @@
 import type { LineDefinition } from '../../../types';
 import { SHONAN_MONORAIL_STATIONS } from './stations';
-import { SHONAN_MONORAIL_TRACK_SEGMENTS } from './trackGeometry';
 import { SHONAN_MONORAIL_TRAIN_TYPES } from './trainTypes';
 
 export const shonanMonorailLine: LineDefinition = {
@@ -21,11 +20,11 @@ export const shonanMonorailLine: LineDefinition = {
     "outbound": "湘南江の島方面",
     "inboundFull": "上り 大船方面",
     "outboundFull": "下り 湘南江の島方面",
-    "inboundShort": "大船方面",
-    "outboundShort": "湘南江の島方面"
+    "inboundShort": "上り（大船方面）",
+    "outboundShort": "下り（湘南江の島方面）"
 },
   stations: SHONAN_MONORAIL_STATIONS,
-  trackSegments: SHONAN_MONORAIL_TRACK_SEGMENTS,
+  trackSegments: [],
   trainTypes: SHONAN_MONORAIL_TRAIN_TYPES,
   stationTimetables: { weekday: {}, holiday: {} },
   globalTimetable: [],
