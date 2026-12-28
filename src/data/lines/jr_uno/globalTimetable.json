@@ -8298,5 +8298,281 @@
         "isPassing": false
       }
     ]
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_uno_seto",
+    "lineId": "jr_uno",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "JRL-01",
+    "destinationStationId": "JRL-08",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRL-01",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRL-02",
+        "arrivalTime": "06:32:52",
+        "departureTime": "06:32:52",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-03",
+        "arrivalTime": "06:34:31",
+        "departureTime": "06:34:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-04",
+        "arrivalTime": "06:37:37",
+        "departureTime": "06:37:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-05",
+        "arrivalTime": "06:39:13",
+        "departureTime": "06:39:13",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-06",
+        "arrivalTime": "06:40:33",
+        "departureTime": "06:40:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-07",
+        "arrivalTime": "06:41:35",
+        "departureTime": "06:41:35",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-08",
+        "arrivalTime": "06:43:00",
+        "departureTime": "06:43:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_OUT_JRM-05_0653_37220",
+    "throughLineId": "jr_seto_ohashi",
+    "prevTripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
+  },
+  {
+    "tripId": "WD_INB_SR_jr_uno_seto",
+    "lineId": "jr_uno",
+    "trainId": "5032M_SETO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "inbound",
+    "originStationId": "JRL-08",
+    "destinationStationId": "JRL-01",
+    "customOrigin": "高松",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRL-08",
+        "arrivalTime": "22:12:00",
+        "departureTime": "22:12:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-07",
+        "arrivalTime": "22:13:45",
+        "departureTime": "22:13:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-06",
+        "arrivalTime": "22:15:02",
+        "departureTime": "22:15:02",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-05",
+        "arrivalTime": "22:16:43",
+        "departureTime": "22:16:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-04",
+        "arrivalTime": "22:18:43",
+        "departureTime": "22:18:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-03",
+        "arrivalTime": "22:22:35",
+        "departureTime": "22:22:35",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-02",
+        "arrivalTime": "22:24:39",
+        "departureTime": "22:24:39",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-01",
+        "arrivalTime": "22:27:00",
+        "departureTime": "22:27:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_seto",
+    "throughLineId": "jr_sanyo_kamigori_okayama",
+    "prevTripId": "WD_INB_JRM-08_2126_37222",
+    "prevLineId": "jr_seto_ohashi"
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_uno_seto",
+    "lineId": "jr_uno",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "JRL-01",
+    "destinationStationId": "JRL-08",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRL-01",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRL-02",
+        "arrivalTime": "06:32:52",
+        "departureTime": "06:32:52",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-03",
+        "arrivalTime": "06:34:31",
+        "departureTime": "06:34:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-04",
+        "arrivalTime": "06:37:37",
+        "departureTime": "06:37:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-05",
+        "arrivalTime": "06:39:13",
+        "departureTime": "06:39:13",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-06",
+        "arrivalTime": "06:40:33",
+        "departureTime": "06:40:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-07",
+        "arrivalTime": "06:41:35",
+        "departureTime": "06:41:35",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-08",
+        "arrivalTime": "06:43:00",
+        "departureTime": "06:43:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_OUT_JRM-05_0653_37220",
+    "throughLineId": "jr_seto_ohashi",
+    "prevTripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
+  },
+  {
+    "tripId": "HD_INB_SR_jr_uno_seto",
+    "lineId": "jr_uno",
+    "trainId": "5032M_SETO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "inbound",
+    "originStationId": "JRL-08",
+    "destinationStationId": "JRL-01",
+    "customOrigin": "高松",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRL-08",
+        "arrivalTime": "22:12:00",
+        "departureTime": "22:12:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-07",
+        "arrivalTime": "22:13:45",
+        "departureTime": "22:13:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-06",
+        "arrivalTime": "22:15:02",
+        "departureTime": "22:15:02",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-05",
+        "arrivalTime": "22:16:43",
+        "departureTime": "22:16:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-04",
+        "arrivalTime": "22:18:43",
+        "departureTime": "22:18:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-03",
+        "arrivalTime": "22:22:35",
+        "departureTime": "22:22:35",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-02",
+        "arrivalTime": "22:24:39",
+        "departureTime": "22:24:39",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRL-01",
+        "arrivalTime": "22:27:00",
+        "departureTime": "22:27:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_seto",
+    "throughLineId": "jr_sanyo_kamigori_okayama",
+    "prevTripId": "HD_INB_JRM-08_2126_37222",
+    "prevLineId": "jr_seto_ohashi"
   }
 ]

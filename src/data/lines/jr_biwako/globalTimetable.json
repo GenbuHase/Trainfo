@@ -71029,5 +71029,1229 @@
     ],
     "throughTripId": "HD_OUT_jr_kosei-01_2351_17791",
     "throughLineId": "jr_kosei"
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_biwako_izumo",
+    "lineId": "jr_biwako",
+    "trainId": "5031M_IZUMO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JR-A12",
+    "destinationStationId": "JR-A31",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JR-A12",
+        "arrivalTime": "03:20:00",
+        "departureTime": "03:20:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A13",
+        "arrivalTime": "01:29:45",
+        "departureTime": "01:29:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A14",
+        "arrivalTime": "00:17:26",
+        "departureTime": "00:17:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A15",
+        "arrivalTime": "23:18:08",
+        "departureTime": "23:18:08",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A16",
+        "arrivalTime": "21:54:07",
+        "departureTime": "21:54:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A17",
+        "arrivalTime": "20:38:46",
+        "departureTime": "20:38:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A18",
+        "arrivalTime": "18:56:27",
+        "departureTime": "18:56:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A19",
+        "arrivalTime": "17:37:25",
+        "departureTime": "17:37:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A20",
+        "arrivalTime": "16:17:44",
+        "departureTime": "16:17:44",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A21",
+        "arrivalTime": "14:19:58",
+        "departureTime": "14:19:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A22",
+        "arrivalTime": "13:20:05",
+        "departureTime": "13:20:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A23",
+        "arrivalTime": "12:37:46",
+        "departureTime": "12:37:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A24",
+        "arrivalTime": "11:46:46",
+        "departureTime": "11:46:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A25",
+        "arrivalTime": "10:53:56",
+        "departureTime": "10:53:56",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A26",
+        "arrivalTime": "09:56:41",
+        "departureTime": "09:56:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A27",
+        "arrivalTime": "09:04:15",
+        "departureTime": "09:04:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A28",
+        "arrivalTime": "08:10:06",
+        "departureTime": "08:10:06",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A29",
+        "arrivalTime": "07:36:04",
+        "departureTime": "07:36:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A30",
+        "arrivalTime": "06:00:06",
+        "departureTime": "06:00:06",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A31",
+        "arrivalTime": "04:12:00",
+        "departureTime": "04:12:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_OUT_SR_jr_kyoto_izumo",
+    "throughLineId": "jr_kyoto",
+    "prevTripId": "WD_OUT_SR_jr_tokaido_toyohashi_maibara_izumo",
+    "prevLineId": "jr_tokaido_toyohashi_maibara",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "WD_OUT_SR_jr_biwako_seto",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "高松",
+      "coupledLineId": "jr_biwako",
+      "fromStationId": "JR-A12",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A31",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_biwako_seto",
+    "lineId": "jr_biwako",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "JR-A12",
+    "destinationStationId": "JR-A31",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JR-A12",
+        "arrivalTime": "03:20:00",
+        "departureTime": "03:20:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A13",
+        "arrivalTime": "01:29:45",
+        "departureTime": "01:29:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A14",
+        "arrivalTime": "00:17:26",
+        "departureTime": "00:17:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A15",
+        "arrivalTime": "23:18:08",
+        "departureTime": "23:18:08",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A16",
+        "arrivalTime": "21:54:07",
+        "departureTime": "21:54:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A17",
+        "arrivalTime": "20:38:46",
+        "departureTime": "20:38:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A18",
+        "arrivalTime": "18:56:27",
+        "departureTime": "18:56:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A19",
+        "arrivalTime": "17:37:25",
+        "departureTime": "17:37:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A20",
+        "arrivalTime": "16:17:44",
+        "departureTime": "16:17:44",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A21",
+        "arrivalTime": "14:19:58",
+        "departureTime": "14:19:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A22",
+        "arrivalTime": "13:20:05",
+        "departureTime": "13:20:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A23",
+        "arrivalTime": "12:37:46",
+        "departureTime": "12:37:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A24",
+        "arrivalTime": "11:46:46",
+        "departureTime": "11:46:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A25",
+        "arrivalTime": "10:53:56",
+        "departureTime": "10:53:56",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A26",
+        "arrivalTime": "09:56:41",
+        "departureTime": "09:56:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A27",
+        "arrivalTime": "09:04:15",
+        "departureTime": "09:04:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A28",
+        "arrivalTime": "08:10:06",
+        "departureTime": "08:10:06",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A29",
+        "arrivalTime": "07:36:04",
+        "departureTime": "07:36:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A30",
+        "arrivalTime": "06:00:06",
+        "departureTime": "06:00:06",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A31",
+        "arrivalTime": "04:12:00",
+        "departureTime": "04:12:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_OUT_SR_jr_kyoto_seto",
+    "throughLineId": "jr_kyoto",
+    "prevTripId": "WD_OUT_SR_jr_tokaido_toyohashi_maibara_seto",
+    "prevLineId": "jr_tokaido_toyohashi_maibara",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "WD_OUT_SR_jr_biwako_izumo",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "出雲市",
+      "coupledLineId": "jr_biwako",
+      "fromStationId": "JR-A12",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A31",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_INB_SR_jr_biwako_izumo",
+    "lineId": "jr_biwako",
+    "trainId": "5032M_IZUMO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "inbound",
+    "originStationId": "JR-A31",
+    "destinationStationId": "JR-A12",
+    "customOrigin": "出雲市",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JR-A31",
+        "arrivalTime": "01:02:00",
+        "departureTime": "01:02:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A30",
+        "arrivalTime": "01:06:07",
+        "departureTime": "01:06:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A29",
+        "arrivalTime": "01:09:47",
+        "departureTime": "01:09:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A28",
+        "arrivalTime": "01:11:05",
+        "departureTime": "01:11:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A27",
+        "arrivalTime": "01:13:09",
+        "departureTime": "01:13:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A26",
+        "arrivalTime": "01:15:09",
+        "departureTime": "01:15:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A25",
+        "arrivalTime": "01:17:20",
+        "departureTime": "01:17:20",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A24",
+        "arrivalTime": "01:19:21",
+        "departureTime": "01:19:21",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A23",
+        "arrivalTime": "01:21:18",
+        "departureTime": "01:21:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A22",
+        "arrivalTime": "01:22:55",
+        "departureTime": "01:22:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A21",
+        "arrivalTime": "01:25:12",
+        "departureTime": "01:25:12",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A20",
+        "arrivalTime": "01:29:42",
+        "departureTime": "01:29:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A19",
+        "arrivalTime": "01:32:45",
+        "departureTime": "01:32:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A18",
+        "arrivalTime": "01:35:46",
+        "departureTime": "01:35:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A17",
+        "arrivalTime": "01:39:40",
+        "departureTime": "01:39:40",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A16",
+        "arrivalTime": "01:42:33",
+        "departureTime": "01:42:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A15",
+        "arrivalTime": "01:45:45",
+        "departureTime": "01:45:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A14",
+        "arrivalTime": "01:48:01",
+        "departureTime": "01:48:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A13",
+        "arrivalTime": "01:50:47",
+        "departureTime": "01:50:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A12",
+        "arrivalTime": "01:55:00",
+        "departureTime": "01:55:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_INB_SR_jr_tokaido_toyohashi_maibara_izumo",
+    "throughLineId": "jr_tokaido_toyohashi_maibara",
+    "prevTripId": "WD_INB_SR_jr_kyoto_izumo",
+    "prevLineId": "jr_kyoto",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "WD_INB_SR_jr_biwako_seto",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_biwako",
+      "fromStationId": "JR-A31",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A12",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_INB_SR_jr_biwako_seto",
+    "lineId": "jr_biwako",
+    "trainId": "5032M_SETO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "inbound",
+    "originStationId": "JR-A31",
+    "destinationStationId": "JR-A12",
+    "customOrigin": "高松",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JR-A31",
+        "arrivalTime": "01:02:00",
+        "departureTime": "01:02:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A30",
+        "arrivalTime": "01:06:07",
+        "departureTime": "01:06:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A29",
+        "arrivalTime": "01:09:47",
+        "departureTime": "01:09:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A28",
+        "arrivalTime": "01:11:05",
+        "departureTime": "01:11:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A27",
+        "arrivalTime": "01:13:09",
+        "departureTime": "01:13:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A26",
+        "arrivalTime": "01:15:09",
+        "departureTime": "01:15:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A25",
+        "arrivalTime": "01:17:20",
+        "departureTime": "01:17:20",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A24",
+        "arrivalTime": "01:19:21",
+        "departureTime": "01:19:21",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A23",
+        "arrivalTime": "01:21:18",
+        "departureTime": "01:21:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A22",
+        "arrivalTime": "01:22:55",
+        "departureTime": "01:22:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A21",
+        "arrivalTime": "01:25:12",
+        "departureTime": "01:25:12",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A20",
+        "arrivalTime": "01:29:42",
+        "departureTime": "01:29:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A19",
+        "arrivalTime": "01:32:45",
+        "departureTime": "01:32:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A18",
+        "arrivalTime": "01:35:46",
+        "departureTime": "01:35:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A17",
+        "arrivalTime": "01:39:40",
+        "departureTime": "01:39:40",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A16",
+        "arrivalTime": "01:42:33",
+        "departureTime": "01:42:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A15",
+        "arrivalTime": "01:45:45",
+        "departureTime": "01:45:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A14",
+        "arrivalTime": "01:48:01",
+        "departureTime": "01:48:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A13",
+        "arrivalTime": "01:50:47",
+        "departureTime": "01:50:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A12",
+        "arrivalTime": "01:55:00",
+        "departureTime": "01:55:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_INB_SR_jr_tokaido_toyohashi_maibara_seto",
+    "throughLineId": "jr_tokaido_toyohashi_maibara",
+    "prevTripId": "WD_INB_SR_jr_kyoto_seto",
+    "prevLineId": "jr_kyoto",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "WD_INB_SR_jr_biwako_izumo",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_biwako",
+      "fromStationId": "JR-A31",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A12",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_biwako_izumo",
+    "lineId": "jr_biwako",
+    "trainId": "5031M_IZUMO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JR-A12",
+    "destinationStationId": "JR-A31",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JR-A12",
+        "arrivalTime": "03:20:00",
+        "departureTime": "03:20:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A13",
+        "arrivalTime": "01:29:45",
+        "departureTime": "01:29:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A14",
+        "arrivalTime": "00:17:26",
+        "departureTime": "00:17:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A15",
+        "arrivalTime": "23:18:08",
+        "departureTime": "23:18:08",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A16",
+        "arrivalTime": "21:54:07",
+        "departureTime": "21:54:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A17",
+        "arrivalTime": "20:38:46",
+        "departureTime": "20:38:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A18",
+        "arrivalTime": "18:56:27",
+        "departureTime": "18:56:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A19",
+        "arrivalTime": "17:37:25",
+        "departureTime": "17:37:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A20",
+        "arrivalTime": "16:17:44",
+        "departureTime": "16:17:44",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A21",
+        "arrivalTime": "14:19:58",
+        "departureTime": "14:19:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A22",
+        "arrivalTime": "13:20:05",
+        "departureTime": "13:20:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A23",
+        "arrivalTime": "12:37:46",
+        "departureTime": "12:37:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A24",
+        "arrivalTime": "11:46:46",
+        "departureTime": "11:46:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A25",
+        "arrivalTime": "10:53:56",
+        "departureTime": "10:53:56",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A26",
+        "arrivalTime": "09:56:41",
+        "departureTime": "09:56:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A27",
+        "arrivalTime": "09:04:15",
+        "departureTime": "09:04:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A28",
+        "arrivalTime": "08:10:06",
+        "departureTime": "08:10:06",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A29",
+        "arrivalTime": "07:36:04",
+        "departureTime": "07:36:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A30",
+        "arrivalTime": "06:00:06",
+        "departureTime": "06:00:06",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A31",
+        "arrivalTime": "04:12:00",
+        "departureTime": "04:12:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_OUT_SR_jr_kyoto_izumo",
+    "throughLineId": "jr_kyoto",
+    "prevTripId": "HD_OUT_SR_jr_tokaido_toyohashi_maibara_izumo",
+    "prevLineId": "jr_tokaido_toyohashi_maibara",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "HD_OUT_SR_jr_biwako_seto",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "高松",
+      "coupledLineId": "jr_biwako",
+      "fromStationId": "JR-A12",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A31",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_biwako_seto",
+    "lineId": "jr_biwako",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "JR-A12",
+    "destinationStationId": "JR-A31",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JR-A12",
+        "arrivalTime": "03:20:00",
+        "departureTime": "03:20:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A13",
+        "arrivalTime": "01:29:45",
+        "departureTime": "01:29:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A14",
+        "arrivalTime": "00:17:26",
+        "departureTime": "00:17:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A15",
+        "arrivalTime": "23:18:08",
+        "departureTime": "23:18:08",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A16",
+        "arrivalTime": "21:54:07",
+        "departureTime": "21:54:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A17",
+        "arrivalTime": "20:38:46",
+        "departureTime": "20:38:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A18",
+        "arrivalTime": "18:56:27",
+        "departureTime": "18:56:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A19",
+        "arrivalTime": "17:37:25",
+        "departureTime": "17:37:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A20",
+        "arrivalTime": "16:17:44",
+        "departureTime": "16:17:44",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A21",
+        "arrivalTime": "14:19:58",
+        "departureTime": "14:19:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A22",
+        "arrivalTime": "13:20:05",
+        "departureTime": "13:20:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A23",
+        "arrivalTime": "12:37:46",
+        "departureTime": "12:37:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A24",
+        "arrivalTime": "11:46:46",
+        "departureTime": "11:46:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A25",
+        "arrivalTime": "10:53:56",
+        "departureTime": "10:53:56",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A26",
+        "arrivalTime": "09:56:41",
+        "departureTime": "09:56:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A27",
+        "arrivalTime": "09:04:15",
+        "departureTime": "09:04:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A28",
+        "arrivalTime": "08:10:06",
+        "departureTime": "08:10:06",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A29",
+        "arrivalTime": "07:36:04",
+        "departureTime": "07:36:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A30",
+        "arrivalTime": "06:00:06",
+        "departureTime": "06:00:06",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A31",
+        "arrivalTime": "04:12:00",
+        "departureTime": "04:12:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_OUT_SR_jr_kyoto_seto",
+    "throughLineId": "jr_kyoto",
+    "prevTripId": "HD_OUT_SR_jr_tokaido_toyohashi_maibara_seto",
+    "prevLineId": "jr_tokaido_toyohashi_maibara",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "HD_OUT_SR_jr_biwako_izumo",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "出雲市",
+      "coupledLineId": "jr_biwako",
+      "fromStationId": "JR-A12",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A31",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_INB_SR_jr_biwako_izumo",
+    "lineId": "jr_biwako",
+    "trainId": "5032M_IZUMO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "inbound",
+    "originStationId": "JR-A31",
+    "destinationStationId": "JR-A12",
+    "customOrigin": "出雲市",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JR-A31",
+        "arrivalTime": "01:02:00",
+        "departureTime": "01:02:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A30",
+        "arrivalTime": "01:06:07",
+        "departureTime": "01:06:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A29",
+        "arrivalTime": "01:09:47",
+        "departureTime": "01:09:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A28",
+        "arrivalTime": "01:11:05",
+        "departureTime": "01:11:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A27",
+        "arrivalTime": "01:13:09",
+        "departureTime": "01:13:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A26",
+        "arrivalTime": "01:15:09",
+        "departureTime": "01:15:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A25",
+        "arrivalTime": "01:17:20",
+        "departureTime": "01:17:20",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A24",
+        "arrivalTime": "01:19:21",
+        "departureTime": "01:19:21",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A23",
+        "arrivalTime": "01:21:18",
+        "departureTime": "01:21:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A22",
+        "arrivalTime": "01:22:55",
+        "departureTime": "01:22:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A21",
+        "arrivalTime": "01:25:12",
+        "departureTime": "01:25:12",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A20",
+        "arrivalTime": "01:29:42",
+        "departureTime": "01:29:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A19",
+        "arrivalTime": "01:32:45",
+        "departureTime": "01:32:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A18",
+        "arrivalTime": "01:35:46",
+        "departureTime": "01:35:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A17",
+        "arrivalTime": "01:39:40",
+        "departureTime": "01:39:40",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A16",
+        "arrivalTime": "01:42:33",
+        "departureTime": "01:42:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A15",
+        "arrivalTime": "01:45:45",
+        "departureTime": "01:45:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A14",
+        "arrivalTime": "01:48:01",
+        "departureTime": "01:48:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A13",
+        "arrivalTime": "01:50:47",
+        "departureTime": "01:50:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A12",
+        "arrivalTime": "01:55:00",
+        "departureTime": "01:55:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_INB_SR_jr_tokaido_toyohashi_maibara_izumo",
+    "throughLineId": "jr_tokaido_toyohashi_maibara",
+    "prevTripId": "HD_INB_SR_jr_kyoto_izumo",
+    "prevLineId": "jr_kyoto",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "HD_INB_SR_jr_biwako_seto",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_biwako",
+      "fromStationId": "JR-A31",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A12",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_INB_SR_jr_biwako_seto",
+    "lineId": "jr_biwako",
+    "trainId": "5032M_SETO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "inbound",
+    "originStationId": "JR-A31",
+    "destinationStationId": "JR-A12",
+    "customOrigin": "高松",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JR-A31",
+        "arrivalTime": "01:02:00",
+        "departureTime": "01:02:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A30",
+        "arrivalTime": "01:06:07",
+        "departureTime": "01:06:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A29",
+        "arrivalTime": "01:09:47",
+        "departureTime": "01:09:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A28",
+        "arrivalTime": "01:11:05",
+        "departureTime": "01:11:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A27",
+        "arrivalTime": "01:13:09",
+        "departureTime": "01:13:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A26",
+        "arrivalTime": "01:15:09",
+        "departureTime": "01:15:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A25",
+        "arrivalTime": "01:17:20",
+        "departureTime": "01:17:20",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A24",
+        "arrivalTime": "01:19:21",
+        "departureTime": "01:19:21",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A23",
+        "arrivalTime": "01:21:18",
+        "departureTime": "01:21:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A22",
+        "arrivalTime": "01:22:55",
+        "departureTime": "01:22:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A21",
+        "arrivalTime": "01:25:12",
+        "departureTime": "01:25:12",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A20",
+        "arrivalTime": "01:29:42",
+        "departureTime": "01:29:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A19",
+        "arrivalTime": "01:32:45",
+        "departureTime": "01:32:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A18",
+        "arrivalTime": "01:35:46",
+        "departureTime": "01:35:46",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A17",
+        "arrivalTime": "01:39:40",
+        "departureTime": "01:39:40",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A16",
+        "arrivalTime": "01:42:33",
+        "departureTime": "01:42:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A15",
+        "arrivalTime": "01:45:45",
+        "departureTime": "01:45:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A14",
+        "arrivalTime": "01:48:01",
+        "departureTime": "01:48:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A13",
+        "arrivalTime": "01:50:47",
+        "departureTime": "01:50:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A12",
+        "arrivalTime": "01:55:00",
+        "departureTime": "01:55:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_INB_SR_jr_tokaido_toyohashi_maibara_seto",
+    "throughLineId": "jr_tokaido_toyohashi_maibara",
+    "prevTripId": "HD_INB_SR_jr_kyoto_seto",
+    "prevLineId": "jr_kyoto",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "HD_INB_SR_jr_biwako_izumo",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_biwako",
+      "fromStationId": "JR-A31",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A12",
+      "totalCars": 14
+    }
   }
 ]

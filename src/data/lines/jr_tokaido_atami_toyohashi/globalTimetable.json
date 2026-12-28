@@ -49,13 +49,163 @@
     "trainType": "limited_exp",
     "trainName": "サンライズ出雲",
     "direction": "inbound",
-    "originStationId": "CA-17",
+    "originStationId": "CA-42",
     "destinationStationId": "CA-00",
     "customOrigin": "出雲市",
     "customDestination": "東京",
     "cars": 7,
     "isHoliday": false,
     "stops": [
+      {
+        "stationId": "CA-42",
+        "arrivalTime": "03:45:00",
+        "departureTime": "03:45:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-41",
+        "arrivalTime": "02:19:59",
+        "departureTime": "02:19:59",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-40",
+        "arrivalTime": "01:26:56",
+        "departureTime": "01:26:56",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-39",
+        "arrivalTime": "00:16:26",
+        "departureTime": "00:16:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-38",
+        "arrivalTime": "23:34:03",
+        "departureTime": "23:34:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-37",
+        "arrivalTime": "22:51:16",
+        "departureTime": "22:51:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-36",
+        "arrivalTime": "22:25:18",
+        "departureTime": "22:25:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-35",
+        "arrivalTime": "21:20:37",
+        "departureTime": "21:20:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-34",
+        "arrivalTime": "20:12:57",
+        "departureTime": "20:12:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-33",
+        "arrivalTime": "19:19:43",
+        "departureTime": "19:19:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-32",
+        "arrivalTime": "18:31:22",
+        "departureTime": "18:31:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-31",
+        "arrivalTime": "17:53:34",
+        "departureTime": "17:53:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-30",
+        "arrivalTime": "17:09:41",
+        "departureTime": "17:09:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-29",
+        "arrivalTime": "16:14:59",
+        "departureTime": "16:14:59",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-28",
+        "arrivalTime": "15:27:09",
+        "departureTime": "15:27:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-27",
+        "arrivalTime": "14:22:08",
+        "departureTime": "14:22:08",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-26",
+        "arrivalTime": "12:58:27",
+        "departureTime": "12:58:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-25",
+        "arrivalTime": "11:22:11",
+        "departureTime": "11:22:11",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-24",
+        "arrivalTime": "10:26:04",
+        "departureTime": "10:26:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-23",
+        "arrivalTime": "09:47:37",
+        "departureTime": "09:47:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-22",
+        "arrivalTime": "08:49:00",
+        "departureTime": "08:49:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-21",
+        "arrivalTime": "08:08:05",
+        "departureTime": "08:08:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-20",
+        "arrivalTime": "07:26:14",
+        "departureTime": "07:26:14",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-19",
+        "arrivalTime": "05:57:04",
+        "departureTime": "05:57:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-18",
+        "arrivalTime": "05:29:51",
+        "departureTime": "05:29:51",
+        "isPassing": true
+      },
       {
         "stationId": "CA-17",
         "arrivalTime": "04:38:00",
@@ -161,20 +311,25 @@
       {
         "stationId": "CA-00",
         "arrivalTime": "05:43:00",
-        "departureTime": "05:45:00",
+        "departureTime": "05:43:00",
         "isPassing": false
       }
     ],
     "throughTripId": "WD_INB_JT-21_0545_37874",
     "throughLineId": "jr_tokaido",
+    "prevTripId": "WD_INB_SR_jr_tokaido_toyohashi_maibara_izumo",
+    "prevLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "PRIMARY",
+      "role": "primary",
       "coupledTripId": "WD_INB_CA-17_0440_37928",
       "coupledTrainNumber": "5032M",
-      "coupledCars": 7,
       "coupledDestination": "東京",
-      "fromStationId": "CA-17",
-      "toStationId": "CA-00"
+      "coupledLineId": "jr_tokaido_atami_toyohashi",
+      "fromStationId": "CA-42",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "CA-00",
+      "totalCars": 14
     }
   },
   {
@@ -185,13 +340,163 @@
     "trainType": "limited_exp",
     "trainName": "サンライズ瀬戸",
     "direction": "inbound",
-    "originStationId": "CA-17",
+    "originStationId": "CA-42",
     "destinationStationId": "CA-00",
-    "customOrigin": "高松(香川県)",
+    "customOrigin": "高松",
     "customDestination": "東京",
     "cars": 7,
     "isHoliday": false,
     "stops": [
+      {
+        "stationId": "CA-42",
+        "arrivalTime": "03:45:00",
+        "departureTime": "03:45:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-41",
+        "arrivalTime": "02:19:59",
+        "departureTime": "02:19:59",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-40",
+        "arrivalTime": "01:26:56",
+        "departureTime": "01:26:56",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-39",
+        "arrivalTime": "00:16:26",
+        "departureTime": "00:16:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-38",
+        "arrivalTime": "23:34:03",
+        "departureTime": "23:34:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-37",
+        "arrivalTime": "22:51:16",
+        "departureTime": "22:51:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-36",
+        "arrivalTime": "22:25:18",
+        "departureTime": "22:25:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-35",
+        "arrivalTime": "21:20:37",
+        "departureTime": "21:20:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-34",
+        "arrivalTime": "20:12:57",
+        "departureTime": "20:12:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-33",
+        "arrivalTime": "19:19:43",
+        "departureTime": "19:19:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-32",
+        "arrivalTime": "18:31:22",
+        "departureTime": "18:31:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-31",
+        "arrivalTime": "17:53:34",
+        "departureTime": "17:53:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-30",
+        "arrivalTime": "17:09:41",
+        "departureTime": "17:09:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-29",
+        "arrivalTime": "16:14:59",
+        "departureTime": "16:14:59",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-28",
+        "arrivalTime": "15:27:09",
+        "departureTime": "15:27:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-27",
+        "arrivalTime": "14:22:08",
+        "departureTime": "14:22:08",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-26",
+        "arrivalTime": "12:58:27",
+        "departureTime": "12:58:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-25",
+        "arrivalTime": "11:22:11",
+        "departureTime": "11:22:11",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-24",
+        "arrivalTime": "10:26:04",
+        "departureTime": "10:26:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-23",
+        "arrivalTime": "09:47:37",
+        "departureTime": "09:47:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-22",
+        "arrivalTime": "08:49:00",
+        "departureTime": "08:49:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-21",
+        "arrivalTime": "08:08:05",
+        "departureTime": "08:08:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-20",
+        "arrivalTime": "07:26:14",
+        "departureTime": "07:26:14",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-19",
+        "arrivalTime": "05:57:04",
+        "departureTime": "05:57:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-18",
+        "arrivalTime": "05:29:51",
+        "departureTime": "05:29:51",
+        "isPassing": true
+      },
       {
         "stationId": "CA-17",
         "arrivalTime": "04:38:00",
@@ -301,14 +606,19 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "WD_INB_SR_jr_tokaido_toyohashi_maibara_seto",
+    "prevLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "SECONDARY",
+      "role": "secondary",
       "coupledTripId": "WD_INB_CA-17_0440_37377",
       "coupledTrainNumber": "5032M",
-      "coupledCars": 7,
       "coupledDestination": "東京",
-      "fromStationId": "CA-17",
-      "toStationId": "CA-00"
+      "coupledLineId": "jr_tokaido_atami_toyohashi",
+      "fromStationId": "CA-42",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "CA-00",
+      "totalCars": 14
     }
   },
   {
@@ -45814,7 +46124,7 @@
     "trainName": "サンライズ出雲",
     "direction": "outbound",
     "originStationId": "CA-00",
-    "destinationStationId": "CA-34",
+    "destinationStationId": "CA-42",
     "customOrigin": "東京",
     "customDestination": "出雲市",
     "cars": 7,
@@ -46029,18 +46339,71 @@
         "arrivalTime": "00:53:00",
         "departureTime": "00:54:00",
         "isPassing": false
+      },
+      {
+        "stationId": "CA-35",
+        "arrivalTime": "00:58:38",
+        "departureTime": "00:58:38",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-36",
+        "arrivalTime": "01:03:04",
+        "departureTime": "01:03:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-37",
+        "arrivalTime": "01:04:51",
+        "departureTime": "01:04:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-38",
+        "arrivalTime": "01:07:47",
+        "departureTime": "01:07:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-39",
+        "arrivalTime": "01:10:41",
+        "departureTime": "01:10:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-40",
+        "arrivalTime": "01:15:31",
+        "departureTime": "01:15:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-41",
+        "arrivalTime": "01:19:10",
+        "departureTime": "01:19:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-42",
+        "arrivalTime": "01:25:00",
+        "departureTime": "01:25:00",
+        "isPassing": true
       }
     ],
+    "throughTripId": "WD_OUT_SR_jr_tokaido_toyohashi_maibara_izumo",
+    "throughLineId": "jr_tokaido_toyohashi_maibara",
     "prevTripId": "WD_OUT_JT-01_2126_37351",
     "prevLineId": "jr_tokaido",
     "coupling": {
-      "role": "PRIMARY",
+      "role": "primary",
       "coupledTripId": "WD_OUT_CA-00_2257_37926",
       "coupledTrainNumber": "5031M",
-      "coupledCars": 7,
       "coupledDestination": "高松",
+      "coupledLineId": "jr_tokaido_atami_toyohashi",
       "fromStationId": "CA-00",
-      "toStationId": "CA-34"
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "CA-42",
+      "totalCars": 14
     }
   },
   {
@@ -46052,9 +46415,9 @@
     "trainName": "サンライズ瀬戸",
     "direction": "outbound",
     "originStationId": "CA-00",
-    "destinationStationId": "CA-34",
+    "destinationStationId": "CA-42",
     "customOrigin": "東京",
-    "customDestination": "高松(香川県)",
+    "customDestination": "高松",
     "cars": 7,
     "isHoliday": false,
     "stops": [
@@ -46267,16 +46630,69 @@
         "arrivalTime": "00:53:00",
         "departureTime": "00:54:00",
         "isPassing": false
+      },
+      {
+        "stationId": "CA-35",
+        "arrivalTime": "00:58:38",
+        "departureTime": "00:58:38",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-36",
+        "arrivalTime": "01:03:04",
+        "departureTime": "01:03:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-37",
+        "arrivalTime": "01:04:51",
+        "departureTime": "01:04:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-38",
+        "arrivalTime": "01:07:47",
+        "departureTime": "01:07:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-39",
+        "arrivalTime": "01:10:41",
+        "departureTime": "01:10:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-40",
+        "arrivalTime": "01:15:31",
+        "departureTime": "01:15:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-41",
+        "arrivalTime": "01:19:10",
+        "departureTime": "01:19:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-42",
+        "arrivalTime": "01:25:00",
+        "departureTime": "01:25:00",
+        "isPassing": true
       }
     ],
+    "throughTripId": "WD_OUT_SR_jr_tokaido_toyohashi_maibara_seto",
+    "throughLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "SECONDARY",
+      "role": "secondary",
       "coupledTripId": "WD_OUT_CA-00_2257_37381",
       "coupledTrainNumber": "5031M",
-      "coupledCars": 7,
       "coupledDestination": "出雲市",
+      "coupledLineId": "jr_tokaido_atami_toyohashi",
       "fromStationId": "CA-00",
-      "toStationId": "CA-34"
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "CA-42",
+      "totalCars": 14
     }
   },
   {
@@ -47589,13 +48005,163 @@
     "trainType": "limited_exp",
     "trainName": "サンライズ出雲",
     "direction": "inbound",
-    "originStationId": "CA-17",
+    "originStationId": "CA-42",
     "destinationStationId": "CA-00",
     "customOrigin": "出雲市",
     "customDestination": "東京",
     "cars": 7,
     "isHoliday": true,
     "stops": [
+      {
+        "stationId": "CA-42",
+        "arrivalTime": "03:45:00",
+        "departureTime": "03:45:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-41",
+        "arrivalTime": "02:19:59",
+        "departureTime": "02:19:59",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-40",
+        "arrivalTime": "01:26:56",
+        "departureTime": "01:26:56",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-39",
+        "arrivalTime": "00:16:26",
+        "departureTime": "00:16:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-38",
+        "arrivalTime": "23:34:03",
+        "departureTime": "23:34:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-37",
+        "arrivalTime": "22:51:16",
+        "departureTime": "22:51:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-36",
+        "arrivalTime": "22:25:18",
+        "departureTime": "22:25:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-35",
+        "arrivalTime": "21:20:37",
+        "departureTime": "21:20:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-34",
+        "arrivalTime": "20:12:57",
+        "departureTime": "20:12:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-33",
+        "arrivalTime": "19:19:43",
+        "departureTime": "19:19:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-32",
+        "arrivalTime": "18:31:22",
+        "departureTime": "18:31:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-31",
+        "arrivalTime": "17:53:34",
+        "departureTime": "17:53:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-30",
+        "arrivalTime": "17:09:41",
+        "departureTime": "17:09:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-29",
+        "arrivalTime": "16:14:59",
+        "departureTime": "16:14:59",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-28",
+        "arrivalTime": "15:27:09",
+        "departureTime": "15:27:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-27",
+        "arrivalTime": "14:22:08",
+        "departureTime": "14:22:08",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-26",
+        "arrivalTime": "12:58:27",
+        "departureTime": "12:58:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-25",
+        "arrivalTime": "11:22:11",
+        "departureTime": "11:22:11",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-24",
+        "arrivalTime": "10:26:04",
+        "departureTime": "10:26:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-23",
+        "arrivalTime": "09:47:37",
+        "departureTime": "09:47:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-22",
+        "arrivalTime": "08:49:00",
+        "departureTime": "08:49:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-21",
+        "arrivalTime": "08:08:05",
+        "departureTime": "08:08:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-20",
+        "arrivalTime": "07:26:14",
+        "departureTime": "07:26:14",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-19",
+        "arrivalTime": "05:57:04",
+        "departureTime": "05:57:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-18",
+        "arrivalTime": "05:29:51",
+        "departureTime": "05:29:51",
+        "isPassing": true
+      },
       {
         "stationId": "CA-17",
         "arrivalTime": "04:38:00",
@@ -47701,20 +48267,25 @@
       {
         "stationId": "CA-00",
         "arrivalTime": "05:43:00",
-        "departureTime": "05:45:00",
+        "departureTime": "05:43:00",
         "isPassing": false
       }
     ],
     "throughTripId": "HD_INB_JT-21_0545_37874",
     "throughLineId": "jr_tokaido",
+    "prevTripId": "HD_INB_SR_jr_tokaido_toyohashi_maibara_izumo",
+    "prevLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "PRIMARY",
+      "role": "primary",
       "coupledTripId": "HD_INB_CA-17_0440_37928",
       "coupledTrainNumber": "5032M",
-      "coupledCars": 7,
       "coupledDestination": "東京",
-      "fromStationId": "CA-17",
-      "toStationId": "CA-00"
+      "coupledLineId": "jr_tokaido_atami_toyohashi",
+      "fromStationId": "CA-42",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "CA-00",
+      "totalCars": 14
     }
   },
   {
@@ -47725,13 +48296,163 @@
     "trainType": "limited_exp",
     "trainName": "サンライズ瀬戸",
     "direction": "inbound",
-    "originStationId": "CA-17",
+    "originStationId": "CA-42",
     "destinationStationId": "CA-00",
-    "customOrigin": "高松(香川県)",
+    "customOrigin": "高松",
     "customDestination": "東京",
     "cars": 7,
     "isHoliday": true,
     "stops": [
+      {
+        "stationId": "CA-42",
+        "arrivalTime": "03:45:00",
+        "departureTime": "03:45:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-41",
+        "arrivalTime": "02:19:59",
+        "departureTime": "02:19:59",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-40",
+        "arrivalTime": "01:26:56",
+        "departureTime": "01:26:56",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-39",
+        "arrivalTime": "00:16:26",
+        "departureTime": "00:16:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-38",
+        "arrivalTime": "23:34:03",
+        "departureTime": "23:34:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-37",
+        "arrivalTime": "22:51:16",
+        "departureTime": "22:51:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-36",
+        "arrivalTime": "22:25:18",
+        "departureTime": "22:25:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-35",
+        "arrivalTime": "21:20:37",
+        "departureTime": "21:20:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-34",
+        "arrivalTime": "20:12:57",
+        "departureTime": "20:12:57",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-33",
+        "arrivalTime": "19:19:43",
+        "departureTime": "19:19:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-32",
+        "arrivalTime": "18:31:22",
+        "departureTime": "18:31:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-31",
+        "arrivalTime": "17:53:34",
+        "departureTime": "17:53:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-30",
+        "arrivalTime": "17:09:41",
+        "departureTime": "17:09:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-29",
+        "arrivalTime": "16:14:59",
+        "departureTime": "16:14:59",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-28",
+        "arrivalTime": "15:27:09",
+        "departureTime": "15:27:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-27",
+        "arrivalTime": "14:22:08",
+        "departureTime": "14:22:08",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-26",
+        "arrivalTime": "12:58:27",
+        "departureTime": "12:58:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-25",
+        "arrivalTime": "11:22:11",
+        "departureTime": "11:22:11",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-24",
+        "arrivalTime": "10:26:04",
+        "departureTime": "10:26:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-23",
+        "arrivalTime": "09:47:37",
+        "departureTime": "09:47:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-22",
+        "arrivalTime": "08:49:00",
+        "departureTime": "08:49:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-21",
+        "arrivalTime": "08:08:05",
+        "departureTime": "08:08:05",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-20",
+        "arrivalTime": "07:26:14",
+        "departureTime": "07:26:14",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-19",
+        "arrivalTime": "05:57:04",
+        "departureTime": "05:57:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-18",
+        "arrivalTime": "05:29:51",
+        "departureTime": "05:29:51",
+        "isPassing": true
+      },
       {
         "stationId": "CA-17",
         "arrivalTime": "04:38:00",
@@ -47841,14 +48562,19 @@
         "isPassing": false
       }
     ],
+    "prevTripId": "HD_INB_SR_jr_tokaido_toyohashi_maibara_seto",
+    "prevLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "SECONDARY",
+      "role": "secondary",
       "coupledTripId": "HD_INB_CA-17_0440_37377",
       "coupledTrainNumber": "5032M",
-      "coupledCars": 7,
       "coupledDestination": "東京",
-      "fromStationId": "CA-17",
-      "toStationId": "CA-00"
+      "coupledLineId": "jr_tokaido_atami_toyohashi",
+      "fromStationId": "CA-42",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "CA-00",
+      "totalCars": 14
     }
   },
   {
@@ -91277,7 +92003,7 @@
     "trainName": "サンライズ出雲",
     "direction": "outbound",
     "originStationId": "CA-00",
-    "destinationStationId": "CA-34",
+    "destinationStationId": "CA-42",
     "customOrigin": "東京",
     "customDestination": "出雲市",
     "cars": 7,
@@ -91492,18 +92218,71 @@
         "arrivalTime": "00:53:00",
         "departureTime": "00:54:00",
         "isPassing": false
+      },
+      {
+        "stationId": "CA-35",
+        "arrivalTime": "00:58:38",
+        "departureTime": "00:58:38",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-36",
+        "arrivalTime": "01:03:04",
+        "departureTime": "01:03:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-37",
+        "arrivalTime": "01:04:51",
+        "departureTime": "01:04:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-38",
+        "arrivalTime": "01:07:47",
+        "departureTime": "01:07:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-39",
+        "arrivalTime": "01:10:41",
+        "departureTime": "01:10:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-40",
+        "arrivalTime": "01:15:31",
+        "departureTime": "01:15:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-41",
+        "arrivalTime": "01:19:10",
+        "departureTime": "01:19:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-42",
+        "arrivalTime": "01:25:00",
+        "departureTime": "01:25:00",
+        "isPassing": true
       }
     ],
+    "throughTripId": "HD_OUT_SR_jr_tokaido_toyohashi_maibara_izumo",
+    "throughLineId": "jr_tokaido_toyohashi_maibara",
     "prevTripId": "HD_OUT_JT-01_2126_37351",
     "prevLineId": "jr_tokaido",
     "coupling": {
-      "role": "PRIMARY",
+      "role": "primary",
       "coupledTripId": "HD_OUT_CA-00_2257_37926",
       "coupledTrainNumber": "5031M",
-      "coupledCars": 7,
       "coupledDestination": "高松",
+      "coupledLineId": "jr_tokaido_atami_toyohashi",
       "fromStationId": "CA-00",
-      "toStationId": "CA-34"
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "CA-42",
+      "totalCars": 14
     }
   },
   {
@@ -91515,9 +92294,9 @@
     "trainName": "サンライズ瀬戸",
     "direction": "outbound",
     "originStationId": "CA-00",
-    "destinationStationId": "CA-34",
+    "destinationStationId": "CA-42",
     "customOrigin": "東京",
-    "customDestination": "高松(香川県)",
+    "customDestination": "高松",
     "cars": 7,
     "isHoliday": true,
     "stops": [
@@ -91730,16 +92509,69 @@
         "arrivalTime": "00:53:00",
         "departureTime": "00:54:00",
         "isPassing": false
+      },
+      {
+        "stationId": "CA-35",
+        "arrivalTime": "00:58:38",
+        "departureTime": "00:58:38",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-36",
+        "arrivalTime": "01:03:04",
+        "departureTime": "01:03:04",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-37",
+        "arrivalTime": "01:04:51",
+        "departureTime": "01:04:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-38",
+        "arrivalTime": "01:07:47",
+        "departureTime": "01:07:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-39",
+        "arrivalTime": "01:10:41",
+        "departureTime": "01:10:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-40",
+        "arrivalTime": "01:15:31",
+        "departureTime": "01:15:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-41",
+        "arrivalTime": "01:19:10",
+        "departureTime": "01:19:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "CA-42",
+        "arrivalTime": "01:25:00",
+        "departureTime": "01:25:00",
+        "isPassing": true
       }
     ],
+    "throughTripId": "HD_OUT_SR_jr_tokaido_toyohashi_maibara_seto",
+    "throughLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "SECONDARY",
+      "role": "secondary",
       "coupledTripId": "HD_OUT_CA-00_2257_37381",
       "coupledTrainNumber": "5031M",
-      "coupledCars": 7,
       "coupledDestination": "出雲市",
+      "coupledLineId": "jr_tokaido_atami_toyohashi",
       "fromStationId": "CA-00",
-      "toStationId": "CA-34"
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "CA-42",
+      "totalCars": 14
     }
   },
   {

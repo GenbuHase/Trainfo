@@ -833,7 +833,7 @@ function coupleSunrise() {
     }
 
     for (const t of trips) {
-      if (rule.trainNumbers.includes(t.trainNumber)) {
+      if (rule.trainNumbers.includes(t.trainNumber) && (t.trainName || '').includes('サンライズ')) {
         delete t.coupling;
       }
     }
@@ -843,7 +843,11 @@ function coupleSunrise() {
       for (const dir of ['outbound', 'inbound']) {
         for (const trainNo of rule.trainNumbers) {
           const matched = trips.filter(
-            (t) => t.isHoliday === isHoliday && t.direction === dir && t.trainNumber === trainNo
+            (t) =>
+              t.isHoliday === isHoliday &&
+              t.direction === dir &&
+              t.trainNumber === trainNo &&
+              (t.trainName || '').includes('サンライズ')
           );
           if (matched.length !== 2) continue;
 

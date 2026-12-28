@@ -673,12 +673,37 @@
     "trainType": "limited_exp",
     "trainName": "サンライズ瀬戸",
     "direction": "outbound",
-    "originStationId": "JRM-05",
+    "originStationId": "JRM-01",
     "destinationStationId": "JRM-08",
     "customOrigin": "東京",
-    "cars": 5,
+    "customDestination": "高松",
+    "cars": 7,
     "isHoliday": false,
     "stops": [
+      {
+        "stationId": "JRM-01",
+        "arrivalTime": "06:43:00",
+        "departureTime": "06:43:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-02",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-03",
+        "arrivalTime": "06:46:51",
+        "departureTime": "06:46:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-04",
+        "arrivalTime": "06:49:46",
+        "departureTime": "06:49:46",
+        "isPassing": true
+      },
       {
         "stationId": "JRM-05",
         "arrivalTime": "06:52:00",
@@ -703,7 +728,9 @@
         "departureTime": "07:27:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_OUT_SR_jr_uno_seto",
+    "prevLineId": "jr_uno"
   },
   {
     "tripId": "WD_OUT_JRM-05_0653_37221",
@@ -7457,9 +7484,10 @@
     "trainName": "サンライズ瀬戸",
     "direction": "inbound",
     "originStationId": "JRM-08",
-    "destinationStationId": "JRM-05",
+    "destinationStationId": "JRM-01",
+    "customOrigin": "高松",
     "customDestination": "東京",
-    "cars": 5,
+    "cars": 7,
     "isHoliday": false,
     "stops": [
       {
@@ -7485,8 +7513,34 @@
         "arrivalTime": "22:00:00",
         "departureTime": "22:01:00",
         "isPassing": false
+      },
+      {
+        "stationId": "JRM-04",
+        "arrivalTime": "22:03:43",
+        "departureTime": "22:03:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-03",
+        "arrivalTime": "22:07:17",
+        "departureTime": "22:07:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-02",
+        "arrivalTime": "22:09:33",
+        "departureTime": "22:09:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-01",
+        "arrivalTime": "22:12:00",
+        "departureTime": "22:12:00",
+        "isPassing": true
       }
-    ]
+    ],
+    "throughTripId": "WD_INB_SR_jr_uno_seto",
+    "throughLineId": "jr_uno"
   },
   {
     "tripId": "WD_OUT_JRM-01_2129_26275",
@@ -8743,12 +8797,37 @@
     "trainType": "limited_exp",
     "trainName": "サンライズ瀬戸",
     "direction": "outbound",
-    "originStationId": "JRM-05",
+    "originStationId": "JRM-01",
     "destinationStationId": "JRM-08",
     "customOrigin": "東京",
-    "cars": 5,
+    "customDestination": "高松",
+    "cars": 7,
     "isHoliday": true,
     "stops": [
+      {
+        "stationId": "JRM-01",
+        "arrivalTime": "06:43:00",
+        "departureTime": "06:43:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-02",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-03",
+        "arrivalTime": "06:46:51",
+        "departureTime": "06:46:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-04",
+        "arrivalTime": "06:49:46",
+        "departureTime": "06:49:46",
+        "isPassing": true
+      },
       {
         "stationId": "JRM-05",
         "arrivalTime": "06:52:00",
@@ -8773,7 +8852,9 @@
         "departureTime": "07:27:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_OUT_SR_jr_uno_seto",
+    "prevLineId": "jr_uno"
   },
   {
     "tripId": "HD_OUT_JRM-05_0653_37221",
@@ -15527,9 +15608,10 @@
     "trainName": "サンライズ瀬戸",
     "direction": "inbound",
     "originStationId": "JRM-08",
-    "destinationStationId": "JRM-05",
+    "destinationStationId": "JRM-01",
+    "customOrigin": "高松",
     "customDestination": "東京",
-    "cars": 5,
+    "cars": 7,
     "isHoliday": true,
     "stops": [
       {
@@ -15555,8 +15637,34 @@
         "arrivalTime": "22:00:00",
         "departureTime": "22:01:00",
         "isPassing": false
+      },
+      {
+        "stationId": "JRM-04",
+        "arrivalTime": "22:03:43",
+        "departureTime": "22:03:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-03",
+        "arrivalTime": "22:07:17",
+        "departureTime": "22:07:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-02",
+        "arrivalTime": "22:09:33",
+        "departureTime": "22:09:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRM-01",
+        "arrivalTime": "22:12:00",
+        "departureTime": "22:12:00",
+        "isPassing": true
       }
-    ]
+    ],
+    "throughTripId": "HD_INB_SR_jr_uno_seto",
+    "throughLineId": "jr_uno"
   },
   {
     "tripId": "HD_OUT_JRM-01_2129_26275",

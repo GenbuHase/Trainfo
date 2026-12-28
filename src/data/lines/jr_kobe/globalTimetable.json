@@ -141043,7 +141043,7 @@
     "destinationStationId": "JR-A47",
     "customOrigin": "出雲市",
     "customDestination": "東京",
-    "cars": 8,
+    "cars": 7,
     "isHoliday": false,
     "stops": [
       {
@@ -141277,10 +141277,26 @@
       {
         "stationId": "JR-A47",
         "arrivalTime": "00:31:00",
-        "departureTime": "00:33:00",
+        "departureTime": "00:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_INB_SR_jr_kyoto_izumo",
+    "throughLineId": "jr_kyoto",
+    "prevTripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
+    "prevLineId": "jr_sanyo_himeji_kamigori",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "WD_INB_JR-A85_2333_37928",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_kobe",
+      "fromStationId": "JR-A85",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A47",
+      "totalCars": 14
+    }
   },
   {
     "tripId": "WD_INB_JR-A85_2333_37928",
@@ -141292,9 +141308,9 @@
     "direction": "inbound",
     "originStationId": "JR-A85",
     "destinationStationId": "JR-A47",
-    "customOrigin": "高松(香川県)",
+    "customOrigin": "高松",
     "customDestination": "東京",
-    "cars": 8,
+    "cars": 7,
     "isHoliday": false,
     "stops": [
       {
@@ -141528,10 +141544,26 @@
       {
         "stationId": "JR-A47",
         "arrivalTime": "00:31:00",
-        "departureTime": "00:33:00",
+        "departureTime": "00:31:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_INB_SR_jr_kyoto_seto",
+    "throughLineId": "jr_kyoto",
+    "prevTripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_seto",
+    "prevLineId": "jr_sanyo_himeji_kamigori",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "WD_INB_JR-A85_2333_36717",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_kobe",
+      "fromStationId": "JR-A85",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A47",
+      "totalCars": 14
+    }
   },
   {
     "tripId": "WD_OUT_JR-A47_2334_3630",
@@ -273344,18 +273376,25 @@
       {
         "stationId": "JR-A47",
         "arrivalTime": "00:31:00",
-        "departureTime": "00:33:00",
+        "departureTime": "00:31:00",
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_INB_SR_jr_kyoto_izumo",
+    "throughLineId": "jr_kyoto",
+    "prevTripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
+    "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "PRIMARY",
+      "role": "primary",
       "coupledTripId": "HD_INB_JR-A85_2333_37222",
       "coupledTrainNumber": "5032M",
-      "coupledCars": 7,
       "coupledDestination": "東京",
+      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A85",
-      "toStationId": "JR-A47"
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A47",
+      "totalCars": 14
     }
   },
   {
@@ -273368,7 +273407,7 @@
     "direction": "inbound",
     "originStationId": "JR-A85",
     "destinationStationId": "JR-A47",
-    "customOrigin": "高松(香川県)",
+    "customOrigin": "高松",
     "customDestination": "東京",
     "cars": 7,
     "isHoliday": true,
@@ -273604,18 +273643,25 @@
       {
         "stationId": "JR-A47",
         "arrivalTime": "00:31:00",
-        "departureTime": "00:33:00",
+        "departureTime": "00:31:00",
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_INB_SR_jr_kyoto_seto",
+    "throughLineId": "jr_kyoto",
+    "prevTripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_seto",
+    "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "SECONDARY",
+      "role": "secondary",
       "coupledTripId": "HD_INB_JR-A85_2333_36717",
       "coupledTrainNumber": "5032M",
-      "coupledCars": 7,
       "coupledDestination": "東京",
+      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A85",
-      "toStationId": "JR-A47"
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A47",
+      "totalCars": 14
     }
   },
   {
@@ -274306,5 +274352,1073 @@
     ],
     "prevTripId": "HD_INB_jr_takarazuka-21_2252_30030",
     "prevLineId": "jr_takarazuka"
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_kobe_izumo",
+    "lineId": "jr_kobe",
+    "trainId": "5031M_IZUMO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JR-A47",
+    "destinationStationId": "JR-A85",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JR-A47",
+        "arrivalTime": "04:40:00",
+        "departureTime": "04:40:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A48",
+        "arrivalTime": "04:41:18",
+        "departureTime": "04:41:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A49",
+        "arrivalTime": "04:43:22",
+        "departureTime": "04:43:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A50",
+        "arrivalTime": "04:44:58",
+        "departureTime": "04:44:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A51",
+        "arrivalTime": "04:46:10",
+        "departureTime": "04:46:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A52",
+        "arrivalTime": "04:47:31",
+        "departureTime": "04:47:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A53",
+        "arrivalTime": "04:48:17",
+        "departureTime": "04:48:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A54",
+        "arrivalTime": "04:49:30",
+        "departureTime": "04:49:30",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A55",
+        "arrivalTime": "04:50:15",
+        "departureTime": "04:50:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A56",
+        "arrivalTime": "04:51:00",
+        "departureTime": "04:51:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A57",
+        "arrivalTime": "04:51:47",
+        "departureTime": "04:51:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A58",
+        "arrivalTime": "04:53:01",
+        "departureTime": "04:53:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A59",
+        "arrivalTime": "04:53:43",
+        "departureTime": "04:53:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A60",
+        "arrivalTime": "04:54:11",
+        "departureTime": "04:54:11",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A61",
+        "arrivalTime": "04:55:27",
+        "departureTime": "04:55:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A62",
+        "arrivalTime": "04:55:50",
+        "departureTime": "04:55:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A63",
+        "arrivalTime": "04:56:39",
+        "departureTime": "04:56:39",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A64",
+        "arrivalTime": "04:57:32",
+        "departureTime": "04:57:32",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A65",
+        "arrivalTime": "04:58:34",
+        "departureTime": "04:58:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A66",
+        "arrivalTime": "04:59:12",
+        "departureTime": "04:59:12",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A67",
+        "arrivalTime": "04:59:42",
+        "departureTime": "04:59:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A68",
+        "arrivalTime": "05:00:26",
+        "departureTime": "05:00:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A69",
+        "arrivalTime": "05:01:55",
+        "departureTime": "05:01:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A70",
+        "arrivalTime": "05:03:22",
+        "departureTime": "05:03:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A71",
+        "arrivalTime": "05:04:21",
+        "departureTime": "05:04:21",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A72",
+        "arrivalTime": "05:05:22",
+        "departureTime": "05:05:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A73",
+        "arrivalTime": "05:06:34",
+        "departureTime": "05:06:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A74",
+        "arrivalTime": "05:08:25",
+        "departureTime": "05:08:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A75",
+        "arrivalTime": "05:09:49",
+        "departureTime": "05:09:49",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A76",
+        "arrivalTime": "05:11:35",
+        "departureTime": "05:11:35",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A77",
+        "arrivalTime": "05:13:13",
+        "departureTime": "05:13:13",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A78",
+        "arrivalTime": "05:14:58",
+        "departureTime": "05:14:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A79",
+        "arrivalTime": "05:16:53",
+        "departureTime": "05:16:53",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A80",
+        "arrivalTime": "05:18:30",
+        "departureTime": "05:18:30",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A81",
+        "arrivalTime": "05:20:36",
+        "departureTime": "05:20:36",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A82",
+        "arrivalTime": "05:21:41",
+        "departureTime": "05:21:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A83",
+        "arrivalTime": "05:22:47",
+        "departureTime": "05:22:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A84",
+        "arrivalTime": "05:24:01",
+        "departureTime": "05:24:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A85",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:25:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
+    "throughLineId": "jr_sanyo_himeji_kamigori",
+    "prevTripId": "WD_OUT_SR_jr_kyoto_izumo",
+    "prevLineId": "jr_kyoto",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "WD_OUT_SR_jr_kobe_seto",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "高松",
+      "coupledLineId": "jr_kobe",
+      "fromStationId": "JR-A47",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A85",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_kobe_seto",
+    "lineId": "jr_kobe",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "JR-A47",
+    "destinationStationId": "JR-A85",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JR-A47",
+        "arrivalTime": "04:40:00",
+        "departureTime": "04:40:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A48",
+        "arrivalTime": "04:41:18",
+        "departureTime": "04:41:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A49",
+        "arrivalTime": "04:43:22",
+        "departureTime": "04:43:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A50",
+        "arrivalTime": "04:44:58",
+        "departureTime": "04:44:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A51",
+        "arrivalTime": "04:46:10",
+        "departureTime": "04:46:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A52",
+        "arrivalTime": "04:47:31",
+        "departureTime": "04:47:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A53",
+        "arrivalTime": "04:48:17",
+        "departureTime": "04:48:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A54",
+        "arrivalTime": "04:49:30",
+        "departureTime": "04:49:30",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A55",
+        "arrivalTime": "04:50:15",
+        "departureTime": "04:50:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A56",
+        "arrivalTime": "04:51:00",
+        "departureTime": "04:51:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A57",
+        "arrivalTime": "04:51:47",
+        "departureTime": "04:51:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A58",
+        "arrivalTime": "04:53:01",
+        "departureTime": "04:53:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A59",
+        "arrivalTime": "04:53:43",
+        "departureTime": "04:53:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A60",
+        "arrivalTime": "04:54:11",
+        "departureTime": "04:54:11",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A61",
+        "arrivalTime": "04:55:27",
+        "departureTime": "04:55:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A62",
+        "arrivalTime": "04:55:50",
+        "departureTime": "04:55:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A63",
+        "arrivalTime": "04:56:39",
+        "departureTime": "04:56:39",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A64",
+        "arrivalTime": "04:57:32",
+        "departureTime": "04:57:32",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A65",
+        "arrivalTime": "04:58:34",
+        "departureTime": "04:58:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A66",
+        "arrivalTime": "04:59:12",
+        "departureTime": "04:59:12",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A67",
+        "arrivalTime": "04:59:42",
+        "departureTime": "04:59:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A68",
+        "arrivalTime": "05:00:26",
+        "departureTime": "05:00:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A69",
+        "arrivalTime": "05:01:55",
+        "departureTime": "05:01:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A70",
+        "arrivalTime": "05:03:22",
+        "departureTime": "05:03:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A71",
+        "arrivalTime": "05:04:21",
+        "departureTime": "05:04:21",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A72",
+        "arrivalTime": "05:05:22",
+        "departureTime": "05:05:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A73",
+        "arrivalTime": "05:06:34",
+        "departureTime": "05:06:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A74",
+        "arrivalTime": "05:08:25",
+        "departureTime": "05:08:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A75",
+        "arrivalTime": "05:09:49",
+        "departureTime": "05:09:49",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A76",
+        "arrivalTime": "05:11:35",
+        "departureTime": "05:11:35",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A77",
+        "arrivalTime": "05:13:13",
+        "departureTime": "05:13:13",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A78",
+        "arrivalTime": "05:14:58",
+        "departureTime": "05:14:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A79",
+        "arrivalTime": "05:16:53",
+        "departureTime": "05:16:53",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A80",
+        "arrivalTime": "05:18:30",
+        "departureTime": "05:18:30",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A81",
+        "arrivalTime": "05:20:36",
+        "departureTime": "05:20:36",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A82",
+        "arrivalTime": "05:21:41",
+        "departureTime": "05:21:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A83",
+        "arrivalTime": "05:22:47",
+        "departureTime": "05:22:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A84",
+        "arrivalTime": "05:24:01",
+        "departureTime": "05:24:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A85",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:25:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
+    "throughLineId": "jr_sanyo_himeji_kamigori",
+    "prevTripId": "WD_OUT_SR_jr_kyoto_seto",
+    "prevLineId": "jr_kyoto",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "WD_OUT_SR_jr_kobe_izumo",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "出雲市",
+      "coupledLineId": "jr_kobe",
+      "fromStationId": "JR-A47",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A85",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_kobe_izumo",
+    "lineId": "jr_kobe",
+    "trainId": "5031M_IZUMO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JR-A47",
+    "destinationStationId": "JR-A85",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JR-A47",
+        "arrivalTime": "04:40:00",
+        "departureTime": "04:40:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A48",
+        "arrivalTime": "04:41:18",
+        "departureTime": "04:41:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A49",
+        "arrivalTime": "04:43:22",
+        "departureTime": "04:43:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A50",
+        "arrivalTime": "04:44:58",
+        "departureTime": "04:44:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A51",
+        "arrivalTime": "04:46:10",
+        "departureTime": "04:46:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A52",
+        "arrivalTime": "04:47:31",
+        "departureTime": "04:47:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A53",
+        "arrivalTime": "04:48:17",
+        "departureTime": "04:48:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A54",
+        "arrivalTime": "04:49:30",
+        "departureTime": "04:49:30",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A55",
+        "arrivalTime": "04:50:15",
+        "departureTime": "04:50:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A56",
+        "arrivalTime": "04:51:00",
+        "departureTime": "04:51:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A57",
+        "arrivalTime": "04:51:47",
+        "departureTime": "04:51:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A58",
+        "arrivalTime": "04:53:01",
+        "departureTime": "04:53:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A59",
+        "arrivalTime": "04:53:43",
+        "departureTime": "04:53:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A60",
+        "arrivalTime": "04:54:11",
+        "departureTime": "04:54:11",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A61",
+        "arrivalTime": "04:55:27",
+        "departureTime": "04:55:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A62",
+        "arrivalTime": "04:55:50",
+        "departureTime": "04:55:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A63",
+        "arrivalTime": "04:56:39",
+        "departureTime": "04:56:39",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A64",
+        "arrivalTime": "04:57:32",
+        "departureTime": "04:57:32",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A65",
+        "arrivalTime": "04:58:34",
+        "departureTime": "04:58:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A66",
+        "arrivalTime": "04:59:12",
+        "departureTime": "04:59:12",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A67",
+        "arrivalTime": "04:59:42",
+        "departureTime": "04:59:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A68",
+        "arrivalTime": "05:00:26",
+        "departureTime": "05:00:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A69",
+        "arrivalTime": "05:01:55",
+        "departureTime": "05:01:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A70",
+        "arrivalTime": "05:03:22",
+        "departureTime": "05:03:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A71",
+        "arrivalTime": "05:04:21",
+        "departureTime": "05:04:21",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A72",
+        "arrivalTime": "05:05:22",
+        "departureTime": "05:05:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A73",
+        "arrivalTime": "05:06:34",
+        "departureTime": "05:06:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A74",
+        "arrivalTime": "05:08:25",
+        "departureTime": "05:08:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A75",
+        "arrivalTime": "05:09:49",
+        "departureTime": "05:09:49",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A76",
+        "arrivalTime": "05:11:35",
+        "departureTime": "05:11:35",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A77",
+        "arrivalTime": "05:13:13",
+        "departureTime": "05:13:13",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A78",
+        "arrivalTime": "05:14:58",
+        "departureTime": "05:14:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A79",
+        "arrivalTime": "05:16:53",
+        "departureTime": "05:16:53",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A80",
+        "arrivalTime": "05:18:30",
+        "departureTime": "05:18:30",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A81",
+        "arrivalTime": "05:20:36",
+        "departureTime": "05:20:36",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A82",
+        "arrivalTime": "05:21:41",
+        "departureTime": "05:21:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A83",
+        "arrivalTime": "05:22:47",
+        "departureTime": "05:22:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A84",
+        "arrivalTime": "05:24:01",
+        "departureTime": "05:24:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A85",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:25:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
+    "throughLineId": "jr_sanyo_himeji_kamigori",
+    "prevTripId": "HD_OUT_SR_jr_kyoto_izumo",
+    "prevLineId": "jr_kyoto",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "HD_OUT_SR_jr_kobe_seto",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "高松",
+      "coupledLineId": "jr_kobe",
+      "fromStationId": "JR-A47",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A85",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_kobe_seto",
+    "lineId": "jr_kobe",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "JR-A47",
+    "destinationStationId": "JR-A85",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JR-A47",
+        "arrivalTime": "04:40:00",
+        "departureTime": "04:40:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A48",
+        "arrivalTime": "04:41:18",
+        "departureTime": "04:41:18",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A49",
+        "arrivalTime": "04:43:22",
+        "departureTime": "04:43:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A50",
+        "arrivalTime": "04:44:58",
+        "departureTime": "04:44:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A51",
+        "arrivalTime": "04:46:10",
+        "departureTime": "04:46:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A52",
+        "arrivalTime": "04:47:31",
+        "departureTime": "04:47:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A53",
+        "arrivalTime": "04:48:17",
+        "departureTime": "04:48:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A54",
+        "arrivalTime": "04:49:30",
+        "departureTime": "04:49:30",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A55",
+        "arrivalTime": "04:50:15",
+        "departureTime": "04:50:15",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A56",
+        "arrivalTime": "04:51:00",
+        "departureTime": "04:51:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A57",
+        "arrivalTime": "04:51:47",
+        "departureTime": "04:51:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A58",
+        "arrivalTime": "04:53:01",
+        "departureTime": "04:53:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A59",
+        "arrivalTime": "04:53:43",
+        "departureTime": "04:53:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A60",
+        "arrivalTime": "04:54:11",
+        "departureTime": "04:54:11",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A61",
+        "arrivalTime": "04:55:27",
+        "departureTime": "04:55:27",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A62",
+        "arrivalTime": "04:55:50",
+        "departureTime": "04:55:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A63",
+        "arrivalTime": "04:56:39",
+        "departureTime": "04:56:39",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A64",
+        "arrivalTime": "04:57:32",
+        "departureTime": "04:57:32",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A65",
+        "arrivalTime": "04:58:34",
+        "departureTime": "04:58:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A66",
+        "arrivalTime": "04:59:12",
+        "departureTime": "04:59:12",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A67",
+        "arrivalTime": "04:59:42",
+        "departureTime": "04:59:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A68",
+        "arrivalTime": "05:00:26",
+        "departureTime": "05:00:26",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A69",
+        "arrivalTime": "05:01:55",
+        "departureTime": "05:01:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A70",
+        "arrivalTime": "05:03:22",
+        "departureTime": "05:03:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A71",
+        "arrivalTime": "05:04:21",
+        "departureTime": "05:04:21",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A72",
+        "arrivalTime": "05:05:22",
+        "departureTime": "05:05:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A73",
+        "arrivalTime": "05:06:34",
+        "departureTime": "05:06:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A74",
+        "arrivalTime": "05:08:25",
+        "departureTime": "05:08:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A75",
+        "arrivalTime": "05:09:49",
+        "departureTime": "05:09:49",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A76",
+        "arrivalTime": "05:11:35",
+        "departureTime": "05:11:35",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A77",
+        "arrivalTime": "05:13:13",
+        "departureTime": "05:13:13",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A78",
+        "arrivalTime": "05:14:58",
+        "departureTime": "05:14:58",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A79",
+        "arrivalTime": "05:16:53",
+        "departureTime": "05:16:53",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A80",
+        "arrivalTime": "05:18:30",
+        "departureTime": "05:18:30",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A81",
+        "arrivalTime": "05:20:36",
+        "departureTime": "05:20:36",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A82",
+        "arrivalTime": "05:21:41",
+        "departureTime": "05:21:41",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A83",
+        "arrivalTime": "05:22:47",
+        "departureTime": "05:22:47",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A84",
+        "arrivalTime": "05:24:01",
+        "departureTime": "05:24:01",
+        "isPassing": true
+      },
+      {
+        "stationId": "JR-A85",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:25:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
+    "throughLineId": "jr_sanyo_himeji_kamigori",
+    "prevTripId": "HD_OUT_SR_jr_kyoto_seto",
+    "prevLineId": "jr_kyoto",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "HD_OUT_SR_jr_kobe_izumo",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "出雲市",
+      "coupledLineId": "jr_kobe",
+      "fromStationId": "JR-A47",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JR-A85",
+      "totalCars": 14
+    }
   }
 ]

@@ -2145,7 +2145,8 @@
     "originStationId": "JRSN3-01",
     "destinationStationId": "JRSN3-13",
     "customOrigin": "東京",
-    "cars": 2,
+    "customDestination": "出雲市",
+    "cars": 7,
     "isHoliday": false,
     "stops": [
       {
@@ -2226,7 +2227,9 @@
         "departureTime": "10:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "WD_OUT_SR_jr_sanin_tottori_yonago_izumo",
+    "prevLineId": "jr_sanin_tottori_yonago"
   },
   {
     "tripId": "WD_OUT_JRSN3-01_0923_26433",
@@ -7064,8 +7067,9 @@
     "direction": "inbound",
     "originStationId": "JRSN3-13",
     "destinationStationId": "JRSN3-01",
+    "customOrigin": "出雲市",
     "customDestination": "東京",
-    "cars": 2,
+    "cars": 7,
     "isHoliday": false,
     "stops": [
       {
@@ -7143,10 +7147,12 @@
       {
         "stationId": "JRSN3-01",
         "arrivalTime": "19:52:00",
-        "departureTime": "19:54:00",
+        "departureTime": "19:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "WD_INB_SR_jr_sanin_tottori_yonago_izumo",
+    "throughLineId": "jr_sanin_tottori_yonago"
   },
   {
     "tripId": "WD_INB_JRSN3-13_1900_16672",
@@ -10436,7 +10442,8 @@
     "originStationId": "JRSN3-01",
     "destinationStationId": "JRSN3-13",
     "customOrigin": "東京",
-    "cars": 2,
+    "customDestination": "出雲市",
+    "cars": 7,
     "isHoliday": true,
     "stops": [
       {
@@ -10517,7 +10524,9 @@
         "departureTime": "10:00:00",
         "isPassing": false
       }
-    ]
+    ],
+    "prevTripId": "HD_OUT_SR_jr_sanin_tottori_yonago_izumo",
+    "prevLineId": "jr_sanin_tottori_yonago"
   },
   {
     "tripId": "HD_OUT_JRSN3-01_0923_26433",
@@ -15403,8 +15412,9 @@
     "direction": "inbound",
     "originStationId": "JRSN3-13",
     "destinationStationId": "JRSN3-01",
+    "customOrigin": "出雲市",
     "customDestination": "東京",
-    "cars": 2,
+    "cars": 7,
     "isHoliday": true,
     "stops": [
       {
@@ -15482,10 +15492,12 @@
       {
         "stationId": "JRSN3-01",
         "arrivalTime": "19:52:00",
-        "departureTime": "19:54:00",
+        "departureTime": "19:52:00",
         "isPassing": false
       }
-    ]
+    ],
+    "throughTripId": "HD_INB_SR_jr_sanin_tottori_yonago_izumo",
+    "throughLineId": "jr_sanin_tottori_yonago"
   },
   {
     "tripId": "HD_INB_JRSN3-13_1900_16673",

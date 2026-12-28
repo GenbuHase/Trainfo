@@ -15265,7 +15265,7 @@
     "destinationStationId": "JRSY2-01",
     "customOrigin": "出雲市",
     "customDestination": "東京",
-    "cars": 4,
+    "cars": 7,
     "isHoliday": false,
     "stops": [
       {
@@ -15295,10 +15295,12 @@
       {
         "stationId": "JRSY2-01",
         "arrivalTime": "22:31:00",
-        "departureTime": "22:34:00",
+        "departureTime": "22:31:00",
         "isPassing": false
       }
     ],
+    "throughTripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
+    "throughLineId": "jr_sanyo_kamigori_okayama",
     "prevTripId": "WD_INB_JRV-14_2119_36717",
     "prevLineId": "jr_hakubi"
   },
@@ -31124,7 +31126,7 @@
     "destinationStationId": "JRSY2-01",
     "customOrigin": "出雲市",
     "customDestination": "東京",
-    "cars": 4,
+    "cars": 7,
     "isHoliday": true,
     "stops": [
       {
@@ -31154,10 +31156,12 @@
       {
         "stationId": "JRSY2-01",
         "arrivalTime": "22:31:00",
-        "departureTime": "22:34:00",
+        "departureTime": "22:31:00",
         "isPassing": false
       }
     ],
+    "throughTripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
+    "throughLineId": "jr_sanyo_kamigori_okayama",
     "prevTripId": "HD_INB_JRV-14_2119_36717",
     "prevLineId": "jr_hakubi"
   },
@@ -31763,5 +31767,107 @@
         "isPassing": false
       }
     ]
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_sanyo_okayama_itozaki_izumo",
+    "lineId": "jr_sanyo_okayama_itozaki",
+    "trainId": "4031M_IZUMO",
+    "trainNumber": "4031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JRSY2-01",
+    "destinationStationId": "JRSY2-05",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRSY2-01",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRSY2-02",
+        "arrivalTime": "06:36:34",
+        "departureTime": "06:36:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY2-03",
+        "arrivalTime": "06:38:55",
+        "departureTime": "06:38:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY2-04",
+        "arrivalTime": "06:42:25",
+        "departureTime": "06:42:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY2-05",
+        "arrivalTime": "06:46:00",
+        "departureTime": "06:46:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRV-01_0647_36720",
+    "throughLineId": "jr_hakubi",
+    "prevTripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_sanyo_okayama_itozaki_izumo",
+    "lineId": "jr_sanyo_okayama_itozaki",
+    "trainId": "4031M_IZUMO",
+    "trainNumber": "4031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JRSY2-01",
+    "destinationStationId": "JRSY2-05",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRSY2-01",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRSY2-02",
+        "arrivalTime": "06:36:34",
+        "departureTime": "06:36:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY2-03",
+        "arrivalTime": "06:38:55",
+        "departureTime": "06:38:55",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY2-04",
+        "arrivalTime": "06:42:25",
+        "departureTime": "06:42:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY2-05",
+        "arrivalTime": "06:46:00",
+        "departureTime": "06:46:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRV-01_0647_36720",
+    "throughLineId": "jr_hakubi",
+    "prevTripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
+    "prevLineId": "jr_sanyo_kamigori_okayama"
   }
 ]

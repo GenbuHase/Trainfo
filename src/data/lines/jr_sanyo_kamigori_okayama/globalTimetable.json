@@ -16835,5 +16835,845 @@
     ],
     "prevTripId": "HD_OUT_jr_ako-14_2259_18867",
     "prevLineId": "jr_ako"
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
+    "lineId": "jr_sanyo_kamigori_okayama",
+    "trainId": "5031M_IZUMO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JRSY1-01",
+    "destinationStationId": "JRSY1-12",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRSY1-01",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-02",
+        "arrivalTime": "05:59:07",
+        "departureTime": "05:59:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-03",
+        "arrivalTime": "06:03:50",
+        "departureTime": "06:03:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-04",
+        "arrivalTime": "06:07:28",
+        "departureTime": "06:07:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-05",
+        "arrivalTime": "06:10:31",
+        "departureTime": "06:10:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-06",
+        "arrivalTime": "06:13:17",
+        "departureTime": "06:13:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-07",
+        "arrivalTime": "06:16:28",
+        "departureTime": "06:16:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-08",
+        "arrivalTime": "06:19:36",
+        "departureTime": "06:19:36",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-09",
+        "arrivalTime": "06:22:00",
+        "departureTime": "06:22:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-10",
+        "arrivalTime": "06:24:00",
+        "departureTime": "06:24:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-11",
+        "arrivalTime": "06:25:23",
+        "departureTime": "06:25:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-12",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_SR_jr_sanyo_okayama_itozaki_izumo",
+    "throughLineId": "jr_sanyo_okayama_itozaki",
+    "prevTripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
+    "prevLineId": "jr_sanyo_himeji_kamigori",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "高松",
+      "coupledLineId": "jr_sanyo_kamigori_okayama",
+      "fromStationId": "JRSY1-01",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JRSY1-12",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
+    "lineId": "jr_sanyo_kamigori_okayama",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "JRSY1-01",
+    "destinationStationId": "JRSY1-12",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRSY1-01",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-02",
+        "arrivalTime": "05:59:07",
+        "departureTime": "05:59:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-03",
+        "arrivalTime": "06:03:50",
+        "departureTime": "06:03:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-04",
+        "arrivalTime": "06:07:28",
+        "departureTime": "06:07:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-05",
+        "arrivalTime": "06:10:31",
+        "departureTime": "06:10:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-06",
+        "arrivalTime": "06:13:17",
+        "departureTime": "06:13:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-07",
+        "arrivalTime": "06:16:28",
+        "departureTime": "06:16:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-08",
+        "arrivalTime": "06:19:36",
+        "departureTime": "06:19:36",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-09",
+        "arrivalTime": "06:22:00",
+        "departureTime": "06:22:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-10",
+        "arrivalTime": "06:24:00",
+        "departureTime": "06:24:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-11",
+        "arrivalTime": "06:25:23",
+        "departureTime": "06:25:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-12",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_SR_jr_uno_seto",
+    "throughLineId": "jr_uno",
+    "prevTripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
+    "prevLineId": "jr_sanyo_himeji_kamigori",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "出雲市",
+      "coupledLineId": "jr_sanyo_kamigori_okayama",
+      "fromStationId": "JRSY1-01",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JRSY1-12",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
+    "lineId": "jr_sanyo_kamigori_okayama",
+    "trainId": "5032M_IZUMO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "inbound",
+    "originStationId": "JRSY1-12",
+    "destinationStationId": "JRSY1-01",
+    "customOrigin": "出雲市",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRSY1-12",
+        "arrivalTime": "22:31:00",
+        "departureTime": "22:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRSY1-11",
+        "arrivalTime": "22:35:28",
+        "departureTime": "22:35:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-10",
+        "arrivalTime": "22:36:44",
+        "departureTime": "22:36:44",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-09",
+        "arrivalTime": "22:38:33",
+        "departureTime": "22:38:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-08",
+        "arrivalTime": "22:40:45",
+        "departureTime": "22:40:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-07",
+        "arrivalTime": "22:43:37",
+        "departureTime": "22:43:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-06",
+        "arrivalTime": "22:46:32",
+        "departureTime": "22:46:32",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-05",
+        "arrivalTime": "22:49:03",
+        "departureTime": "22:49:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-04",
+        "arrivalTime": "22:51:51",
+        "departureTime": "22:51:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-03",
+        "arrivalTime": "22:55:10",
+        "departureTime": "22:55:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-02",
+        "arrivalTime": "22:59:29",
+        "departureTime": "22:59:29",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-01",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
+    "throughLineId": "jr_sanyo_himeji_kamigori",
+    "prevTripId": "WD_INB_JRSY2-05_2214_36717",
+    "prevLineId": "jr_sanyo_okayama_itozaki",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_seto",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_sanyo_kamigori_okayama",
+      "fromStationId": "JRSY1-12",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JRSY1-01",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_seto",
+    "lineId": "jr_sanyo_kamigori_okayama",
+    "trainId": "5032M_SETO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "inbound",
+    "originStationId": "JRSY1-12",
+    "destinationStationId": "JRSY1-01",
+    "customOrigin": "高松",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRSY1-12",
+        "arrivalTime": "22:27:00",
+        "departureTime": "22:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRSY1-11",
+        "arrivalTime": "22:35:28",
+        "departureTime": "22:35:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-10",
+        "arrivalTime": "22:36:44",
+        "departureTime": "22:36:44",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-09",
+        "arrivalTime": "22:38:33",
+        "departureTime": "22:38:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-08",
+        "arrivalTime": "22:40:45",
+        "departureTime": "22:40:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-07",
+        "arrivalTime": "22:43:37",
+        "departureTime": "22:43:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-06",
+        "arrivalTime": "22:46:32",
+        "departureTime": "22:46:32",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-05",
+        "arrivalTime": "22:49:03",
+        "departureTime": "22:49:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-04",
+        "arrivalTime": "22:51:51",
+        "departureTime": "22:51:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-03",
+        "arrivalTime": "22:55:10",
+        "departureTime": "22:55:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-02",
+        "arrivalTime": "22:59:29",
+        "departureTime": "22:59:29",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-01",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_seto",
+    "throughLineId": "jr_sanyo_himeji_kamigori",
+    "prevTripId": "WD_INB_SR_jr_uno_seto",
+    "prevLineId": "jr_uno",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_sanyo_kamigori_okayama",
+      "fromStationId": "JRSY1-12",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JRSY1-01",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
+    "lineId": "jr_sanyo_kamigori_okayama",
+    "trainId": "5031M_IZUMO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JRSY1-01",
+    "destinationStationId": "JRSY1-12",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRSY1-01",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-02",
+        "arrivalTime": "05:59:07",
+        "departureTime": "05:59:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-03",
+        "arrivalTime": "06:03:50",
+        "departureTime": "06:03:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-04",
+        "arrivalTime": "06:07:28",
+        "departureTime": "06:07:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-05",
+        "arrivalTime": "06:10:31",
+        "departureTime": "06:10:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-06",
+        "arrivalTime": "06:13:17",
+        "departureTime": "06:13:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-07",
+        "arrivalTime": "06:16:28",
+        "departureTime": "06:16:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-08",
+        "arrivalTime": "06:19:36",
+        "departureTime": "06:19:36",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-09",
+        "arrivalTime": "06:22:00",
+        "departureTime": "06:22:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-10",
+        "arrivalTime": "06:24:00",
+        "departureTime": "06:24:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-11",
+        "arrivalTime": "06:25:23",
+        "departureTime": "06:25:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-12",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_SR_jr_sanyo_okayama_itozaki_izumo",
+    "throughLineId": "jr_sanyo_okayama_itozaki",
+    "prevTripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
+    "prevLineId": "jr_sanyo_himeji_kamigori",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "高松",
+      "coupledLineId": "jr_sanyo_kamigori_okayama",
+      "fromStationId": "JRSY1-01",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JRSY1-12",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
+    "lineId": "jr_sanyo_kamigori_okayama",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "JRSY1-01",
+    "destinationStationId": "JRSY1-12",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRSY1-01",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-02",
+        "arrivalTime": "05:59:07",
+        "departureTime": "05:59:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-03",
+        "arrivalTime": "06:03:50",
+        "departureTime": "06:03:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-04",
+        "arrivalTime": "06:07:28",
+        "departureTime": "06:07:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-05",
+        "arrivalTime": "06:10:31",
+        "departureTime": "06:10:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-06",
+        "arrivalTime": "06:13:17",
+        "departureTime": "06:13:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-07",
+        "arrivalTime": "06:16:28",
+        "departureTime": "06:16:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-08",
+        "arrivalTime": "06:19:36",
+        "departureTime": "06:19:36",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-09",
+        "arrivalTime": "06:22:00",
+        "departureTime": "06:22:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-10",
+        "arrivalTime": "06:24:00",
+        "departureTime": "06:24:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-11",
+        "arrivalTime": "06:25:23",
+        "departureTime": "06:25:23",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-12",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_SR_jr_uno_seto",
+    "throughLineId": "jr_uno",
+    "prevTripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
+    "prevLineId": "jr_sanyo_himeji_kamigori",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "出雲市",
+      "coupledLineId": "jr_sanyo_kamigori_okayama",
+      "fromStationId": "JRSY1-01",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JRSY1-12",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
+    "lineId": "jr_sanyo_kamigori_okayama",
+    "trainId": "5032M_IZUMO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "inbound",
+    "originStationId": "JRSY1-12",
+    "destinationStationId": "JRSY1-01",
+    "customOrigin": "出雲市",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRSY1-12",
+        "arrivalTime": "22:31:00",
+        "departureTime": "22:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRSY1-11",
+        "arrivalTime": "22:35:28",
+        "departureTime": "22:35:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-10",
+        "arrivalTime": "22:36:44",
+        "departureTime": "22:36:44",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-09",
+        "arrivalTime": "22:38:33",
+        "departureTime": "22:38:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-08",
+        "arrivalTime": "22:40:45",
+        "departureTime": "22:40:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-07",
+        "arrivalTime": "22:43:37",
+        "departureTime": "22:43:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-06",
+        "arrivalTime": "22:46:32",
+        "departureTime": "22:46:32",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-05",
+        "arrivalTime": "22:49:03",
+        "departureTime": "22:49:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-04",
+        "arrivalTime": "22:51:51",
+        "departureTime": "22:51:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-03",
+        "arrivalTime": "22:55:10",
+        "departureTime": "22:55:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-02",
+        "arrivalTime": "22:59:29",
+        "departureTime": "22:59:29",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-01",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
+    "throughLineId": "jr_sanyo_himeji_kamigori",
+    "prevTripId": "HD_INB_JRSY2-05_2214_36717",
+    "prevLineId": "jr_sanyo_okayama_itozaki",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_seto",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_sanyo_kamigori_okayama",
+      "fromStationId": "JRSY1-12",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JRSY1-01",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_seto",
+    "lineId": "jr_sanyo_kamigori_okayama",
+    "trainId": "5032M_SETO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "inbound",
+    "originStationId": "JRSY1-12",
+    "destinationStationId": "JRSY1-01",
+    "customOrigin": "高松",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRSY1-12",
+        "arrivalTime": "22:27:00",
+        "departureTime": "22:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRSY1-11",
+        "arrivalTime": "22:35:28",
+        "departureTime": "22:35:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-10",
+        "arrivalTime": "22:36:44",
+        "departureTime": "22:36:44",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-09",
+        "arrivalTime": "22:38:33",
+        "departureTime": "22:38:33",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-08",
+        "arrivalTime": "22:40:45",
+        "departureTime": "22:40:45",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-07",
+        "arrivalTime": "22:43:37",
+        "departureTime": "22:43:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-06",
+        "arrivalTime": "22:46:32",
+        "departureTime": "22:46:32",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-05",
+        "arrivalTime": "22:49:03",
+        "departureTime": "22:49:03",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-04",
+        "arrivalTime": "22:51:51",
+        "departureTime": "22:51:51",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-03",
+        "arrivalTime": "22:55:10",
+        "departureTime": "22:55:10",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-02",
+        "arrivalTime": "22:59:29",
+        "departureTime": "22:59:29",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSY1-01",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_seto",
+    "throughLineId": "jr_sanyo_himeji_kamigori",
+    "prevTripId": "HD_INB_SR_jr_uno_seto",
+    "prevLineId": "jr_uno",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_sanyo_kamigori_okayama",
+      "fromStationId": "JRSY1-12",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "JRSY1-01",
+      "totalCars": 14
+    }
   }
 ]

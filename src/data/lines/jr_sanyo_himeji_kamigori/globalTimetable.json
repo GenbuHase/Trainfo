@@ -23710,5 +23710,701 @@
     ],
     "prevTripId": "HD_OUT_JR-A47_2240_10381",
     "prevLineId": "jr_kobe"
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
+    "lineId": "jr_sanyo_himeji_kamigori",
+    "trainId": "5031M_IZUMO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "jr_sanyo_himeji_kamigori-01",
+    "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-01",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-02",
+        "arrivalTime": "05:27:16",
+        "departureTime": "05:27:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-03",
+        "arrivalTime": "05:29:16",
+        "departureTime": "05:29:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-04",
+        "arrivalTime": "05:31:28",
+        "departureTime": "05:31:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-05",
+        "arrivalTime": "05:33:37",
+        "departureTime": "05:33:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-06",
+        "arrivalTime": "05:38:17",
+        "departureTime": "05:38:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-07",
+        "arrivalTime": "05:41:50",
+        "departureTime": "05:41:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-08",
+        "arrivalTime": "05:47:25",
+        "departureTime": "05:47:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-09",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
+    "throughLineId": "jr_sanyo_kamigori_okayama",
+    "prevTripId": "WD_OUT_SR_jr_kobe_izumo",
+    "prevLineId": "jr_kobe",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "高松",
+      "coupledLineId": "jr_sanyo_himeji_kamigori",
+      "fromStationId": "jr_sanyo_himeji_kamigori-01",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "jr_sanyo_himeji_kamigori-09",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
+    "lineId": "jr_sanyo_himeji_kamigori",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "jr_sanyo_himeji_kamigori-01",
+    "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-01",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-02",
+        "arrivalTime": "05:27:16",
+        "departureTime": "05:27:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-03",
+        "arrivalTime": "05:29:16",
+        "departureTime": "05:29:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-04",
+        "arrivalTime": "05:31:28",
+        "departureTime": "05:31:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-05",
+        "arrivalTime": "05:33:37",
+        "departureTime": "05:33:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-06",
+        "arrivalTime": "05:38:17",
+        "departureTime": "05:38:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-07",
+        "arrivalTime": "05:41:50",
+        "departureTime": "05:41:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-08",
+        "arrivalTime": "05:47:25",
+        "departureTime": "05:47:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-09",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
+    "throughLineId": "jr_sanyo_kamigori_okayama",
+    "prevTripId": "WD_OUT_SR_jr_kobe_seto",
+    "prevLineId": "jr_kobe",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "出雲市",
+      "coupledLineId": "jr_sanyo_himeji_kamigori",
+      "fromStationId": "jr_sanyo_himeji_kamigori-01",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "jr_sanyo_himeji_kamigori-09",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
+    "lineId": "jr_sanyo_himeji_kamigori",
+    "trainId": "5032M_IZUMO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "inbound",
+    "originStationId": "jr_sanyo_himeji_kamigori-09",
+    "destinationStationId": "jr_sanyo_himeji_kamigori-01",
+    "customOrigin": "出雲市",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-09",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-08",
+        "arrivalTime": "23:10:34",
+        "departureTime": "23:10:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-07",
+        "arrivalTime": "23:16:09",
+        "departureTime": "23:16:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-06",
+        "arrivalTime": "23:19:42",
+        "departureTime": "23:19:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-05",
+        "arrivalTime": "23:24:22",
+        "departureTime": "23:24:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-04",
+        "arrivalTime": "23:26:31",
+        "departureTime": "23:26:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-03",
+        "arrivalTime": "23:28:43",
+        "departureTime": "23:28:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-02",
+        "arrivalTime": "23:30:43",
+        "departureTime": "23:30:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-01",
+        "arrivalTime": "23:32:00",
+        "departureTime": "23:32:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JR-A85_2333_36717",
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
+    "prevLineId": "jr_sanyo_kamigori_okayama",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_seto",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_sanyo_himeji_kamigori",
+      "fromStationId": "jr_sanyo_himeji_kamigori-09",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "jr_sanyo_himeji_kamigori-01",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_seto",
+    "lineId": "jr_sanyo_himeji_kamigori",
+    "trainId": "5032M_SETO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "inbound",
+    "originStationId": "jr_sanyo_himeji_kamigori-09",
+    "destinationStationId": "jr_sanyo_himeji_kamigori-01",
+    "customOrigin": "高松",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-09",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-08",
+        "arrivalTime": "23:10:34",
+        "departureTime": "23:10:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-07",
+        "arrivalTime": "23:16:09",
+        "departureTime": "23:16:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-06",
+        "arrivalTime": "23:19:42",
+        "departureTime": "23:19:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-05",
+        "arrivalTime": "23:24:22",
+        "departureTime": "23:24:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-04",
+        "arrivalTime": "23:26:31",
+        "departureTime": "23:26:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-03",
+        "arrivalTime": "23:28:43",
+        "departureTime": "23:28:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-02",
+        "arrivalTime": "23:30:43",
+        "departureTime": "23:30:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-01",
+        "arrivalTime": "23:32:00",
+        "departureTime": "23:32:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JR-A85_2333_37928",
+    "throughLineId": "jr_kobe",
+    "prevTripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_seto",
+    "prevLineId": "jr_sanyo_kamigori_okayama",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_sanyo_himeji_kamigori",
+      "fromStationId": "jr_sanyo_himeji_kamigori-09",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "jr_sanyo_himeji_kamigori-01",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
+    "lineId": "jr_sanyo_himeji_kamigori",
+    "trainId": "5031M_IZUMO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "jr_sanyo_himeji_kamigori-01",
+    "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-01",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-02",
+        "arrivalTime": "05:27:16",
+        "departureTime": "05:27:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-03",
+        "arrivalTime": "05:29:16",
+        "departureTime": "05:29:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-04",
+        "arrivalTime": "05:31:28",
+        "departureTime": "05:31:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-05",
+        "arrivalTime": "05:33:37",
+        "departureTime": "05:33:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-06",
+        "arrivalTime": "05:38:17",
+        "departureTime": "05:38:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-07",
+        "arrivalTime": "05:41:50",
+        "departureTime": "05:41:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-08",
+        "arrivalTime": "05:47:25",
+        "departureTime": "05:47:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-09",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
+    "throughLineId": "jr_sanyo_kamigori_okayama",
+    "prevTripId": "HD_OUT_SR_jr_kobe_izumo",
+    "prevLineId": "jr_kobe",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "高松",
+      "coupledLineId": "jr_sanyo_himeji_kamigori",
+      "fromStationId": "jr_sanyo_himeji_kamigori-01",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "jr_sanyo_himeji_kamigori-09",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
+    "lineId": "jr_sanyo_himeji_kamigori",
+    "trainId": "5031M_SETO",
+    "trainNumber": "5031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "outbound",
+    "originStationId": "jr_sanyo_himeji_kamigori-01",
+    "destinationStationId": "jr_sanyo_himeji_kamigori-09",
+    "customOrigin": "東京",
+    "customDestination": "高松",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-01",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-02",
+        "arrivalTime": "05:27:16",
+        "departureTime": "05:27:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-03",
+        "arrivalTime": "05:29:16",
+        "departureTime": "05:29:16",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-04",
+        "arrivalTime": "05:31:28",
+        "departureTime": "05:31:28",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-05",
+        "arrivalTime": "05:33:37",
+        "departureTime": "05:33:37",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-06",
+        "arrivalTime": "05:38:17",
+        "departureTime": "05:38:17",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-07",
+        "arrivalTime": "05:41:50",
+        "departureTime": "05:41:50",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-08",
+        "arrivalTime": "05:47:25",
+        "departureTime": "05:47:25",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-09",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
+    "throughLineId": "jr_sanyo_kamigori_okayama",
+    "prevTripId": "HD_OUT_SR_jr_kobe_seto",
+    "prevLineId": "jr_kobe",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
+      "coupledTrainNumber": "5031M",
+      "coupledDestination": "出雲市",
+      "coupledLineId": "jr_sanyo_himeji_kamigori",
+      "fromStationId": "jr_sanyo_himeji_kamigori-01",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "jr_sanyo_himeji_kamigori-09",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
+    "lineId": "jr_sanyo_himeji_kamigori",
+    "trainId": "5032M_IZUMO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "inbound",
+    "originStationId": "jr_sanyo_himeji_kamigori-09",
+    "destinationStationId": "jr_sanyo_himeji_kamigori-01",
+    "customOrigin": "出雲市",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-09",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-08",
+        "arrivalTime": "23:10:34",
+        "departureTime": "23:10:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-07",
+        "arrivalTime": "23:16:09",
+        "departureTime": "23:16:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-06",
+        "arrivalTime": "23:19:42",
+        "departureTime": "23:19:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-05",
+        "arrivalTime": "23:24:22",
+        "departureTime": "23:24:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-04",
+        "arrivalTime": "23:26:31",
+        "departureTime": "23:26:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-03",
+        "arrivalTime": "23:28:43",
+        "departureTime": "23:28:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-02",
+        "arrivalTime": "23:30:43",
+        "departureTime": "23:30:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-01",
+        "arrivalTime": "23:32:00",
+        "departureTime": "23:32:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JR-A85_2333_36717",
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
+    "prevLineId": "jr_sanyo_kamigori_okayama",
+    "coupling": {
+      "role": "primary",
+      "coupledTripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_seto",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_sanyo_himeji_kamigori",
+      "fromStationId": "jr_sanyo_himeji_kamigori-09",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "jr_sanyo_himeji_kamigori-01",
+      "totalCars": 14
+    }
+  },
+  {
+    "tripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_seto",
+    "lineId": "jr_sanyo_himeji_kamigori",
+    "trainId": "5032M_SETO",
+    "trainNumber": "5032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ瀬戸",
+    "direction": "inbound",
+    "originStationId": "jr_sanyo_himeji_kamigori-09",
+    "destinationStationId": "jr_sanyo_himeji_kamigori-01",
+    "customOrigin": "高松",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-09",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-08",
+        "arrivalTime": "23:10:34",
+        "departureTime": "23:10:34",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-07",
+        "arrivalTime": "23:16:09",
+        "departureTime": "23:16:09",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-06",
+        "arrivalTime": "23:19:42",
+        "departureTime": "23:19:42",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-05",
+        "arrivalTime": "23:24:22",
+        "departureTime": "23:24:22",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-04",
+        "arrivalTime": "23:26:31",
+        "departureTime": "23:26:31",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-03",
+        "arrivalTime": "23:28:43",
+        "departureTime": "23:28:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-02",
+        "arrivalTime": "23:30:43",
+        "departureTime": "23:30:43",
+        "isPassing": true
+      },
+      {
+        "stationId": "jr_sanyo_himeji_kamigori-01",
+        "arrivalTime": "23:32:00",
+        "departureTime": "23:32:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JR-A85_2333_37222",
+    "throughLineId": "jr_kobe",
+    "prevTripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_seto",
+    "prevLineId": "jr_sanyo_kamigori_okayama",
+    "coupling": {
+      "role": "secondary",
+      "coupledTripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
+      "coupledTrainNumber": "5032M",
+      "coupledDestination": "東京",
+      "coupledLineId": "jr_sanyo_himeji_kamigori",
+      "fromStationId": "jr_sanyo_himeji_kamigori-09",
+      "primaryCars": 7,
+      "secondaryCars": 7,
+      "toStationId": "jr_sanyo_himeji_kamigori-01",
+      "totalCars": 14
+    }
   }
 ]

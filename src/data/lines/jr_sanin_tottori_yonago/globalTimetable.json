@@ -21207,5 +21207,161 @@
     ],
     "prevTripId": "HD_OUT_JRV-14_2159_19130",
     "prevLineId": "jr_hakubi"
+  },
+  {
+    "tripId": "WD_OUT_SR_jr_sanin_tottori_yonago_izumo",
+    "lineId": "jr_sanin_tottori_yonago",
+    "trainId": "4031M_IZUMO",
+    "trainNumber": "4031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JRSN2-22",
+    "destinationStationId": "JRSN2-24",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRSN2-22",
+        "arrivalTime": "08:59:00",
+        "departureTime": "08:59:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSN2-23",
+        "arrivalTime": "09:02:52",
+        "departureTime": "09:02:52",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSN2-24",
+        "arrivalTime": "09:05:00",
+        "departureTime": "09:05:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSN3-01_0908_36720",
+    "throughLineId": "jr_sanin_yonago_izumoshi",
+    "prevTripId": "WD_OUT_JRV-01_0647_36720",
+    "prevLineId": "jr_hakubi"
+  },
+  {
+    "tripId": "WD_INB_SR_jr_sanin_tottori_yonago_izumo",
+    "lineId": "jr_sanin_tottori_yonago",
+    "trainId": "4032M_IZUMO",
+    "trainNumber": "4032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "inbound",
+    "originStationId": "JRSN2-24",
+    "destinationStationId": "JRSN2-22",
+    "customOrigin": "出雲市",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRSN2-24",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRSN2-23",
+        "arrivalTime": "19:56:07",
+        "departureTime": "19:56:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSN2-22",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:00:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "WD_INB_JRV-14_2119_36717",
+    "throughLineId": "jr_hakubi",
+    "prevTripId": "WD_INB_JRSN3-13_1857_36717",
+    "prevLineId": "jr_sanin_yonago_izumoshi"
+  },
+  {
+    "tripId": "HD_OUT_SR_jr_sanin_tottori_yonago_izumo",
+    "lineId": "jr_sanin_tottori_yonago",
+    "trainId": "4031M_IZUMO",
+    "trainNumber": "4031M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "outbound",
+    "originStationId": "JRSN2-22",
+    "destinationStationId": "JRSN2-24",
+    "customOrigin": "東京",
+    "customDestination": "出雲市",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRSN2-22",
+        "arrivalTime": "08:59:00",
+        "departureTime": "08:59:00",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSN2-23",
+        "arrivalTime": "09:02:52",
+        "departureTime": "09:02:52",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSN2-24",
+        "arrivalTime": "09:05:00",
+        "departureTime": "09:05:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSN3-01_0908_36720",
+    "throughLineId": "jr_sanin_yonago_izumoshi",
+    "prevTripId": "HD_OUT_JRV-01_0647_36720",
+    "prevLineId": "jr_hakubi"
+  },
+  {
+    "tripId": "HD_INB_SR_jr_sanin_tottori_yonago_izumo",
+    "lineId": "jr_sanin_tottori_yonago",
+    "trainId": "4032M_IZUMO",
+    "trainNumber": "4032M",
+    "trainType": "limited_exp",
+    "trainName": "サンライズ出雲",
+    "direction": "inbound",
+    "originStationId": "JRSN2-24",
+    "destinationStationId": "JRSN2-22",
+    "customOrigin": "出雲市",
+    "customDestination": "東京",
+    "cars": 7,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRSN2-24",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRSN2-23",
+        "arrivalTime": "19:56:07",
+        "departureTime": "19:56:07",
+        "isPassing": true
+      },
+      {
+        "stationId": "JRSN2-22",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:00:00",
+        "isPassing": true
+      }
+    ],
+    "throughTripId": "HD_INB_JRV-14_2119_36717",
+    "throughLineId": "jr_hakubi",
+    "prevTripId": "HD_INB_JRSN3-13_1857_36717",
+    "prevLineId": "jr_sanin_yonago_izumoshi"
   }
 ]
