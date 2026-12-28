@@ -260,69 +260,82 @@ export function calculateDynamicSpeed({
 
 
 
-interface CachedTripTimes {
+interface CachedTripBounds {
   stopCount: number;
-  stopTimes: { arrSec: number; depSec: number }[];
   tripStartSec: number;
   tripEndSec: number;
 }
 
-// トリップごとの停車時刻（秒変換・日跨ぎ補正済み）キャッシュ。
+// トリップごとの運行開始/終了時刻のみをキャッシュ（32万個の {arrSec, depSec} 配列保持を廃止して約15MB削減）。
 // WeakMap のため、未使用路線のアンロード時は自動的にGC解放される。
-const TRIP_TIMES_CACHE = new WeakMap<AnyTimetableTrip, CachedTripTimes>();
+const TRIP_BOUNDS_CACHE = new WeakMap<AnyTimetableTrip, CachedTripBounds>();
 
-function getCachedTripTimes(trip: AnyTimetableTrip): CachedTripTimes {
-  const cached = TRIP_TIMES_CACHE.get(trip);
+function computeNormalizedStopSec(
+  arrRaw: number,
+  depRaw: number,
+  prevStopSec: number,
+  dayOffset: number
+): { arrSec: number; depSec: number; nextDayOffset: number } {
+  let nextDayOffset = dayOffset;
+  let arrSec = arrRaw + nextDayOffset;
+  let depSec = depRaw + nextDayOffset;
+
+  // 正当な日跨ぎ（深夜24〜27時台から早朝4時台以降への跨ぎ等）の場合のみ +86400
+  if (prevStopSec >= 0 && prevStopSec - arrSec > 12 * 3600) {
+    nextDayOffset += 86400;
+    arrSec += 86400;
+    depSec += 86400;
+  } else if (prevStopSec >= 0 && arrSec < prevStopSec) {
+    // 微小な時刻逆転（データ誤差・直通接続ズレ等）の場合は日跨ぎ（+24時間）と誤認させず前駅時刻でクランプ
+    arrSec = prevStopSec;
+    if (depSec < arrSec) {
+      depSec = arrSec;
+    }
+  }
+
+  if (depSec < arrSec) {
+    depSec = arrSec;
+  }
+
+  return { arrSec, depSec, nextDayOffset };
+}
+
+function getCachedTripBounds(trip: AnyTimetableTrip): CachedTripBounds {
+  const cached = TRIP_BOUNDS_CACHE.get(trip);
   if (cached && cached.stopCount === trip.stops.length) {
     return cached;
   }
 
-  // トリップ内の各駅の時刻（秒数）を計算し、日跨ぎ（深夜〜早朝4時跨ぎ等）で減少した場合は +86400 して単調増加を保証
   let prevStopSec = -1;
   let dayOffset = 0;
-  const stopTimes: { arrSec: number; depSec: number }[] = new Array(trip.stops.length);
+  let firstArr = 0;
+  let firstDep = 0;
+  let lastArr = 0;
+  let lastDep = 0;
+
   for (let i = 0; i < trip.stops.length; i++) {
     const s = trip.stops[i];
-    let arrSec = getStopArrSec(s) + dayOffset;
-    let depSec = getStopDepSec(s) + dayOffset;
-
-    // 正当な日跨ぎ（深夜24〜27時台から早朝4時台以降への跨ぎ等）の場合のみ +86400
-    // （timeStringToSeconds は 0〜3時を 24〜27時に正規化するため、減少するのは4時跨ぎの約24時間巻き戻りのみ）
-    if (prevStopSec >= 0 && prevStopSec - arrSec > 12 * 3600) {
-      dayOffset += 86400;
-      arrSec += 86400;
-      depSec += 86400;
-    } else if (prevStopSec >= 0 && arrSec < prevStopSec) {
-      // 微小な時刻逆転（データ誤差・直通接続ズレ等）の場合は日跨ぎ（+24時間）と誤認させず前駅時刻でクランプ
-      arrSec = prevStopSec;
-      if (depSec < arrSec) {
-        depSec = arrSec;
-      }
+    const norm = computeNormalizedStopSec(getStopArrSec(s), getStopDepSec(s), prevStopSec, dayOffset);
+    dayOffset = norm.nextDayOffset;
+    prevStopSec = norm.depSec;
+    if (i === 0) {
+      firstArr = norm.arrSec;
+      firstDep = norm.depSec;
     }
-
-    if (depSec < arrSec) {
-      depSec = arrSec;
+    if (i === trip.stops.length - 1) {
+      lastArr = norm.arrSec;
+      lastDep = norm.depSec;
     }
-
-    prevStopSec = depSec;
-    stopTimes[i] = { arrSec, depSec };
   }
 
-  // 始発駅に入線・停車時刻（arrivalTime）がある場合はその時刻から運行開始（直通列車の境界駅停車中も有効化）
-  const tripStartSec =
-    stopTimes[0].arrSec !== undefined
-      ? Math.min(stopTimes[0].arrSec, stopTimes[0].depSec)
-      : stopTimes[0].depSec;
-  const tripEndSec =
-    stopTimes[stopTimes.length - 1].depSec || stopTimes[stopTimes.length - 1].arrSec;
-
-  const entry: CachedTripTimes = {
+  const tripStartSec = Math.min(firstArr, firstDep);
+  const tripEndSec = lastDep || lastArr;
+  const entry: CachedTripBounds = {
     stopCount: trip.stops.length,
-    stopTimes,
     tripStartSec,
     tripEndSec,
   };
-  TRIP_TIMES_CACHE.set(trip, entry);
+  TRIP_BOUNDS_CACHE.set(trip, entry);
   return entry;
 }
 
@@ -350,7 +363,7 @@ export function calculateActiveTrains(
       (simState.randomDelays[trip.tripId] || 0) + simState.globalDelayMinutes;
     const adjustedCurrentSec = currentSec - trainDelay * 60;
 
-    const { stopTimes, tripStartSec, tripEndSec } = getCachedTripTimes(trip);
+    const { tripStartSec, tripEndSec } = getCachedTripBounds(trip);
 
     // 現在時刻 adjustedCurrentSec をトリップの時間軸に合わせる
     // トリップが深夜〜翌朝に跨がる場合（tripEndSec >= 86400）、adjustedCurrentSec が朝方（< 12:00）なら +86400 して比較
@@ -366,21 +379,48 @@ export function calculateActiveTrains(
       continue;
     }
 
-    // 各ストップ間を精査
-    for (let i = 0; i < trip.stops.length; i++) {
-      const curStop = trip.stops[i];
+    // 運行時間帯内のトリップのみ、配列を作らず単調増加時刻をその場で算出して精査
+    const stops = trip.stops;
+    let prevStopSec = -1;
+    let dayOffset = 0;
+    let curNorm = computeNormalizedStopSec(
+      getStopArrSec(stops[0]),
+      getStopDepSec(stops[0]),
+      prevStopSec,
+      dayOffset
+    );
+    prevStopSec = curNorm.depSec;
+    dayOffset = curNorm.nextDayOffset;
+
+    for (let i = 0; i < stops.length; i++) {
+      const curStop = stops[i];
       const curStopId = getStopStationId(curStop);
-      const curStopTimes = stopTimes[i];
-      const curArrSec = curStopTimes.arrSec;
-      const curDepSec = curStopTimes.depSec;
+      const curArrSec = curNorm.arrSec;
+      const curDepSec = curNorm.depSec;
+
+      const nextStop = i < stops.length - 1 ? stops[i + 1] : undefined;
+      const nextNorm = nextStop
+        ? computeNormalizedStopSec(
+            getStopArrSec(nextStop),
+            getStopDepSec(nextStop),
+            prevStopSec,
+            dayOffset
+          )
+        : undefined;
 
       const stObj = STATION_MAP.get(curStopId);
-      if (!stObj) continue;
+      if (!stObj) {
+        if (nextNorm) {
+          curNorm = nextNorm;
+          prevStopSec = nextNorm.depSec;
+          dayOffset = nextNorm.nextDayOffset;
+        }
+        continue;
+      }
 
       // 1. 駅停車中（または通過駅での通過中）の判定
       if (checkSec >= curArrSec && checkSec <= curDepSec) {
         let heading = 0;
-        const nextStop = trip.stops[i + 1];
         const nextStopId = nextStop ? getStopStationId(nextStop) : curStopId;
         if (nextStop) {
           // これから進む実線路の向き（発車時の進行方向）に同期させることで発車時の角度跳ねを防止
@@ -394,7 +434,7 @@ export function calculateActiveTrains(
           }
         } else {
           // 終着駅では入線時の線路進入角度を維持
-          const prevStop = trip.stops[i - 1];
+          const prevStop = stops[i - 1];
           if (prevStop) {
             const prevStopId = getStopStationId(prevStop);
             const trackPos = interpolateTrackPosition(prevStopId, curStopId, 1, trip.direction);
@@ -408,7 +448,13 @@ export function calculateActiveTrains(
           }
         }
 
-        const nextStopStation = trip.stops.slice(i + 1).find((s) => !getStopIsPassing(s));
+        let nextStopStationId = curStopId;
+        for (let k = i + 1; k < stops.length; k++) {
+          if (!getStopIsPassing(stops[k])) {
+            nextStopStationId = getStopStationId(stops[k]);
+            break;
+          }
+        }
         const trainInfo = resolveActiveTrainInfo(trip, curStopId);
 
         const stopCoord = (trip.direction === 'inbound' ? stObj.platformCoordinates?.inbound : stObj.platformCoordinates?.outbound) ?? stObj;
@@ -442,23 +488,21 @@ export function calculateActiveTrains(
           heading,
           currentStationId: curStopId,
           nextStationId: nextStopId,
-          nextStopStationId: nextStopStation ? getStopStationId(nextStopStation) : curStopId,
+          nextStopStationId,
           progressPercent: 0,
           speedKmh: 0,
           delayMinutes: trainDelay,
           departureTime: getStopDepTimeString(curStop),
           arrivalTimeNext: nextStop ? getStopArrTimeString(nextStop) : getStopArrTimeString(curStop),
-          stops: expandStops(trip.stops),
+          stops: expandStops(stops),
         });
         break;
       }
 
       // 2. 駅間走行中の判定
-      if (i < trip.stops.length - 1) {
-        const nextStop = trip.stops[i + 1];
+      if (nextStop && nextNorm) {
         const nextStopId = getStopStationId(nextStop);
-        const nextStopTimes = stopTimes[i + 1];
-        const nextArrSec = nextStopTimes.arrSec;
+        const nextArrSec = nextNorm.arrSec;
 
         if (checkSec > curDepSec && checkSec < nextArrSec) {
           const totalDuration = nextArrSec - curDepSec;
@@ -487,7 +531,13 @@ export function calculateActiveTrains(
             }
           }
 
-          const nextStopStation = trip.stops.slice(i + 1).find((s) => !getStopIsPassing(s));
+          let nextStopStationId = nextStopId;
+          for (let k = i + 1; k < stops.length; k++) {
+            if (!getStopIsPassing(stops[k])) {
+              nextStopStationId = getStopStationId(stops[k]);
+              break;
+            }
+          }
           const trainInfo = resolveActiveTrainInfo(trip, curStopId, nextStopId);
 
           const dynamicSpeedKmh = calculateDynamicSpeed({
@@ -528,16 +578,20 @@ export function calculateActiveTrains(
             heading: interpolated.heading,
             currentStationId: curStopId,
             nextStationId: nextStopId,
-            nextStopStationId: nextStopStation ? getStopStationId(nextStopStation) : nextStopId,
+            nextStopStationId,
             progressPercent: progress,
             speedKmh: dynamicSpeedKmh,
             delayMinutes: trainDelay,
             departureTime: getStopDepTimeString(curStop),
             arrivalTimeNext: getStopArrTimeString(nextStop),
-            stops: expandStops(trip.stops),
+            stops: expandStops(stops),
           });
           break;
         }
+
+        curNorm = nextNorm;
+        prevStopSec = nextNorm.depSec;
+        dayOffset = nextNorm.nextDayOffset;
       }
     }
   }
