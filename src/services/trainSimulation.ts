@@ -251,6 +251,72 @@ export function calculateDynamicSpeed({
 
 
 
+interface CachedTripTimes {
+  stopCount: number;
+  stopTimes: { arrSec: number; depSec: number }[];
+  tripStartSec: number;
+  tripEndSec: number;
+}
+
+// トリップごとの停車時刻（秒変換・日跨ぎ補正済み）キャッシュ。
+// WeakMap のため、未使用路線のアンロード時は自動的にGC解放される。
+const TRIP_TIMES_CACHE = new WeakMap<TimetableTrip, CachedTripTimes>();
+
+function getCachedTripTimes(trip: TimetableTrip): CachedTripTimes {
+  const cached = TRIP_TIMES_CACHE.get(trip);
+  if (cached && cached.stopCount === trip.stops.length) {
+    return cached;
+  }
+
+  // トリップ内の各駅の時刻（秒数）を計算し、日跨ぎ（深夜〜早朝4時跨ぎ等）で減少した場合は +86400 して単調増加を保証
+  let prevStopSec = -1;
+  let dayOffset = 0;
+  const stopTimes: { arrSec: number; depSec: number }[] = new Array(trip.stops.length);
+  for (let i = 0; i < trip.stops.length; i++) {
+    const s = trip.stops[i];
+    let arrSec = timeStringToSeconds(s.arrivalTime) + dayOffset;
+    let depSec = timeStringToSeconds(s.departureTime) + dayOffset;
+
+    // 正当な日跨ぎ（深夜24〜27時台から早朝4時台以降への跨ぎ等）の場合のみ +86400
+    // （timeStringToSeconds は 0〜3時を 24〜27時に正規化するため、減少するのは4時跨ぎの約24時間巻き戻りのみ）
+    if (prevStopSec >= 0 && prevStopSec - arrSec > 12 * 3600) {
+      dayOffset += 86400;
+      arrSec += 86400;
+      depSec += 86400;
+    } else if (prevStopSec >= 0 && arrSec < prevStopSec) {
+      // 微小な時刻逆転（データ誤差・直通接続ズレ等）の場合は日跨ぎ（+24時間）と誤認させず前駅時刻でクランプ
+      arrSec = prevStopSec;
+      if (depSec < arrSec) {
+        depSec = arrSec;
+      }
+    }
+
+    if (depSec < arrSec) {
+      depSec = arrSec;
+    }
+
+    prevStopSec = depSec;
+    stopTimes[i] = { arrSec, depSec };
+  }
+
+  // 始発駅に入線・停車時刻（arrivalTime）がある場合はその時刻から運行開始（直通列車の境界駅停車中も有効化）
+  const tripStartSec =
+    stopTimes[0].arrSec !== undefined
+      ? Math.min(stopTimes[0].arrSec, stopTimes[0].depSec)
+      : stopTimes[0].depSec;
+  const tripEndSec =
+    stopTimes[stopTimes.length - 1].depSec || stopTimes[stopTimes.length - 1].arrSec;
+
+  const entry: CachedTripTimes = {
+    stopCount: trip.stops.length,
+    stopTimes,
+    tripStartSec,
+    tripEndSec,
+  };
+  TRIP_TIMES_CACHE.set(trip, entry);
+  return entry;
+}
+
 // 指定時刻における走行中の全列車を算出
 export function calculateActiveTrains(
   simState: SimulationState,
@@ -259,6 +325,7 @@ export function calculateActiveTrains(
   const timetable = customTimetable || getCombinedGlobalTimetable(simState.selectedLineIds);
   const currentSec = simState.currentSec;
   const isHoliday = simState.isHoliday;
+  const selectedLineIdSet = simState.selectedLineIds ? new Set<LineId>(simState.selectedLineIds) : null;
   const activeTrains: ActiveTrain[] = [];
 
   for (const trip of timetable) {
@@ -266,7 +333,7 @@ export function calculateActiveTrains(
     if (trip.stops.length < 2) continue;
 
     const lineId: LineId = trip.lineId;
-    if (simState.selectedLineIds && !simState.selectedLineIds.includes(lineId)) {
+    if (selectedLineIdSet && !selectedLineIdSet.has(lineId)) {
       continue;
     }
 
@@ -274,40 +341,7 @@ export function calculateActiveTrains(
       (simState.randomDelays[trip.tripId] || 0) + simState.globalDelayMinutes;
     const adjustedCurrentSec = currentSec - trainDelay * 60;
 
-    // トリップ内の各駅の時刻（秒数）を計算し、日跨ぎ（深夜〜早朝4時跨ぎ等）で減少した場合は +86400 して単調増加を保証
-    let prevStopSec = -1;
-    let dayOffset = 0;
-    const stopTimes: { arrSec: number; depSec: number }[] = [];
-    for (let i = 0; i < trip.stops.length; i++) {
-      const s = trip.stops[i];
-      let arrSec = timeStringToSeconds(s.arrivalTime) + dayOffset;
-      let depSec = timeStringToSeconds(s.departureTime) + dayOffset;
-
-      // 正当な日跨ぎ（深夜24〜27時台から早朝4時台以降への跨ぎ等）の場合のみ +86400
-      // （timeStringToSeconds は 0〜3時を 24〜27時に正規化するため、減少するのは4時跨ぎの約24時間巻き戻りのみ）
-      if (prevStopSec >= 0 && (prevStopSec - arrSec) > 12 * 3600) {
-        dayOffset += 86400;
-        arrSec += 86400;
-        depSec += 86400;
-      } else if (prevStopSec >= 0 && arrSec < prevStopSec) {
-        // 微小な時刻逆転（データ誤差・直通接続ズレ等）の場合は日跨ぎ（+24時間）と誤認させず前駅時刻でクランプ
-        arrSec = prevStopSec;
-        if (depSec < arrSec) {
-          depSec = arrSec;
-        }
-      }
-
-      if (depSec < arrSec) {
-        depSec = arrSec;
-      }
-
-      prevStopSec = depSec;
-      stopTimes.push({ arrSec, depSec });
-    }
-
-    // 始発駅に入線・停車時刻（arrivalTime）がある場合はその時刻から運行開始（直通列車の境界駅停車中も有効化）
-    const tripStartSec = stopTimes[0].arrSec !== undefined ? Math.min(stopTimes[0].arrSec, stopTimes[0].depSec) : stopTimes[0].depSec;
-    const tripEndSec = stopTimes[stopTimes.length - 1].depSec || stopTimes[stopTimes.length - 1].arrSec;
+    const { stopTimes, tripStartSec, tripEndSec } = getCachedTripTimes(trip);
 
     // 現在時刻 adjustedCurrentSec をトリップの時間軸に合わせる
     // トリップが深夜〜翌朝に跨がる場合（tripEndSec >= 86400）、adjustedCurrentSec が朝方（< 12:00）なら +86400 して比較
@@ -506,70 +540,143 @@ export function calculateActiveTrains(
 
   // 2. 複数路線選択時の直通列車（むさしの号等）の重複排除
   // 同一列車番号（またはtrainId）かつ共通駅を持つ列車が存在する場合、より停車駅数の多い（全区間通しの）列車を優先
+  // （全列車総当たりの O(n^2) を避けるため、直通ペア・列車番号ごとにインデックス化して高速化）
+  const trainByTripId = new Map<string, ActiveTrain>();
+  const trainsReferencingTripId = new Map<string, ActiveTrain[]>();
+  const trainsByFormattedNo = new Map<string, ActiveTrain[]>();
+  const formattedNoByTrain = new Map<ActiveTrain, string>();
+  const stationMetaByTrain = new Map<ActiveTrain, { ids: Set<string>; names: Set<string> }>();
+
+  const registerTripRef = (targetTripId: string, train: ActiveTrain) => {
+    let list = trainsReferencingTripId.get(targetTripId);
+    if (!list) {
+      list = [];
+      trainsReferencingTripId.set(targetTripId, list);
+    }
+    list.push(train);
+  };
+
+  const getStationMeta = (train: ActiveTrain) => {
+    let meta = stationMetaByTrain.get(train);
+    if (!meta) {
+      const ids = new Set<string>();
+      const names = new Set<string>();
+      for (const s of train.stops) {
+        ids.add(s.stationId);
+        const name = STATION_MAP.get(s.stationId)?.name;
+        if (name) names.add(name);
+      }
+      meta = { ids, names };
+      stationMetaByTrain.set(train, meta);
+    }
+    return meta;
+  };
+
+  for (const train of coupledFilteredTrains) {
+    trainByTripId.set(train.tripId, train);
+    if (train.throughTripId) registerTripRef(train.throughTripId, train);
+    if (train.prevTripId) registerTripRef(train.prevTripId, train);
+
+    const formattedNo = formatTrainNumber(train.trainNumber, train.trainId, train.tripId);
+    if (formattedNo) {
+      formattedNoByTrain.set(train, formattedNo);
+      let list = trainsByFormattedNo.get(formattedNo);
+      if (!list) {
+        list = [];
+        trainsByFormattedNo.set(formattedNo, list);
+      }
+      list.push(train);
+    }
+  }
+
   const candidateTrains: ActiveTrain[] = [];
   for (const train of coupledFilteredTrains) {
-    const formattedNo = formatTrainNumber(train.trainNumber, train.trainId, train.tripId);
+    const formattedNo = formattedNoByTrain.get(train);
     if (!formattedNo) {
       candidateTrains.push(train);
       continue;
     }
 
-    const stationIds = new Set(train.stops.map((s) => s.stationId));
-    const stationNames = new Set(
-      train.stops.map((s) => STATION_MAP.get(s.stationId)?.name).filter(Boolean) as string[]
-    );
-    const hasBetterThroughTrain = coupledFilteredTrains.some((other) => {
-      if (other === train) return false;
+    // 2-a. 境界駅において直通ペア（throughTripId / prevTripId 照合）が同一駅に停車中の場合、
+    // 終着駅に到着した先行トリップよりも、これから出発する後続トリップを優先して描画する
+    const directPairSet = new Set<ActiveTrain>();
+    if (train.throughTripId) {
+      const t = trainByTripId.get(train.throughTripId);
+      if (t && t !== train) directPairSet.add(t);
+    }
+    if (train.prevTripId) {
+      const t = trainByTripId.get(train.prevTripId);
+      if (t && t !== train) directPairSet.add(t);
+    }
+    const referencing = trainsReferencingTripId.get(train.tripId);
+    if (referencing) {
+      for (const t of referencing) {
+        if (t !== train) directPairSet.add(t);
+      }
+    }
 
-      // 境界駅において直通ペア（throughTripId / prevTripId 照合）が同一駅に停車中の場合、
-      // 終着駅に到着した先行トリップよりも、これから出発する後続トリップを優先して描画する
-      const isDirectThroughPair =
-        (train.throughTripId && train.throughTripId === other.tripId) ||
-        (other.throughTripId && other.throughTripId === train.tripId) ||
-        (train.prevTripId && train.prevTripId === other.tripId) ||
-        (other.prevTripId && other.prevTripId === train.tripId);
+    let hasBetterThroughTrain = false;
+    for (const other of directPairSet) {
+      if (isSamePhysicalStation(train.currentStationId, other.currentStationId)) {
+        const isTrainEnding = train.stops[train.stops.length - 1].stationId === train.currentStationId;
+        const isOtherStarting = other.stops[0].stationId === other.currentStationId;
+        if (isTrainEnding && isOtherStarting) {
+          hasBetterThroughTrain = true;
+          break;
+        }
+      }
+    }
 
-      if (isDirectThroughPair) {
-        if (isSamePhysicalStation(train.currentStationId, other.currentStationId)) {
-          const isTrainEnding = train.stops[train.stops.length - 1].stationId === train.currentStationId;
-          const isOtherStarting = other.stops[0].stationId === other.currentStationId;
-          if (isTrainEnding && isOtherStarting) {
-            return true;
+    if (hasBetterThroughTrain) {
+      continue;
+    }
+
+    // 2-b. 同一列車番号のグループ内のみで重複比較（直通ペア同士は絶対に除外しない）
+    const sameNoTrains = trainsByFormattedNo.get(formattedNo) || [];
+    if (sameNoTrains.length > 1) {
+      const trainMeta = getStationMeta(train);
+      const destA =
+        train.customDestination || STATION_MAP.get(train.destinationStationId)?.name || train.destinationStationId;
+
+      for (const other of sameNoTrains) {
+        if (other === train) continue;
+        if (directPairSet.has(other)) continue;
+
+        // 行先が異なる場合（分割併結列車等）や、内部列車IDが異なる独立編成の場合は重複とみなさない
+        const destB =
+          other.customDestination || STATION_MAP.get(other.destinationStationId)?.name || other.destinationStationId;
+        if (destA !== destB) continue;
+        const sameLine = train.lineId === other.lineId;
+        if (sameLine && train.trainId && other.trainId && train.trainId !== other.trainId) continue;
+        if (!sameLine && (!train.trainNumber || !other.trainNumber)) continue;
+
+        // 異なる路線間で、共有駅（駅IDまたは物理駅名一致）が境界駅1駅のみの場合は直通接続であり同一区間重複ではない
+        let sharedStationCount = 0;
+        for (const s of other.stops) {
+          if (trainMeta.ids.has(s.stationId)) {
+            sharedStationCount++;
+          } else {
+            const otherName = STATION_MAP.get(s.stationId)?.name;
+            if (otherName && trainMeta.names.has(otherName)) {
+              sharedStationCount++;
+            }
           }
         }
-        // 【最重要】直通ペア同士は異なる路線区間を担当する別トリップであるため、
-        // 停車駅数比較等で互いを除外しては絶対にならない
-        return false;
+        if (train.lineId !== other.lineId && sharedStationCount <= 1) {
+          continue;
+        }
+        if (sharedStationCount === 0) continue;
+
+        if (other.stops.length > train.stops.length) {
+          hasBetterThroughTrain = true;
+          break;
+        }
+        if (other.stops.length === train.stops.length && other.tripId < train.tripId) {
+          hasBetterThroughTrain = true;
+          break;
+        }
       }
-
-      const otherFormattedNo = formatTrainNumber(other.trainNumber, other.trainId, other.tripId);
-      if (otherFormattedNo !== formattedNo) return false;
-
-      // 行先が異なる場合（分割併結列車等）や、内部列車IDが異なる独立編成の場合は重複とみなさない
-      const destA = train.customDestination || STATION_MAP.get(train.destinationStationId)?.name || train.destinationStationId;
-      const destB = other.customDestination || STATION_MAP.get(other.destinationStationId)?.name || other.destinationStationId;
-      if (destA !== destB) return false;
-      const sameLine = train.lineId === other.lineId;
-      if (sameLine && train.trainId && other.trainId && train.trainId !== other.trainId) return false;
-      if (!sameLine && (!train.trainNumber || !other.trainNumber)) return false;
-
-      // 異なる路線間で、共有駅（駅IDまたは物理駅名一致）が境界駅1駅のみの場合は直通接続であり同一区間重複ではない
-      const sharedStationCount = other.stops.filter((s) => {
-        if (stationIds.has(s.stationId)) return true;
-        const otherName = STATION_MAP.get(s.stationId)?.name;
-        return Boolean(otherName && stationNames.has(otherName));
-      }).length;
-      if (train.lineId !== other.lineId && sharedStationCount <= 1) {
-        return false;
-      }
-
-      const hasSharedStation = sharedStationCount > 0;
-      if (!hasSharedStation) return false;
-
-      if (other.stops.length > train.stops.length) return true;
-      if (other.stops.length === train.stops.length && other.tripId < train.tripId) return true;
-      return false;
-    });
+    }
 
     if (!hasBetterThroughTrain) {
       candidateTrains.push(train);
