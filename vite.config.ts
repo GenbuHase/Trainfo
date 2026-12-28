@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import { compactTimetablePlugin } from './viteCompactTimetablePlugin.js'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -8,6 +9,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    compactTimetablePlugin(),
   ],
   css: {
     // PostCSS のファイルシステム再帰探索（11万ファイル探索）によるハングを防止

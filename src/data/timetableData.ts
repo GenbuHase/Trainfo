@@ -11,6 +11,14 @@ import type {
 } from '../types';
 import { STATION_MAP } from './stations';
 import { getCombinedStationTimetables, getCombinedGlobalTimetable, getLine } from './linesRegistry';
+import { getCombinedCompactTimetable } from './timetableLoader';
+import {
+  type AnyTimetableTrip,
+  expandTrip,
+  getStopStationId,
+  getStopArrSec,
+  getStopDepSec,
+} from '../utils/compactTimetable';
 import { timeStringToSeconds, secondsToTimeString } from '../utils/timeUtils';
 
 export { timeStringToSeconds, secondsToTimeString };
@@ -407,9 +415,9 @@ export function getFullDayStationTimetable(
   return hourly;
 }
 
-// 全路線の全トリップの高速ルックアップ用Map（動的初期化）
-let _globalTripMap: Map<string, TimetableTrip> | null = null;
-let _globalTrainIdMap: Map<string, TimetableTrip[]> | null = null;
+// 全路線の全トリップの高速ルックアップ用Map（動的初期化・コンパクト形式のまま保持）
+let _globalTripMap: Map<string, AnyTimetableTrip> | null = null;
+let _globalTrainIdMap: Map<string, AnyTimetableTrip[]> | null = null;
 
 export function invalidateGlobalTripMaps() {
   _globalTripMap = null;
@@ -420,7 +428,7 @@ function ensureGlobalMaps() {
   if (!_globalTripMap || !_globalTrainIdMap) {
     _globalTripMap = new Map();
     _globalTrainIdMap = new Map();
-    const trips = [...getCombinedGlobalTimetable(), ..._dynamicTestTrainTrips];
+    const trips = [...getCombinedCompactTimetable(), ..._dynamicTestTrainTrips];
     for (const trip of trips) {
       _globalTripMap.set(trip.tripId, trip);
       if (trip.trainId) {
@@ -446,7 +454,7 @@ export function resolveDepartureTrainName(d: RawStationDeparture): string | unde
   return undefined;
 }
 
-export function getGlobalTripMap(): Map<string, TimetableTrip> {
+export function getGlobalTripMap(): Map<string, AnyTimetableTrip> {
   ensureGlobalMaps();
   return _globalTripMap!;
 }
@@ -472,7 +480,7 @@ function calcStationDistanceKm(lat1: number, lng1: number, lat2: number, lng2: n
  * 2つのトリップが同一運行チェーン（明示的リンクがない区間でのスイッチバック等）として接続可能か厳格判定
  * ※ Yahoo trainId は他路線間で偶然重複するため、物理座標・時間差・種別整合を厳しく要求する
  */
-function areTripsConnectable(tripA: TimetableTrip, tripB: TimetableTrip): boolean {
+function areTripsConnectable(tripA: AnyTimetableTrip, tripB: AnyTimetableTrip): boolean {
   if (tripA.isHoliday !== tripB.isHoliday) return false;
   if (tripA.lineId === tripB.lineId) return false;
   if ((tripA.trainType === 'limited_exp') !== (tripB.trainType === 'limited_exp')) return false;
@@ -489,15 +497,15 @@ function areTripsConnectable(tripA: TimetableTrip, tripB: TimetableTrip): boolea
 
   if (!firstA || !lastA || !firstB || !lastB) return false;
 
-  const startA = timeStringToSeconds(firstA.departureTime || firstA.arrivalTime);
-  const endA = timeStringToSeconds(lastA.arrivalTime || lastA.departureTime);
-  const startB = timeStringToSeconds(firstB.departureTime || firstB.arrivalTime);
-  const endB = timeStringToSeconds(lastB.arrivalTime || lastB.departureTime);
+  const startA = getStopDepSec(firstA) || getStopArrSec(firstA);
+  const endA = getStopArrSec(lastA) || getStopDepSec(lastA);
+  const startB = getStopDepSec(firstB) || getStopArrSec(firstB);
+  const endB = getStopArrSec(lastB) || getStopDepSec(lastB);
 
-  const stEndA = STATION_MAP.get(lastA.stationId);
-  const stStartB = STATION_MAP.get(firstB.stationId);
-  const stEndB = STATION_MAP.get(lastB.stationId);
-  const stStartA = STATION_MAP.get(firstA.stationId);
+  const stEndA = STATION_MAP.get(getStopStationId(lastA));
+  const stStartB = STATION_MAP.get(getStopStationId(firstB));
+  const stEndB = STATION_MAP.get(getStopStationId(lastB));
+  const stStartA = STATION_MAP.get(getStopStationId(firstA));
 
   const sameOfficialNo = Boolean(
     tripA.trainNumber &&
@@ -509,8 +517,8 @@ function areTripsConnectable(tripA: TimetableTrip, tripB: TimetableTrip): boolea
 
   // 公式列車番号が異なり、先行便の終着表示が境界駅名そのままで、後続が異なる行先へ5分超で発車する折返し運用を除外
   const isTurnaroundDifferentService = (
-    prev: TimetableTrip,
-    next: TimetableTrip,
+    prev: AnyTimetableTrip,
+    next: AnyTimetableTrip,
     boundaryName: string,
     waitSec: number
   ): boolean => {
@@ -568,44 +576,44 @@ export function getThroughChainTrips(initialTripId: string): TimetableTrip[] {
   if (!initialTrip) return [];
 
   const visitedTripIds = new Set<string>([initialTrip.tripId]);
-  const queue: TimetableTrip[] = [initialTrip];
-  const chain: TimetableTrip[] = [];
+  const queue: AnyTimetableTrip[] = [initialTrip];
+  const chain: AnyTimetableTrip[] = [];
 
   while (queue.length > 0) {
     const cur = queue.shift()!;
     chain.push(cur);
 
     // 同一路線内での区間重複チェック（全ステップ共通）
-    const isSameLineOverlap = (candidate: TimetableTrip) => {
-      const candidateStationIds = new Set(candidate.stops.map((s) => s.stationId));
+    const isSameLineOverlap = (candidate: AnyTimetableTrip) => {
+      const candidateStationIds = new Set(candidate.stops.map((s) => getStopStationId(s)));
       return chain.some((existing) => {
         if (existing.lineId !== candidate.lineId) return false;
-        const overlapCount = existing.stops.filter((s) => candidateStationIds.has(s.stationId)).length;
+        const overlapCount = existing.stops.filter((s) => candidateStationIds.has(getStopStationId(s))).length;
         return overlapCount > 1;
       });
     };
 
     // 暗黙リンク収集用: 他路線名での別視点重複レコード（例: 相鉄JR直通と湘南新宿ライン大崎〜新宿）も除外
-    const isImplicitCrossLineOverlap = (candidate: TimetableTrip) => {
+    const isImplicitCrossLineOverlap = (candidate: AnyTimetableTrip) => {
       if (isSameLineOverlap(candidate)) return true;
-      const cNames = new Set(candidate.stops.map((s) => STATION_MAP.get(s.stationId)?.name).filter(Boolean));
+      const cNames = new Set(candidate.stops.map((s) => STATION_MAP.get(getStopStationId(s))?.name).filter(Boolean));
       const cFirst = candidate.stops[0];
       const cLast = candidate.stops[candidate.stops.length - 1];
       if (!cFirst || !cLast) return false;
-      const cStart = timeStringToSeconds(cFirst.departureTime || cFirst.arrivalTime);
-      const cEnd = timeStringToSeconds(cLast.arrivalTime || cLast.departureTime);
+      const cStart = getStopDepSec(cFirst) || getStopArrSec(cFirst);
+      const cEnd = getStopArrSec(cLast) || getStopDepSec(cLast);
 
       return [...chain, ...queue].some((existing) => {
         const nameOverlap = existing.stops.filter((s) => {
-          const n = STATION_MAP.get(s.stationId)?.name;
+          const n = STATION_MAP.get(getStopStationId(s))?.name;
           return Boolean(n && cNames.has(n));
         }).length;
         if (nameOverlap <= 1) return false;
         const eFirst = existing.stops[0];
         const eLast = existing.stops[existing.stops.length - 1];
         if (!eFirst || !eLast) return false;
-        const eStart = timeStringToSeconds(eFirst.departureTime || eFirst.arrivalTime);
-        const eEnd = timeStringToSeconds(eLast.arrivalTime || eLast.departureTime);
+        const eStart = getStopDepSec(eFirst) || getStopArrSec(eFirst);
+        const eEnd = getStopArrSec(eLast) || getStopDepSec(eLast);
         return Math.min(cEnd, eEnd) - Math.max(cStart, eStart) > 0;
       });
     };
@@ -635,11 +643,13 @@ export function getThroughChainTrips(initialTripId: string): TimetableTrip[] {
         if (!visitedTripIds.has(st.tripId) && areTripsConnectable(cur, st)) {
           const firstCur = cur.stops[0];
           const lastSt = st.stops[st.stops.length - 1];
+          const firstCurId = firstCur ? getStopStationId(firstCur) : '';
+          const lastStId = lastSt ? getStopStationId(lastSt) : '';
           const isStBeforeCur = Boolean(
             firstCur &&
             lastSt &&
-            (firstCur.stationId === lastSt.stationId ||
-              STATION_MAP.get(firstCur.stationId)?.name === STATION_MAP.get(lastSt.stationId)?.name)
+            (firstCurId === lastStId ||
+              STATION_MAP.get(firstCurId)?.name === STATION_MAP.get(lastStId)?.name)
           );
           if (cur.prevTripId && isStBeforeCur) {
             continue;
@@ -647,11 +657,13 @@ export function getThroughChainTrips(initialTripId: string): TimetableTrip[] {
 
           const lastCur = cur.stops[cur.stops.length - 1];
           const firstSt = st.stops[0];
+          const lastCurId = lastCur ? getStopStationId(lastCur) : '';
+          const firstStId = firstSt ? getStopStationId(firstSt) : '';
           const isStAfterCur = Boolean(
             lastCur &&
             firstSt &&
-            (lastCur.stationId === firstSt.stationId ||
-              STATION_MAP.get(lastCur.stationId)?.name === STATION_MAP.get(firstSt.stationId)?.name)
+            (lastCurId === firstStId ||
+              STATION_MAP.get(lastCurId)?.name === STATION_MAP.get(firstStId)?.name)
           );
           if (cur.throughTripId && isStAfterCur) {
             continue;
@@ -669,17 +681,18 @@ export function getThroughChainTrips(initialTripId: string): TimetableTrip[] {
   }
 
   // 有向直通リンク (prevTripId / throughTripId) と日付跨ぎを考慮したトポロジカル整列
-  return sortThroughChainTrips(chain);
+  // （チェーン内の数件のみ stops を展開して外部契約 TimetableTrip[] を維持する）
+  return sortThroughChainTrips(chain).map((t) => expandTrip(t));
 }
 
 /**
  * 直通運行チェーン内のトリップ群を、有向直通リンク (prevTripId / throughTripId) と
  * 日付跨ぎを考慮した正しい運行順序（始発路線 -> 終着路線）にトポロジカル整列
  */
-function sortThroughChainTrips(chain: TimetableTrip[]): TimetableTrip[] {
+function sortThroughChainTrips(chain: AnyTimetableTrip[]): AnyTimetableTrip[] {
   if (chain.length <= 1) return chain;
 
-  const chainSet = new Map<string, TimetableTrip>(chain.map((t) => [t.tripId, t]));
+  const chainSet = new Map<string, AnyTimetableTrip>(chain.map((t) => [t.tripId, t]));
   const nextMap = new Map<string, Set<string>>();
   const prevMap = new Map<string, Set<string>>();
   const inDegree = new Map<string, number>();
@@ -707,18 +720,18 @@ function sortThroughChainTrips(chain: TimetableTrip[]): TimetableTrip[] {
   for (const a of chain) {
     if (a.throughTripId && chainSet.has(a.throughTripId)) continue;
     const lastA = a.stops[a.stops.length - 1];
-    const stEndA = lastA ? STATION_MAP.get(lastA.stationId) : undefined;
+    const stEndA = lastA ? STATION_MAP.get(getStopStationId(lastA)) : undefined;
     if (!lastA || !stEndA) continue;
-    const endASec = timeStringToSeconds(lastA.arrivalTime || lastA.departureTime);
+    const endASec = getStopArrSec(lastA) || getStopDepSec(lastA);
 
     for (const b of chain) {
       if (a.tripId === b.tripId || (b.prevTripId && chainSet.has(b.prevTripId))) continue;
       const firstB = b.stops[0];
-      const stStartB = firstB ? STATION_MAP.get(firstB.stationId) : undefined;
+      const stStartB = firstB ? STATION_MAP.get(getStopStationId(firstB)) : undefined;
       if (!firstB || !stStartB || stEndA.name !== stStartB.name) continue;
       if (calcStationDistanceKm(stEndA.lat, stEndA.lng, stStartB.lat, stStartB.lng) > 2.5) continue;
 
-      const startBSec = timeStringToSeconds(firstB.departureTime || firstB.arrivalTime);
+      const startBSec = getStopDepSec(firstB) || getStopArrSec(firstB);
       let diff = startBSec - endASec;
       if (diff < -43200) diff += 86400;
       if (diff >= -300 && diff <= 1800 && !nextMap.get(b.tripId)?.has(a.tripId)) {
@@ -732,9 +745,9 @@ function sortThroughChainTrips(chain: TimetableTrip[]): TimetableTrip[] {
     inDegree.set(id, prevs.size);
   }
 
-  const compareByDeparture = (a: TimetableTrip, b: TimetableTrip) => {
-    const depA = a.stops[0]?.departureTime ? timeStringToSeconds(a.stops[0].departureTime) : 0;
-    const depB = b.stops[0]?.departureTime ? timeStringToSeconds(b.stops[0].departureTime) : 0;
+  const compareByDeparture = (a: AnyTimetableTrip, b: AnyTimetableTrip) => {
+    const depA = a.stops[0] ? getStopDepSec(a.stops[0]) : 0;
+    const depB = b.stops[0] ? getStopDepSec(b.stops[0]) : 0;
     return depA - depB;
   };
 
@@ -742,7 +755,7 @@ function sortThroughChainTrips(chain: TimetableTrip[]): TimetableTrip[] {
   const queue = chain.filter((t) => (inDegree.get(t.tripId) || 0) === 0);
   queue.sort(compareByDeparture);
 
-  const sorted: TimetableTrip[] = [];
+  const sorted: AnyTimetableTrip[] = [];
   const visited = new Set<string>();
 
   while (queue.length > 0) {
@@ -773,13 +786,13 @@ function sortThroughChainTrips(chain: TimetableTrip[]): TimetableTrip[] {
       const lastStops = sorted[sorted.length - 1].stops;
       if (lastStops.length > 0) {
         const lastStop = lastStops[lastStops.length - 1];
-        lastSec = timeStringToSeconds(lastStop.arrivalTime || lastStop.departureTime);
+        lastSec = getStopArrSec(lastStop) || getStopDepSec(lastStop);
       }
     }
 
     remaining.sort((a, b) => {
-      let depA = a.stops[0]?.departureTime ? timeStringToSeconds(a.stops[0].departureTime) : 0;
-      let depB = b.stops[0]?.departureTime ? timeStringToSeconds(b.stops[0].departureTime) : 0;
+      let depA = a.stops[0] ? getStopDepSec(a.stops[0]) : 0;
+      let depB = b.stops[0] ? getStopDepSec(b.stops[0]) : 0;
       if (depA < lastSec && depA + 86400 >= lastSec) depA += 86400;
       if (depB < lastSec && depB + 86400 >= lastSec) depB += 86400;
       return depA - depB;

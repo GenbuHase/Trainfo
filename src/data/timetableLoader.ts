@@ -1,10 +1,11 @@
 import type { LineId, TimetableTrip, StationTimetableStore, TrackSegment } from '../types';
+import type { AnyTimetableTrip, CompactTimetableTrip } from '../utils/compactTimetable';
 import { LINES_REGISTRY } from './linesRegistry';
 import { invalidateGlobalTripMaps } from './timetableData';
 import { invalidateTrackGeometryCache } from './trackGeometry';
 
 export interface LineTimetableData {
-  globalTimetable: TimetableTrip[];
+  globalTimetable: AnyTimetableTrip[];
   trackGeometry: TrackSegment[];
 }
 
@@ -22,22 +23,31 @@ let activeDayMode: DayMode = 'all';
 // 路線ごとの globalTimetable がどのダイヤ種別で保持されているかを記録
 const loadedLineDayMode = new Map<string, DayMode>();
 
-function filterTimetableByDayMode(trips: TimetableTrip[], mode: DayMode): TimetableTrip[] {
+// 省メモリなコンパクト形式（stops タプル化・時刻秒数整数化）の路線別保持マップ
+const compactGlobalTimetables = new Map<string, CompactTimetableTrip[]>();
+
+function isBrowserFetchAvailable(): boolean {
+  return typeof window !== 'undefined' && typeof fetch === 'function';
+}
+
+function getCompactTimetableUrl(lineId: LineId, day: 'weekday' | 'holiday'): string {
+  const base = import.meta.env.BASE_URL || './';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  return `${normalizedBase}compact-timetables/${lineId}/${day}.json`;
+}
+
+function filterTimetableByDayMode<T extends AnyTimetableTrip>(trips: T[], mode: DayMode): T[] {
   if (mode === 'all') return trips;
   const wantHoliday = mode === 'holiday';
   return trips.filter((t) => t.isHoliday === wantHoliday);
 }
 
-// 各路線の JSON アセット URL をオンデマンドで取得する辞書（JSON 全文の JS トランスパイルを完全回避）
-let globalTimetableUrls: Record<string, () => Promise<string>> | null = null;
+// 駅時刻表・軌道ジオメトリの JSON アセット URL をオンデマンドで取得する辞書
+// （globalTimetable.json は Vite プラグイン経由の分割・タプル化 JSON を使うため glob から除外し、dist/assets への重複出力を防ぐ）
 let stationTimetableUrls: Record<string, () => Promise<string>> | null = null;
 let trackGeometryUrls: Record<string, () => Promise<string>> | null = null;
 
 try {
-  globalTimetableUrls = import.meta.glob<string>('./lines/*/globalTimetable.json', {
-    query: '?url',
-    import: 'default',
-  });
   stationTimetableUrls = import.meta.glob<string>('./lines/*/stationTimetables.json', {
     query: '?url',
     import: 'default',
@@ -51,20 +61,31 @@ try {
 }
 
 /**
- * 指定された路線IDの走行ダイヤ JSON（globalTimetable.json）のみをオンデマンドで読み込み、
- * 必要なダイヤ種別（平日 or 土休日）のみを抽出して返す（不要側の参照を即座に破棄）
+ * 指定された路線IDの走行ダイヤのみをオンデマンドで読み込む。
+ * ブラウザ環境では Vite プラグインで物理分割＋stopsタプル化された JSON を直接取得し、展開せずそのまま保持する。
  */
-async function loadLineGlobalTimetableOnly(lineId: LineId, mode: DayMode): Promise<TimetableTrip[]> {
-  const gKey = `./lines/${lineId}/globalTimetable.json`;
-
-  if (globalTimetableUrls && globalTimetableUrls[gKey]) {
-    const gUrl = await globalTimetableUrls[gKey]();
-    const gRes = await fetch(gUrl);
-    if (!gRes.ok) {
-      throw new Error(`Failed to fetch globalTimetable JSON for line ${lineId}: ${gRes.status}`);
+async function loadLineGlobalTimetableOnly(lineId: LineId, mode: DayMode): Promise<AnyTimetableTrip[]> {
+  if (isBrowserFetchAvailable() && trackGeometryUrls) {
+    if (mode === 'all') {
+      const [wdRes, hdRes] = await Promise.all([
+        fetch(getCompactTimetableUrl(lineId, 'weekday')),
+        fetch(getCompactTimetableUrl(lineId, 'holiday')),
+      ]);
+      if (!wdRes.ok || !hdRes.ok) {
+        throw new Error(`Failed to fetch compact timetable JSON for line ${lineId}: ${wdRes.status} / ${hdRes.status}`);
+      }
+      const [wd, hd] = await Promise.all([
+        wdRes.json() as Promise<CompactTimetableTrip[]>,
+        hdRes.json() as Promise<CompactTimetableTrip[]>,
+      ]);
+      return [...wd, ...hd];
     }
-    const raw = (await gRes.json()) as TimetableTrip[];
-    return filterTimetableByDayMode(raw, mode);
+
+    const res = await fetch(getCompactTimetableUrl(lineId, mode));
+    if (!res.ok) {
+      throw new Error(`Failed to fetch compact ${mode} timetable JSON for line ${lineId}: ${res.status}`);
+    }
+    return (await res.json()) as CompactTimetableTrip[];
   }
 
   const dynamicFs = 'fs/promises';
@@ -79,42 +100,24 @@ async function loadLineGlobalTimetableOnly(lineId: LineId, mode: DayMode): Promi
 }
 
 /**
- * 指定された路線IDの走行ダイヤ・軌道ジオメトリ JSON をオンデマンドで読み込む
- * （stationTimetables.json はデータサイズが同等のため分離し、駅詳細・時刻表表示時に遅延ロードする）
+ * 指定された路線IDの走行ダイヤ・軌道ジオメトリをオンデマンドで読み込む
  */
 async function loadLineTimetableData(lineId: LineId, mode: DayMode): Promise<LineTimetableData> {
-  const gKey = `./lines/${lineId}/globalTimetable.json`;
   const tKey = `./lines/${lineId}/trackGeometry.json`;
 
-  if (
-    globalTimetableUrls &&
-    trackGeometryUrls &&
-    globalTimetableUrls[gKey] &&
-    trackGeometryUrls[tKey]
-  ) {
-    const [gUrl, tUrl] = await Promise.all([
-      globalTimetableUrls[gKey](),
-      trackGeometryUrls[tKey](),
-    ]);
-
-    const [gRes, tRes] = await Promise.all([
-      fetch(gUrl),
+  if (isBrowserFetchAvailable() && trackGeometryUrls && trackGeometryUrls[tKey]) {
+    const tUrl = await trackGeometryUrls[tKey]();
+    const [globalTimetable, tRes] = await Promise.all([
+      loadLineGlobalTimetableOnly(lineId, mode),
       fetch(tUrl),
     ]);
 
-    if (!gRes.ok || !tRes.ok) {
-      throw new Error(`Failed to fetch timetable/geometry JSON for line ${lineId}: ${gRes.status} / ${tRes.status}`);
+    if (!tRes.ok) {
+      throw new Error(`Failed to fetch trackGeometry JSON for line ${lineId}: ${tRes.status}`);
     }
 
-    const [rawGlobalTimetable, trackGeometry] = await Promise.all([
-      gRes.json() as Promise<TimetableTrip[]>,
-      tRes.json() as Promise<TrackSegment[]>,
-    ]);
-
-    return {
-      globalTimetable: filterTimetableByDayMode(rawGlobalTimetable, mode),
-      trackGeometry,
-    };
+    const trackGeometry = (await tRes.json()) as TrackSegment[];
+    return { globalTimetable, trackGeometry };
   }
 
   // Node.js (tsx) 環境向けフォールバック: fs で直接読み込む
@@ -237,11 +240,18 @@ export function setActiveDayMode(mode: DayMode): void {
   for (const id of loadedLinesSet) {
     const lineMode = loadedLineDayMode.get(id);
     if (lineMode === 'all') {
-      const line = LINES_REGISTRY[id as LineId];
-      if (line) {
-        line.globalTimetable = filterTimetableByDayMode(line.globalTimetable, mode);
+      const compact = compactGlobalTimetables.get(id);
+      if (compact) {
+        compactGlobalTimetables.set(id, filterTimetableByDayMode(compact, mode));
         loadedLineDayMode.set(id, mode);
         filteredAny = true;
+      } else {
+        const line = LINES_REGISTRY[id as LineId];
+        if (line) {
+          line.globalTimetable = filterTimetableByDayMode(line.globalTimetable, mode);
+          loadedLineDayMode.set(id, mode);
+          filteredAny = true;
+        }
       }
     }
   }
@@ -252,6 +262,48 @@ export function setActiveDayMode(mode: DayMode): void {
 
 export function getActiveDayMode(): DayMode {
   return activeDayMode;
+}
+
+/**
+ * 読み込んだ走行ダイヤを保持マップへ格納する。
+ * ブラウザ環境では compactGlobalTimetables にタプル形式のまま保存し、line.globalTimetable は空にして二重保持を防ぐ。
+ */
+function storeLoadedGlobalTimetable(lineId: LineId, trips: AnyTimetableTrip[]): void {
+  const line = LINES_REGISTRY[lineId];
+  if (!line) return;
+  if (isBrowserFetchAvailable() && trackGeometryUrls) {
+    compactGlobalTimetables.set(lineId, trips as CompactTimetableTrip[]);
+    line.globalTimetable = [];
+  } else {
+    compactGlobalTimetables.delete(lineId);
+    line.globalTimetable = trips as TimetableTrip[];
+  }
+}
+
+/**
+ * 指定路線群（未指定時は全ロード済み路線）の走行ダイヤをコンパクト形式のまま結合して返す。
+ */
+export function getCombinedCompactTimetable(selectedLineIds?: LineId[]): AnyTimetableTrip[] {
+  const ids = selectedLineIds !== undefined
+    ? selectedLineIds
+    : (Object.keys(LINES_REGISTRY) as LineId[]);
+  const result: AnyTimetableTrip[] = [];
+  for (const id of ids) {
+    const compact = compactGlobalTimetables.get(id);
+    if (compact) {
+      for (let i = 0; i < compact.length; i++) {
+        result.push(compact[i]);
+      }
+      continue;
+    }
+    const line = LINES_REGISTRY[id];
+    if (line && line.globalTimetable.length > 0) {
+      for (let i = 0; i < line.globalTimetable.length; i++) {
+        result.push(line.globalTimetable[i]);
+      }
+    }
+  }
+  return result;
 }
 
 function isLineLoadedForCurrentMode(lineId: string): boolean {
@@ -296,7 +348,7 @@ export async function loadLinesTimetables(lineIds: LineId[]): Promise<void> {
             const globalTimetable = await loadLineGlobalTimetableOnly(id, targetMode);
             // ロード完了時点でも mode が変わっていなければ反映（競合による古いデータ上書きを防止）
             if (activeDayMode === targetMode || targetMode === 'all') {
-              line.globalTimetable = globalTimetable;
+              storeLoadedGlobalTimetable(id, globalTimetable);
               loadedLineDayMode.set(id, targetMode);
               loadedLinesSet.add(id);
               loadedAny = true;
@@ -304,7 +356,7 @@ export async function loadLinesTimetables(lineIds: LineId[]): Promise<void> {
           } else {
             const data = await loadLineTimetableData(id, targetMode);
             if (activeDayMode === targetMode || targetMode === 'all') {
-              line.globalTimetable = data.globalTimetable;
+              storeLoadedGlobalTimetable(id, data.globalTimetable);
               line.trackSegments = data.trackGeometry;
               loadedLineDayMode.set(id, targetMode);
               loadedLinesSet.add(id);
@@ -390,6 +442,7 @@ export function unloadUnusedLines(keepLineIds: LineId[]): number {
       line.globalTimetable = [];
       line.trackSegments = [];
     }
+    compactGlobalTimetables.delete(id);
     loadedLinesSet.delete(id);
     loadedLineDayMode.delete(id);
     unloadedCount++;

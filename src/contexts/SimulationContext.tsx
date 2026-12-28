@@ -17,8 +17,8 @@ import {
   getLoadedLineIds,
   unloadUnusedLines,
   setActiveDayMode,
+  getCombinedCompactTimetable,
 } from '../data/timetableLoader';
-import { getCombinedGlobalTimetable } from '../data/linesRegistry';
 import { setDynamicTestTrainTrips, getThroughChainTripIds } from '../data/timetableData';
 import {
   createTestTrainTrip,
@@ -189,10 +189,10 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     [simState, selectedLineIds]
   );
 
-  // 選択路線・ダイヤロード状態・臨時列車に応じた統合時刻表配列をメモ化（毎フレームの再結合を回避）
+  // 選択路線・ダイヤロード状態・臨時列車に応じた統合時刻表配列をメモ化（コンパクト形式のまま結合）
   const effectiveTimetable = useMemo(() => {
     void timetableVersion;
-    const baseTimetable = getCombinedGlobalTimetable(selectedLineIds);
+    const baseTimetable = getCombinedCompactTimetable(selectedLineIds);
     if (testTrainTrips.length === 0) {
       return baseTimetable;
     }
