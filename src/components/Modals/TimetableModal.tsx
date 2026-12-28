@@ -1,7 +1,14 @@
 import React, { useState, useMemo, useRef, useEffect } from 'react';
 import type { Station, Direction } from '../../types';
 import { getFullDayStationTimetable, formatTrainNumber, getStationAvailableDirections } from '../../data/timetableData';
-import { loadLinesTimetables, isLineLoaded, subscribeTimetableLoad } from '../../data/timetableLoader';
+import {
+  loadLinesTimetables,
+  loadStationTimetables,
+  isLineLoaded,
+  isStationTimetableLoaded,
+  subscribeTimetableLoad,
+  subscribeStationTimetableLoad,
+} from '../../data/timetableLoader';
 import { StationBadge } from '../Common/Badges';
 import { TRAIN_TYPES } from '../../data/trainTypes';
 import { getLine, getAlternateStations, getTrainTypeConfig } from '../../data/linesRegistry';
@@ -28,19 +35,27 @@ export const TimetableModal: React.FC = () => {
 
   const [timetableLoadTick, setTimetableLoadTick] = useState<number>(0);
 
-  // モーダル内で未表示路線へ切り替えた場合も対象路線の時刻表をオンデマンド読込して再描画する
+  // モーダル内で未表示路線へ切り替えた場合も対象路線の走行ダイヤ・駅別時刻表をオンデマンド読込して再描画する
   useEffect(() => {
     if (!isOpen || !station) return;
-    const unsubscribe = subscribeTimetableLoad(() => {
-      setTimetableLoadTick((tick) => tick + 1);
-    });
+    const bump = () => setTimetableLoadTick((tick) => tick + 1);
+    const unsubGlobal = subscribeTimetableLoad(bump);
+    const unsubStation = subscribeStationTimetableLoad(bump);
     if (!isLineLoaded(station.lineId)) {
       loadLinesTimetables([station.lineId]);
     }
-    return unsubscribe;
+    if (!isStationTimetableLoaded(station.lineId)) {
+      loadStationTimetables([station.lineId]);
+    }
+    return () => {
+      unsubGlobal();
+      unsubStation();
+    };
   }, [isOpen, station]);
 
-  const isTargetLineLoaded = station ? isLineLoaded(station.lineId) : true;
+  const isTargetLineLoaded = station
+    ? isLineLoaded(station.lineId) && isStationTimetableLoaded(station.lineId)
+    : true;
 
   const line = station ? getLine(station.lineId) : undefined;
   // 該当駅で利用可能な進行方向の判定（終着駅・起点駅・支線末端などで片方向しか運行がない場合を検知）

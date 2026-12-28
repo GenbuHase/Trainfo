@@ -14,6 +14,8 @@ import {
   loadLinesTimetables,
   subscribeTimetableLoad,
   areAllLinesLoaded,
+  getLoadedLineIds,
+  unloadUnusedLines,
 } from '../data/timetableLoader';
 import { getCombinedGlobalTimetable } from '../data/linesRegistry';
 import { setDynamicTestTrainTrips, getThroughChainTripIds } from '../data/timetableData';
@@ -131,7 +133,8 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
   const [timetableVersion, setTimetableVersion] = useState(0);
   const [isLoadingTimetables, setIsLoadingTimetables] = useState<boolean>(() => !areAllLinesLoaded(selectedLineIds));
 
-  // 選択路線の変更に合わせて未ロードのダイヤデータを非同期オンデマンド読み込み
+  // 選択路線の変更に合わせて未ロードのダイヤデータを非同期オンデマンド読み込み＆不要路線の解放
+  const protectedLineIdsRef = useRef<LineId[]>([]);
   useEffect(() => {
     let isMounted = true;
     const loadNeeded = async () => {
@@ -141,6 +144,13 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
       await loadLinesTimetables(selectedLineIds);
       if (isMounted) {
         setIsLoadingTimetables(false);
+        // 選択解除された不要路線がバッファ（5路線）を超えたらメモリを解放する
+        const keepLineIds = Array.from(new Set<LineId>([...selectedLineIds, ...protectedLineIdsRef.current]));
+        const keepSet = new Set<string>(keepLineIds);
+        const unusedCount = getLoadedLineIds().filter((id) => !keepSet.has(id)).length;
+        if (unusedCount > 5) {
+          unloadUnusedLines(keepLineIds);
+        }
       }
     };
     loadNeeded();
@@ -313,6 +323,22 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     onAddLines: addLines,
     currentSec: simState.currentSec,
   });
+
+  // 追尾中・直通先・試運転列車の路線を解放保護リストとして同期
+  useEffect(() => {
+    const ids = new Set<LineId>();
+    if (selectedTrain) {
+      ids.add(selectedTrain.lineId);
+      if (selectedTrain.throughLineId) ids.add(selectedTrain.throughLineId);
+      if (selectedTrain.prevLineId) ids.add(selectedTrain.prevLineId);
+    }
+    for (const trip of testTrainTrips) {
+      ids.add(trip.lineId);
+      if (trip.throughLineId) ids.add(trip.throughLineId);
+      if (trip.prevLineId) ids.add(trip.prevLineId);
+    }
+    protectedLineIdsRef.current = Array.from(ids);
+  }, [selectedTrain, testTrainTrips]);
 
   // 実時間に同期
   const syncRealTime = useCallback(() => {

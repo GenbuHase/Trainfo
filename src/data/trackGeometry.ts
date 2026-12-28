@@ -55,80 +55,107 @@ export function calculateHeading(lat1: number, lon1: number, lat2: number, lon2:
   return (brng + 360) % 360;
 }
 
+// 全ロード済み路線の軌道セグメントを (fromStationId, toStationId) で引けるキャッシュインデックス
+let _segmentIndexMap: Map<string, TrackSegment[]> | null = null;
+const SEGMENT_METRICS_CACHE = new WeakMap<TrackSegment, { distances: number[]; totalDist: number }>();
+
+function ensureSegmentIndexMap(): Map<string, TrackSegment[]> {
+  if (!_segmentIndexMap) {
+    _segmentIndexMap = new Map();
+    const allSegments = getCombinedTrackSegments();
+    for (const seg of allSegments) {
+      const key = `${seg.fromStationId}\0${seg.toStationId}`;
+      let list = _segmentIndexMap.get(key);
+      if (!list) {
+        list = [];
+        _segmentIndexMap.set(key, list);
+      }
+      list.push(seg);
+    }
+  }
+  return _segmentIndexMap;
+}
+
+function getSegmentMetrics(segment: TrackSegment): { distances: number[]; totalDist: number } {
+  let cached = SEGMENT_METRICS_CACHE.get(segment);
+  if (!cached) {
+    const coords = segment.coordinates;
+    const distances: number[] = new Array(Math.max(0, coords.length - 1));
+    let totalDist = 0;
+    for (let i = 0; i < coords.length - 1; i++) {
+      const d = getDistanceMeters(coords[i], coords[i + 1]);
+      distances[i] = d;
+      totalDist += d;
+    }
+    cached = { distances, totalDist };
+    SEGMENT_METRICS_CACHE.set(segment, cached);
+  }
+  return cached;
+}
+
 /**
  * 駅間セグメントを有向グラフ・進行方向・バリアントを考慮して優先度順に探索
  */
 function findBestSegment(
-  segments: TrackSegment[],
+  segments: TrackSegment[] | null,
   fromStationId: string,
   toStationId: string,
   dir?: Direction,
   routeVariant?: string
 ): { segment: TrackSegment | undefined; isReverse: boolean } {
+  let forwardCandidates: TrackSegment[];
+  let reverseCandidates: TrackSegment[];
+
+  if (segments === null) {
+    const indexMap = ensureSegmentIndexMap();
+    forwardCandidates = indexMap.get(`${fromStationId}\0${toStationId}`) || [];
+    reverseCandidates = indexMap.get(`${toStationId}\0${fromStationId}`) || [];
+  } else {
+    forwardCandidates = segments.filter(
+      (seg) => seg.fromStationId === fromStationId && seg.toStationId === toStationId
+    );
+    reverseCandidates = segments.filter(
+      (seg) => seg.fromStationId === toStationId && seg.toStationId === fromStationId
+    );
+  }
+
   // 1. 順方向で variant と direction が完全一致
   if (routeVariant && dir) {
-    const s = segments.find(
-      (seg) =>
-        seg.fromStationId === fromStationId &&
-        seg.toStationId === toStationId &&
-        seg.variant === routeVariant &&
-        seg.direction === dir
-    );
+    const s = forwardCandidates.find((seg) => seg.variant === routeVariant && seg.direction === dir);
     if (s) return { segment: s, isReverse: false };
   }
 
   // 2. 順方向で variant 一致 かつ (direction 未指定 or 'both')
   if (routeVariant) {
-    const s = segments.find(
-      (seg) =>
-        seg.fromStationId === fromStationId &&
-        seg.toStationId === toStationId &&
-        seg.variant === routeVariant &&
-        (seg.direction === 'both' || !seg.direction)
+    const s = forwardCandidates.find(
+      (seg) => seg.variant === routeVariant && (seg.direction === 'both' || !seg.direction)
     );
     if (s) return { segment: s, isReverse: false };
   }
 
   // 3. 順方向で direction 完全一致
   if (dir) {
-    const s = segments.find(
-      (seg) =>
-        seg.fromStationId === fromStationId &&
-        seg.toStationId === toStationId &&
-        seg.direction === dir
-    );
+    const s = forwardCandidates.find((seg) => seg.direction === dir);
     if (s) return { segment: s, isReverse: false };
   }
 
   // 4. 順方向で direction 未指定 or 'both'
-  const forwardBoth = segments.find(
-    (seg) =>
-      seg.fromStationId === fromStationId &&
-      seg.toStationId === toStationId &&
-      (seg.direction === 'both' || !seg.direction)
-  );
+  const forwardBoth = forwardCandidates.find((seg) => seg.direction === 'both' || !seg.direction);
   if (forwardBoth) return { segment: forwardBoth, isReverse: false };
 
   // 5. 順方向セグメントが何かしらあれば採用（direction不一致でもフォールバックとして採用）
-  const anyForward = segments.find(
-    (seg) => seg.fromStationId === fromStationId && seg.toStationId === toStationId
-  );
-  if (anyForward) return { segment: anyForward, isReverse: false };
+  if (forwardCandidates.length > 0) {
+    return { segment: forwardCandidates[0], isReverse: false };
+  }
 
   // 6. 逆方向で direction 未指定 or 'both'（反転利用）
-  const reverseBoth = segments.find(
-    (seg) =>
-      seg.fromStationId === toStationId &&
-      seg.toStationId === fromStationId &&
-      (seg.direction === 'both' || !seg.direction)
-  );
+  const reverseBoth = reverseCandidates.find((seg) => seg.direction === 'both' || !seg.direction);
   if (reverseBoth) return { segment: reverseBoth, isReverse: true };
 
   // 7. 逆方向で何かしらあれば採用（完全孤立駅間での最後の救済）
-  const anyReverse = segments.find(
-    (seg) => seg.fromStationId === toStationId && seg.toStationId === fromStationId
-  );
-  if (anyReverse) return { segment: anyReverse, isReverse: true };
+  if (reverseCandidates.length > 0) {
+    return { segment: reverseCandidates[0], isReverse: true };
+  }
 
   return { segment: undefined, isReverse: false };
 }
@@ -143,13 +170,13 @@ export function interpolateTrackPosition(
   customSegments?: TrackSegment[]
 ): { lat: number; lng: number; heading: number; bearing: number } {
   let dir: Direction | undefined;
-  let segments: TrackSegment[];
+  let segments: TrackSegment[] | null = null;
 
   if (Array.isArray(directionOrCustomSegments)) {
     segments = directionOrCustomSegments;
   } else {
     dir = directionOrCustomSegments;
-    segments = customSegments || getCombinedTrackSegments();
+    segments = customSegments ?? null;
   }
 
   const clampedRatio = Math.max(0, Math.min(1, ratio));
@@ -178,29 +205,29 @@ export function interpolateTrackPosition(
     return { lat: 35.73, lng: 139.71, heading: 0, bearing: 0 };
   }
 
-  const coords = isReverse ? [...segment.coordinates].reverse() : segment.coordinates;
-
-  const distances: number[] = [];
-  let totalDist = 0;
-  for (let i = 0; i < coords.length - 1; i++) {
-    const d = getDistanceMeters(coords[i], coords[i + 1]);
-    distances.push(d);
-    totalDist += d;
-  }
+  const rawCoords = segment.coordinates;
+  const metrics = getSegmentMetrics(segment);
+  const totalDist = metrics.totalDist;
 
   if (totalDist === 0) {
-    return { lat: coords[0][0], lng: coords[0][1], heading: 0, bearing: 0 };
+    const first = isReverse ? rawCoords[rawCoords.length - 1] : rawCoords[0];
+    return { lat: first[0], lng: first[1], heading: 0, bearing: 0 };
   }
+
+  const segCount = metrics.distances.length;
+  const getPoint = (idx: number) => (isReverse ? rawCoords[segCount - idx] : rawCoords[idx]);
+  const getDist = (idx: number) => (isReverse ? metrics.distances[segCount - 1 - idx] : metrics.distances[idx]);
 
   const targetDist = clampedRatio * totalDist;
   let accumulated = 0;
 
-  for (let i = 0; i < distances.length; i++) {
-    const nextAcc = accumulated + distances[i];
-    if (targetDist <= nextAcc || i === distances.length - 1) {
-      const segRatio = distances[i] > 0 ? (targetDist - accumulated) / distances[i] : 0;
-      const p1 = coords[i];
-      const p2 = coords[i + 1];
+  for (let i = 0; i < segCount; i++) {
+    const segLen = getDist(i);
+    const nextAcc = accumulated + segLen;
+    if (targetDist <= nextAcc || i === segCount - 1) {
+      const segRatio = segLen > 0 ? (targetDist - accumulated) / segLen : 0;
+      const p1 = getPoint(i);
+      const p2 = getPoint(i + 1);
 
       const lat = p1[0] + (p2[0] - p1[0]) * segRatio;
       const lng = p1[1] + (p2[1] - p1[1]) * segRatio;
@@ -213,13 +240,14 @@ export function interpolateTrackPosition(
 
       let heading = calculateHeading(p1[0], p1[1], p2[0], p2[1]);
       if (aheadTargetDist > targetDist + 0.5) {
-        let aheadAcc = 0;
-        for (let j = 0; j < distances.length; j++) {
-          const nextAheadAcc = aheadAcc + distances[j];
-          if (aheadTargetDist <= nextAheadAcc || j === distances.length - 1) {
-            const aheadSegRatio = distances[j] > 0 ? (aheadTargetDist - aheadAcc) / distances[j] : 0;
-            const ap1 = coords[j];
-            const ap2 = coords[j + 1];
+        let aheadAcc = accumulated;
+        for (let j = i; j < segCount; j++) {
+          const aLen = getDist(j);
+          const nextAheadAcc = aheadAcc + aLen;
+          if (aheadTargetDist <= nextAheadAcc || j === segCount - 1) {
+            const aheadSegRatio = aLen > 0 ? (aheadTargetDist - aheadAcc) / aLen : 0;
+            const ap1 = getPoint(j);
+            const ap2 = getPoint(j + 1);
             const aheadLat = ap1[0] + (ap2[0] - ap1[0]) * aheadSegRatio;
             const aheadLng = ap1[1] + (ap2[1] - ap1[1]) * aheadSegRatio;
             heading = calculateHeading(lat, lng, aheadLat, aheadLng);
@@ -234,8 +262,8 @@ export function interpolateTrackPosition(
     accumulated = nextAcc;
   }
 
-  const last = coords[coords.length - 1];
-  const prevLast = coords[coords.length - 2] || last;
+  const last = getPoint(segCount);
+  const prevLast = getPoint(segCount - 1) || last;
   const lastHeading = calculateHeading(prevLast[0], prevLast[1], last[0], last[1]);
   return { lat: last[0], lng: last[1], heading: lastHeading, bearing: lastHeading };
 }
@@ -243,10 +271,11 @@ export function interpolateTrackPosition(
 const TRACK_DISTANCE_CACHE = new Map<string, number>();
 
 /**
- * 軌道距離キャッシュを破棄する（軌道データ遅延ロード完了時に呼び出す）
+ * 軌道距離・セグメントインデックスキャッシュを破棄する（軌道データ遅延ロード完了・解放時に呼び出す）
  */
 export function invalidateTrackGeometryCache(): void {
   TRACK_DISTANCE_CACHE.clear();
+  _segmentIndexMap = null;
 }
 
 /**
@@ -261,17 +290,17 @@ export function getTrackDistanceKm(
   customSegments?: TrackSegment[]
 ): number | null {
   let dir: Direction | undefined;
-  let segments: TrackSegment[];
+  let segments: TrackSegment[] | null = null;
 
   if (Array.isArray(directionOrCustomSegments)) {
     segments = directionOrCustomSegments;
   } else {
     dir = directionOrCustomSegments;
-    segments = customSegments || getCombinedTrackSegments();
+    segments = customSegments ?? null;
   }
 
   const cacheKey = `${fromStationId}_${toStationId}_${dir || 'any'}_${routeVariant || 'any'}`;
-  if (!customSegments && TRACK_DISTANCE_CACHE.has(cacheKey)) {
+  if (segments === null && TRACK_DISTANCE_CACHE.has(cacheKey)) {
     return TRACK_DISTANCE_CACHE.get(cacheKey)!;
   }
 
@@ -287,13 +316,8 @@ export function getTrackDistanceKm(
     return null;
   }
 
-  let totalMeters = 0;
-  for (let i = 0; i < segment.coordinates.length - 1; i++) {
-    totalMeters += getDistanceMeters(segment.coordinates[i], segment.coordinates[i + 1]);
-  }
-
-  const distKm = totalMeters / 1000;
-  if (!customSegments) {
+  const distKm = getSegmentMetrics(segment).totalDist / 1000;
+  if (segments === null) {
     TRACK_DISTANCE_CACHE.set(cacheKey, distKm);
   }
   return distKm;
