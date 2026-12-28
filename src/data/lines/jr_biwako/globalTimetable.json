@@ -71053,110 +71053,110 @@
       },
       {
         "stationId": "JR-A13",
-        "arrivalTime": "01:29:45",
-        "departureTime": "01:29:45",
+        "arrivalTime": "03:24:07",
+        "departureTime": "03:24:07",
         "isPassing": true
       },
       {
         "stationId": "JR-A14",
-        "arrivalTime": "00:17:26",
-        "departureTime": "00:17:26",
+        "arrivalTime": "03:26:50",
+        "departureTime": "03:26:50",
         "isPassing": true
       },
       {
         "stationId": "JR-A15",
-        "arrivalTime": "23:18:08",
-        "departureTime": "23:18:08",
+        "arrivalTime": "03:29:03",
+        "departureTime": "03:29:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A16",
-        "arrivalTime": "21:54:07",
-        "departureTime": "21:54:07",
+        "arrivalTime": "03:32:12",
+        "departureTime": "03:32:12",
         "isPassing": true
       },
       {
         "stationId": "JR-A17",
-        "arrivalTime": "20:38:46",
-        "departureTime": "20:38:46",
+        "arrivalTime": "03:35:01",
+        "departureTime": "03:35:01",
         "isPassing": true
       },
       {
         "stationId": "JR-A18",
-        "arrivalTime": "18:56:27",
-        "departureTime": "18:56:27",
+        "arrivalTime": "03:38:51",
+        "departureTime": "03:38:51",
         "isPassing": true
       },
       {
         "stationId": "JR-A19",
-        "arrivalTime": "17:37:25",
-        "departureTime": "17:37:25",
+        "arrivalTime": "03:41:49",
+        "departureTime": "03:41:49",
         "isPassing": true
       },
       {
         "stationId": "JR-A20",
-        "arrivalTime": "16:17:44",
-        "departureTime": "16:17:44",
+        "arrivalTime": "03:44:48",
+        "departureTime": "03:44:48",
         "isPassing": true
       },
       {
         "stationId": "JR-A21",
-        "arrivalTime": "14:19:58",
-        "departureTime": "14:19:58",
+        "arrivalTime": "03:49:13",
+        "departureTime": "03:49:13",
         "isPassing": true
       },
       {
         "stationId": "JR-A22",
-        "arrivalTime": "13:20:05",
-        "departureTime": "13:20:05",
+        "arrivalTime": "03:51:27",
+        "departureTime": "03:51:27",
         "isPassing": true
       },
       {
         "stationId": "JR-A23",
-        "arrivalTime": "12:37:46",
-        "departureTime": "12:37:46",
+        "arrivalTime": "03:53:03",
+        "departureTime": "03:53:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A24",
-        "arrivalTime": "11:46:46",
-        "departureTime": "11:46:46",
+        "arrivalTime": "03:54:57",
+        "departureTime": "03:54:57",
         "isPassing": true
       },
       {
         "stationId": "JR-A25",
-        "arrivalTime": "10:53:56",
-        "departureTime": "10:53:56",
+        "arrivalTime": "03:56:56",
+        "departureTime": "03:56:56",
         "isPassing": true
       },
       {
         "stationId": "JR-A26",
-        "arrivalTime": "09:56:41",
-        "departureTime": "09:56:41",
+        "arrivalTime": "03:59:05",
+        "departureTime": "03:59:05",
         "isPassing": true
       },
       {
         "stationId": "JR-A27",
-        "arrivalTime": "09:04:15",
-        "departureTime": "09:04:15",
+        "arrivalTime": "04:01:03",
+        "departureTime": "04:01:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A28",
-        "arrivalTime": "08:10:06",
-        "departureTime": "08:10:06",
+        "arrivalTime": "04:03:04",
+        "departureTime": "04:03:04",
         "isPassing": true
       },
       {
         "stationId": "JR-A29",
-        "arrivalTime": "07:36:04",
-        "departureTime": "07:36:04",
+        "arrivalTime": "04:04:21",
+        "departureTime": "04:04:21",
         "isPassing": true
       },
       {
         "stationId": "JR-A30",
-        "arrivalTime": "06:00:06",
-        "departureTime": "06:00:06",
+        "arrivalTime": "04:07:56",
+        "departureTime": "04:07:56",
         "isPassing": true
       },
       {
@@ -71171,16 +71171,13 @@
     "prevTripId": "WD_OUT_SR_jr_tokaido_toyohashi_maibara_izumo",
     "prevLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_OUT_SR_jr_biwako_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_biwako",
       "fromStationId": "JR-A12",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A31",
-      "totalCars": 14
+      "toStationId": "JR-A31"
     }
   },
   {
@@ -71206,110 +71203,110 @@
       },
       {
         "stationId": "JR-A13",
-        "arrivalTime": "01:29:45",
-        "departureTime": "01:29:45",
+        "arrivalTime": "03:24:07",
+        "departureTime": "03:24:07",
         "isPassing": true
       },
       {
         "stationId": "JR-A14",
-        "arrivalTime": "00:17:26",
-        "departureTime": "00:17:26",
+        "arrivalTime": "03:26:50",
+        "departureTime": "03:26:50",
         "isPassing": true
       },
       {
         "stationId": "JR-A15",
-        "arrivalTime": "23:18:08",
-        "departureTime": "23:18:08",
+        "arrivalTime": "03:29:03",
+        "departureTime": "03:29:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A16",
-        "arrivalTime": "21:54:07",
-        "departureTime": "21:54:07",
+        "arrivalTime": "03:32:12",
+        "departureTime": "03:32:12",
         "isPassing": true
       },
       {
         "stationId": "JR-A17",
-        "arrivalTime": "20:38:46",
-        "departureTime": "20:38:46",
+        "arrivalTime": "03:35:01",
+        "departureTime": "03:35:01",
         "isPassing": true
       },
       {
         "stationId": "JR-A18",
-        "arrivalTime": "18:56:27",
-        "departureTime": "18:56:27",
+        "arrivalTime": "03:38:51",
+        "departureTime": "03:38:51",
         "isPassing": true
       },
       {
         "stationId": "JR-A19",
-        "arrivalTime": "17:37:25",
-        "departureTime": "17:37:25",
+        "arrivalTime": "03:41:49",
+        "departureTime": "03:41:49",
         "isPassing": true
       },
       {
         "stationId": "JR-A20",
-        "arrivalTime": "16:17:44",
-        "departureTime": "16:17:44",
+        "arrivalTime": "03:44:48",
+        "departureTime": "03:44:48",
         "isPassing": true
       },
       {
         "stationId": "JR-A21",
-        "arrivalTime": "14:19:58",
-        "departureTime": "14:19:58",
+        "arrivalTime": "03:49:13",
+        "departureTime": "03:49:13",
         "isPassing": true
       },
       {
         "stationId": "JR-A22",
-        "arrivalTime": "13:20:05",
-        "departureTime": "13:20:05",
+        "arrivalTime": "03:51:27",
+        "departureTime": "03:51:27",
         "isPassing": true
       },
       {
         "stationId": "JR-A23",
-        "arrivalTime": "12:37:46",
-        "departureTime": "12:37:46",
+        "arrivalTime": "03:53:03",
+        "departureTime": "03:53:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A24",
-        "arrivalTime": "11:46:46",
-        "departureTime": "11:46:46",
+        "arrivalTime": "03:54:57",
+        "departureTime": "03:54:57",
         "isPassing": true
       },
       {
         "stationId": "JR-A25",
-        "arrivalTime": "10:53:56",
-        "departureTime": "10:53:56",
+        "arrivalTime": "03:56:56",
+        "departureTime": "03:56:56",
         "isPassing": true
       },
       {
         "stationId": "JR-A26",
-        "arrivalTime": "09:56:41",
-        "departureTime": "09:56:41",
+        "arrivalTime": "03:59:05",
+        "departureTime": "03:59:05",
         "isPassing": true
       },
       {
         "stationId": "JR-A27",
-        "arrivalTime": "09:04:15",
-        "departureTime": "09:04:15",
+        "arrivalTime": "04:01:03",
+        "departureTime": "04:01:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A28",
-        "arrivalTime": "08:10:06",
-        "departureTime": "08:10:06",
+        "arrivalTime": "04:03:04",
+        "departureTime": "04:03:04",
         "isPassing": true
       },
       {
         "stationId": "JR-A29",
-        "arrivalTime": "07:36:04",
-        "departureTime": "07:36:04",
+        "arrivalTime": "04:04:21",
+        "departureTime": "04:04:21",
         "isPassing": true
       },
       {
         "stationId": "JR-A30",
-        "arrivalTime": "06:00:06",
-        "departureTime": "06:00:06",
+        "arrivalTime": "04:07:56",
+        "departureTime": "04:07:56",
         "isPassing": true
       },
       {
@@ -71324,16 +71321,13 @@
     "prevTripId": "WD_OUT_SR_jr_tokaido_toyohashi_maibara_seto",
     "prevLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_OUT_SR_jr_biwako_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_biwako",
       "fromStationId": "JR-A12",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A31",
-      "totalCars": 14
+      "toStationId": "JR-A31"
     }
   },
   {
@@ -71477,16 +71471,13 @@
     "prevTripId": "WD_INB_SR_jr_kyoto_izumo",
     "prevLineId": "jr_kyoto",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_INB_SR_jr_biwako_seto",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_biwako",
       "fromStationId": "JR-A31",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A12",
-      "totalCars": 14
+      "toStationId": "JR-A12"
     }
   },
   {
@@ -71630,16 +71621,13 @@
     "prevTripId": "WD_INB_SR_jr_kyoto_seto",
     "prevLineId": "jr_kyoto",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_INB_SR_jr_biwako_izumo",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_biwako",
       "fromStationId": "JR-A31",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A12",
-      "totalCars": 14
+      "toStationId": "JR-A12"
     }
   },
   {
@@ -71665,110 +71653,110 @@
       },
       {
         "stationId": "JR-A13",
-        "arrivalTime": "01:29:45",
-        "departureTime": "01:29:45",
+        "arrivalTime": "03:24:07",
+        "departureTime": "03:24:07",
         "isPassing": true
       },
       {
         "stationId": "JR-A14",
-        "arrivalTime": "00:17:26",
-        "departureTime": "00:17:26",
+        "arrivalTime": "03:26:50",
+        "departureTime": "03:26:50",
         "isPassing": true
       },
       {
         "stationId": "JR-A15",
-        "arrivalTime": "23:18:08",
-        "departureTime": "23:18:08",
+        "arrivalTime": "03:29:03",
+        "departureTime": "03:29:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A16",
-        "arrivalTime": "21:54:07",
-        "departureTime": "21:54:07",
+        "arrivalTime": "03:32:12",
+        "departureTime": "03:32:12",
         "isPassing": true
       },
       {
         "stationId": "JR-A17",
-        "arrivalTime": "20:38:46",
-        "departureTime": "20:38:46",
+        "arrivalTime": "03:35:01",
+        "departureTime": "03:35:01",
         "isPassing": true
       },
       {
         "stationId": "JR-A18",
-        "arrivalTime": "18:56:27",
-        "departureTime": "18:56:27",
+        "arrivalTime": "03:38:51",
+        "departureTime": "03:38:51",
         "isPassing": true
       },
       {
         "stationId": "JR-A19",
-        "arrivalTime": "17:37:25",
-        "departureTime": "17:37:25",
+        "arrivalTime": "03:41:49",
+        "departureTime": "03:41:49",
         "isPassing": true
       },
       {
         "stationId": "JR-A20",
-        "arrivalTime": "16:17:44",
-        "departureTime": "16:17:44",
+        "arrivalTime": "03:44:48",
+        "departureTime": "03:44:48",
         "isPassing": true
       },
       {
         "stationId": "JR-A21",
-        "arrivalTime": "14:19:58",
-        "departureTime": "14:19:58",
+        "arrivalTime": "03:49:13",
+        "departureTime": "03:49:13",
         "isPassing": true
       },
       {
         "stationId": "JR-A22",
-        "arrivalTime": "13:20:05",
-        "departureTime": "13:20:05",
+        "arrivalTime": "03:51:27",
+        "departureTime": "03:51:27",
         "isPassing": true
       },
       {
         "stationId": "JR-A23",
-        "arrivalTime": "12:37:46",
-        "departureTime": "12:37:46",
+        "arrivalTime": "03:53:03",
+        "departureTime": "03:53:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A24",
-        "arrivalTime": "11:46:46",
-        "departureTime": "11:46:46",
+        "arrivalTime": "03:54:57",
+        "departureTime": "03:54:57",
         "isPassing": true
       },
       {
         "stationId": "JR-A25",
-        "arrivalTime": "10:53:56",
-        "departureTime": "10:53:56",
+        "arrivalTime": "03:56:56",
+        "departureTime": "03:56:56",
         "isPassing": true
       },
       {
         "stationId": "JR-A26",
-        "arrivalTime": "09:56:41",
-        "departureTime": "09:56:41",
+        "arrivalTime": "03:59:05",
+        "departureTime": "03:59:05",
         "isPassing": true
       },
       {
         "stationId": "JR-A27",
-        "arrivalTime": "09:04:15",
-        "departureTime": "09:04:15",
+        "arrivalTime": "04:01:03",
+        "departureTime": "04:01:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A28",
-        "arrivalTime": "08:10:06",
-        "departureTime": "08:10:06",
+        "arrivalTime": "04:03:04",
+        "departureTime": "04:03:04",
         "isPassing": true
       },
       {
         "stationId": "JR-A29",
-        "arrivalTime": "07:36:04",
-        "departureTime": "07:36:04",
+        "arrivalTime": "04:04:21",
+        "departureTime": "04:04:21",
         "isPassing": true
       },
       {
         "stationId": "JR-A30",
-        "arrivalTime": "06:00:06",
-        "departureTime": "06:00:06",
+        "arrivalTime": "04:07:56",
+        "departureTime": "04:07:56",
         "isPassing": true
       },
       {
@@ -71783,16 +71771,13 @@
     "prevTripId": "HD_OUT_SR_jr_tokaido_toyohashi_maibara_izumo",
     "prevLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_OUT_SR_jr_biwako_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_biwako",
       "fromStationId": "JR-A12",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A31",
-      "totalCars": 14
+      "toStationId": "JR-A31"
     }
   },
   {
@@ -71818,110 +71803,110 @@
       },
       {
         "stationId": "JR-A13",
-        "arrivalTime": "01:29:45",
-        "departureTime": "01:29:45",
+        "arrivalTime": "03:24:07",
+        "departureTime": "03:24:07",
         "isPassing": true
       },
       {
         "stationId": "JR-A14",
-        "arrivalTime": "00:17:26",
-        "departureTime": "00:17:26",
+        "arrivalTime": "03:26:50",
+        "departureTime": "03:26:50",
         "isPassing": true
       },
       {
         "stationId": "JR-A15",
-        "arrivalTime": "23:18:08",
-        "departureTime": "23:18:08",
+        "arrivalTime": "03:29:03",
+        "departureTime": "03:29:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A16",
-        "arrivalTime": "21:54:07",
-        "departureTime": "21:54:07",
+        "arrivalTime": "03:32:12",
+        "departureTime": "03:32:12",
         "isPassing": true
       },
       {
         "stationId": "JR-A17",
-        "arrivalTime": "20:38:46",
-        "departureTime": "20:38:46",
+        "arrivalTime": "03:35:01",
+        "departureTime": "03:35:01",
         "isPassing": true
       },
       {
         "stationId": "JR-A18",
-        "arrivalTime": "18:56:27",
-        "departureTime": "18:56:27",
+        "arrivalTime": "03:38:51",
+        "departureTime": "03:38:51",
         "isPassing": true
       },
       {
         "stationId": "JR-A19",
-        "arrivalTime": "17:37:25",
-        "departureTime": "17:37:25",
+        "arrivalTime": "03:41:49",
+        "departureTime": "03:41:49",
         "isPassing": true
       },
       {
         "stationId": "JR-A20",
-        "arrivalTime": "16:17:44",
-        "departureTime": "16:17:44",
+        "arrivalTime": "03:44:48",
+        "departureTime": "03:44:48",
         "isPassing": true
       },
       {
         "stationId": "JR-A21",
-        "arrivalTime": "14:19:58",
-        "departureTime": "14:19:58",
+        "arrivalTime": "03:49:13",
+        "departureTime": "03:49:13",
         "isPassing": true
       },
       {
         "stationId": "JR-A22",
-        "arrivalTime": "13:20:05",
-        "departureTime": "13:20:05",
+        "arrivalTime": "03:51:27",
+        "departureTime": "03:51:27",
         "isPassing": true
       },
       {
         "stationId": "JR-A23",
-        "arrivalTime": "12:37:46",
-        "departureTime": "12:37:46",
+        "arrivalTime": "03:53:03",
+        "departureTime": "03:53:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A24",
-        "arrivalTime": "11:46:46",
-        "departureTime": "11:46:46",
+        "arrivalTime": "03:54:57",
+        "departureTime": "03:54:57",
         "isPassing": true
       },
       {
         "stationId": "JR-A25",
-        "arrivalTime": "10:53:56",
-        "departureTime": "10:53:56",
+        "arrivalTime": "03:56:56",
+        "departureTime": "03:56:56",
         "isPassing": true
       },
       {
         "stationId": "JR-A26",
-        "arrivalTime": "09:56:41",
-        "departureTime": "09:56:41",
+        "arrivalTime": "03:59:05",
+        "departureTime": "03:59:05",
         "isPassing": true
       },
       {
         "stationId": "JR-A27",
-        "arrivalTime": "09:04:15",
-        "departureTime": "09:04:15",
+        "arrivalTime": "04:01:03",
+        "departureTime": "04:01:03",
         "isPassing": true
       },
       {
         "stationId": "JR-A28",
-        "arrivalTime": "08:10:06",
-        "departureTime": "08:10:06",
+        "arrivalTime": "04:03:04",
+        "departureTime": "04:03:04",
         "isPassing": true
       },
       {
         "stationId": "JR-A29",
-        "arrivalTime": "07:36:04",
-        "departureTime": "07:36:04",
+        "arrivalTime": "04:04:21",
+        "departureTime": "04:04:21",
         "isPassing": true
       },
       {
         "stationId": "JR-A30",
-        "arrivalTime": "06:00:06",
-        "departureTime": "06:00:06",
+        "arrivalTime": "04:07:56",
+        "departureTime": "04:07:56",
         "isPassing": true
       },
       {
@@ -71936,16 +71921,13 @@
     "prevTripId": "HD_OUT_SR_jr_tokaido_toyohashi_maibara_seto",
     "prevLineId": "jr_tokaido_toyohashi_maibara",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_OUT_SR_jr_biwako_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_biwako",
       "fromStationId": "JR-A12",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A31",
-      "totalCars": 14
+      "toStationId": "JR-A31"
     }
   },
   {
@@ -72089,16 +72071,13 @@
     "prevTripId": "HD_INB_SR_jr_kyoto_izumo",
     "prevLineId": "jr_kyoto",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_INB_SR_jr_biwako_seto",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_biwako",
       "fromStationId": "JR-A31",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A12",
-      "totalCars": 14
+      "toStationId": "JR-A12"
     }
   },
   {
@@ -72242,16 +72221,13 @@
     "prevTripId": "HD_INB_SR_jr_kyoto_seto",
     "prevLineId": "jr_kyoto",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_INB_SR_jr_biwako_izumo",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_biwako",
       "fromStationId": "JR-A31",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A12",
-      "totalCars": 14
+      "toStationId": "JR-A12"
     }
   }
 ]

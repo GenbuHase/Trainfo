@@ -155242,16 +155242,13 @@
     "prevTripId": "WD_OUT_SR_jr_biwako_izumo",
     "prevLineId": "jr_biwako",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_OUT_SR_jr_kyoto_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_kyoto",
       "fromStationId": "JR-A31",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A47",
-      "totalCars": 14
+      "toStationId": "JR-A47"
     }
   },
   {
@@ -155377,16 +155374,13 @@
     "prevTripId": "WD_OUT_SR_jr_biwako_seto",
     "prevLineId": "jr_biwako",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_OUT_SR_jr_kyoto_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_kyoto",
       "fromStationId": "JR-A31",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A47",
-      "totalCars": 14
+      "toStationId": "JR-A47"
     }
   },
   {
@@ -155512,16 +155506,13 @@
     "prevTripId": "WD_INB_JR-A85_2333_36717",
     "prevLineId": "jr_kobe",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_INB_SR_jr_kyoto_seto",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_kyoto",
       "fromStationId": "JR-A47",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A31",
-      "totalCars": 14
+      "toStationId": "JR-A31"
     }
   },
   {
@@ -155647,16 +155638,13 @@
     "prevTripId": "WD_INB_JR-A85_2333_37928",
     "prevLineId": "jr_kobe",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_INB_SR_jr_kyoto_izumo",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_kyoto",
       "fromStationId": "JR-A47",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A31",
-      "totalCars": 14
+      "toStationId": "JR-A31"
     }
   },
   {
@@ -155782,16 +155770,13 @@
     "prevTripId": "HD_OUT_SR_jr_biwako_izumo",
     "prevLineId": "jr_biwako",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_OUT_SR_jr_kyoto_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_kyoto",
       "fromStationId": "JR-A31",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A47",
-      "totalCars": 14
+      "toStationId": "JR-A47"
     }
   },
   {
@@ -155917,16 +155902,13 @@
     "prevTripId": "HD_OUT_SR_jr_biwako_seto",
     "prevLineId": "jr_biwako",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_OUT_SR_jr_kyoto_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_kyoto",
       "fromStationId": "JR-A31",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A47",
-      "totalCars": 14
+      "toStationId": "JR-A47"
     }
   },
   {
@@ -156052,16 +156034,13 @@
     "prevTripId": "HD_INB_JR-A85_2333_36717",
     "prevLineId": "jr_kobe",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_INB_SR_jr_kyoto_seto",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_kyoto",
       "fromStationId": "JR-A47",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A31",
-      "totalCars": 14
+      "toStationId": "JR-A31"
     }
   },
   {
@@ -156187,16 +156166,13 @@
     "prevTripId": "HD_INB_JR-A85_2333_37222",
     "prevLineId": "jr_kobe",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_INB_SR_jr_kyoto_izumo",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_kyoto",
       "fromStationId": "JR-A47",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A31",
-      "totalCars": 14
+      "toStationId": "JR-A31"
     }
   }
 ]

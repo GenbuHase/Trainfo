@@ -141286,16 +141286,13 @@
     "prevTripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
     "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_INB_JR-A85_2333_37928",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A85",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A47",
-      "totalCars": 14
+      "toStationId": "JR-A47"
     }
   },
   {
@@ -141553,16 +141550,13 @@
     "prevTripId": "WD_INB_SR_jr_sanyo_himeji_kamigori_seto",
     "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_INB_JR-A85_2333_36717",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A85",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A47",
-      "totalCars": 14
+      "toStationId": "JR-A47"
     }
   },
   {
@@ -273385,16 +273379,13 @@
     "prevTripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_izumo",
     "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_INB_JR-A85_2333_37222",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A85",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A47",
-      "totalCars": 14
+      "toStationId": "JR-A47"
     }
   },
   {
@@ -273652,16 +273643,13 @@
     "prevTripId": "HD_INB_SR_jr_sanyo_himeji_kamigori_seto",
     "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_INB_JR-A85_2333_36717",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A85",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A47",
-      "totalCars": 14
+      "toStationId": "JR-A47"
     }
   },
   {
@@ -274608,16 +274596,13 @@
     "prevTripId": "WD_OUT_SR_jr_kyoto_izumo",
     "prevLineId": "jr_kyoto",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_OUT_SR_jr_kobe_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A47",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A85",
-      "totalCars": 14
+      "toStationId": "JR-A85"
     }
   },
   {
@@ -274875,16 +274860,13 @@
     "prevTripId": "WD_OUT_SR_jr_kyoto_seto",
     "prevLineId": "jr_kyoto",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_OUT_SR_jr_kobe_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A47",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A85",
-      "totalCars": 14
+      "toStationId": "JR-A85"
     }
   },
   {
@@ -275142,16 +275124,13 @@
     "prevTripId": "HD_OUT_SR_jr_kyoto_izumo",
     "prevLineId": "jr_kyoto",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_OUT_SR_jr_kobe_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A47",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A85",
-      "totalCars": 14
+      "toStationId": "JR-A85"
     }
   },
   {
@@ -275409,16 +275388,13 @@
     "prevTripId": "HD_OUT_SR_jr_kyoto_seto",
     "prevLineId": "jr_kyoto",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_OUT_SR_jr_kobe_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_kobe",
       "fromStationId": "JR-A47",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JR-A85",
-      "totalCars": 14
+      "toStationId": "JR-A85"
     }
   }
 ]

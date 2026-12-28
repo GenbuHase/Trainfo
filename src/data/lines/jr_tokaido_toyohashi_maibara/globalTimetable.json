@@ -139352,16 +139352,13 @@
     "prevTripId": "WD_OUT_CA-00_2257_37381",
     "prevLineId": "jr_tokaido_atami_toyohashi",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_OUT_SR_jr_tokaido_toyohashi_maibara_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_tokaido_toyohashi_maibara",
       "fromStationId": "CA-42",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "CA-83",
-      "totalCars": 14
+      "toStationId": "CA-83"
     }
   },
   {
@@ -139637,16 +139634,13 @@
     "prevTripId": "WD_OUT_CA-00_2257_37926",
     "prevLineId": "jr_tokaido_atami_toyohashi",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_OUT_SR_jr_tokaido_toyohashi_maibara_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_tokaido_toyohashi_maibara",
       "fromStationId": "CA-42",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "CA-83",
-      "totalCars": 14
+      "toStationId": "CA-83"
     }
   },
   {
@@ -139922,16 +139916,13 @@
     "prevTripId": "WD_INB_SR_jr_biwako_izumo",
     "prevLineId": "jr_biwako",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_INB_SR_jr_tokaido_toyohashi_maibara_seto",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_tokaido_toyohashi_maibara",
       "fromStationId": "CA-83",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "CA-42",
-      "totalCars": 14
+      "toStationId": "CA-42"
     }
   },
   {
@@ -140207,16 +140198,13 @@
     "prevTripId": "WD_INB_SR_jr_biwako_seto",
     "prevLineId": "jr_biwako",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_INB_SR_jr_tokaido_toyohashi_maibara_izumo",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_tokaido_toyohashi_maibara",
       "fromStationId": "CA-83",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "CA-42",
-      "totalCars": 14
+      "toStationId": "CA-42"
     }
   },
   {
@@ -140492,16 +140480,13 @@
     "prevTripId": "HD_OUT_CA-00_2257_37381",
     "prevLineId": "jr_tokaido_atami_toyohashi",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_OUT_SR_jr_tokaido_toyohashi_maibara_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_tokaido_toyohashi_maibara",
       "fromStationId": "CA-42",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "CA-83",
-      "totalCars": 14
+      "toStationId": "CA-83"
     }
   },
   {
@@ -140777,16 +140762,13 @@
     "prevTripId": "HD_OUT_CA-00_2257_37926",
     "prevLineId": "jr_tokaido_atami_toyohashi",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_OUT_SR_jr_tokaido_toyohashi_maibara_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_tokaido_toyohashi_maibara",
       "fromStationId": "CA-42",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "CA-83",
-      "totalCars": 14
+      "toStationId": "CA-83"
     }
   },
   {
@@ -141062,16 +141044,13 @@
     "prevTripId": "HD_INB_SR_jr_biwako_izumo",
     "prevLineId": "jr_biwako",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_INB_SR_jr_tokaido_toyohashi_maibara_seto",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_tokaido_toyohashi_maibara",
       "fromStationId": "CA-83",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "CA-42",
-      "totalCars": 14
+      "toStationId": "CA-42"
     }
   },
   {
@@ -141347,16 +141326,13 @@
     "prevTripId": "HD_INB_SR_jr_biwako_seto",
     "prevLineId": "jr_biwako",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_INB_SR_jr_tokaido_toyohashi_maibara_izumo",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_tokaido_toyohashi_maibara",
       "fromStationId": "CA-83",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "CA-42",
-      "totalCars": 14
+      "toStationId": "CA-42"
     }
   }
 ]

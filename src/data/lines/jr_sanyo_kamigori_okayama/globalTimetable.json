@@ -16929,16 +16929,13 @@
     "prevTripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
     "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_sanyo_kamigori_okayama",
       "fromStationId": "JRSY1-01",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JRSY1-12",
-      "totalCars": 14
+      "toStationId": "JRSY1-12"
     }
   },
   {
@@ -17034,16 +17031,13 @@
     "prevTripId": "WD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
     "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_sanyo_kamigori_okayama",
       "fromStationId": "JRSY1-01",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JRSY1-12",
-      "totalCars": 14
+      "toStationId": "JRSY1-12"
     }
   },
   {
@@ -17139,16 +17133,13 @@
     "prevTripId": "WD_INB_JRSY2-05_2214_36717",
     "prevLineId": "jr_sanyo_okayama_itozaki",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_seto",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_sanyo_kamigori_okayama",
       "fromStationId": "JRSY1-12",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JRSY1-01",
-      "totalCars": 14
+      "toStationId": "JRSY1-01"
     }
   },
   {
@@ -17244,16 +17235,13 @@
     "prevTripId": "WD_INB_SR_jr_uno_seto",
     "prevLineId": "jr_uno",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "WD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_sanyo_kamigori_okayama",
       "fromStationId": "JRSY1-12",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JRSY1-01",
-      "totalCars": 14
+      "toStationId": "JRSY1-01"
     }
   },
   {
@@ -17349,16 +17337,13 @@
     "prevTripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_izumo",
     "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_seto",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "高松",
-      "coupledLineId": "jr_sanyo_kamigori_okayama",
       "fromStationId": "JRSY1-01",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JRSY1-12",
-      "totalCars": 14
+      "toStationId": "JRSY1-12"
     }
   },
   {
@@ -17454,16 +17439,13 @@
     "prevTripId": "HD_OUT_SR_jr_sanyo_himeji_kamigori_seto",
     "prevLineId": "jr_sanyo_himeji_kamigori",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_OUT_SR_jr_sanyo_kamigori_okayama_izumo",
       "coupledTrainNumber": "5031M",
+      "coupledCars": 7,
       "coupledDestination": "出雲市",
-      "coupledLineId": "jr_sanyo_kamigori_okayama",
       "fromStationId": "JRSY1-01",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JRSY1-12",
-      "totalCars": 14
+      "toStationId": "JRSY1-12"
     }
   },
   {
@@ -17559,16 +17541,13 @@
     "prevTripId": "HD_INB_JRSY2-05_2214_36717",
     "prevLineId": "jr_sanyo_okayama_itozaki",
     "coupling": {
-      "role": "primary",
+      "role": "PRIMARY",
       "coupledTripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_seto",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_sanyo_kamigori_okayama",
       "fromStationId": "JRSY1-12",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JRSY1-01",
-      "totalCars": 14
+      "toStationId": "JRSY1-01"
     }
   },
   {
@@ -17664,16 +17643,13 @@
     "prevTripId": "HD_INB_SR_jr_uno_seto",
     "prevLineId": "jr_uno",
     "coupling": {
-      "role": "secondary",
+      "role": "SECONDARY",
       "coupledTripId": "HD_INB_SR_jr_sanyo_kamigori_okayama_izumo",
       "coupledTrainNumber": "5032M",
+      "coupledCars": 7,
       "coupledDestination": "東京",
-      "coupledLineId": "jr_sanyo_kamigori_okayama",
       "fromStationId": "JRSY1-12",
-      "primaryCars": 7,
-      "secondaryCars": 7,
-      "toStationId": "JRSY1-01",
-      "totalCars": 14
+      "toStationId": "JRSY1-01"
     }
   }
 ]

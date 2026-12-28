@@ -11,6 +11,7 @@ const {
   secToTime,
   safeReadJson,
   safeWriteJson,
+  applySymmetricCoupling,
 } = require('./common/timetableUtils.cjs');
 
 const ROOT = process.cwd();
@@ -90,7 +91,9 @@ function buildInterpolatedStops(stations, fromId, toId, fromSec, toSec, opts = {
     cum.push(cum[i - 1] + Math.max(distMeters(seq[i - 1], seq[i]), 100));
   }
   const totalDist = cum[cum.length - 1] || 1;
-  const dt = toSec - fromSec;
+  // 04:00 運行日境界跨ぎ（例: 03:20 -> 04:12）で dt が負になる場合は +24時間補正
+  let dt = toSec - fromSec;
+  if (dt < 0) dt += 86400;
   return seq.map((st, idx) => {
     const tStr = secToTime(fromSec + dt * (cum[idx] / totalDist));
     const isFirst = idx === 0;
@@ -161,30 +164,14 @@ function makeTrip({
 }
 
 function setCoupling(pri, sec, fromStationId, toStationId, priDest, secDest) {
-  pri.coupling = {
-    role: 'primary',
-    coupledTripId: sec.tripId,
-    coupledLineId: sec.lineId,
-    coupledTrainNumber: sec.trainNumber,
-    coupledDestination: secDest,
+  applySymmetricCoupling(pri, sec, {
     fromStationId,
     toStationId,
     primaryCars: 7,
     secondaryCars: 7,
-    totalCars: 14,
-  };
-  sec.coupling = {
-    role: 'secondary',
-    coupledTripId: pri.tripId,
-    coupledLineId: pri.lineId,
-    coupledTrainNumber: pri.trainNumber,
-    coupledDestination: priDest,
-    fromStationId,
-    toStationId,
-    primaryCars: 7,
-    secondaryCars: 7,
-    totalCars: 14,
-  };
+    primaryDest: priDest,
+    secondaryDest: secDest,
+  });
 }
 
 function linkPair(prev, next) {
@@ -318,16 +305,36 @@ function bridgeSunriseExpress() {
     );
 
     if (tTokaidoDn && tAtamiIzumoDn && tAtamiSetoDn && tSetoDn && tHakubiDn && tSaninDn) {
+      // jr_tokaido (東京 -> 熱海): 出雲・瀬戸を7両+7両で対称併結
+      tTokaidoDn.trainName = 'サンライズ出雲';
+      tTokaidoDn.cars = 7;
+      tTokaidoDn.customOrigin = '東京';
+      tTokaidoDn.customDestination = '出雲市';
+      const tTokaidoSetoDn = upsertTrip(data.jr_tokaido, makeTrip({
+        tripId: `${dk}_OUT_SR_jr_tokaido_seto`,
+        lineId: 'jr_tokaido',
+        trainId: '5031M_SETO',
+        trainNumber: '5031M',
+        trainName: 'サンライズ瀬戸',
+        direction: 'outbound',
+        isHoliday,
+        customOrigin: '東京',
+        customDestination: '高松',
+        cars: 7,
+        stops: tTokaidoDn.stops.map((s) => ({ ...s })),
+      }));
+      setCoupling(tTokaidoDn, tTokaidoSetoDn, 'JT-01', 'JT-21', '出雲市', '高松');
+
       // jr_tokaido_atami_toyohashi: CA-34(浜松) -> CA-42(豊橋) 延長（出雲・瀬戸）
       for (const tr of [tAtamiIzumoDn, tAtamiSetoDn]) {
-        if (tr.stops[tr.stops.length - 1].stationId !== 'CA-42') {
-          const ext = buildInterpolatedStops(
-            stations.jr_tokaido_atami_toyohashi,
-            'CA-34', 'CA-42', DN_HAMAMATSU_DEP, DN_TOYOHASHI_PASS,
-            { firstPassing: false, lastPassing: true }
-          );
-          appendStops(tr, ext);
-        }
+        const idx34 = tr.stops.findIndex((s) => s.stationId === 'CA-34');
+        if (idx34 !== -1) tr.stops = tr.stops.slice(0, idx34 + 1);
+        const ext = buildInterpolatedStops(
+          stations.jr_tokaido_atami_toyohashi,
+          'CA-34', 'CA-42', DN_HAMAMATSU_DEP, DN_TOYOHASHI_PASS,
+          { firstPassing: false, lastPassing: true }
+        );
+        appendStops(tr, ext);
         tr.cars = 7;
         tr.customOrigin = '東京';
       }
@@ -335,6 +342,7 @@ function bridgeSunriseExpress() {
       tAtamiSetoDn.customDestination = '高松';
       setCoupling(tAtamiIzumoDn, tAtamiSetoDn, 'CA-00', 'CA-42', '出雲市', '高松');
       linkPair(tTokaidoDn, tAtamiIzumoDn);
+      linkPair(tTokaidoSetoDn, tAtamiSetoDn);
 
       // 豊橋 -> 米原 -> 京都 -> 大阪 -> 姫路 -> 上郡 -> 岡山（出雲・瀬戸ペア生成）
       const eastSegmentsDn = [
@@ -670,14 +678,14 @@ function bridgeSunriseExpress() {
         prevSeUp = st;
       }
 
-      // 既存 jr_tokaido_atami_toyohashi: CA-42(豊橋) -> CA-17(富士) を先頭に追加
+      // 既存 jr_tokaido_atami_toyohashi: CA-42(豊橋) -> CA-17(富士) を先頭から再構築（04:00境界跨ぎ対応）
       for (const tr of [tAtamiIzumoUp, tAtamiSetoUp]) {
-        if (tr.stops[0].stationId !== 'CA-42') {
-          const ext = buildInterpolatedStops(stations.jr_tokaido_atami_toyohashi, 'CA-42', 'CA-17', UP_TOYOHASHI_PASS, UP_FUJI_ARR, {
-            firstPassing: true, lastPassing: false,
-          });
-          prependStops(tr, ext);
-        }
+        const idx17 = tr.stops.findIndex((s) => s.stationId === 'CA-17');
+        if (idx17 !== -1) tr.stops = tr.stops.slice(idx17);
+        const ext = buildInterpolatedStops(stations.jr_tokaido_atami_toyohashi, 'CA-42', 'CA-17', UP_TOYOHASHI_PASS, UP_FUJI_ARR, {
+          firstPassing: true, lastPassing: false,
+        });
+        prependStops(tr, ext);
         tr.cars = 7;
         tr.customDestination = '東京';
       }
@@ -687,8 +695,27 @@ function bridgeSunriseExpress() {
       linkPair(prevIzUp, tAtamiIzumoUp);
       linkPair(prevSeUp, tAtamiSetoUp);
 
-      // 既存 jr_tokaido (熱海 -> 東京)
-      linkPair(tAtamiIzumoUp, tTokaidoUp);
+      // 既存 jr_tokaido (熱海 -> 東京): 出雲・瀬戸を7両+7両で対称併結
+      tTokaidoUp.trainName = 'サンライズ瀬戸';
+      tTokaidoUp.cars = 7;
+      tTokaidoUp.customOrigin = '高松';
+      tTokaidoUp.customDestination = '東京';
+      const tTokaidoIzumoUp = upsertTrip(data.jr_tokaido, makeTrip({
+        tripId: `${dk}_INB_SR_jr_tokaido_izumo`,
+        lineId: 'jr_tokaido',
+        trainId: '5032M_IZUMO',
+        trainNumber: '5032M',
+        trainName: 'サンライズ出雲',
+        direction: 'inbound',
+        isHoliday,
+        customOrigin: '出雲市',
+        customDestination: '東京',
+        cars: 7,
+        stops: tTokaidoUp.stops.map((s) => ({ ...s })),
+      }));
+      setCoupling(tTokaidoIzumoUp, tTokaidoUp, 'JT-21', 'JT-01', '東京', '東京');
+      linkPair(tAtamiIzumoUp, tTokaidoIzumoUp);
+      linkPair(tAtamiSetoUp, tTokaidoUp);
     } else {
       console.warn(`  [WARN] ${dk} 上りの基準サンライズトリップが不足しています`);
     }
