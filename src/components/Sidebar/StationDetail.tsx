@@ -2,7 +2,14 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 import type { Station, ActiveTrain, Direction } from '../../types';
 import { StationBadge, TrainTypeBadge } from '../Common/Badges';
 import { getStationDepartures, getThroughChainTripIds, getStationAvailableDirections } from '../../data/timetableData';
-import { loadLinesTimetables, isLineLoaded, subscribeTimetableLoad } from '../../data/timetableLoader';
+import {
+  loadLinesTimetables,
+  loadStationTimetables,
+  isLineLoaded,
+  isStationTimetableLoaded,
+  subscribeTimetableLoad,
+  subscribeStationTimetableLoad,
+} from '../../data/timetableLoader';
 import { STATION_MAP } from '../../data/stations';
 import { getLine, getAlternateStations } from '../../data/linesRegistry';
 import { useSelection } from '../../contexts/SelectionContext';
@@ -40,18 +47,24 @@ export const StationDetail: React.FC<StationDetailProps> = ({
   const { selectedLineIds, addLines } = useSelection();
   const [timetableLoadTick, setTimetableLoadTick] = useState<number>(0);
 
-  // 表示路線外の駅へ切り替えた場合も含め、対象路線の時刻表をオンデマンド読込して再描画する
+  // 表示路線外の駅へ切り替えた場合も含め、対象路線の走行ダイヤ・駅別時刻表をオンデマンド読込して再描画する
   useEffect(() => {
-    const unsubscribe = subscribeTimetableLoad(() => {
-      setTimetableLoadTick((tick) => tick + 1);
-    });
+    const bump = () => setTimetableLoadTick((tick) => tick + 1);
+    const unsubGlobal = subscribeTimetableLoad(bump);
+    const unsubStation = subscribeStationTimetableLoad(bump);
     if (!isLineLoaded(station.lineId)) {
       loadLinesTimetables([station.lineId]);
     }
-    return unsubscribe;
+    if (!isStationTimetableLoaded(station.lineId)) {
+      loadStationTimetables([station.lineId]);
+    }
+    return () => {
+      unsubGlobal();
+      unsubStation();
+    };
   }, [station.lineId]);
 
-  const isTargetLineLoaded = isLineLoaded(station.lineId);
+  const isTargetLineLoaded = isLineLoaded(station.lineId) && isStationTimetableLoaded(station.lineId);
   const isLineDisplayed = selectedLineIds.includes(station.lineId);
 
   const line = getLine(station.lineId);

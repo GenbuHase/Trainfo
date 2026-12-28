@@ -14,8 +14,11 @@ import {
   loadLinesTimetables,
   subscribeTimetableLoad,
   areAllLinesLoaded,
+  getLoadedLineIds,
+  unloadUnusedLines,
+  setActiveDayMode,
+  getCombinedCompactTimetable,
 } from '../data/timetableLoader';
-import { getCombinedGlobalTimetable } from '../data/linesRegistry';
 import { setDynamicTestTrainTrips, getThroughChainTripIds } from '../data/timetableData';
 import {
   createTestTrainTrip,
@@ -131,23 +134,36 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
   const [timetableVersion, setTimetableVersion] = useState(0);
   const [isLoadingTimetables, setIsLoadingTimetables] = useState<boolean>(() => !areAllLinesLoaded(selectedLineIds));
 
-  // 選択路線の変更に合わせて未ロードのダイヤデータを非同期オンデマンド読み込み
+  // 選択路線・ダイヤ種別（平日/土休日）の変更に合わせて未ロードのダイヤデータを非同期オンデマンド読み込み＆不要路線の解放
+  const protectedLineIdsRef = useRef<LineId[]>([]);
   useEffect(() => {
     let isMounted = true;
+    const targetDayMode = simState.isHoliday ? 'holiday' : 'weekday';
+    setActiveDayMode(targetDayMode);
+
     const loadNeeded = async () => {
+      // 切り替え中の「旧エリア＋新エリア同時滞在」によるピークメモリ膨張を防ぐため、
+      // 新規ロードを開始する前に不要な旧路線を解放する
+      const keepLineIds = Array.from(new Set<LineId>([...selectedLineIds, ...protectedLineIdsRef.current]));
+      const keepSet = new Set<string>(keepLineIds);
+      const unusedCount = getLoadedLineIds().filter((id) => !keepSet.has(id)).length;
+      if (unusedCount > 5) {
+        unloadUnusedLines(keepLineIds);
+      }
+
       if (!areAllLinesLoaded(selectedLineIds)) {
         setIsLoadingTimetables(true);
       }
       await loadLinesTimetables(selectedLineIds);
       if (isMounted) {
-        setIsLoadingTimetables(false);
+        setIsLoadingTimetables(!areAllLinesLoaded(selectedLineIds));
       }
     };
     loadNeeded();
     return () => {
       isMounted = false;
     };
-  }, [selectedLineIds]);
+  }, [selectedLineIds, simState.isHoliday]);
 
   // 他の路線（直通追尾など）でダイヤがロードされた通知を受け取りシミュレーションを更新
   useEffect(() => {
@@ -175,10 +191,10 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     [simState, selectedLineIds]
   );
 
-  // 選択路線・ダイヤロード状態・臨時列車に応じた統合時刻表配列をメモ化（毎フレームの再結合を回避）
+  // 選択路線・ダイヤロード状態・臨時列車に応じた統合時刻表配列をメモ化（コンパクト形式のまま結合）
   const effectiveTimetable = useMemo(() => {
     void timetableVersion;
-    const baseTimetable = getCombinedGlobalTimetable(selectedLineIds);
+    const baseTimetable = getCombinedCompactTimetable(selectedLineIds);
     if (testTrainTrips.length === 0) {
       return baseTimetable;
     }
@@ -313,6 +329,22 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     onAddLines: addLines,
     currentSec: simState.currentSec,
   });
+
+  // 追尾中・直通先・試運転列車の路線を解放保護リストとして同期
+  useEffect(() => {
+    const ids = new Set<LineId>();
+    if (selectedTrain) {
+      ids.add(selectedTrain.lineId);
+      if (selectedTrain.throughLineId) ids.add(selectedTrain.throughLineId);
+      if (selectedTrain.prevLineId) ids.add(selectedTrain.prevLineId);
+    }
+    for (const trip of testTrainTrips) {
+      ids.add(trip.lineId);
+      if (trip.throughLineId) ids.add(trip.throughLineId);
+      if (trip.prevLineId) ids.add(trip.prevLineId);
+    }
+    protectedLineIdsRef.current = Array.from(ids);
+  }, [selectedTrain, testTrainTrips]);
 
   // 実時間に同期
   const syncRealTime = useCallback(() => {

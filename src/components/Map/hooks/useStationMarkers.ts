@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
 import type { Station, LineId } from '../../../types';
 import { getStations } from '../../../data/stations';
@@ -276,10 +276,24 @@ export function useStationMarkers({
   const prevSelectedStationIdRef = useRef<string | null>(null);
   const markersRef = useRef<Map<string, L.Layer>>(new Map());
   const prevStationLayerRef = useRef<L.LayerGroup | null>(null);
+  const [viewportVersion, setViewportVersion] = useState(0);
 
   useEffect(() => {
     onSelectStationRef.current = onSelectStation;
   }, [onSelectStation]);
+
+  // 地図のパン・ズーム完了時に駅マーカーの画面内カリングを再評価
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    const handleMoveEnd = () => {
+      setViewportVersion((v) => v + 1);
+    };
+    map.on('moveend zoomend', handleMoveEnd);
+    return () => {
+      map.off('moveend zoomend', handleMoveEnd);
+    };
+  }, [mapRef]);
 
   useEffect(() => {
     selectedStationIdRef.current = selectedStation?.id ?? null;
@@ -309,9 +323,15 @@ export function useStationMarkers({
     }
 
     const stations = getStations(selectedLineIds);
-    const stationIdSet = new Set(stations.map((s) => s.id));
+    // パン操作時のチラつきを抑えるため、表示範囲に25%の余白を持たせて画面外駅マーカーをカリング
+    const paddedBounds = map.getBounds().pad(0.25);
+    const currentSelectedId = selectedStationIdRef.current;
+    const visibleStations = stations.filter(
+      (s) => s.id === currentSelectedId || paddedBounds.contains([s.lat, s.lng])
+    );
+    const stationIdSet = new Set(visibleStations.map((s) => s.id));
 
-    // 不要になったマーカー（およびサブマーカー・連絡線）を削除
+    // 不要になったマーカー（画面外または路線解除、サブマーカー・連絡線含む）を削除
     for (const [key, marker] of markersRef.current.entries()) {
       const baseStId = key.split('_platform_')[0];
       if (!stationIdSet.has(baseStId)) {
@@ -324,7 +344,7 @@ export function useStationMarkers({
     const isHighZoom = currentZoom >= SEPARATED_PLATFORM_ZOOM_THRESHOLD;
 
     // 代表駅マーカーの追加
-    stations.forEach((st) => {
+    visibleStations.forEach((st) => {
       const line = getLine(st.lineId);
       const stationColor = line?.lineColor || '#004b97';
       const accentColor = line?.accentColor || '#ed6d00';
@@ -399,10 +419,10 @@ export function useStationMarkers({
       layer,
       markersRef.current,
       selectedStationIdRef.current,
-      stations,
+      visibleStations,
       (s) => onSelectStationRef.current(s)
     );
-  }, [mapRef, stationLayerRef, selectedLineIds]);
+  }, [mapRef, stationLayerRef, selectedLineIds, viewportVersion]);
 
   // 2. ズーム変更時の分離ホーム展開/格納同期（案B: 高ズーム時に自動展開）
   useEffect(() => {

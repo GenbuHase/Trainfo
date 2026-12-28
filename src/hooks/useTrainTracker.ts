@@ -2,6 +2,13 @@ import { useEffect, useRef, useMemo } from 'react';
 import type { ActiveTrain, LineId } from '../types';
 import { STATION_MAP } from '../data/stations';
 import {
+  expandTripStops,
+  getTripStopCount,
+  getTripStopStationId,
+  getTripStopIsPassing,
+  tripFindStopIndex,
+} from '../utils/compactTimetable';
+import {
   getThroughChainTrips,
   timeStringToSeconds,
   getGlobalTripMap,
@@ -37,7 +44,7 @@ function findAllCouplingConfigs(tripId: string): CouplingConfigItem[] {
   const seenTripIds = new Set<string>();
 
   const chainTrips = getThroughChainTrips(tripId);
-  const allTrips = chainTrips.length > 0 ? chainTrips : [tripMap.get(tripId)].filter(Boolean) as import('../types').TimetableTrip[];
+  const allTrips = chainTrips.length > 0 ? chainTrips : [tripMap.get(tripId)].filter(Boolean) as import('../utils/compactTimetable').AnyTimetableTrip[];
 
   for (const t of allTrips) {
     if (t.coupling && !seenTripIds.has(t.tripId)) {
@@ -184,11 +191,14 @@ export function useTrainTracker({
           if (secondaryTrip) {
             // 次の停車駅（nextStopStationId）の算出
             let nextStop = primaryCandidate.nextStopStationId;
-            const curIdx = secondaryTrip.stops.findIndex((s) => s.stationId === primaryCandidate.currentStationId);
+            const secCount = getTripStopCount(secondaryTrip);
+            const curIdx = primaryCandidate.currentStationId
+              ? tripFindStopIndex(secondaryTrip, primaryCandidate.currentStationId)
+              : -1;
             const searchStartIdx = curIdx >= 0 ? curIdx + 1 : 0;
-            for (let i = searchStartIdx; i < secondaryTrip.stops.length; i++) {
-              if (!secondaryTrip.stops[i].isPassing) {
-                nextStop = secondaryTrip.stops[i].stationId;
+            for (let i = searchStartIdx; i < secCount; i++) {
+              if (!getTripStopIsPassing(secondaryTrip, i)) {
+                nextStop = getTripStopStationId(secondaryTrip, i);
                 break;
               }
             }
@@ -228,7 +238,7 @@ export function useTrainTracker({
               delayMinutes: primaryCandidate.delayMinutes,
               departureTime: primaryCandidate.departureTime,
               arrivalTimeNext: primaryCandidate.arrivalTimeNext,
-              stops: secondaryTrip.stops,
+              stops: expandTripStops(secondaryTrip),
             };
             return delegatedSecondaryTrain;
           }
