@@ -8,8 +8,25 @@ export interface LineTimetableData {
   trackGeometry: TrackSegment[];
 }
 
+export type DayMode = 'weekday' | 'holiday' | 'all';
+
 // 駅時刻表のオンデマンドLRUキャッシュ上限（100路線表示時に全路線の駅時刻表が常駐するのを防止）
 const MAX_CACHED_STATION_TIMETABLES = 12;
+
+// 100路線同時ロード時のJSON.parseピークメモリを抑えるため、同時ロード数を制限
+const LOAD_CONCURRENCY = 6;
+
+// 現在保持すべきダイヤ種別（'all' はスクリプト互換用。アプリ起動時は SimulationContext から設定される）
+let activeDayMode: DayMode = 'all';
+
+// 路線ごとの globalTimetable がどのダイヤ種別で保持されているかを記録
+const loadedLineDayMode = new Map<string, DayMode>();
+
+function filterTimetableByDayMode(trips: TimetableTrip[], mode: DayMode): TimetableTrip[] {
+  if (mode === 'all') return trips;
+  const wantHoliday = mode === 'holiday';
+  return trips.filter((t) => t.isHoliday === wantHoliday);
+}
 
 // 各路線の JSON アセット URL をオンデマンドで取得する辞書（JSON 全文の JS トランスパイルを完全回避）
 let globalTimetableUrls: Record<string, () => Promise<string>> | null = null;
@@ -34,10 +51,38 @@ try {
 }
 
 /**
+ * 指定された路線IDの走行ダイヤ JSON（globalTimetable.json）のみをオンデマンドで読み込み、
+ * 必要なダイヤ種別（平日 or 土休日）のみを抽出して返す（不要側の参照を即座に破棄）
+ */
+async function loadLineGlobalTimetableOnly(lineId: LineId, mode: DayMode): Promise<TimetableTrip[]> {
+  const gKey = `./lines/${lineId}/globalTimetable.json`;
+
+  if (globalTimetableUrls && globalTimetableUrls[gKey]) {
+    const gUrl = await globalTimetableUrls[gKey]();
+    const gRes = await fetch(gUrl);
+    if (!gRes.ok) {
+      throw new Error(`Failed to fetch globalTimetable JSON for line ${lineId}: ${gRes.status}`);
+    }
+    const raw = (await gRes.json()) as TimetableTrip[];
+    return filterTimetableByDayMode(raw, mode);
+  }
+
+  const dynamicFs = 'fs/promises';
+  const dynamicPath = 'path';
+  const fs: any = await import(/* @vite-ignore */ dynamicFs);
+  const path: any = await import(/* @vite-ignore */ dynamicPath);
+  const proc = (globalThis as unknown as { process?: { cwd: () => string } }).process;
+  const cwd = proc ? proc.cwd() : '.';
+  const dir = path.resolve(cwd, `src/data/lines/${lineId}`);
+  const gRaw = await fs.readFile(path.join(dir, 'globalTimetable.json'), 'utf-8');
+  return filterTimetableByDayMode(JSON.parse(gRaw) as TimetableTrip[], mode);
+}
+
+/**
  * 指定された路線IDの走行ダイヤ・軌道ジオメトリ JSON をオンデマンドで読み込む
  * （stationTimetables.json はデータサイズが同等のため分離し、駅詳細・時刻表表示時に遅延ロードする）
  */
-async function loadLineTimetableData(lineId: LineId): Promise<LineTimetableData> {
+async function loadLineTimetableData(lineId: LineId, mode: DayMode): Promise<LineTimetableData> {
   const gKey = `./lines/${lineId}/globalTimetable.json`;
   const tKey = `./lines/${lineId}/trackGeometry.json`;
 
@@ -61,12 +106,15 @@ async function loadLineTimetableData(lineId: LineId): Promise<LineTimetableData>
       throw new Error(`Failed to fetch timetable/geometry JSON for line ${lineId}: ${gRes.status} / ${tRes.status}`);
     }
 
-    const [globalTimetable, trackGeometry] = await Promise.all([
+    const [rawGlobalTimetable, trackGeometry] = await Promise.all([
       gRes.json() as Promise<TimetableTrip[]>,
       tRes.json() as Promise<TrackSegment[]>,
     ]);
 
-    return { globalTimetable, trackGeometry };
+    return {
+      globalTimetable: filterTimetableByDayMode(rawGlobalTimetable, mode),
+      trackGeometry,
+    };
   }
 
   // Node.js (tsx) 環境向けフォールバック: fs で直接読み込む
@@ -82,7 +130,7 @@ async function loadLineTimetableData(lineId: LineId): Promise<LineTimetableData>
     fs.readFile(path.join(dir, 'trackGeometry.json'), 'utf-8'),
   ]);
   return {
-    globalTimetable: JSON.parse(gRaw),
+    globalTimetable: filterTimetableByDayMode(JSON.parse(gRaw) as TimetableTrip[], mode),
     trackGeometry: JSON.parse(tRaw),
   };
 }
@@ -174,42 +222,112 @@ function touchStationTimetableLRU(lineId: string) {
 }
 
 /**
+ * 現在アクティブなダイヤ種別（平日 / 土休日 / 全件）を設定する。
+ * すでに別モードで読み込み済みの路線がある場合、非アクティブ側のトリップを解放し、
+ * 必要に応じてアクティブ側のデータを再取得して差し替える（trackSegments は再利用）。
+ */
+export function setActiveDayMode(mode: DayMode): void {
+  if (activeDayMode === mode) return;
+  activeDayMode = mode;
+
+  if (mode === 'all') return;
+
+  // すでに 'all' でロード済みの路線はその場で不要側をフィルタ破棄してメモリを即解放
+  let filteredAny = false;
+  for (const id of loadedLinesSet) {
+    const lineMode = loadedLineDayMode.get(id);
+    if (lineMode === 'all') {
+      const line = LINES_REGISTRY[id as LineId];
+      if (line) {
+        line.globalTimetable = filterTimetableByDayMode(line.globalTimetable, mode);
+        loadedLineDayMode.set(id, mode);
+        filteredAny = true;
+      }
+    }
+  }
+  if (filteredAny) {
+    notifyListeners();
+  }
+}
+
+export function getActiveDayMode(): DayMode {
+  return activeDayMode;
+}
+
+function isLineLoadedForCurrentMode(lineId: string): boolean {
+  if (!loadedLinesSet.has(lineId)) return false;
+  if (activeDayMode === 'all') return true;
+  const lineMode = loadedLineDayMode.get(lineId);
+  return lineMode === activeDayMode || lineMode === 'all';
+}
+
+/**
  * 指定された路線群の走行ダイヤ・軌道ジオメトリを非同期・オンデマンドでロード
+ * （LOAD_CONCURRENCY ごとにチャンク処理し、大量同時ロード時の JSON.parse ピークメモリを抑制）
  */
 export async function loadLinesTimetables(lineIds: LineId[]): Promise<void> {
-  const needed = lineIds.filter((id) => !loadedLinesSet.has(id) && Boolean(LINES_REGISTRY[id]));
+  const targetMode = activeDayMode;
+  const needed = Array.from(
+    new Set(lineIds.filter((id) => !isLineLoadedForCurrentMode(id) && Boolean(LINES_REGISTRY[id])))
+  );
   if (needed.length === 0) return;
 
-  const promises: Promise<void>[] = [];
+  let loadedAny = false;
 
-  for (const id of needed) {
-    if (inFlightLoads.has(id)) {
-      promises.push(inFlightLoads.get(id)!);
-      continue;
+  for (let i = 0; i < needed.length; i += LOAD_CONCURRENCY) {
+    const chunk = needed.slice(i, i + LOAD_CONCURRENCY);
+    const promises: Promise<void>[] = [];
+
+    for (const id of chunk) {
+      const flightKey = `${id}:${targetMode}`;
+      if (inFlightLoads.has(flightKey)) {
+        promises.push(inFlightLoads.get(flightKey)!);
+        continue;
+      }
+
+      const loadPromise = (async () => {
+        try {
+          const line = LINES_REGISTRY[id];
+          if (!line) return;
+
+          // すでに trackSegments を保持している場合（平日↔土休日切り替え時など）は globalTimetable のみ差し替える
+          const hasTrackSegments = loadedLinesSet.has(id) && line.trackSegments.length > 0;
+          if (hasTrackSegments) {
+            const globalTimetable = await loadLineGlobalTimetableOnly(id, targetMode);
+            // ロード完了時点でも mode が変わっていなければ反映（競合による古いデータ上書きを防止）
+            if (activeDayMode === targetMode || targetMode === 'all') {
+              line.globalTimetable = globalTimetable;
+              loadedLineDayMode.set(id, targetMode);
+              loadedLinesSet.add(id);
+              loadedAny = true;
+            }
+          } else {
+            const data = await loadLineTimetableData(id, targetMode);
+            if (activeDayMode === targetMode || targetMode === 'all') {
+              line.globalTimetable = data.globalTimetable;
+              line.trackSegments = data.trackGeometry;
+              loadedLineDayMode.set(id, targetMode);
+              loadedLinesSet.add(id);
+              loadedAny = true;
+            }
+          }
+        } catch (err) {
+          console.error(`[TimetableLoader] Failed to load timetable for line ${id}:`, err);
+        } finally {
+          inFlightLoads.delete(flightKey);
+        }
+      })();
+
+      inFlightLoads.set(flightKey, loadPromise);
+      promises.push(loadPromise);
     }
 
-    const loadPromise = (async () => {
-      try {
-        const data = await loadLineTimetableData(id);
-        const line = LINES_REGISTRY[id];
-        if (line) {
-          line.globalTimetable = data.globalTimetable;
-          line.trackSegments = data.trackGeometry;
-        }
-        loadedLinesSet.add(id);
-      } catch (err) {
-        console.error(`[TimetableLoader] Failed to load timetable for line ${id}:`, err);
-      } finally {
-        inFlightLoads.delete(id);
-      }
-    })();
-
-    inFlightLoads.set(id, loadPromise);
-    promises.push(loadPromise);
+    await Promise.all(promises);
   }
 
-  await Promise.all(promises);
-  notifyListeners();
+  if (loadedAny) {
+    notifyListeners();
+  }
 }
 
 /**
@@ -266,13 +384,14 @@ export function unloadUnusedLines(keepLineIds: LineId[]): number {
   let unloadedCount = 0;
 
   for (const id of Array.from(loadedLinesSet)) {
-    if (keepSet.has(id) || inFlightLoads.has(id)) continue;
+    if (keepSet.has(id) || inFlightLoads.has(`${id}:${activeDayMode}`)) continue;
     const line = LINES_REGISTRY[id as LineId];
     if (line) {
       line.globalTimetable = [];
       line.trackSegments = [];
     }
     loadedLinesSet.delete(id);
+    loadedLineDayMode.delete(id);
     unloadedCount++;
   }
 
@@ -298,10 +417,10 @@ export function unloadUnusedLines(keepLineIds: LineId[]): number {
 }
 
 /**
- * 指定路線がすでにロード済みかどうか
+ * 指定路線が現在のダイヤ種別向けにロード済みかどうか
  */
 export function isLineLoaded(lineId: LineId): boolean {
-  return loadedLinesSet.has(lineId);
+  return isLineLoadedForCurrentMode(lineId);
 }
 
 /**
@@ -312,10 +431,10 @@ export function isStationTimetableLoaded(lineId: LineId): boolean {
 }
 
 /**
- * 指定路線群がすべてロード済みかどうか
+ * 指定路線群が現在のダイヤ種別向けにすべてロード済みかどうか
  */
 export function areAllLinesLoaded(lineIds: LineId[]): boolean {
-  return lineIds.every((id) => loadedLinesSet.has(id));
+  return lineIds.every((id) => isLineLoadedForCurrentMode(id));
 }
 
 /**

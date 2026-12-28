@@ -16,6 +16,7 @@ import {
   areAllLinesLoaded,
   getLoadedLineIds,
   unloadUnusedLines,
+  setActiveDayMode,
 } from '../data/timetableLoader';
 import { getCombinedGlobalTimetable } from '../data/linesRegistry';
 import { setDynamicTestTrainTrips, getThroughChainTripIds } from '../data/timetableData';
@@ -133,17 +134,20 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
   const [timetableVersion, setTimetableVersion] = useState(0);
   const [isLoadingTimetables, setIsLoadingTimetables] = useState<boolean>(() => !areAllLinesLoaded(selectedLineIds));
 
-  // 選択路線の変更に合わせて未ロードのダイヤデータを非同期オンデマンド読み込み＆不要路線の解放
+  // 選択路線・ダイヤ種別（平日/土休日）の変更に合わせて未ロードのダイヤデータを非同期オンデマンド読み込み＆不要路線の解放
   const protectedLineIdsRef = useRef<LineId[]>([]);
   useEffect(() => {
     let isMounted = true;
+    const targetDayMode = simState.isHoliday ? 'holiday' : 'weekday';
+    setActiveDayMode(targetDayMode);
+
     const loadNeeded = async () => {
       if (!areAllLinesLoaded(selectedLineIds)) {
         setIsLoadingTimetables(true);
       }
       await loadLinesTimetables(selectedLineIds);
       if (isMounted) {
-        setIsLoadingTimetables(false);
+        setIsLoadingTimetables(!areAllLinesLoaded(selectedLineIds));
         // 選択解除された不要路線がバッファ（5路線）を超えたらメモリを解放する
         const keepLineIds = Array.from(new Set<LineId>([...selectedLineIds, ...protectedLineIdsRef.current]));
         const keepSet = new Set<string>(keepLineIds);
@@ -157,7 +161,7 @@ export const SimulationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     return () => {
       isMounted = false;
     };
-  }, [selectedLineIds]);
+  }, [selectedLineIds, simState.isHoliday]);
 
   // 他の路線（直通追尾など）でダイヤがロードされた通知を受け取りシミュレーションを更新
   useEffect(() => {
