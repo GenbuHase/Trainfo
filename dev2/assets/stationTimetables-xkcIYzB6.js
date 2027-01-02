@@ -1,0 +1,1 @@
+var e=new URL(`stationTimetables-CL7i-afm.json`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-hqBTSD-R.json`,import.meta.url).href;export{e as default};

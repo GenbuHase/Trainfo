@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-DmkHSf_f.json`,import.meta.url).href;export{e as default};

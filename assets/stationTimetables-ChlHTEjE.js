@@ -1,0 +1,1 @@
+var e=new URL(`stationTimetables-DN-acGHi.json`,import.meta.url).href;export{e as default};

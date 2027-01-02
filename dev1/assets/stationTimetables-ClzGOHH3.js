@@ -1,0 +1,1 @@
+var e=new URL(`stationTimetables-DMVgml1v.json`,import.meta.url).href;export{e as default};

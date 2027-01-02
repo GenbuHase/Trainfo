@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-FQog-Bf6.json`,import.meta.url).href;export{e as default};

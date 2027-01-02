@@ -1,0 +1,1 @@
+var e=new URL(`stationTimetables-Dbt-DWtH.json`,import.meta.url).href;export{e as default};

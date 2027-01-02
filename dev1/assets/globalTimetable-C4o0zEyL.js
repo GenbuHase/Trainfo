@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-C_a_KeUr.json`,import.meta.url).href;export{e as default};

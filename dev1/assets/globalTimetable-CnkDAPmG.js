@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-CvIPyFy8.json`,import.meta.url).href;export{e as default};

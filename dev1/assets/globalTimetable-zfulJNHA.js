@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-BBJUGF2p.json`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-DnlSf4fs.json`,import.meta.url).href;export{e as default};

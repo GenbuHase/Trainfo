@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-Cod6eJK9.json`,import.meta.url).href;export{e as default};

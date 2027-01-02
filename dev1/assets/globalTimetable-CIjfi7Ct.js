@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-3w-N3GPR.json`,import.meta.url).href;export{e as default};

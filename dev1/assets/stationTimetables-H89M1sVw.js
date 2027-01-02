@@ -1,0 +1,1 @@
+var e=new URL(`stationTimetables-Buw-DeW-.json`,import.meta.url).href;export{e as default};

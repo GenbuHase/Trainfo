@@ -1,0 +1,6280 @@
+[
+  {
+    "tripId": "WD_OUT_JRGT-01_0458_31808",
+    "lineId": "jr_gantoku",
+    "trainId": "31808",
+    "trainNumber": "2221D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "04:58:00",
+        "departureTime": "04:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "05:03:00",
+        "departureTime": "05:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "05:07:00",
+        "departureTime": "05:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "05:13:00",
+        "departureTime": "05:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "05:28:00",
+        "departureTime": "05:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "05:33:00",
+        "departureTime": "05:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "05:43:00",
+        "departureTime": "05:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "05:51:00",
+        "departureTime": "05:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "05:55:00",
+        "departureTime": "05:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "05:59:00",
+        "departureTime": "06:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "06:03:00",
+        "departureTime": "06:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "06:11:00",
+        "departureTime": "06:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "06:14:00",
+        "departureTime": "06:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "06:20:00",
+        "departureTime": "06:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_0620_31808",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_INB_JRGT-07_0552_31820",
+    "lineId": "jr_gantoku",
+    "trainId": "31820",
+    "trainNumber": "2222D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-07",
+    "destinationStationId": "JRGT-01",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "05:56:00",
+        "departureTime": "05:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "06:00:00",
+        "departureTime": "06:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "06:11:00",
+        "departureTime": "06:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:17:00",
+        "departureTime": "06:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "06:21:00",
+        "departureTime": "06:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_0553_31904",
+    "lineId": "jr_gantoku",
+    "trainId": "31904",
+    "trainNumber": "2224D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "05:58:00",
+        "departureTime": "05:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "06:02:00",
+        "departureTime": "06:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "06:07:00",
+        "departureTime": "06:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "06:10:00",
+        "departureTime": "06:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "06:14:00",
+        "departureTime": "06:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "06:18:00",
+        "departureTime": "06:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "06:25:00",
+        "departureTime": "06:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "06:30:00",
+        "departureTime": "06:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "06:37:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "06:41:00",
+        "departureTime": "06:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "06:52:00",
+        "departureTime": "06:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:57:00",
+        "departureTime": "06:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "07:01:00",
+        "departureTime": "07:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "07:07:00",
+        "departureTime": "07:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_0556_31809",
+    "lineId": "jr_gantoku",
+    "trainId": "31809",
+    "trainNumber": "2223D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "05:56:00",
+        "departureTime": "05:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "06:01:00",
+        "departureTime": "06:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:05:00",
+        "departureTime": "06:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "06:11:00",
+        "departureTime": "06:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "06:23:00",
+        "departureTime": "06:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "06:32:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "06:41:00",
+        "departureTime": "06:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "06:49:00",
+        "departureTime": "06:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "06:56:00",
+        "departureTime": "06:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "07:00:00",
+        "departureTime": "07:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "07:03:00",
+        "departureTime": "07:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "07:08:00",
+        "departureTime": "07:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "07:18:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_0720_31809",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_0627_31905",
+    "lineId": "jr_gantoku",
+    "trainId": "31905",
+    "trainNumber": "2226D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "06:25:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "06:32:00",
+        "departureTime": "06:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "06:36:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "06:42:00",
+        "departureTime": "06:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "06:52:00",
+        "departureTime": "07:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "07:07:00",
+        "departureTime": "07:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "07:36:00",
+        "departureTime": "07:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "07:42:00",
+        "departureTime": "07:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "07:46:00",
+        "departureTime": "07:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "07:53:00",
+        "departureTime": "07:53:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_0637_31810",
+    "lineId": "jr_gantoku",
+    "trainId": "31810",
+    "trainNumber": "2225D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "06:37:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "06:42:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:46:00",
+        "departureTime": "06:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "06:52:00",
+        "departureTime": "06:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "07:04:00",
+        "departureTime": "07:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "07:08:00",
+        "departureTime": "07:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "07:13:00",
+        "departureTime": "07:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "07:18:00",
+        "departureTime": "07:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "07:26:00",
+        "departureTime": "07:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "07:34:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "07:38:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "07:43:00",
+        "departureTime": "07:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "07:46:00",
+        "departureTime": "07:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "07:52:00",
+        "departureTime": "07:54:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_0754_31810",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_0639_25279",
+    "lineId": "jr_gantoku",
+    "trainId": "25279",
+    "trainNumber": "522D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "06:42:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "06:49:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_0656_25269",
+    "lineId": "jr_gantoku",
+    "trainId": "25269",
+    "trainNumber": "521D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "06:56:00",
+        "departureTime": "06:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "07:02:00",
+        "departureTime": "07:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "07:06:00",
+        "departureTime": "07:06:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_0719_31906",
+    "lineId": "jr_gantoku",
+    "trainId": "31906",
+    "trainNumber": "2228D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "07:16:00",
+        "departureTime": "07:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "07:24:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "07:28:00",
+        "departureTime": "07:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "07:42:00",
+        "departureTime": "07:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "07:50:00",
+        "departureTime": "07:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "07:57:00",
+        "departureTime": "07:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "08:09:00",
+        "departureTime": "08:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "08:13:00",
+        "departureTime": "08:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "08:24:00",
+        "departureTime": "08:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "08:34:00",
+        "departureTime": "08:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "08:42:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_0719_31811",
+    "lineId": "jr_gantoku",
+    "trainId": "31811",
+    "trainNumber": "2227D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "07:19:00",
+        "departureTime": "07:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "07:24:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "07:29:00",
+        "departureTime": "07:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "07:36:00",
+        "departureTime": "07:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "07:48:00",
+        "departureTime": "07:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "07:52:00",
+        "departureTime": "07:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "07:57:00",
+        "departureTime": "08:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "08:08:00",
+        "departureTime": "08:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "08:16:00",
+        "departureTime": "08:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "08:19:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "08:23:00",
+        "departureTime": "08:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "08:27:00",
+        "departureTime": "08:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "08:32:00",
+        "departureTime": "08:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "08:35:00",
+        "departureTime": "08:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:44:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_0844_31811",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_0757_25280",
+    "lineId": "jr_gantoku",
+    "trainId": "25280",
+    "trainNumber": "524D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "07:55:00",
+        "departureTime": "07:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_0802_31907",
+    "lineId": "jr_gantoku",
+    "trainId": "31907",
+    "trainNumber": "2230D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "07:56:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "08:12:00",
+        "departureTime": "08:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "08:18:00",
+        "departureTime": "08:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "08:33:00",
+        "departureTime": "08:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "08:38:00",
+        "departureTime": "08:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "08:45:00",
+        "departureTime": "08:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "08:56:00",
+        "departureTime": "08:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "09:11:00",
+        "departureTime": "09:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "09:16:00",
+        "departureTime": "09:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "09:26:00",
+        "departureTime": "09:26:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_0808_31812",
+    "lineId": "jr_gantoku",
+    "trainId": "31812",
+    "trainNumber": "2229D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "08:08:00",
+        "departureTime": "08:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "08:13:00",
+        "departureTime": "08:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "08:17:00",
+        "departureTime": "08:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "08:25:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "08:45:00",
+        "departureTime": "08:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "08:59:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "09:07:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "09:10:00",
+        "departureTime": "09:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "09:14:00",
+        "departureTime": "09:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "09:17:00",
+        "departureTime": "09:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "09:22:00",
+        "departureTime": "09:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "09:25:00",
+        "departureTime": "09:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:34:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_0934_31812",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_0828_25270",
+    "lineId": "jr_gantoku",
+    "trainId": "25270",
+    "trainNumber": "523D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "08:28:00",
+        "departureTime": "08:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "08:34:00",
+        "departureTime": "08:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "08:38:00",
+        "departureTime": "08:38:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_0926_25281",
+    "lineId": "jr_gantoku",
+    "trainId": "25281",
+    "trainNumber": "526D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "09:26:00",
+        "departureTime": "09:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "09:29:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "09:36:00",
+        "departureTime": "09:36:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_0953_25271",
+    "lineId": "jr_gantoku",
+    "trainId": "25271",
+    "trainNumber": "525D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "09:53:00",
+        "departureTime": "09:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "09:58:00",
+        "departureTime": "09:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "10:02:00",
+        "departureTime": "10:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_1049_25282",
+    "lineId": "jr_gantoku",
+    "trainId": "25282",
+    "trainNumber": "528D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "10:49:00",
+        "departureTime": "10:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "10:52:00",
+        "departureTime": "10:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "10:59:00",
+        "departureTime": "10:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1108_25272",
+    "lineId": "jr_gantoku",
+    "trainId": "25272",
+    "trainNumber": "527D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "11:08:00",
+        "departureTime": "11:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "11:14:00",
+        "departureTime": "11:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "11:17:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_1120_31908",
+    "lineId": "jr_gantoku",
+    "trainId": "31908",
+    "trainNumber": "2232D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "11:19:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "11:25:00",
+        "departureTime": "11:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "11:29:00",
+        "departureTime": "11:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "11:34:00",
+        "departureTime": "11:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "11:37:00",
+        "departureTime": "11:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "11:45:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "11:51:00",
+        "departureTime": "11:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "11:57:00",
+        "departureTime": "12:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "12:12:00",
+        "departureTime": "12:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "12:22:00",
+        "departureTime": "12:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "12:28:00",
+        "departureTime": "12:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "12:31:00",
+        "departureTime": "12:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1126_31813",
+    "lineId": "jr_gantoku",
+    "trainId": "31813",
+    "trainNumber": "2231D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "11:26:00",
+        "departureTime": "11:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "11:31:00",
+        "departureTime": "11:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "11:35:00",
+        "departureTime": "11:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "11:41:00",
+        "departureTime": "11:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "11:53:00",
+        "departureTime": "11:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "11:57:00",
+        "departureTime": "11:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "12:01:00",
+        "departureTime": "12:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "12:09:00",
+        "departureTime": "12:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "12:16:00",
+        "departureTime": "12:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "12:23:00",
+        "departureTime": "12:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "12:27:00",
+        "departureTime": "12:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "12:31:00",
+        "departureTime": "12:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "12:35:00",
+        "departureTime": "12:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:41:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_1241_31813",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1326_31814",
+    "lineId": "jr_gantoku",
+    "trainId": "31814",
+    "trainNumber": "2233D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "13:26:00",
+        "departureTime": "13:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "13:31:00",
+        "departureTime": "13:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "13:36:00",
+        "departureTime": "13:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "13:42:00",
+        "departureTime": "13:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "13:54:00",
+        "departureTime": "13:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "13:57:00",
+        "departureTime": "13:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "14:07:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "14:15:00",
+        "departureTime": "14:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "14:21:00",
+        "departureTime": "14:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "14:25:00",
+        "departureTime": "14:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "14:28:00",
+        "departureTime": "14:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "14:33:00",
+        "departureTime": "14:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "14:36:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "14:41:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_1442_31814",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_1328_25283",
+    "lineId": "jr_gantoku",
+    "trainId": "25283",
+    "trainNumber": "530D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "13:31:00",
+        "departureTime": "13:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "13:38:00",
+        "departureTime": "13:38:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_1353_31909",
+    "lineId": "jr_gantoku",
+    "trainId": "31909",
+    "trainNumber": "2234D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "13:52:00",
+        "departureTime": "13:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "13:58:00",
+        "departureTime": "13:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "14:01:00",
+        "departureTime": "14:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "14:07:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "14:10:00",
+        "departureTime": "14:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "14:13:00",
+        "departureTime": "14:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "14:18:00",
+        "departureTime": "14:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "14:25:00",
+        "departureTime": "14:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "14:35:00",
+        "departureTime": "14:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "14:39:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "14:50:00",
+        "departureTime": "14:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "14:55:00",
+        "departureTime": "14:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "14:59:00",
+        "departureTime": "14:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "15:05:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1426_25273",
+    "lineId": "jr_gantoku",
+    "trainId": "25273",
+    "trainNumber": "529D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "14:26:00",
+        "departureTime": "14:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "14:31:00",
+        "departureTime": "14:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "14:35:00",
+        "departureTime": "14:35:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_1524_25284",
+    "lineId": "jr_gantoku",
+    "trainId": "25284",
+    "trainNumber": "532D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "15:23:00",
+        "departureTime": "15:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "15:27:00",
+        "departureTime": "15:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "15:33:00",
+        "departureTime": "15:33:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_1552_31910",
+    "lineId": "jr_gantoku",
+    "trainId": "31910",
+    "trainNumber": "2236D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "15:51:00",
+        "departureTime": "15:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "15:57:00",
+        "departureTime": "15:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "16:06:00",
+        "departureTime": "16:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "16:09:00",
+        "departureTime": "16:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "16:12:00",
+        "departureTime": "16:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "16:16:00",
+        "departureTime": "16:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "16:34:00",
+        "departureTime": "16:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "16:38:00",
+        "departureTime": "16:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "16:49:00",
+        "departureTime": "16:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "16:54:00",
+        "departureTime": "16:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "16:58:00",
+        "departureTime": "16:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "17:05:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1552_31815",
+    "lineId": "jr_gantoku",
+    "trainId": "31815",
+    "trainNumber": "2235D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "15:52:00",
+        "departureTime": "15:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "15:58:00",
+        "departureTime": "15:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "16:08:00",
+        "departureTime": "16:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "16:34:00",
+        "departureTime": "16:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "16:41:00",
+        "departureTime": "16:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "16:45:00",
+        "departureTime": "16:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "16:49:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "16:53:00",
+        "departureTime": "16:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "16:57:00",
+        "departureTime": "16:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "17:01:00",
+        "departureTime": "17:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "17:06:00",
+        "departureTime": "17:08:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_1708_31815",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1620_25274",
+    "lineId": "jr_gantoku",
+    "trainId": "25274",
+    "trainNumber": "531D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "16:29:00",
+        "departureTime": "16:29:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_1715_31911",
+    "lineId": "jr_gantoku",
+    "trainId": "31911",
+    "trainNumber": "2238D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "17:12:00",
+        "departureTime": "17:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "17:24:00",
+        "departureTime": "17:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "17:33:00",
+        "departureTime": "17:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "17:37:00",
+        "departureTime": "17:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "17:41:00",
+        "departureTime": "17:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "17:48:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "17:54:00",
+        "departureTime": "17:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "18:04:00",
+        "departureTime": "18:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "18:15:00",
+        "departureTime": "18:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "18:20:00",
+        "departureTime": "18:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "18:24:00",
+        "departureTime": "18:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "18:31:00",
+        "departureTime": "18:31:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1717_31816",
+    "lineId": "jr_gantoku",
+    "trainId": "31816",
+    "trainNumber": "2237D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "17:17:00",
+        "departureTime": "17:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "17:22:00",
+        "departureTime": "17:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "17:26:00",
+        "departureTime": "17:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "17:33:00",
+        "departureTime": "17:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "17:45:00",
+        "departureTime": "17:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "17:48:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "17:53:00",
+        "departureTime": "17:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "17:59:00",
+        "departureTime": "17:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "18:06:00",
+        "departureTime": "18:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "18:13:00",
+        "departureTime": "18:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "18:17:00",
+        "departureTime": "18:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "18:21:00",
+        "departureTime": "18:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "18:24:00",
+        "departureTime": "18:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "18:30:00",
+        "departureTime": "18:32:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_1832_31816",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_1718_25285",
+    "lineId": "jr_gantoku",
+    "trainId": "25285",
+    "trainNumber": "534D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "17:18:00",
+        "departureTime": "17:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "17:21:00",
+        "departureTime": "17:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "17:29:00",
+        "departureTime": "17:29:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1743_25275",
+    "lineId": "jr_gantoku",
+    "trainId": "25275",
+    "trainNumber": "533D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "17:43:00",
+        "departureTime": "17:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "17:49:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "17:52:00",
+        "departureTime": "17:53:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_1835_31912",
+    "lineId": "jr_gantoku",
+    "trainId": "31912",
+    "trainNumber": "2240D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "18:34:00",
+        "departureTime": "18:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "18:44:00",
+        "departureTime": "18:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "18:53:00",
+        "departureTime": "18:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "18:57:00",
+        "departureTime": "18:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "19:01:00",
+        "departureTime": "19:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "19:08:00",
+        "departureTime": "19:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "19:14:00",
+        "departureTime": "19:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "19:21:00",
+        "departureTime": "19:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "19:25:00",
+        "departureTime": "19:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "19:36:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "19:45:00",
+        "departureTime": "19:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "19:51:00",
+        "departureTime": "19:51:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1839_31817",
+    "lineId": "jr_gantoku",
+    "trainId": "31817",
+    "trainNumber": "2239D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "18:39:00",
+        "departureTime": "18:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "18:44:00",
+        "departureTime": "18:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "18:49:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "18:55:00",
+        "departureTime": "18:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "19:07:00",
+        "departureTime": "19:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "19:11:00",
+        "departureTime": "19:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "19:16:00",
+        "departureTime": "19:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "19:21:00",
+        "departureTime": "19:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "19:28:00",
+        "departureTime": "19:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "19:32:00",
+        "departureTime": "19:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "19:36:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "19:39:00",
+        "departureTime": "19:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "19:43:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "19:46:00",
+        "departureTime": "19:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:53:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_1953_31817",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_1842_25286",
+    "lineId": "jr_gantoku",
+    "trainId": "25286",
+    "trainNumber": "536D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "18:41:00",
+        "departureTime": "18:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "18:45:00",
+        "departureTime": "18:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "18:52:00",
+        "departureTime": "18:52:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1902_25276",
+    "lineId": "jr_gantoku",
+    "trainId": "25276",
+    "trainNumber": "535D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "19:02:00",
+        "departureTime": "19:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "19:08:00",
+        "departureTime": "19:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "19:11:00",
+        "departureTime": "19:12:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_1958_31913",
+    "lineId": "jr_gantoku",
+    "trainId": "31913",
+    "trainNumber": "2242D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "19:56:00",
+        "departureTime": "19:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "20:03:00",
+        "departureTime": "20:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "20:07:00",
+        "departureTime": "20:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "20:12:00",
+        "departureTime": "20:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "20:16:00",
+        "departureTime": "20:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "20:19:00",
+        "departureTime": "20:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "20:24:00",
+        "departureTime": "20:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "20:31:00",
+        "departureTime": "20:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "20:36:00",
+        "departureTime": "20:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "20:41:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "20:45:00",
+        "departureTime": "20:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "20:56:00",
+        "departureTime": "20:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "21:01:00",
+        "departureTime": "21:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "21:05:00",
+        "departureTime": "21:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "21:11:00",
+        "departureTime": "21:11:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_1959_31818",
+    "lineId": "jr_gantoku",
+    "trainId": "31818",
+    "trainNumber": "2241D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "19:59:00",
+        "departureTime": "19:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "20:04:00",
+        "departureTime": "20:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "20:08:00",
+        "departureTime": "20:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "20:14:00",
+        "departureTime": "20:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "20:26:00",
+        "departureTime": "20:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "20:35:00",
+        "departureTime": "20:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "20:43:00",
+        "departureTime": "20:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "20:51:00",
+        "departureTime": "20:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "20:54:00",
+        "departureTime": "20:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "20:58:00",
+        "departureTime": "20:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "21:01:00",
+        "departureTime": "21:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "21:06:00",
+        "departureTime": "21:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "21:09:00",
+        "departureTime": "21:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "21:14:00",
+        "departureTime": "21:19:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_2119_31818",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_2001_25287",
+    "lineId": "jr_gantoku",
+    "trainId": "25287",
+    "trainNumber": "538D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "20:04:00",
+        "departureTime": "20:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "20:10:00",
+        "departureTime": "20:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_2017_25277",
+    "lineId": "jr_gantoku",
+    "trainId": "25277",
+    "trainNumber": "537D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "20:17:00",
+        "departureTime": "20:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "20:23:00",
+        "departureTime": "20:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "20:26:00",
+        "departureTime": "20:27:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-03_2116_25288",
+    "lineId": "jr_gantoku",
+    "trainId": "25288",
+    "trainNumber": "540D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "21:16:00",
+        "departureTime": "21:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "21:19:00",
+        "departureTime": "21:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "21:26:00",
+        "departureTime": "21:26:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_2135_25278",
+    "lineId": "jr_gantoku",
+    "trainId": "25278",
+    "trainNumber": "539D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "21:35:00",
+        "departureTime": "21:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "21:40:00",
+        "departureTime": "21:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "21:44:00",
+        "departureTime": "21:44:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRGT-15_2143_31914",
+    "lineId": "jr_gantoku",
+    "trainId": "31914",
+    "trainNumber": "2244D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "21:42:00",
+        "departureTime": "21:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "21:48:00",
+        "departureTime": "21:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "21:51:00",
+        "departureTime": "21:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "21:57:00",
+        "departureTime": "21:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "22:00:00",
+        "departureTime": "22:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "22:03:00",
+        "departureTime": "22:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "22:08:00",
+        "departureTime": "22:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "22:15:00",
+        "departureTime": "22:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "22:20:00",
+        "departureTime": "22:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "22:25:00",
+        "departureTime": "22:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "22:29:00",
+        "departureTime": "22:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "22:40:00",
+        "departureTime": "22:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "22:45:00",
+        "departureTime": "22:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "22:49:00",
+        "departureTime": "22:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "22:55:00",
+        "departureTime": "22:55:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRGT-01_2144_31819",
+    "lineId": "jr_gantoku",
+    "trainId": "31819",
+    "trainNumber": "2243D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "21:44:00",
+        "departureTime": "21:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "21:50:00",
+        "departureTime": "21:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "21:53:00",
+        "departureTime": "21:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "21:59:00",
+        "departureTime": "22:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "22:11:00",
+        "departureTime": "22:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "22:15:00",
+        "departureTime": "22:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "22:19:00",
+        "departureTime": "22:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "22:25:00",
+        "departureTime": "22:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "22:32:00",
+        "departureTime": "22:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "22:36:00",
+        "departureTime": "22:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "22:40:00",
+        "departureTime": "22:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "22:43:00",
+        "departureTime": "22:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "22:47:00",
+        "departureTime": "22:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "22:50:00",
+        "departureTime": "22:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "22:56:00",
+        "departureTime": "22:57:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_OUT_JRSY4-15_2257_31819",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_0458_31808",
+    "lineId": "jr_gantoku",
+    "trainId": "31808",
+    "trainNumber": "2221D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "04:58:00",
+        "departureTime": "04:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "05:03:00",
+        "departureTime": "05:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "05:07:00",
+        "departureTime": "05:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "05:13:00",
+        "departureTime": "05:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "05:25:00",
+        "departureTime": "05:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "05:28:00",
+        "departureTime": "05:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "05:33:00",
+        "departureTime": "05:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "05:43:00",
+        "departureTime": "05:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "05:51:00",
+        "departureTime": "05:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "05:55:00",
+        "departureTime": "05:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "05:59:00",
+        "departureTime": "06:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "06:03:00",
+        "departureTime": "06:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "06:11:00",
+        "departureTime": "06:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "06:14:00",
+        "departureTime": "06:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "06:20:00",
+        "departureTime": "06:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_0620_31808",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_0553_31904",
+    "lineId": "jr_gantoku",
+    "trainId": "31904",
+    "trainNumber": "2224D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "05:52:00",
+        "departureTime": "05:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "05:58:00",
+        "departureTime": "05:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "06:02:00",
+        "departureTime": "06:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "06:07:00",
+        "departureTime": "06:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "06:10:00",
+        "departureTime": "06:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "06:14:00",
+        "departureTime": "06:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "06:18:00",
+        "departureTime": "06:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "06:25:00",
+        "departureTime": "06:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "06:30:00",
+        "departureTime": "06:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "06:37:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "06:41:00",
+        "departureTime": "06:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "06:52:00",
+        "departureTime": "06:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:57:00",
+        "departureTime": "06:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "07:01:00",
+        "departureTime": "07:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "07:07:00",
+        "departureTime": "07:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_0556_31809",
+    "lineId": "jr_gantoku",
+    "trainId": "31809",
+    "trainNumber": "2223D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "05:56:00",
+        "departureTime": "05:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "06:01:00",
+        "departureTime": "06:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:05:00",
+        "departureTime": "06:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "06:11:00",
+        "departureTime": "06:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "06:23:00",
+        "departureTime": "06:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "06:27:00",
+        "departureTime": "06:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "06:32:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "06:41:00",
+        "departureTime": "06:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "06:49:00",
+        "departureTime": "06:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "06:56:00",
+        "departureTime": "06:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "07:00:00",
+        "departureTime": "07:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "07:03:00",
+        "departureTime": "07:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "07:08:00",
+        "departureTime": "07:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "07:18:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_0720_31809",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_0627_31905",
+    "lineId": "jr_gantoku",
+    "trainId": "31905",
+    "trainNumber": "2226D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "06:25:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "06:32:00",
+        "departureTime": "06:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "06:36:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "06:42:00",
+        "departureTime": "06:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "06:52:00",
+        "departureTime": "07:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "07:07:00",
+        "departureTime": "07:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "07:36:00",
+        "departureTime": "07:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "07:42:00",
+        "departureTime": "07:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "07:46:00",
+        "departureTime": "07:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "07:53:00",
+        "departureTime": "07:53:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_0637_31810",
+    "lineId": "jr_gantoku",
+    "trainId": "31810",
+    "trainNumber": "2225D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "06:37:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "06:42:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:46:00",
+        "departureTime": "06:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "06:52:00",
+        "departureTime": "06:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "07:04:00",
+        "departureTime": "07:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "07:08:00",
+        "departureTime": "07:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "07:13:00",
+        "departureTime": "07:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "07:18:00",
+        "departureTime": "07:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "07:26:00",
+        "departureTime": "07:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "07:30:00",
+        "departureTime": "07:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "07:34:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "07:38:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "07:43:00",
+        "departureTime": "07:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "07:46:00",
+        "departureTime": "07:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "07:52:00",
+        "departureTime": "07:54:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_0754_31810",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_0639_25279",
+    "lineId": "jr_gantoku",
+    "trainId": "25279",
+    "trainNumber": "522D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "06:42:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "06:49:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_0656_25269",
+    "lineId": "jr_gantoku",
+    "trainId": "25269",
+    "trainNumber": "521D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "06:56:00",
+        "departureTime": "06:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "07:02:00",
+        "departureTime": "07:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "07:06:00",
+        "departureTime": "07:06:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_0719_31906",
+    "lineId": "jr_gantoku",
+    "trainId": "31906",
+    "trainNumber": "2228D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "07:16:00",
+        "departureTime": "07:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "07:24:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "07:28:00",
+        "departureTime": "07:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "07:42:00",
+        "departureTime": "07:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "07:50:00",
+        "departureTime": "07:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "07:57:00",
+        "departureTime": "07:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "08:09:00",
+        "departureTime": "08:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "08:13:00",
+        "departureTime": "08:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "08:24:00",
+        "departureTime": "08:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "08:34:00",
+        "departureTime": "08:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "08:42:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_0719_31811",
+    "lineId": "jr_gantoku",
+    "trainId": "31811",
+    "trainNumber": "2227D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "07:19:00",
+        "departureTime": "07:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "07:24:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "07:29:00",
+        "departureTime": "07:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "07:36:00",
+        "departureTime": "07:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "07:48:00",
+        "departureTime": "07:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "07:52:00",
+        "departureTime": "07:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "07:57:00",
+        "departureTime": "08:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "08:08:00",
+        "departureTime": "08:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "08:16:00",
+        "departureTime": "08:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "08:19:00",
+        "departureTime": "08:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "08:23:00",
+        "departureTime": "08:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "08:27:00",
+        "departureTime": "08:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "08:32:00",
+        "departureTime": "08:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "08:35:00",
+        "departureTime": "08:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:44:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_0844_31811",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_0757_25280",
+    "lineId": "jr_gantoku",
+    "trainId": "25280",
+    "trainNumber": "524D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "07:55:00",
+        "departureTime": "07:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_0802_31907",
+    "lineId": "jr_gantoku",
+    "trainId": "31907",
+    "trainNumber": "2230D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "07:56:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "08:07:00",
+        "departureTime": "08:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "08:12:00",
+        "departureTime": "08:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "08:18:00",
+        "departureTime": "08:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "08:30:00",
+        "departureTime": "08:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "08:33:00",
+        "departureTime": "08:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "08:38:00",
+        "departureTime": "08:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "08:45:00",
+        "departureTime": "08:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "08:56:00",
+        "departureTime": "08:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "09:00:00",
+        "departureTime": "09:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "09:11:00",
+        "departureTime": "09:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "09:16:00",
+        "departureTime": "09:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "09:26:00",
+        "departureTime": "09:26:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_0808_31812",
+    "lineId": "jr_gantoku",
+    "trainId": "31812",
+    "trainNumber": "2229D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "08:08:00",
+        "departureTime": "08:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "08:13:00",
+        "departureTime": "08:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "08:17:00",
+        "departureTime": "08:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "08:25:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "08:45:00",
+        "departureTime": "08:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "08:59:00",
+        "departureTime": "09:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "09:07:00",
+        "departureTime": "09:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "09:10:00",
+        "departureTime": "09:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "09:14:00",
+        "departureTime": "09:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "09:17:00",
+        "departureTime": "09:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "09:22:00",
+        "departureTime": "09:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "09:25:00",
+        "departureTime": "09:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "09:30:00",
+        "departureTime": "09:34:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_0934_31812",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_0828_25270",
+    "lineId": "jr_gantoku",
+    "trainId": "25270",
+    "trainNumber": "523D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "08:28:00",
+        "departureTime": "08:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "08:34:00",
+        "departureTime": "08:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "08:38:00",
+        "departureTime": "08:38:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_0926_25281",
+    "lineId": "jr_gantoku",
+    "trainId": "25281",
+    "trainNumber": "526D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "09:26:00",
+        "departureTime": "09:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "09:29:00",
+        "departureTime": "09:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "09:36:00",
+        "departureTime": "09:36:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_0953_25271",
+    "lineId": "jr_gantoku",
+    "trainId": "25271",
+    "trainNumber": "525D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "09:53:00",
+        "departureTime": "09:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "09:58:00",
+        "departureTime": "09:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "10:02:00",
+        "departureTime": "10:02:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_1049_25282",
+    "lineId": "jr_gantoku",
+    "trainId": "25282",
+    "trainNumber": "528D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "10:49:00",
+        "departureTime": "10:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "10:52:00",
+        "departureTime": "10:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "10:59:00",
+        "departureTime": "10:59:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1108_25272",
+    "lineId": "jr_gantoku",
+    "trainId": "25272",
+    "trainNumber": "527D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "11:08:00",
+        "departureTime": "11:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "11:14:00",
+        "departureTime": "11:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "11:17:00",
+        "departureTime": "11:18:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_1120_31908",
+    "lineId": "jr_gantoku",
+    "trainId": "31908",
+    "trainNumber": "2232D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "11:19:00",
+        "departureTime": "11:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "11:25:00",
+        "departureTime": "11:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "11:29:00",
+        "departureTime": "11:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "11:34:00",
+        "departureTime": "11:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "11:37:00",
+        "departureTime": "11:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "11:40:00",
+        "departureTime": "11:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "11:45:00",
+        "departureTime": "11:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "11:51:00",
+        "departureTime": "11:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "11:57:00",
+        "departureTime": "12:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "12:12:00",
+        "departureTime": "12:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "12:22:00",
+        "departureTime": "12:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "12:28:00",
+        "departureTime": "12:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "12:31:00",
+        "departureTime": "12:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "12:37:00",
+        "departureTime": "12:37:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1126_31813",
+    "lineId": "jr_gantoku",
+    "trainId": "31813",
+    "trainNumber": "2231D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "11:26:00",
+        "departureTime": "11:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "11:31:00",
+        "departureTime": "11:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "11:35:00",
+        "departureTime": "11:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "11:41:00",
+        "departureTime": "11:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "11:53:00",
+        "departureTime": "11:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "11:57:00",
+        "departureTime": "11:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "12:01:00",
+        "departureTime": "12:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "12:09:00",
+        "departureTime": "12:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "12:16:00",
+        "departureTime": "12:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "12:20:00",
+        "departureTime": "12:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "12:23:00",
+        "departureTime": "12:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "12:27:00",
+        "departureTime": "12:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "12:31:00",
+        "departureTime": "12:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "12:35:00",
+        "departureTime": "12:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "12:40:00",
+        "departureTime": "12:41:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_1241_31813",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1326_31814",
+    "lineId": "jr_gantoku",
+    "trainId": "31814",
+    "trainNumber": "2233D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "13:26:00",
+        "departureTime": "13:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "13:31:00",
+        "departureTime": "13:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "13:36:00",
+        "departureTime": "13:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "13:42:00",
+        "departureTime": "13:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "13:54:00",
+        "departureTime": "13:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "13:57:00",
+        "departureTime": "13:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "14:07:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "14:15:00",
+        "departureTime": "14:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "14:21:00",
+        "departureTime": "14:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "14:25:00",
+        "departureTime": "14:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "14:28:00",
+        "departureTime": "14:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "14:33:00",
+        "departureTime": "14:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "14:36:00",
+        "departureTime": "14:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "14:41:00",
+        "departureTime": "14:42:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_1442_31814",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_1328_25283",
+    "lineId": "jr_gantoku",
+    "trainId": "25283",
+    "trainNumber": "530D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "13:31:00",
+        "departureTime": "13:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "13:38:00",
+        "departureTime": "13:38:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_1353_31909",
+    "lineId": "jr_gantoku",
+    "trainId": "31909",
+    "trainNumber": "2234D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "13:52:00",
+        "departureTime": "13:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "13:58:00",
+        "departureTime": "13:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "14:01:00",
+        "departureTime": "14:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "14:07:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "14:10:00",
+        "departureTime": "14:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "14:13:00",
+        "departureTime": "14:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "14:18:00",
+        "departureTime": "14:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "14:25:00",
+        "departureTime": "14:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "14:30:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "14:35:00",
+        "departureTime": "14:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "14:39:00",
+        "departureTime": "14:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "14:50:00",
+        "departureTime": "14:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "14:55:00",
+        "departureTime": "14:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "14:59:00",
+        "departureTime": "14:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "15:05:00",
+        "departureTime": "15:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1426_25273",
+    "lineId": "jr_gantoku",
+    "trainId": "25273",
+    "trainNumber": "529D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "14:26:00",
+        "departureTime": "14:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "14:31:00",
+        "departureTime": "14:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "14:35:00",
+        "departureTime": "14:35:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_1524_25284",
+    "lineId": "jr_gantoku",
+    "trainId": "25284",
+    "trainNumber": "532D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "15:23:00",
+        "departureTime": "15:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "15:27:00",
+        "departureTime": "15:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "15:33:00",
+        "departureTime": "15:33:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_1552_31910",
+    "lineId": "jr_gantoku",
+    "trainId": "31910",
+    "trainNumber": "2236D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "15:51:00",
+        "departureTime": "15:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "15:57:00",
+        "departureTime": "15:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "16:00:00",
+        "departureTime": "16:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "16:06:00",
+        "departureTime": "16:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "16:09:00",
+        "departureTime": "16:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "16:12:00",
+        "departureTime": "16:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "16:16:00",
+        "departureTime": "16:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "16:34:00",
+        "departureTime": "16:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "16:38:00",
+        "departureTime": "16:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "16:49:00",
+        "departureTime": "16:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "16:54:00",
+        "departureTime": "16:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "16:58:00",
+        "departureTime": "16:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "17:05:00",
+        "departureTime": "17:05:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1552_31815",
+    "lineId": "jr_gantoku",
+    "trainId": "31815",
+    "trainNumber": "2235D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "15:52:00",
+        "departureTime": "15:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "15:58:00",
+        "departureTime": "15:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "16:08:00",
+        "departureTime": "16:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "16:28:00",
+        "departureTime": "16:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "16:34:00",
+        "departureTime": "16:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "16:41:00",
+        "departureTime": "16:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "16:45:00",
+        "departureTime": "16:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "16:49:00",
+        "departureTime": "16:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "16:53:00",
+        "departureTime": "16:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "16:57:00",
+        "departureTime": "16:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "17:01:00",
+        "departureTime": "17:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "17:06:00",
+        "departureTime": "17:08:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_1708_31815",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1620_25274",
+    "lineId": "jr_gantoku",
+    "trainId": "25274",
+    "trainNumber": "531D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "16:20:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "16:29:00",
+        "departureTime": "16:29:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_1715_31911",
+    "lineId": "jr_gantoku",
+    "trainId": "31911",
+    "trainNumber": "2238D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "17:12:00",
+        "departureTime": "17:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "17:24:00",
+        "departureTime": "17:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "17:30:00",
+        "departureTime": "17:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "17:33:00",
+        "departureTime": "17:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "17:37:00",
+        "departureTime": "17:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "17:41:00",
+        "departureTime": "17:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "17:48:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "17:54:00",
+        "departureTime": "17:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "18:04:00",
+        "departureTime": "18:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "18:15:00",
+        "departureTime": "18:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "18:20:00",
+        "departureTime": "18:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "18:24:00",
+        "departureTime": "18:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "18:31:00",
+        "departureTime": "18:31:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1717_31816",
+    "lineId": "jr_gantoku",
+    "trainId": "31816",
+    "trainNumber": "2237D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "17:17:00",
+        "departureTime": "17:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "17:22:00",
+        "departureTime": "17:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "17:26:00",
+        "departureTime": "17:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "17:33:00",
+        "departureTime": "17:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "17:45:00",
+        "departureTime": "17:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "17:48:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "17:53:00",
+        "departureTime": "17:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "17:59:00",
+        "departureTime": "17:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "18:06:00",
+        "departureTime": "18:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "18:13:00",
+        "departureTime": "18:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "18:17:00",
+        "departureTime": "18:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "18:21:00",
+        "departureTime": "18:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "18:24:00",
+        "departureTime": "18:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "18:30:00",
+        "departureTime": "18:32:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_1832_31816",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_1718_25285",
+    "lineId": "jr_gantoku",
+    "trainId": "25285",
+    "trainNumber": "534D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "17:18:00",
+        "departureTime": "17:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "17:21:00",
+        "departureTime": "17:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "17:29:00",
+        "departureTime": "17:29:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1743_25275",
+    "lineId": "jr_gantoku",
+    "trainId": "25275",
+    "trainNumber": "533D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "17:43:00",
+        "departureTime": "17:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "17:49:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "17:52:00",
+        "departureTime": "17:53:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_1835_31912",
+    "lineId": "jr_gantoku",
+    "trainId": "31912",
+    "trainNumber": "2240D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "18:34:00",
+        "departureTime": "18:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "18:40:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "18:44:00",
+        "departureTime": "18:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "18:50:00",
+        "departureTime": "18:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "18:53:00",
+        "departureTime": "18:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "18:57:00",
+        "departureTime": "18:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "19:01:00",
+        "departureTime": "19:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "19:08:00",
+        "departureTime": "19:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "19:14:00",
+        "departureTime": "19:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "19:21:00",
+        "departureTime": "19:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "19:25:00",
+        "departureTime": "19:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "19:36:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "19:45:00",
+        "departureTime": "19:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "19:51:00",
+        "departureTime": "19:51:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1839_31817",
+    "lineId": "jr_gantoku",
+    "trainId": "31817",
+    "trainNumber": "2239D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "18:39:00",
+        "departureTime": "18:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "18:44:00",
+        "departureTime": "18:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "18:49:00",
+        "departureTime": "18:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "18:55:00",
+        "departureTime": "18:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "19:07:00",
+        "departureTime": "19:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "19:11:00",
+        "departureTime": "19:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "19:16:00",
+        "departureTime": "19:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "19:21:00",
+        "departureTime": "19:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "19:28:00",
+        "departureTime": "19:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "19:32:00",
+        "departureTime": "19:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "19:36:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "19:39:00",
+        "departureTime": "19:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "19:43:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "19:46:00",
+        "departureTime": "19:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:53:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_1953_31817",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_1842_25286",
+    "lineId": "jr_gantoku",
+    "trainId": "25286",
+    "trainNumber": "536D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "18:41:00",
+        "departureTime": "18:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "18:45:00",
+        "departureTime": "18:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "18:52:00",
+        "departureTime": "18:52:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1902_25276",
+    "lineId": "jr_gantoku",
+    "trainId": "25276",
+    "trainNumber": "535D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "19:02:00",
+        "departureTime": "19:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "19:08:00",
+        "departureTime": "19:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "19:11:00",
+        "departureTime": "19:12:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_1958_31913",
+    "lineId": "jr_gantoku",
+    "trainId": "31913",
+    "trainNumber": "2242D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "19:56:00",
+        "departureTime": "19:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "20:03:00",
+        "departureTime": "20:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "20:07:00",
+        "departureTime": "20:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "20:12:00",
+        "departureTime": "20:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "20:16:00",
+        "departureTime": "20:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "20:19:00",
+        "departureTime": "20:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "20:24:00",
+        "departureTime": "20:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "20:31:00",
+        "departureTime": "20:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "20:36:00",
+        "departureTime": "20:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "20:41:00",
+        "departureTime": "20:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "20:45:00",
+        "departureTime": "20:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "20:56:00",
+        "departureTime": "20:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "21:01:00",
+        "departureTime": "21:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "21:05:00",
+        "departureTime": "21:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "21:11:00",
+        "departureTime": "21:11:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_1959_31818",
+    "lineId": "jr_gantoku",
+    "trainId": "31818",
+    "trainNumber": "2241D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "19:59:00",
+        "departureTime": "19:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "20:04:00",
+        "departureTime": "20:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "20:08:00",
+        "departureTime": "20:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "20:14:00",
+        "departureTime": "20:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "20:26:00",
+        "departureTime": "20:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "20:35:00",
+        "departureTime": "20:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "20:43:00",
+        "departureTime": "20:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "20:51:00",
+        "departureTime": "20:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "20:54:00",
+        "departureTime": "20:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "20:58:00",
+        "departureTime": "20:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "21:01:00",
+        "departureTime": "21:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "21:06:00",
+        "departureTime": "21:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "21:09:00",
+        "departureTime": "21:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "21:14:00",
+        "departureTime": "21:19:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_2119_31818",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_2001_25287",
+    "lineId": "jr_gantoku",
+    "trainId": "25287",
+    "trainNumber": "538D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "20:04:00",
+        "departureTime": "20:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "20:10:00",
+        "departureTime": "20:10:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_2017_25277",
+    "lineId": "jr_gantoku",
+    "trainId": "25277",
+    "trainNumber": "537D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "20:17:00",
+        "departureTime": "20:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "20:23:00",
+        "departureTime": "20:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "20:26:00",
+        "departureTime": "20:27:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-03_2116_25288",
+    "lineId": "jr_gantoku",
+    "trainId": "25288",
+    "trainNumber": "540D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-03",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "21:16:00",
+        "departureTime": "21:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "21:19:00",
+        "departureTime": "21:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "21:26:00",
+        "departureTime": "21:26:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_2135_25278",
+    "lineId": "jr_gantoku",
+    "trainId": "25278",
+    "trainNumber": "539D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-03",
+    "customDestination": "錦町",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "21:35:00",
+        "departureTime": "21:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "21:40:00",
+        "departureTime": "21:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "21:44:00",
+        "departureTime": "21:44:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRGT-15_2143_31914",
+    "lineId": "jr_gantoku",
+    "trainId": "31914",
+    "trainNumber": "2244D",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRGT-15",
+    "destinationStationId": "JRGT-01",
+    "customOrigin": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "21:42:00",
+        "departureTime": "21:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "21:48:00",
+        "departureTime": "21:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "21:51:00",
+        "departureTime": "21:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "21:57:00",
+        "departureTime": "21:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "22:00:00",
+        "departureTime": "22:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "22:03:00",
+        "departureTime": "22:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "22:08:00",
+        "departureTime": "22:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "22:15:00",
+        "departureTime": "22:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "22:20:00",
+        "departureTime": "22:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "22:25:00",
+        "departureTime": "22:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "22:29:00",
+        "departureTime": "22:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "22:40:00",
+        "departureTime": "22:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "22:45:00",
+        "departureTime": "22:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "22:49:00",
+        "departureTime": "22:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "22:55:00",
+        "departureTime": "22:55:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRGT-01_2144_31819",
+    "lineId": "jr_gantoku",
+    "trainId": "31819",
+    "trainNumber": "2243D",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRGT-01",
+    "destinationStationId": "JRGT-15",
+    "customOrigin": "岩国",
+    "customDestination": "徳山",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRGT-01",
+        "arrivalTime": "21:44:00",
+        "departureTime": "21:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-02",
+        "arrivalTime": "21:50:00",
+        "departureTime": "21:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-03",
+        "arrivalTime": "21:53:00",
+        "departureTime": "21:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-04",
+        "arrivalTime": "21:59:00",
+        "departureTime": "22:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-05",
+        "arrivalTime": "22:11:00",
+        "departureTime": "22:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-06",
+        "arrivalTime": "22:15:00",
+        "departureTime": "22:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-07",
+        "arrivalTime": "22:19:00",
+        "departureTime": "22:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-08",
+        "arrivalTime": "22:25:00",
+        "departureTime": "22:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-09",
+        "arrivalTime": "22:32:00",
+        "departureTime": "22:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-10",
+        "arrivalTime": "22:36:00",
+        "departureTime": "22:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-11",
+        "arrivalTime": "22:40:00",
+        "departureTime": "22:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-12",
+        "arrivalTime": "22:43:00",
+        "departureTime": "22:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-13",
+        "arrivalTime": "22:47:00",
+        "departureTime": "22:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-14",
+        "arrivalTime": "22:50:00",
+        "departureTime": "22:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRGT-15",
+        "arrivalTime": "22:56:00",
+        "departureTime": "22:57:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_OUT_JRSY4-15_2257_31819",
+    "throughLineId": "jr_sanyo_iwakuni_shimonoseki"
+  }
+]

@@ -1,0 +1,1 @@
+var e=new URL(`stationTimetables-PhMe2pEd.json`,import.meta.url).href;export{e as default};

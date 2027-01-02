@@ -1,0 +1,3204 @@
+[
+  {
+    "tripId": "WD_OUT_JRON-01_0605_39823",
+    "lineId": "jr_onoda",
+    "trainId": "39823",
+    "trainNumber": "1221M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "06:05:00",
+        "departureTime": "06:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "06:10:00",
+        "departureTime": "06:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "06:12:00",
+        "departureTime": "06:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "06:14:00",
+        "departureTime": "06:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "06:18:00",
+        "departureTime": "06:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "06:20:00",
+        "departureTime": "06:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "06:23:00",
+        "departureTime": "06:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "06:26:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "06:31:00",
+        "departureTime": "06:31:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-09_0639_20605",
+    "lineId": "jr_onoda",
+    "trainId": "20605",
+    "trainNumber": "1222M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "06:42:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "06:50:00",
+        "departureTime": "06:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "06:54:00",
+        "departureTime": "06:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "06:57:00",
+        "departureTime": "06:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "06:59:00",
+        "departureTime": "06:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "07:04:00",
+        "departureTime": "07:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_0709_20605",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_0640_40024",
+    "lineId": "jr_onoda",
+    "trainId": "40024",
+    "trainNumber": "1223M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-11",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "06:40:00",
+        "departureTime": "06:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "06:47:00",
+        "departureTime": "06:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "06:50:00",
+        "departureTime": "06:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-10",
+        "arrivalTime": "06:58:00",
+        "departureTime": "06:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-11",
+        "arrivalTime": "07:01:00",
+        "departureTime": "07:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_0705_39824",
+    "lineId": "jr_onoda",
+    "trainId": "39824",
+    "trainNumber": "1225M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "07:03:00",
+        "departureTime": "07:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "07:09:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "07:16:00",
+        "departureTime": "07:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "07:22:00",
+        "departureTime": "07:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "07:28:00",
+        "departureTime": "07:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "07:32:00",
+        "departureTime": "07:32:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-11_0707_19250",
+    "lineId": "jr_onoda",
+    "trainId": "19250",
+    "trainNumber": "1322M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-11",
+    "destinationStationId": "JRON-04",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-11",
+        "arrivalTime": "07:07:00",
+        "departureTime": "07:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-10",
+        "arrivalTime": "07:09:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "07:13:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_0735_39825",
+    "lineId": "jr_onoda",
+    "trainId": "39825",
+    "trainNumber": "1227M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "07:31:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "07:40:00",
+        "departureTime": "07:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "07:42:00",
+        "departureTime": "07:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "07:49:00",
+        "departureTime": "07:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "07:56:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "07:58:00",
+        "departureTime": "07:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "08:06:00",
+        "departureTime": "08:06:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-11_0736_20603",
+    "lineId": "jr_onoda",
+    "trainId": "20603",
+    "trainNumber": "1224M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-11",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "長門本山",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-11",
+        "arrivalTime": "07:36:00",
+        "departureTime": "07:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-10",
+        "arrivalTime": "07:38:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "07:42:00",
+        "departureTime": "07:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "07:53:00",
+        "departureTime": "07:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "07:55:00",
+        "departureTime": "07:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:03:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_0803_20603",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_INB_JRON-09_0741_40366",
+    "lineId": "jr_onoda",
+    "trainId": "40366",
+    "trainNumber": "1226M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "新山口",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "07:41:00",
+        "departureTime": "07:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "07:48:00",
+        "departureTime": "07:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "07:51:00",
+        "departureTime": "07:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "07:53:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "08:03:00",
+        "departureTime": "08:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "08:05:00",
+        "departureTime": "08:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "08:11:00",
+        "departureTime": "08:12:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_0812_40366",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_INB_JRON-09_0828_20606",
+    "lineId": "jr_onoda",
+    "trainId": "20606",
+    "trainNumber": "1228M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "08:28:00",
+        "departureTime": "08:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "08:32:00",
+        "departureTime": "08:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "08:35:00",
+        "departureTime": "08:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "08:38:00",
+        "departureTime": "08:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "08:44:00",
+        "departureTime": "08:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "08:47:00",
+        "departureTime": "08:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "08:49:00",
+        "departureTime": "08:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "08:55:00",
+        "departureTime": "08:56:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_0856_20606",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_0931_39826",
+    "lineId": "jr_onoda",
+    "trainId": "39826",
+    "trainNumber": "1229M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "09:31:00",
+        "departureTime": "09:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "09:36:00",
+        "departureTime": "09:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "09:38:00",
+        "departureTime": "09:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "09:44:00",
+        "departureTime": "09:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "09:46:00",
+        "departureTime": "09:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "09:49:00",
+        "departureTime": "09:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "09:52:00",
+        "departureTime": "09:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "09:57:00",
+        "departureTime": "09:57:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-09_1016_20607",
+    "lineId": "jr_onoda",
+    "trainId": "20607",
+    "trainNumber": "1230M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "10:16:00",
+        "departureTime": "10:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "10:19:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "10:22:00",
+        "departureTime": "10:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "10:25:00",
+        "departureTime": "10:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "10:27:00",
+        "departureTime": "10:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "10:31:00",
+        "departureTime": "10:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "10:34:00",
+        "departureTime": "10:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "10:36:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "10:41:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_1042_20607",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_1310_39827",
+    "lineId": "jr_onoda",
+    "trainId": "39827",
+    "trainNumber": "1231M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "13:10:00",
+        "departureTime": "13:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "13:14:00",
+        "departureTime": "13:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "13:16:00",
+        "departureTime": "13:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "13:19:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "13:23:00",
+        "departureTime": "13:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "13:25:00",
+        "departureTime": "13:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "13:31:00",
+        "departureTime": "13:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "13:36:00",
+        "departureTime": "13:36:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-09_1347_20608",
+    "lineId": "jr_onoda",
+    "trainId": "20608",
+    "trainNumber": "1232M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "13:47:00",
+        "departureTime": "13:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "13:51:00",
+        "departureTime": "13:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "13:54:00",
+        "departureTime": "13:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "13:57:00",
+        "departureTime": "13:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "13:59:00",
+        "departureTime": "13:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "14:03:00",
+        "departureTime": "14:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "14:06:00",
+        "departureTime": "14:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "14:08:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "14:12:00",
+        "departureTime": "14:13:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_1413_20608",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_1542_39828",
+    "lineId": "jr_onoda",
+    "trainId": "39828",
+    "trainNumber": "1233M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "15:41:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "15:46:00",
+        "departureTime": "15:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "15:48:00",
+        "departureTime": "15:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "15:51:00",
+        "departureTime": "15:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "15:57:00",
+        "departureTime": "15:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "15:59:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "16:07:00",
+        "departureTime": "16:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-09_1616_20609",
+    "lineId": "jr_onoda",
+    "trainId": "20609",
+    "trainNumber": "1234M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "16:16:00",
+        "departureTime": "16:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "16:19:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "16:27:00",
+        "departureTime": "16:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "16:31:00",
+        "departureTime": "16:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "16:34:00",
+        "departureTime": "16:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "16:36:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "16:41:00",
+        "departureTime": "16:41:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_1641_20609",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_1702_39829",
+    "lineId": "jr_onoda",
+    "trainId": "39829",
+    "trainNumber": "1235M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "17:06:00",
+        "departureTime": "17:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "17:08:00",
+        "departureTime": "17:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "17:11:00",
+        "departureTime": "17:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "17:15:00",
+        "departureTime": "17:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "17:17:00",
+        "departureTime": "17:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "17:23:00",
+        "departureTime": "17:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "17:27:00",
+        "departureTime": "17:27:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-09_1742_20610",
+    "lineId": "jr_onoda",
+    "trainId": "20610",
+    "trainNumber": "1236M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "17:42:00",
+        "departureTime": "17:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "17:45:00",
+        "departureTime": "17:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "17:49:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "17:51:00",
+        "departureTime": "17:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "17:53:00",
+        "departureTime": "17:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "17:57:00",
+        "departureTime": "17:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "18:02:00",
+        "departureTime": "18:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_1810_20610",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_1800_39830",
+    "lineId": "jr_onoda",
+    "trainId": "39830",
+    "trainNumber": "1237M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "18:05:00",
+        "departureTime": "18:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "18:07:00",
+        "departureTime": "18:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "18:09:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "18:13:00",
+        "departureTime": "18:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "18:15:00",
+        "departureTime": "18:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "18:18:00",
+        "departureTime": "18:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "18:21:00",
+        "departureTime": "18:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "18:26:00",
+        "departureTime": "18:26:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-09_1837_20611",
+    "lineId": "jr_onoda",
+    "trainId": "20611",
+    "trainNumber": "1238M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "18:37:00",
+        "departureTime": "18:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "18:41:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "18:44:00",
+        "departureTime": "18:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "18:47:00",
+        "departureTime": "18:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "18:49:00",
+        "departureTime": "18:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "18:53:00",
+        "departureTime": "18:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "18:56:00",
+        "departureTime": "18:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "18:58:00",
+        "departureTime": "18:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "19:03:00",
+        "departureTime": "19:04:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_1904_20611",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_INB_JRON-11_1841_20604",
+    "lineId": "jr_onoda",
+    "trainId": "20604",
+    "trainNumber": "1240M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-11",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "長門本山",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-11",
+        "arrivalTime": "18:41:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-10",
+        "arrivalTime": "18:43:00",
+        "departureTime": "18:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "18:47:00",
+        "departureTime": "19:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "19:24:00",
+        "departureTime": "19:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "19:26:00",
+        "departureTime": "19:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "19:34:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_1936_20604",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_1934_39831",
+    "lineId": "jr_onoda",
+    "trainId": "39831",
+    "trainNumber": "1239M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "19:27:00",
+        "departureTime": "19:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "19:39:00",
+        "departureTime": "19:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "19:43:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "19:48:00",
+        "departureTime": "19:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "19:50:00",
+        "departureTime": "19:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "19:55:00",
+        "departureTime": "19:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-09_2006_20612",
+    "lineId": "jr_onoda",
+    "trainId": "20612",
+    "trainNumber": "1242M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "20:06:00",
+        "departureTime": "20:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "20:09:00",
+        "departureTime": "20:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "20:12:00",
+        "departureTime": "20:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "20:15:00",
+        "departureTime": "20:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "20:17:00",
+        "departureTime": "20:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "20:21:00",
+        "departureTime": "20:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "20:24:00",
+        "departureTime": "20:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "20:26:00",
+        "departureTime": "20:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "20:31:00",
+        "departureTime": "20:31:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_2031_20612",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "WD_OUT_JRON-01_2116_39832",
+    "lineId": "jr_onoda",
+    "trainId": "39832",
+    "trainNumber": "8241M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "21:16:00",
+        "departureTime": "21:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "21:21:00",
+        "departureTime": "21:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "21:23:00",
+        "departureTime": "21:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "21:25:00",
+        "departureTime": "21:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "21:30:00",
+        "departureTime": "21:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "21:32:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "21:34:00",
+        "departureTime": "21:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "21:37:00",
+        "departureTime": "21:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "21:42:00",
+        "departureTime": "21:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "WD_INB_JRON-09_2219_20613",
+    "lineId": "jr_onoda",
+    "trainId": "20613",
+    "trainNumber": "8244M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "22:19:00",
+        "departureTime": "22:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "22:22:00",
+        "departureTime": "22:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "22:25:00",
+        "departureTime": "22:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "22:28:00",
+        "departureTime": "22:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "22:30:00",
+        "departureTime": "22:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "22:34:00",
+        "departureTime": "22:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "22:37:00",
+        "departureTime": "22:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "22:39:00",
+        "departureTime": "22:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "22:44:00",
+        "departureTime": "22:44:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_JRUB-16_2244_20613",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_0605_39823",
+    "lineId": "jr_onoda",
+    "trainId": "39823",
+    "trainNumber": "1221M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "06:05:00",
+        "departureTime": "06:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "06:10:00",
+        "departureTime": "06:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "06:12:00",
+        "departureTime": "06:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "06:14:00",
+        "departureTime": "06:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "06:18:00",
+        "departureTime": "06:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "06:20:00",
+        "departureTime": "06:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "06:23:00",
+        "departureTime": "06:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "06:26:00",
+        "departureTime": "06:27:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "06:31:00",
+        "departureTime": "06:31:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-09_0639_20605",
+    "lineId": "jr_onoda",
+    "trainId": "20605",
+    "trainNumber": "1222M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "06:42:00",
+        "departureTime": "06:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "06:50:00",
+        "departureTime": "06:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "06:54:00",
+        "departureTime": "06:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "06:57:00",
+        "departureTime": "06:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "06:59:00",
+        "departureTime": "06:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "07:04:00",
+        "departureTime": "07:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_0709_20605",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_0640_40024",
+    "lineId": "jr_onoda",
+    "trainId": "40024",
+    "trainNumber": "1223M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-11",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "06:40:00",
+        "departureTime": "06:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "06:47:00",
+        "departureTime": "06:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "06:50:00",
+        "departureTime": "06:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-10",
+        "arrivalTime": "06:58:00",
+        "departureTime": "06:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-11",
+        "arrivalTime": "07:01:00",
+        "departureTime": "07:01:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_0705_39824",
+    "lineId": "jr_onoda",
+    "trainId": "39824",
+    "trainNumber": "1225M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "07:03:00",
+        "departureTime": "07:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "07:09:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "07:16:00",
+        "departureTime": "07:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "07:22:00",
+        "departureTime": "07:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "07:25:00",
+        "departureTime": "07:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "07:28:00",
+        "departureTime": "07:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "07:32:00",
+        "departureTime": "07:32:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-11_0707_19250",
+    "lineId": "jr_onoda",
+    "trainId": "19250",
+    "trainNumber": "1322M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-11",
+    "destinationStationId": "JRON-04",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-11",
+        "arrivalTime": "07:07:00",
+        "departureTime": "07:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-10",
+        "arrivalTime": "07:09:00",
+        "departureTime": "07:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "07:13:00",
+        "departureTime": "07:13:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_0735_39825",
+    "lineId": "jr_onoda",
+    "trainId": "39825",
+    "trainNumber": "1227M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "07:31:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "07:40:00",
+        "departureTime": "07:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "07:42:00",
+        "departureTime": "07:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "07:49:00",
+        "departureTime": "07:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "07:56:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "07:58:00",
+        "departureTime": "07:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "08:02:00",
+        "departureTime": "08:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "08:06:00",
+        "departureTime": "08:06:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-11_0736_20603",
+    "lineId": "jr_onoda",
+    "trainId": "20603",
+    "trainNumber": "1224M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-11",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "長門本山",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-11",
+        "arrivalTime": "07:36:00",
+        "departureTime": "07:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-10",
+        "arrivalTime": "07:38:00",
+        "departureTime": "07:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "07:42:00",
+        "departureTime": "07:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "07:53:00",
+        "departureTime": "07:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "07:55:00",
+        "departureTime": "07:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:03:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_0803_20603",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_INB_JRON-09_0741_40366",
+    "lineId": "jr_onoda",
+    "trainId": "40366",
+    "trainNumber": "1226M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "新山口",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "07:41:00",
+        "departureTime": "07:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "07:45:00",
+        "departureTime": "07:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "07:48:00",
+        "departureTime": "07:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "07:51:00",
+        "departureTime": "07:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "07:53:00",
+        "departureTime": "07:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "08:00:00",
+        "departureTime": "08:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "08:03:00",
+        "departureTime": "08:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "08:05:00",
+        "departureTime": "08:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "08:11:00",
+        "departureTime": "08:12:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_0812_40366",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_INB_JRON-09_0828_20606",
+    "lineId": "jr_onoda",
+    "trainId": "20606",
+    "trainNumber": "1228M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "08:28:00",
+        "departureTime": "08:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "08:32:00",
+        "departureTime": "08:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "08:35:00",
+        "departureTime": "08:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "08:38:00",
+        "departureTime": "08:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "08:40:00",
+        "departureTime": "08:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "08:44:00",
+        "departureTime": "08:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "08:47:00",
+        "departureTime": "08:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "08:49:00",
+        "departureTime": "08:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "08:55:00",
+        "departureTime": "08:56:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_0856_20606",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_0931_39826",
+    "lineId": "jr_onoda",
+    "trainId": "39826",
+    "trainNumber": "1229M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "09:31:00",
+        "departureTime": "09:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "09:36:00",
+        "departureTime": "09:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "09:38:00",
+        "departureTime": "09:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "09:40:00",
+        "departureTime": "09:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "09:44:00",
+        "departureTime": "09:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "09:46:00",
+        "departureTime": "09:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "09:49:00",
+        "departureTime": "09:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "09:52:00",
+        "departureTime": "09:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "09:57:00",
+        "departureTime": "09:57:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-09_1016_20607",
+    "lineId": "jr_onoda",
+    "trainId": "20607",
+    "trainNumber": "1230M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "10:16:00",
+        "departureTime": "10:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "10:19:00",
+        "departureTime": "10:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "10:22:00",
+        "departureTime": "10:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "10:25:00",
+        "departureTime": "10:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "10:27:00",
+        "departureTime": "10:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "10:31:00",
+        "departureTime": "10:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "10:34:00",
+        "departureTime": "10:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "10:36:00",
+        "departureTime": "10:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "10:41:00",
+        "departureTime": "10:42:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_1042_20607",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_1310_39827",
+    "lineId": "jr_onoda",
+    "trainId": "39827",
+    "trainNumber": "1231M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "13:10:00",
+        "departureTime": "13:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "13:14:00",
+        "departureTime": "13:15:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "13:16:00",
+        "departureTime": "13:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "13:19:00",
+        "departureTime": "13:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "13:23:00",
+        "departureTime": "13:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "13:25:00",
+        "departureTime": "13:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "13:28:00",
+        "departureTime": "13:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "13:31:00",
+        "departureTime": "13:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "13:36:00",
+        "departureTime": "13:36:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-09_1347_20608",
+    "lineId": "jr_onoda",
+    "trainId": "20608",
+    "trainNumber": "1232M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "13:47:00",
+        "departureTime": "13:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "13:51:00",
+        "departureTime": "13:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "13:54:00",
+        "departureTime": "13:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "13:57:00",
+        "departureTime": "13:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "13:59:00",
+        "departureTime": "13:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "14:03:00",
+        "departureTime": "14:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "14:06:00",
+        "departureTime": "14:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "14:08:00",
+        "departureTime": "14:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "14:12:00",
+        "departureTime": "14:13:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_1413_20608",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_1542_39828",
+    "lineId": "jr_onoda",
+    "trainId": "39828",
+    "trainNumber": "1233M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "15:41:00",
+        "departureTime": "15:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "15:46:00",
+        "departureTime": "15:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "15:48:00",
+        "departureTime": "15:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "15:51:00",
+        "departureTime": "15:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "15:55:00",
+        "departureTime": "15:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "15:57:00",
+        "departureTime": "15:57:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "15:59:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "16:07:00",
+        "departureTime": "16:07:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-09_1616_20609",
+    "lineId": "jr_onoda",
+    "trainId": "20609",
+    "trainNumber": "1234M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "16:16:00",
+        "departureTime": "16:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "16:19:00",
+        "departureTime": "16:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "16:23:00",
+        "departureTime": "16:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "16:25:00",
+        "departureTime": "16:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "16:27:00",
+        "departureTime": "16:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "16:31:00",
+        "departureTime": "16:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "16:34:00",
+        "departureTime": "16:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "16:36:00",
+        "departureTime": "16:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "16:41:00",
+        "departureTime": "16:41:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_1641_20609",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_1702_39829",
+    "lineId": "jr_onoda",
+    "trainId": "39829",
+    "trainNumber": "1235M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "17:06:00",
+        "departureTime": "17:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "17:08:00",
+        "departureTime": "17:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "17:11:00",
+        "departureTime": "17:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "17:15:00",
+        "departureTime": "17:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "17:17:00",
+        "departureTime": "17:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "17:20:00",
+        "departureTime": "17:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "17:23:00",
+        "departureTime": "17:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "17:27:00",
+        "departureTime": "17:27:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-09_1742_20610",
+    "lineId": "jr_onoda",
+    "trainId": "20610",
+    "trainNumber": "1236M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "17:42:00",
+        "departureTime": "17:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "17:45:00",
+        "departureTime": "17:46:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "17:49:00",
+        "departureTime": "17:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "17:51:00",
+        "departureTime": "17:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "17:53:00",
+        "departureTime": "17:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "17:57:00",
+        "departureTime": "17:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "18:02:00",
+        "departureTime": "18:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "18:10:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_1810_20610",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_1800_39830",
+    "lineId": "jr_onoda",
+    "trainId": "39830",
+    "trainNumber": "1237M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "18:00:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "18:05:00",
+        "departureTime": "18:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "18:07:00",
+        "departureTime": "18:07:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "18:09:00",
+        "departureTime": "18:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "18:13:00",
+        "departureTime": "18:14:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "18:15:00",
+        "departureTime": "18:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "18:18:00",
+        "departureTime": "18:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "18:21:00",
+        "departureTime": "18:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "18:26:00",
+        "departureTime": "18:26:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-09_1837_20611",
+    "lineId": "jr_onoda",
+    "trainId": "20611",
+    "trainNumber": "1238M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "18:37:00",
+        "departureTime": "18:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "18:41:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "18:44:00",
+        "departureTime": "18:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "18:47:00",
+        "departureTime": "18:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "18:49:00",
+        "departureTime": "18:49:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "18:53:00",
+        "departureTime": "18:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "18:56:00",
+        "departureTime": "18:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "18:58:00",
+        "departureTime": "18:58:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "19:03:00",
+        "departureTime": "19:04:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_1904_20611",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_INB_JRON-11_1841_20604",
+    "lineId": "jr_onoda",
+    "trainId": "20604",
+    "trainNumber": "1240M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-11",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "長門本山",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-11",
+        "arrivalTime": "18:41:00",
+        "departureTime": "18:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-10",
+        "arrivalTime": "18:43:00",
+        "departureTime": "18:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "18:47:00",
+        "departureTime": "19:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "19:24:00",
+        "departureTime": "19:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "19:26:00",
+        "departureTime": "19:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "19:34:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_1936_20604",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_1934_39831",
+    "lineId": "jr_onoda",
+    "trainId": "39831",
+    "trainNumber": "1239M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "19:27:00",
+        "departureTime": "19:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "19:39:00",
+        "departureTime": "19:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "19:41:00",
+        "departureTime": "19:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "19:43:00",
+        "departureTime": "19:44:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "19:48:00",
+        "departureTime": "19:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "19:50:00",
+        "departureTime": "19:50:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "19:55:00",
+        "departureTime": "19:56:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "20:00:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-09_2006_20612",
+    "lineId": "jr_onoda",
+    "trainId": "20612",
+    "trainNumber": "1242M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "20:06:00",
+        "departureTime": "20:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "20:09:00",
+        "departureTime": "20:10:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "20:12:00",
+        "departureTime": "20:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "20:15:00",
+        "departureTime": "20:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "20:17:00",
+        "departureTime": "20:18:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "20:21:00",
+        "departureTime": "20:22:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "20:24:00",
+        "departureTime": "20:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "20:26:00",
+        "departureTime": "20:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "20:31:00",
+        "departureTime": "20:31:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_2031_20612",
+    "throughLineId": "jr_ube"
+  },
+  {
+    "tripId": "HD_OUT_JRON-01_2116_39832",
+    "lineId": "jr_onoda",
+    "trainId": "39832",
+    "trainNumber": "8241M",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "JRON-01",
+    "destinationStationId": "JRON-09",
+    "customOrigin": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "21:16:00",
+        "departureTime": "21:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "21:21:00",
+        "departureTime": "21:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "21:23:00",
+        "departureTime": "21:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "21:25:00",
+        "departureTime": "21:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "21:30:00",
+        "departureTime": "21:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "21:32:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "21:34:00",
+        "departureTime": "21:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "21:37:00",
+        "departureTime": "21:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "21:42:00",
+        "departureTime": "21:42:00",
+        "isPassing": false
+      }
+    ]
+  },
+  {
+    "tripId": "HD_INB_JRON-09_2219_20613",
+    "lineId": "jr_onoda",
+    "trainId": "20613",
+    "trainNumber": "8244M",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "JRON-09",
+    "destinationStationId": "JRON-01",
+    "customOrigin": "小野田",
+    "customDestination": "宇部新川",
+    "cars": 1,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "JRON-09",
+        "arrivalTime": "22:19:00",
+        "departureTime": "22:19:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-08",
+        "arrivalTime": "22:22:00",
+        "departureTime": "22:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-07",
+        "arrivalTime": "22:25:00",
+        "departureTime": "22:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-06",
+        "arrivalTime": "22:28:00",
+        "departureTime": "22:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-05",
+        "arrivalTime": "22:30:00",
+        "departureTime": "22:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-04",
+        "arrivalTime": "22:34:00",
+        "departureTime": "22:35:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-03",
+        "arrivalTime": "22:37:00",
+        "departureTime": "22:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-02",
+        "arrivalTime": "22:39:00",
+        "departureTime": "22:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "JRON-01",
+        "arrivalTime": "22:44:00",
+        "departureTime": "22:44:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_JRUB-16_2244_20613",
+    "throughLineId": "jr_ube"
+  }
+]

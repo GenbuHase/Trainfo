@@ -1,0 +1,1 @@
+var e=new URL(`stationTimetables-D7_TA_7l.json`,import.meta.url).href;export{e as default};

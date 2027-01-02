@@ -1,0 +1,5702 @@
+[
+  {
+    "tripId": "WD_OUT_THH-01_0540_180206",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180206",
+    "trainNumber": "590レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "05:40:00",
+        "departureTime": "05:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "05:43:00",
+        "departureTime": "05:43:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0521_180206",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0547_176182",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176182",
+    "trainNumber": "593レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "05:47:00",
+        "departureTime": "05:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "05:49:00",
+        "departureTime": "05:50:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0550_176182",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0553_180208",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180208",
+    "trainNumber": "592レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "05:53:00",
+        "departureTime": "05:53:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "05:56:00",
+        "departureTime": "05:56:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0531_180208",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0603_176184",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176184",
+    "trainNumber": "691レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:03:00",
+        "departureTime": "06:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:05:00",
+        "departureTime": "06:06:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0606_176184",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0611_180209",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180209",
+    "trainNumber": "594レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:11:00",
+        "departureTime": "06:11:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:14:00",
+        "departureTime": "06:14:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0550_180209",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0620_176186",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176186",
+    "trainNumber": "693レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:20:00",
+        "departureTime": "06:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:22:00",
+        "departureTime": "06:23:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0623_176186",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0628_180212",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180212",
+    "trainNumber": "690レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:28:00",
+        "departureTime": "06:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:31:00",
+        "departureTime": "06:31:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0608_180212",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0637_176188",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176188",
+    "trainNumber": "695レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:37:00",
+        "departureTime": "06:37:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:40:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0640_176188",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0645_180214",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180214",
+    "trainNumber": "692レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:45:00",
+        "departureTime": "06:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:48:00",
+        "departureTime": "06:48:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0625_180214",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0654_176190",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176190",
+    "trainNumber": "697レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:54:00",
+        "departureTime": "06:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:56:00",
+        "departureTime": "06:57:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0657_176190",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0703_180215",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180215",
+    "trainNumber": "694レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:02:00",
+        "departureTime": "07:03:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:05:00",
+        "departureTime": "07:05:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0638_180215",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0712_176192",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176192",
+    "trainNumber": "791レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:12:00",
+        "departureTime": "07:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:14:00",
+        "departureTime": "07:14:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0714_176192",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0720_180218",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180218",
+    "trainNumber": "696レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:20:00",
+        "departureTime": "07:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:23:00",
+        "departureTime": "07:23:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0658_180218",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0729_176194",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176194",
+    "trainNumber": "793レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:29:00",
+        "departureTime": "07:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:31:00",
+        "departureTime": "07:32:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0732_176194",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0738_180219",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180219",
+    "trainNumber": "790レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:37:00",
+        "departureTime": "07:38:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:40:00",
+        "departureTime": "07:40:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0712_180219",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0747_176196",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176196",
+    "trainNumber": "795レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:47:00",
+        "departureTime": "07:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:49:00",
+        "departureTime": "07:49:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0749_176196",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0755_180221",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180221",
+    "trainNumber": "792レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:55:00",
+        "departureTime": "07:55:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:58:00",
+        "departureTime": "07:58:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0730_180221",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0804_176198",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176198",
+    "trainNumber": "891レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:04:00",
+        "departureTime": "08:04:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:06:00",
+        "departureTime": "08:07:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0807_176198",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0812_180223",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180223",
+    "trainNumber": "794レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:12:00",
+        "departureTime": "08:12:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:15:00",
+        "departureTime": "08:15:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0747_180223",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0821_176200",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176200",
+    "trainNumber": "893レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:21:00",
+        "departureTime": "08:21:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:23:00",
+        "departureTime": "08:24:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0824_176200",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0830_180225",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180225",
+    "trainNumber": "890レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:29:00",
+        "departureTime": "08:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:32:00",
+        "departureTime": "08:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0805_180225",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0839_176202",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176202",
+    "trainNumber": "895レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:39:00",
+        "departureTime": "08:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:41:00",
+        "departureTime": "08:41:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0841_176202",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0847_180227",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180227",
+    "trainNumber": "892レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:47:00",
+        "departureTime": "08:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:50:00",
+        "departureTime": "08:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0826_180227",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0859_176204",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176204",
+    "trainNumber": "897レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:59:00",
+        "departureTime": "08:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:01:00",
+        "departureTime": "09:02:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0902_176204",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0906_180229",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180229",
+    "trainNumber": "894レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:05:00",
+        "departureTime": "09:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:08:00",
+        "departureTime": "09:08:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0840_180229",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0920_176207",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176207",
+    "trainNumber": "991レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:20:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:22:00",
+        "departureTime": "09:23:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0923_176207",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0928_180232",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180232",
+    "trainNumber": "990レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:28:00",
+        "departureTime": "09:28:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:31:00",
+        "departureTime": "09:31:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0910_180232",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_0936_176209",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176209",
+    "trainNumber": "993レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:36:00",
+        "departureTime": "09:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:38:00",
+        "departureTime": "09:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_0939_176209",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_0959_180235",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180235",
+    "trainNumber": "992レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:59:00",
+        "departureTime": "09:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:02:00",
+        "departureTime": "10:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_0940_180235",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1006_176212",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176212",
+    "trainNumber": "1091レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:06:00",
+        "departureTime": "10:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:08:00",
+        "departureTime": "10:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1009_176212",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1030_180237",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180237",
+    "trainNumber": "1090レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:29:00",
+        "departureTime": "10:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:32:00",
+        "departureTime": "10:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1010_180237",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1036_176214",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176214",
+    "trainNumber": "1093レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:36:00",
+        "departureTime": "10:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:38:00",
+        "departureTime": "10:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1039_176214",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1100_180239",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180239",
+    "trainNumber": "1092レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:59:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "11:02:00",
+        "departureTime": "11:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1040_180239",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1106_176216",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176216",
+    "trainNumber": "1191レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "11:06:00",
+        "departureTime": "11:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "11:08:00",
+        "departureTime": "11:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1109_176216",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1130_180242",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180242",
+    "trainNumber": "1190レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "11:29:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "11:32:00",
+        "departureTime": "11:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1110_180242",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1136_176217",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176217",
+    "trainNumber": "1193レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "11:36:00",
+        "departureTime": "11:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "11:38:00",
+        "departureTime": "11:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1139_176217",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1200_180243",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180243",
+    "trainNumber": "1192レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "11:59:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "12:02:00",
+        "departureTime": "12:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1140_180243",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1206_176218",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176218",
+    "trainNumber": "1291レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "12:06:00",
+        "departureTime": "12:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1209_176218",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1230_180244",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180244",
+    "trainNumber": "1290レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "12:29:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "12:32:00",
+        "departureTime": "12:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1210_180244",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1236_176219",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176219",
+    "trainNumber": "1293レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "12:36:00",
+        "departureTime": "12:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "12:38:00",
+        "departureTime": "12:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1239_176219",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1300_180245",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180245",
+    "trainNumber": "1292レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "12:59:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "13:02:00",
+        "departureTime": "13:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1240_180245",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1306_176220",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176220",
+    "trainNumber": "1391レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "13:06:00",
+        "departureTime": "13:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "13:08:00",
+        "departureTime": "13:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1309_176220",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1330_180246",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180246",
+    "trainNumber": "1390レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "13:29:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "13:32:00",
+        "departureTime": "13:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1310_180246",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1336_176221",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176221",
+    "trainNumber": "1393レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "13:36:00",
+        "departureTime": "13:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "13:38:00",
+        "departureTime": "13:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1339_176221",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1400_180247",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180247",
+    "trainNumber": "1392レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "13:59:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1340_180247",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1406_176222",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176222",
+    "trainNumber": "1491レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "14:06:00",
+        "departureTime": "14:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "14:08:00",
+        "departureTime": "14:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1409_176222",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1430_180248",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180248",
+    "trainNumber": "1490レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "14:29:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "14:32:00",
+        "departureTime": "14:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1410_180248",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1436_176223",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176223",
+    "trainNumber": "1493レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "14:36:00",
+        "departureTime": "14:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "14:38:00",
+        "departureTime": "14:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1439_176223",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1500_180249",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180249",
+    "trainNumber": "1492レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "14:59:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "15:02:00",
+        "departureTime": "15:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1440_180249",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1506_176224",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176224",
+    "trainNumber": "1591レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "15:06:00",
+        "departureTime": "15:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "15:08:00",
+        "departureTime": "15:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1509_176224",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1530_180250",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180250",
+    "trainNumber": "1590レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "15:29:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "15:32:00",
+        "departureTime": "15:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1510_180250",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1536_176225",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176225",
+    "trainNumber": "1593レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "15:36:00",
+        "departureTime": "15:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "15:38:00",
+        "departureTime": "15:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1539_176225",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1600_180251",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180251",
+    "trainNumber": "1592レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "15:59:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1540_180251",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1606_176226",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176226",
+    "trainNumber": "1691レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:06:00",
+        "departureTime": "16:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:08:00",
+        "departureTime": "16:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1609_176226",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1629_180252",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180252",
+    "trainNumber": "1690レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:29:00",
+        "departureTime": "16:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:32:00",
+        "departureTime": "16:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1610_180252",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1636_176228",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176228",
+    "trainNumber": "1693レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:36:00",
+        "departureTime": "16:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:38:00",
+        "departureTime": "16:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1638_176228",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1643_180254",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180254",
+    "trainNumber": "1692レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:43:00",
+        "departureTime": "16:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:46:00",
+        "departureTime": "16:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1625_180254",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1652_176230",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176230",
+    "trainNumber": "1695レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:52:00",
+        "departureTime": "16:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:54:00",
+        "departureTime": "16:55:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1655_176230",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1700_180256",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180256",
+    "trainNumber": "1694レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:59:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1640_180256",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1706_176231",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176231",
+    "trainNumber": "1791レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:06:00",
+        "departureTime": "17:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:08:00",
+        "departureTime": "17:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1709_176231",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1729_180257",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180257",
+    "trainNumber": "1790レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:29:00",
+        "departureTime": "17:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:32:00",
+        "departureTime": "17:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1709_180257",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1736_176232",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176232",
+    "trainNumber": "1793レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:36:00",
+        "departureTime": "17:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:38:00",
+        "departureTime": "17:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1738_176232",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1743_180259",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180259",
+    "trainNumber": "1792レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:43:00",
+        "departureTime": "17:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:46:00",
+        "departureTime": "17:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1725_180259",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1752_176234",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176234",
+    "trainNumber": "1795レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:52:00",
+        "departureTime": "17:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:54:00",
+        "departureTime": "17:55:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1755_176234",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1800_180260",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180260",
+    "trainNumber": "1794レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:59:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:02:00",
+        "departureTime": "18:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1740_180260",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1806_176235",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176235",
+    "trainNumber": "1891レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:06:00",
+        "departureTime": "18:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:08:00",
+        "departureTime": "18:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1809_176235",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1829_180261",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180261",
+    "trainNumber": "1890レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:29:00",
+        "departureTime": "18:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:32:00",
+        "departureTime": "18:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1809_180261",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1836_176236",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176236",
+    "trainNumber": "1893レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:36:00",
+        "departureTime": "18:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:38:00",
+        "departureTime": "18:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1838_176236",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1843_180262",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180262",
+    "trainNumber": "1892レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:43:00",
+        "departureTime": "18:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:46:00",
+        "departureTime": "18:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1825_180262",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1852_176238",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176238",
+    "trainNumber": "1895レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:52:00",
+        "departureTime": "18:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:54:00",
+        "departureTime": "18:55:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1855_176238",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1900_180263",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180263",
+    "trainNumber": "1894レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:59:00",
+        "departureTime": "19:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:02:00",
+        "departureTime": "19:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1840_180263",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1906_176239",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176239",
+    "trainNumber": "1991レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:06:00",
+        "departureTime": "19:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:08:00",
+        "departureTime": "19:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1909_176239",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1929_180264",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180264",
+    "trainNumber": "1990レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:29:00",
+        "departureTime": "19:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:32:00",
+        "departureTime": "19:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1909_180264",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1936_176240",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176240",
+    "trainNumber": "1993レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:36:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:38:00",
+        "departureTime": "19:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1938_176240",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_1943_180265",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180265",
+    "trainNumber": "1992レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:43:00",
+        "departureTime": "19:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:46:00",
+        "departureTime": "19:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1925_180265",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_1952_176242",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176242",
+    "trainNumber": "1995レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:54:00",
+        "departureTime": "19:55:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_1955_176242",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2000_180266",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180266",
+    "trainNumber": "1994レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:59:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:02:00",
+        "departureTime": "20:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_1940_180266",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2006_176243",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176243",
+    "trainNumber": "2091レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:06:00",
+        "departureTime": "20:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:08:00",
+        "departureTime": "20:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2009_176243",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2029_180267",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180267",
+    "trainNumber": "2090レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:32:00",
+        "departureTime": "20:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2009_180267",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2036_176244",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176244",
+    "trainNumber": "2093レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:36:00",
+        "departureTime": "20:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:38:00",
+        "departureTime": "20:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2038_176244",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2043_180268",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180268",
+    "trainNumber": "2092レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:43:00",
+        "departureTime": "20:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:46:00",
+        "departureTime": "20:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2025_180268",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2052_176246",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176246",
+    "trainNumber": "2095レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:52:00",
+        "departureTime": "20:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:54:00",
+        "departureTime": "20:55:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2055_176246",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2100_180269",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180269",
+    "trainNumber": "2094レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:59:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:02:00",
+        "departureTime": "21:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2040_180269",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2106_176247",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176247",
+    "trainNumber": "2191レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:06:00",
+        "departureTime": "21:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:08:00",
+        "departureTime": "21:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2109_176247",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2129_180271",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180271",
+    "trainNumber": "2190レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:29:00",
+        "departureTime": "21:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:32:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2109_180271",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2136_176249",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176249",
+    "trainNumber": "2193レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:36:00",
+        "departureTime": "21:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:38:00",
+        "departureTime": "21:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2138_176249",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2143_180272",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180272",
+    "trainNumber": "2192レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:43:00",
+        "departureTime": "21:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:46:00",
+        "departureTime": "21:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2125_180272",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2152_176251",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176251",
+    "trainNumber": "2195レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:52:00",
+        "departureTime": "21:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:54:00",
+        "departureTime": "21:55:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2155_176251",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2200_180274",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180274",
+    "trainNumber": "2194レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:59:00",
+        "departureTime": "22:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "22:02:00",
+        "departureTime": "22:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2140_180274",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2206_176252",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176252",
+    "trainNumber": "2291レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "22:06:00",
+        "departureTime": "22:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "22:08:00",
+        "departureTime": "22:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2209_176252",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2230_180276",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180276",
+    "trainNumber": "2290レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "22:29:00",
+        "departureTime": "22:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "22:32:00",
+        "departureTime": "22:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2210_180276",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2236_176253",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176253",
+    "trainNumber": "2293レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "22:36:00",
+        "departureTime": "22:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "22:38:00",
+        "departureTime": "22:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2239_176253",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2300_180277",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180277",
+    "trainNumber": "2292レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "22:59:00",
+        "departureTime": "23:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "23:02:00",
+        "departureTime": "23:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2240_180277",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_INB_THH-02_2306_176254",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176254",
+    "trainNumber": "2391レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "23:08:00",
+        "departureTime": "23:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "WD_INB_TH-09_2309_176254",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "WD_OUT_THH-01_2330_180278",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180278",
+    "trainNumber": "2390レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": false,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "23:29:00",
+        "departureTime": "23:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "23:32:00",
+        "departureTime": "23:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "WD_OUT_TH-01_2310_180278",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0540_180206",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180206",
+    "trainNumber": "590レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "05:40:00",
+        "departureTime": "05:40:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "05:43:00",
+        "departureTime": "05:43:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0521_180206",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0547_176183",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176183",
+    "trainNumber": "593レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "05:47:00",
+        "departureTime": "05:47:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "05:49:00",
+        "departureTime": "05:50:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0550_176183",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0554_180207",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180207",
+    "trainNumber": "592レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "05:53:00",
+        "departureTime": "05:54:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "05:56:00",
+        "departureTime": "05:56:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0531_180207",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0605_176185",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176185",
+    "trainNumber": "691レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:05:00",
+        "departureTime": "06:05:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:07:00",
+        "departureTime": "06:08:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0608_176185",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0613_180210",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180210",
+    "trainNumber": "594レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:13:00",
+        "departureTime": "06:13:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:16:00",
+        "departureTime": "06:16:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0554_180210",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0623_176187",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176187",
+    "trainNumber": "693レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:23:00",
+        "departureTime": "06:23:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:25:00",
+        "departureTime": "06:25:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0625_176187",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0631_180211",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180211",
+    "trainNumber": "690レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:30:00",
+        "departureTime": "06:31:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:33:00",
+        "departureTime": "06:33:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0605_180211",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0639_176189",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176189",
+    "trainNumber": "695レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:39:00",
+        "departureTime": "06:39:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:41:00",
+        "departureTime": "06:42:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0642_176189",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0648_180213",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180213",
+    "trainNumber": "692レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "06:47:00",
+        "departureTime": "06:48:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:50:00",
+        "departureTime": "06:50:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0623_180213",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0659_176191",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176191",
+    "trainNumber": "697レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "06:59:00",
+        "departureTime": "06:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:01:00",
+        "departureTime": "07:02:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0702_176191",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0706_180216",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180216",
+    "trainNumber": "694レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:05:00",
+        "departureTime": "07:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:09:00",
+        "departureTime": "07:09:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0640_180216",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0716_176193",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176193",
+    "trainNumber": "791レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:16:00",
+        "departureTime": "07:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:18:00",
+        "departureTime": "07:18:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0718_176193",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0724_180217",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180217",
+    "trainNumber": "696レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:23:00",
+        "departureTime": "07:24:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:27:00",
+        "departureTime": "07:27:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0656_180217",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0733_176195",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176195",
+    "trainNumber": "793レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:33:00",
+        "departureTime": "07:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:35:00",
+        "departureTime": "07:35:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0735_176195",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0741_180220",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180220",
+    "trainNumber": "790レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:41:00",
+        "departureTime": "07:41:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:44:00",
+        "departureTime": "07:44:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0716_180220",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0751_176197",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176197",
+    "trainNumber": "795レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "07:51:00",
+        "departureTime": "07:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:53:00",
+        "departureTime": "07:53:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0753_176197",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0759_180222",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180222",
+    "trainNumber": "792レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "07:58:00",
+        "departureTime": "07:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:01:00",
+        "departureTime": "08:01:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0738_180222",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0808_176199",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176199",
+    "trainNumber": "891レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:08:00",
+        "departureTime": "08:08:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:10:00",
+        "departureTime": "08:10:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0810_176199",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0816_180224",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180224",
+    "trainNumber": "794レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:16:00",
+        "departureTime": "08:16:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:19:00",
+        "departureTime": "08:19:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0754_180224",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0825_176201",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176201",
+    "trainNumber": "893レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:25:00",
+        "departureTime": "08:25:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:27:00",
+        "departureTime": "08:27:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0827_176201",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0833_180226",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180226",
+    "trainNumber": "890レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:33:00",
+        "departureTime": "08:33:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:36:00",
+        "departureTime": "08:36:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0809_180226",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0845_176203",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176203",
+    "trainNumber": "895レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:45:00",
+        "departureTime": "08:45:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:47:00",
+        "departureTime": "08:47:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0847_176203",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0851_180228",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180228",
+    "trainNumber": "892レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "08:51:00",
+        "departureTime": "08:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "08:54:00",
+        "departureTime": "08:54:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0826_180228",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0901_176205",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176205",
+    "trainNumber": "991レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:01:00",
+        "departureTime": "09:01:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:03:00",
+        "departureTime": "09:04:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0904_176205",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0909_180230",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180230",
+    "trainNumber": "894レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:09:00",
+        "departureTime": "09:09:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:12:00",
+        "departureTime": "09:12:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0843_180230",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0917_176206",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176206",
+    "trainNumber": "993レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:17:00",
+        "departureTime": "09:17:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:19:00",
+        "departureTime": "09:20:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0920_176206",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0926_180231",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180231",
+    "trainNumber": "990レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:25:00",
+        "departureTime": "09:26:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:28:00",
+        "departureTime": "09:28:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0901_180231",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0934_176208",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176208",
+    "trainNumber": "995レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:34:00",
+        "departureTime": "09:34:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:36:00",
+        "departureTime": "09:37:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0937_176208",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0942_180233",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180233",
+    "trainNumber": "992レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:42:00",
+        "departureTime": "09:42:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:45:00",
+        "departureTime": "09:45:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0922_180233",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_0951_176210",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176210",
+    "trainNumber": "997レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "09:51:00",
+        "departureTime": "09:51:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:53:00",
+        "departureTime": "09:53:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_0953_176210",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_0959_180234",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180234",
+    "trainNumber": "994レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "09:58:00",
+        "departureTime": "09:59:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:01:00",
+        "departureTime": "10:01:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_0939_180234",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1006_176211",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176211",
+    "trainNumber": "1091レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:06:00",
+        "departureTime": "10:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:08:00",
+        "departureTime": "10:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1009_176211",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1029_180236",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180236",
+    "trainNumber": "1090レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:29:00",
+        "departureTime": "10:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:32:00",
+        "departureTime": "10:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1008_180236",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1036_176213",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176213",
+    "trainNumber": "1093レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:36:00",
+        "departureTime": "10:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:38:00",
+        "departureTime": "10:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1038_176213",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1043_180238",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180238",
+    "trainNumber": "1092レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:43:00",
+        "departureTime": "10:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:46:00",
+        "departureTime": "10:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1025_180238",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1052_176215",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176215",
+    "trainNumber": "1095レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "10:52:00",
+        "departureTime": "10:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:54:00",
+        "departureTime": "10:54:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1054_176215",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1100_180240",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180240",
+    "trainNumber": "1094レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "10:59:00",
+        "departureTime": "11:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "11:02:00",
+        "departureTime": "11:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1040_180240",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1106_176216",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176216",
+    "trainNumber": "1191レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "11:06:00",
+        "departureTime": "11:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "11:08:00",
+        "departureTime": "11:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1109_176216",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1130_180241",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180241",
+    "trainNumber": "1190レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "11:29:00",
+        "departureTime": "11:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "11:32:00",
+        "departureTime": "11:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1109_180241",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1136_176217",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176217",
+    "trainNumber": "1193レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "11:36:00",
+        "departureTime": "11:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "11:38:00",
+        "departureTime": "11:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1139_176217",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1200_180243",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180243",
+    "trainNumber": "1192レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "11:59:00",
+        "departureTime": "12:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "12:02:00",
+        "departureTime": "12:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1140_180243",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1206_176218",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176218",
+    "trainNumber": "1291レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "12:06:00",
+        "departureTime": "12:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "12:08:00",
+        "departureTime": "12:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1209_176218",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1230_180244",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180244",
+    "trainNumber": "1290レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "12:29:00",
+        "departureTime": "12:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "12:32:00",
+        "departureTime": "12:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1210_180244",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1236_176219",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176219",
+    "trainNumber": "1293レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "12:36:00",
+        "departureTime": "12:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "12:38:00",
+        "departureTime": "12:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1239_176219",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1300_180245",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180245",
+    "trainNumber": "1292レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "12:59:00",
+        "departureTime": "13:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "13:02:00",
+        "departureTime": "13:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1240_180245",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1306_176220",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176220",
+    "trainNumber": "1391レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "13:06:00",
+        "departureTime": "13:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "13:08:00",
+        "departureTime": "13:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1309_176220",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1330_180246",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180246",
+    "trainNumber": "1390レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "13:29:00",
+        "departureTime": "13:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "13:32:00",
+        "departureTime": "13:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1310_180246",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1336_176221",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176221",
+    "trainNumber": "1393レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "13:36:00",
+        "departureTime": "13:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "13:38:00",
+        "departureTime": "13:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1339_176221",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1400_180247",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180247",
+    "trainNumber": "1392レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "13:59:00",
+        "departureTime": "14:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "14:02:00",
+        "departureTime": "14:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1340_180247",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1406_176222",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176222",
+    "trainNumber": "1491レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "14:06:00",
+        "departureTime": "14:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "14:08:00",
+        "departureTime": "14:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1409_176222",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1430_180248",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180248",
+    "trainNumber": "1490レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "14:29:00",
+        "departureTime": "14:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "14:32:00",
+        "departureTime": "14:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1410_180248",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1436_176223",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176223",
+    "trainNumber": "1493レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "14:36:00",
+        "departureTime": "14:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "14:38:00",
+        "departureTime": "14:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1439_176223",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1500_180249",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180249",
+    "trainNumber": "1492レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "14:59:00",
+        "departureTime": "15:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "15:02:00",
+        "departureTime": "15:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1440_180249",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1506_176224",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176224",
+    "trainNumber": "1591レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "15:06:00",
+        "departureTime": "15:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "15:08:00",
+        "departureTime": "15:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1509_176224",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1530_180250",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180250",
+    "trainNumber": "1590レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "15:29:00",
+        "departureTime": "15:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "15:32:00",
+        "departureTime": "15:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1510_180250",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1536_176225",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176225",
+    "trainNumber": "1593レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "15:36:00",
+        "departureTime": "15:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "15:38:00",
+        "departureTime": "15:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1539_176225",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1600_180251",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180251",
+    "trainNumber": "1592レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "15:59:00",
+        "departureTime": "16:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:02:00",
+        "departureTime": "16:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1540_180251",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1606_176227",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176227",
+    "trainNumber": "1691レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:06:00",
+        "departureTime": "16:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:08:00",
+        "departureTime": "16:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1609_176227",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1630_180253",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180253",
+    "trainNumber": "1690レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:29:00",
+        "departureTime": "16:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:32:00",
+        "departureTime": "16:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1610_180253",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1636_176229",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176229",
+    "trainNumber": "1693レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "16:36:00",
+        "departureTime": "16:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:38:00",
+        "departureTime": "16:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1639_176229",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1700_180255",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180255",
+    "trainNumber": "1692レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "16:59:00",
+        "departureTime": "17:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:02:00",
+        "departureTime": "17:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1640_180255",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1706_176231",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176231",
+    "trainNumber": "1791レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:06:00",
+        "departureTime": "17:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:08:00",
+        "departureTime": "17:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1709_176231",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1729_180258",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180258",
+    "trainNumber": "1790レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:29:00",
+        "departureTime": "17:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:32:00",
+        "departureTime": "17:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1710_180258",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1736_176232",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176232",
+    "trainNumber": "1793レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:36:00",
+        "departureTime": "17:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:38:00",
+        "departureTime": "17:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1738_176232",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1743_180259",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180259",
+    "trainNumber": "1792レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:43:00",
+        "departureTime": "17:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:46:00",
+        "departureTime": "17:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1725_180259",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1752_176233",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176233",
+    "trainNumber": "1795レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "17:52:00",
+        "departureTime": "17:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:54:00",
+        "departureTime": "17:54:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1754_176233",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1800_180260",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180260",
+    "trainNumber": "1794レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "17:59:00",
+        "departureTime": "18:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:02:00",
+        "departureTime": "18:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1740_180260",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1806_176235",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176235",
+    "trainNumber": "1891レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:06:00",
+        "departureTime": "18:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:08:00",
+        "departureTime": "18:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1809_176235",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1829_180261",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180261",
+    "trainNumber": "1890レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:29:00",
+        "departureTime": "18:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:32:00",
+        "departureTime": "18:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1809_180261",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1836_176236",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176236",
+    "trainNumber": "1893レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:36:00",
+        "departureTime": "18:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:38:00",
+        "departureTime": "18:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1838_176236",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1843_180262",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180262",
+    "trainNumber": "1892レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:43:00",
+        "departureTime": "18:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:46:00",
+        "departureTime": "18:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1825_180262",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1852_176237",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176237",
+    "trainNumber": "1895レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "18:52:00",
+        "departureTime": "18:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:54:00",
+        "departureTime": "18:54:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1854_176237",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1900_180263",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180263",
+    "trainNumber": "1894レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "18:59:00",
+        "departureTime": "19:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:02:00",
+        "departureTime": "19:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1840_180263",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1906_176239",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176239",
+    "trainNumber": "1991レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:06:00",
+        "departureTime": "19:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:08:00",
+        "departureTime": "19:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1909_176239",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1929_180264",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180264",
+    "trainNumber": "1990レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:29:00",
+        "departureTime": "19:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:32:00",
+        "departureTime": "19:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1909_180264",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1936_176240",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176240",
+    "trainNumber": "1993レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:36:00",
+        "departureTime": "19:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:38:00",
+        "departureTime": "19:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1938_176240",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_1943_180265",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180265",
+    "trainNumber": "1992レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:43:00",
+        "departureTime": "19:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:46:00",
+        "departureTime": "19:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1925_180265",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_1952_176241",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176241",
+    "trainNumber": "1995レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "19:52:00",
+        "departureTime": "19:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:54:00",
+        "departureTime": "19:54:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_1954_176241",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2000_180266",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180266",
+    "trainNumber": "1994レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "19:59:00",
+        "departureTime": "20:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:02:00",
+        "departureTime": "20:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_1940_180266",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_2006_176243",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176243",
+    "trainNumber": "2091レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:06:00",
+        "departureTime": "20:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:08:00",
+        "departureTime": "20:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_2009_176243",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2029_180267",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180267",
+    "trainNumber": "2090レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:29:00",
+        "departureTime": "20:29:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:32:00",
+        "departureTime": "20:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_2009_180267",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_2036_176244",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176244",
+    "trainNumber": "2093レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:36:00",
+        "departureTime": "20:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:38:00",
+        "departureTime": "20:38:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_2038_176244",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2043_180268",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180268",
+    "trainNumber": "2092レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:43:00",
+        "departureTime": "20:43:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:46:00",
+        "departureTime": "20:46:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_2025_180268",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_2052_176245",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176245",
+    "trainNumber": "2095レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "20:52:00",
+        "departureTime": "20:52:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:54:00",
+        "departureTime": "20:54:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_2054_176245",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2100_180269",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180269",
+    "trainNumber": "2094レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "20:59:00",
+        "departureTime": "21:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:02:00",
+        "departureTime": "21:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_2040_180269",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_2106_176248",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176248",
+    "trainNumber": "2191レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:06:00",
+        "departureTime": "21:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:08:00",
+        "departureTime": "21:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_2109_176248",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2130_180270",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180270",
+    "trainNumber": "2190レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:29:00",
+        "departureTime": "21:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:32:00",
+        "departureTime": "21:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_2109_180270",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_2136_176250",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176250",
+    "trainNumber": "2193レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "21:36:00",
+        "departureTime": "21:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:38:00",
+        "departureTime": "21:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_2139_176250",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2200_180273",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180273",
+    "trainNumber": "2192レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "21:59:00",
+        "departureTime": "22:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "22:02:00",
+        "departureTime": "22:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_2140_180273",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_2206_176252",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176252",
+    "trainNumber": "2291レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "22:06:00",
+        "departureTime": "22:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "22:08:00",
+        "departureTime": "22:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_2209_176252",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2230_180275",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180275",
+    "trainNumber": "2290レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "22:29:00",
+        "departureTime": "22:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "22:32:00",
+        "departureTime": "22:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_2210_180275",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_2236_176253",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176253",
+    "trainNumber": "2293レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "22:36:00",
+        "departureTime": "22:36:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "22:38:00",
+        "departureTime": "22:39:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_2239_176253",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2300_180277",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180277",
+    "trainNumber": "2292レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "22:59:00",
+        "departureTime": "23:00:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "23:02:00",
+        "departureTime": "23:02:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_2240_180277",
+    "prevLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_INB_THH-02_2306_176254",
+    "lineId": "meitetsu_hashima",
+    "trainId": "176254",
+    "trainNumber": "2391レ",
+    "trainType": "local",
+    "direction": "inbound",
+    "originStationId": "THH-02",
+    "destinationStationId": "THH-01",
+    "customOrigin": "新羽島",
+    "customDestination": "笠松",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "23:06:00",
+        "departureTime": "23:06:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "23:08:00",
+        "departureTime": "23:09:00",
+        "isPassing": false
+      }
+    ],
+    "throughTripId": "HD_INB_TH-09_2309_176254",
+    "throughLineId": "meitetsu_takehana"
+  },
+  {
+    "tripId": "HD_OUT_THH-01_2330_180278",
+    "lineId": "meitetsu_hashima",
+    "trainId": "180278",
+    "trainNumber": "2390レ",
+    "trainType": "local",
+    "direction": "outbound",
+    "originStationId": "THH-01",
+    "destinationStationId": "THH-02",
+    "customOrigin": "笠松",
+    "customDestination": "新羽島",
+    "cars": 2,
+    "isHoliday": true,
+    "stops": [
+      {
+        "stationId": "THH-01",
+        "arrivalTime": "23:29:00",
+        "departureTime": "23:30:00",
+        "isPassing": false
+      },
+      {
+        "stationId": "THH-02",
+        "arrivalTime": "23:32:00",
+        "departureTime": "23:32:00",
+        "isPassing": false
+      }
+    ],
+    "prevTripId": "HD_OUT_TH-01_2310_180278",
+    "prevLineId": "meitetsu_takehana"
+  }
+]

@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-mLbgVM_u.json`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-DOQIU_D-.json`,import.meta.url).href;export{e as default};

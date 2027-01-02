@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-In2PSURZ.json`,import.meta.url).href;export{e as default};

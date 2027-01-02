@@ -1,0 +1,1 @@
+var e=new URL(`trackGeometry-DlM95m_P.json`,import.meta.url).href;export{e as default};

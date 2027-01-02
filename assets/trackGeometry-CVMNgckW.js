@@ -1,0 +1,1 @@
+var e=new URL(`trackGeometry-DQ_A2_sf.json`,import.meta.url).href;export{e as default};

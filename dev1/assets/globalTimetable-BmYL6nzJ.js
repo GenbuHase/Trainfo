@@ -1,0 +1,1 @@
+var e=new URL(`globalTimetable-DtdbxTYN.json`,import.meta.url).href;export{e as default};

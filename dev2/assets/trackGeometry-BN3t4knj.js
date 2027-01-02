@@ -1,0 +1,1 @@
+var e=new URL(`trackGeometry-DEOLYi2G.json`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`trackGeometry-HWJOco-D.json`,import.meta.url).href;export{e as default};
