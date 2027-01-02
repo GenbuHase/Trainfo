@@ -288,7 +288,7 @@ Trainfo では `scripts/common/yahoo/` のデータソース共通基盤を採�
    この際、**配列やオブジェクトの末尾へ機械的に追記するのではなく、必ず「第37条」の順序規約に従い、系統順（幹線→支線・ローカル）および地理的順序（都市圏・公営・主要三セク→南から北／東から西・沿線接続順）に沿った適切なブロック位置へ挿入し、会社別とエリア別の並び順を一致させてください。**
 
 3. オンデマンド動的ローダーの確認（`src/data/timetableLoader.ts`）
-   `timetableLoader.ts` は Vite の `import.meta.glob('./lines/*/{globalTimetable,stationTimetables,trackGeometry}.json', { query: '?url', import: 'default' })`（実コードでは3ファイル個別のURL辞書、Node.js `tsx` 実行時は `fs/promises` フォールバック）を使用しているため、`src/data/lines/<lineId>/` 配下に JSON を配置して `LINES_REGISTRY` に登録するだけで自動的にアセット分離・オンデマンド遅延ロードされます。
+   `stationTimetables.json` と `trackGeometry.json` は Vite の `import.meta.glob`（2ファイル個別のURL辞書）でアセット分離され、`globalTimetable.json` は `viteCompactTimetablePlugin.ts` を経由して `compact-timetables/<lineId>/{weekday,holiday}.json` へ分割・タプル化されて配信されます（Node.js `tsx` 実行時は `fs/promises` フォールバック）。`src/data/lines/<lineId>/` 配下に JSON を配置して `LINES_REGISTRY` に登録する手順自体は従来と同じです。
 
 ---
 

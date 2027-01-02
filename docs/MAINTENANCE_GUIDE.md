@@ -32,7 +32,9 @@ flowchart TD
 | `scripts/common/throughLinker/connectionsConfig.cjs` | 路線間の直通運転ペア定義ファイル（全609接続ペア） | 中（直通路線追加時） |
 | `scripts/common/throughLinker/coupleAllExpress.cjs` | 複数編成の併結・分割運転（新幹線・中央線・踊り子・東武・小田急等）リンカー | 低（併結系統追加時） |
 | `src/data/linesRegistry.ts` | 全514路線の登録リスト・事業者順（`OPERATOR_DISPLAY_ORDER`）・7エリア分類（`LINE_AREA_MAP`）・乗換駅検索 | 中（路線追加時） |
-| `src/data/timetableLoader.ts` | `import.meta.glob(..., { query: '?url', import: 'default' })` による時刻表JSON・軌道ジオメトリJSONの動的遅延読み込みローダー | 編集不要（自動検出） |
+| `src/data/timetableLoader.ts` | 走行ダイヤ（`compact-timetables/`）・駅別時刻表JSON（LRU上限12路線）・軌道ジオメトリJSONのオンデマンド遅延読み込みと未使用路線の解放（Node.js `tsx` 実行時は `fs/promises` へフォールバック） | 編集不要（自動検出） |
+| `src/utils/compactTimetable.ts` | 停車駅タプル・路線単位 `Int32Array` プール（`StopPool`）への変換と共通アクセサ | 低 |
+| `viteCompactTimetablePlugin.ts` | 元 `globalTimetable.json` を無変更のまま、平日/土休日分割・`stops` タプル化・秒数整数化して配信/ビルド出力する Vite プラグイン | 低 |
 | `scripts/honshu/` | 本州全域展開で構築した自動化パイプライン群（OSM取得・軌道生成・Yahoo設定生成・後処理・レジストリ登録・Wave別ランナー） | 低（大量追加・再構築時） |
 | `src/utils/timeUtils.ts` | 鉄道運行日基準（04:00起点）の時刻変換・現在時刻解決共通ユーティリティ | 低 |
 
